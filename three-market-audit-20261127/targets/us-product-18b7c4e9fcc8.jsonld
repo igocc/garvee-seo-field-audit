@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3#webpage",
+      "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3",
+      "name": "Garvee 28\" 4-Claw Log Lifting Tongs, 5500 lb Static / 4409 lb Dynamic Steel Log Grapple with 32\" Opening for Tractor, ATV, Skid Steer & Forestry",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3#product",
+      "name": "Garvee 28\" 4-Claw Log Lifting Tongs, 5500 lb Static / 4409 lb Dynamic Steel Log Grapple with 32\" Opening for Tractor, ATV, Skid Steer & Forestry",
+      "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3#webpage"
+      },
+      "description": "28\" 4-Claw Log Grapple: Revolutionize Your Timber Handling Experience unmatched log handling with our 28\" 4-Claw Log Grapple High Load Capacity Powerful Four-Claw Grip Durable Construction Compatible with Various Vehicles High Load Capacity And Large Size Supports up to 5500 lbs: Capable of safely handling logs weighing up to 4409-5500 pounds, suitable for heavy-duty and industrial applications. Durable and Robust Construction: Made from high-strength steel with a reinforced structure, ensuring long-lasting durability and resistance to deformation under heavy loads. Extra-Large Maximum Opening: Features a maximum opening of 32 inches, allowing it to grip and move larger logs or tree trunks with ease. Wide Gripping Range: Accommodates logs up to 28 inches in diameter, making it versatile for handling various sizes and types of logs. Load and Size by up to 30%! We use thicker materials and better designs to make the weight and size far exceed the same level of products Inspired by Nature: Sharp claw design mimics the powerful grip of a raptor’s talon for secure log handling Adjustable Opening: Expands to 32 inches to fit logs of various sizes Secure Talon Claw Grip: Four angled claw tips adapt to any log diameter, ensuring a firm hold during lifting, dragging, or stacking Reliable Performance: Keeps logs stable and secure, minimizing slips and maximizing efficiency in every task Hold on tight! Sharp hooks like eagle's talons grip logs securely and won't let go, ensuring a fail-proof grip during transportation. Superior Durability & Strength – Built to Outlast Competitors Premium Powder Coating: Rust-resistant powder coating ensures long-lasting protection and a sleek finish, unlike uncoated competitors. Thickened & Reinforced Build: Heavy-duty, thickened steel frame resists bending and deformation, delivering superior strength for demanding tasks. High Load Capacity: Engineered to handle up to 5500 lbs—ideal for tough jobs where reliability and safety matter most. Breakage-Resistant Design: Built to withstand heavy use without breaking, unlike low-quality alternatives prone to cracks and failures. Built to last! Lasts 3-5 Times Longer Than Standard Log Grapple Tongs Versatile Compatibility for Multiple Vehicles Universal Fit: Designed for use with tractors, ATVs, UTVs, trucks, and forklifts for maximum flexibility Effortless Heavy Lifting & Time Saver: Streamlines log handling and transport, eliminating strenuous manual labor so you can move heavy timber with ease and efficiency Enhanced Productivity: Perfect for forestry, farming, landscaping, and industrial applications Reliable Performance: Delivers consistent results across a wide range of vehicles and job sites Strong compatibility! Adaptable to various vehicles, it simplifies the handling of heavy objects, making timber transportation more efficient and labor-saving, and saying goodbye to physical labor Ready To Use, No Installation Needed ✓ The product is pre-installed at the factory and can be used just by unpacking it ✓ Professional customer service team ready to provide installation support Product Specifications Brand GARVEE Material Carbon Steel and Red Powder-Coated Finish Size 28 Inch 4 Claw Weight 39.24 pounds Load Bearing Capacity Static Load Capacity: 5500lb / 2500kg Dynamic Load Capacity: 4409lb / 2000kg Suitable For Ideal For Logging, Forestry, Farming, Construction, And Land Clearing Special Features Eagle Claw Shape, High And Heavy, Heavy Material, Strong Compatibility Package Includes The Product Itself Frequently Asked Questions Will this work with irregular or very large logs? Yes, the adjustable claws are designed to grip logs of various shapes and sizes, including irregular and oversized pieces. Can one person operate this safely? Most users find it manageable to use solo, but for very heavy logs or uneven terrain, a second person may help ensure safety. Does it leave marks or damage on the logs? The claw tips may leave minor marks, especially on softer wood, but they are generally minimal and do not affect firewood or lumber use. What type of hook or chain do I need to attach this to my tractor? Most standard chains or hooks will work, but make sure the attachment point matches the eyelet size on the log claw Is the paint finish durable? Will it chip or rust? The powder-coated finish provides excellent resistance to rust and chipping, ensuring long-lasting protection even with frequent outdoor use. With proper care, the finish will maintain its integrity for years. Can I use this for moving rocks or other heavy objects? This tool is specifically designed for logs; using it on rocks or other materials may damage the claws or reduce effectiveness. Is any maintenance required? Just keep it clean and dry after use. Occasionally check bolts and moving parts for tightness and lubricate if needed. .product-container { max-width: 1200px; margin: 0 auto; font-family: 'Helvetica Neue', Arial, sans-serif; color: #333; line-height: 1.6; padding: 20px; } .product-title { font-size: 28px; font-weight: 700; color: #2c3e50; margin-bottom: 20px; text-align: center; } .main-image-container { margin-bottom: 15px; position: relative; } .thumbnail-strip { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; } .quick-nav { display: flex; justify-content: space-between; margin-bottom: 40px; padding: 15px; background-color: #f8f9fa; border-radius: 8px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); overflow-x: auto; } .nav-item { padding: 10px 15px; color: #2c3e50; text-decoration: none; font-weight: bold; border-radius: 20px; white-space: nowrap; } .nav-item:hover { background-color: #e9ecef; } .feature-section { display: flex; flex-direction: row; gap: 30px; margin-bottom: 50px; padding-bottom: 40px; border-bottom: 1px solid #e9ecef; } .feature-section.reverse { flex-direction: row-reverse; } .feature-image { flex: 1; } .feature-content { flex: 1; display: flex; flex-direction: column; justify-content: center; } .feature-content h2 { font-size: 24px; color: #2c3e50; margin-bottom: 20px; } .feature-content ul { margin-bottom: 20px; padding-left: 20px; } .feature-content li { margin-bottom: 10px; } .highlight-box { background-color: #e8f5e9; padding: 15px; border-radius: 8px; border-left: 4px solid #27ae60; margin-top: 15px; } .installation-section { margin-bottom: 50px; padding-bottom: 40px; border-bottom: 1px solid #e9ecef; } .installation-section h2 { font-size: 24px; color: #2c3e50; margin-bottom: 20px; text-align: center; } .installation-content { display: flex; gap: 30px; } .installation-image { flex: 1; } .installation-steps { flex: 1; display: flex; flex-direction: column; justify-content: center; } .bonus-note { background-color: #fff8e1; padding: 15px; border-radius: 8px; border-left: 4px solid #ffa000; } .specifications { margin-bottom: 50px; } .specifications h2 { font-size: 24px; color: #2c3e50; margin-bottom: 20px; text-align: center; } .specs-table { width: 100%; border-collapse: collapse; } .specs-table td { padding: 12px 15px; border: 1px solid #ddd; word-break: break-word; /* Add this to handle long text */ } .specs-table tr:nth-child(odd) { background-color: #f8f9fa; } .specs-table tr td:first-child { width: 40%; font-weight: 600; } .faq-section { margin-bottom: 50px; } .faq-section h2 { font-size: 24px; color: #2c3e50; margin-bottom: 20px; text-align: center; } .faq-item { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid #e9ecef; } .faq-item h3 { color: #2c3e50; font-size: 18px; margin-bottom: 10px; } @media (max-width: 768px) { .product-title { font-size: 24px; } .feature-section, .feature-section.reverse, .installation-content { flex-direction: column; } .quick-nav { justify-content: flex-start; } }",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1715678595130.jpg?v=1751866650",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91RWF9NZS2L.jpg?v=1751866650",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91Fkob1N0FL.jpg?v=1753837969",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/8188MshVp8L.jpg?v=1753837969",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81bNZIuItfL.jpg?v=1753837969",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71qybHSdq9L.jpg?v=1753837969",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61hEoVgmePL.jpg?v=1751866650",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71OxnWdYXbL.jpg?v=1751866650"
+      ],
+      "sku": "PHO_0ZJ3Q0XK",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3?variant=49450886365497",
+        "price": "109.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

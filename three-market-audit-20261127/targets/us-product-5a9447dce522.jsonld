@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-farm-fence-4x328ft-heavy-zinc-ppg-33nsau74#webpage",
+      "url": "https://www.garvee.com/products/garvee-farm-fence-4x328ft-heavy-zinc-ppg-33nsau74",
+      "name": "Garvee 4' × 328' Farm Fence, 14-Gauge Heavy Zinc Galvanized Field Wire Fencing with Hinge Knot for Cattle, Goats, Sheep & Deer",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-farm-fence-4x328ft-heavy-zinc-ppg-33nsau74#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-farm-fence-4x328ft-heavy-zinc-ppg-33nsau74#product",
+      "name": "Garvee 4' × 328' Farm Fence, 14-Gauge Heavy Zinc Galvanized Field Wire Fencing with Hinge Knot for Cattle, Goats, Sheep & Deer",
+      "url": "https://www.garvee.com/products/garvee-farm-fence-4x328ft-heavy-zinc-ppg-33nsau74",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-farm-fence-4x328ft-heavy-zinc-ppg-33nsau74#webpage"
+      },
+      "description": ".gv-farm-fence-page { max-width: 1100px; margin: 0 auto; padding: 24px 14px; font-family: Arial, Helvetica, sans-serif; color: #1f2933; line-height: 1.6; background: #ffffff; } .gv-farm-fence-page * { box-sizing: border-box; } .gv-farm-fence-section { margin-bottom: 36px; } .gv-farm-fence-img { width: 100%; height: auto; display: block; border-radius: 14px; margin: 0 auto 18px; } .gv-farm-fence-hero { text-align: center; padding: 28px 18px; background: linear-gradient(180deg, #f4f8f2 0%, #ffffff 100%); border-radius: 16px; } .gv-farm-fence-hero h2 { margin: 0 0 12px; font-size: 28px; line-height: 1.25; color: #2f5130; } .gv-farm-fence-hero p { max-width: 850px; margin: 0 auto; font-size: 16px; color: #46515c; } .gv-farm-fence-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; } .gv-farm-fence-badge { padding: 8px 14px; border-radius: 999px; background: #e4f1e3; color: #2f5130; font-size: 14px; font-weight: 700; } .gv-farm-fence-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; } .gv-farm-fence-card { padding: 18px 16px; border-radius: 14px; background: #f8fafc; border: 1px solid #e2e8f0; } .gv-farm-fence-card h3 { margin: 0 0 8px; font-size: 17px; color: #2f5130; } .gv-farm-fence-card p { margin: 0; font-size: 14px; color: #45515c; } .gv-farm-fence-split { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; } .gv-farm-fence-text h2 { margin: 0 0 12px; font-size: 24px; line-height: 1.3; color: #2f5130; } .gv-farm-fence-text p { margin: 0 0 10px; font-size: 15px; color: #3f4a54; } .gv-farm-fence-list { margin: 14px 0 0; padding: 0; list-style: none; } .gv-farm-fence-list li { position: relative; padding-left: 22px; margin-bottom: 8px; font-size: 15px; color: #2f3a44; } .gv-farm-fence-list li::before { content: \"✓\"; position: absolute; left: 0; color: #2f5130; font-weight: 700; } .gv-farm-fence-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; } .gv-farm-fence-step { padding: 18px 16px; border-radius: 14px; background: #ffffff; border: 1px solid #d8e0e8; box-shadow: 0 4px 14px rgba(47, 81, 48, 0.08); } .gv-farm-fence-step span { display: inline-block; margin-bottom: 8px; padding: 4px 10px; border-radius: 999px; background: #2f5130; color: #ffffff; font-size: 13px; font-weight: 700; } .gv-farm-fence-step h3 { margin: 0 0 6px; font-size: 17px; color: #2f5130; } .gv-farm-fence-step p { margin: 0; font-size: 14px; color: #45515c; } .gv-farm-fence-note { padding: 18px 20px; border-radius: 14px; background: #f8fafc; border: 1px solid #d8e0e8; color: #374151; font-size: 15px; } .gv-farm-fence-note strong { display: block; margin-bottom: 6px; color: #2f5130; font-size: 17px; } .garvee-specifications { width: 100%; max-width: 900px; margin: 0 auto; border-collapse: separate; border-spacing: 0; border: 1px solid #d8e0e8; border-radius: 12px; overflow: hidden; font-family: Arial, Helvetica, sans-serif; color: #1f2933; background: #ffffff; } .garvee-specifications td { padding: 13px 16px; border-bottom: 1px solid #e5eaf0; text-align: left; font-size: 15px; line-height: 1.45; vertical-align: top; word-break: break-word; } .garvee-specifications tr:last-child td { border-bottom: none; } .garvee-specifications td:first-child { width: 38%; font-weight: 600; color: #374151; background: #f8fafc; } .garvee-specifications td:last-child { color: #074174; font-weight: 600; } @media (max-width: 768px) { .gv-farm-fence-page { padding: 18px 10px; } .gv-farm-fence-hero h2 { font-size: 23px; } .gv-farm-fence-grid, .gv-farm-fence-split, .gv-farm-fence-steps { grid-template-columns: 1fr; } .gv-farm-fence-card, .gv-farm-fence-step { padding: 15px 14px; } .garvee-specifications td { padding: 11px 12px; font-size: 14px; } .garvee-specifications td:first-child { width: 42%; } } GARVEE 4' × 328' Heavy Zinc Galvanized Farm Fence for Cattle, Goats, Sheep & Hogs Built for farms, pastures, animal enclosures, yards, and property boundaries, this 4' × 328' field wire fencing uses heavy zinc galvanized wire and a hinge-knot structure to help protect livestock areas and outdoor spaces. 4' × 328' Coverage 14-Gauge Wire Heavy Zinc Coating Hinge Knot Design Long Fence Coverage 328 ft roll length helps cover farm boundaries, pasture lines, animal pens, and yard protection areas. 14-Gauge Wire Galvanized field wire structure supports outdoor livestock fencing and property protection needs. Heavy Zinc Coating Heavy zinc galvanized finish helps resist rust, corrosion, rain, sun, and changing outdoor conditions. For Farm Animals Suitable for cattle, goats, sheep, hogs, and other livestock enclosure or yard boundary use. Heavy Zinc Galvanized Wire for Outdoor Protection The galvanized wire construction is designed for outdoor farm environments where fencing needs to handle weather exposure, animal pressure, and long fence runs. 14-gauge galvanized wire for farm fencing support Heavy zinc coating helps resist rust and corrosion Designed for pasture, field, yard, and animal enclosure use Practical for long-term outdoor livestock protection 4' × 328' Size for Long Fence Lines With a 4 ft height and 328 ft roll length, this farm fence is suitable for larger outdoor areas that need continuous coverage and reliable boundary control. 4 ft fence height for animal and yard protection 328 ft roll length for long fence runs Suitable for farms, fields, pastures, and garden edges Helps reduce the need for multiple shorter fence sections Hinge Knot Design for Livestock Areas The hinge-knot structure helps the fencing adapt to outdoor farm use while providing practical containment and boundary support for livestock areas. Hinge-knot field fencing structure Useful for cattle, goats, sheep, hogs, and farm animals Helps protect yards, gardens, fields, and property edges Works with compatible fence posts for flexible installation For Farms, Pastures, Gardens & Boundaries Use this fencing to build animal pens, pasture lines, garden borders, yard protection areas, and long property boundaries around agricultural or residential land. Farm and pasture fencing Animal pens and livestock enclosures Garden, yard, and property protection Outdoor boundary and field wire applications Installation Note Plan your fence line before installation. Use compatible fence posts and fasteners, tension the wire evenly, and place the smaller mesh direction according to your animal containment needs. Step 1 Plan the Line Measure the farm, pasture, garden, or yard area where the fence will be installed. Step 2 Set the Posts Install compatible fence posts or supports along the planned boundary line. Step 3 Unroll & Attach Unroll the galvanized wire fence and attach it securely to each post. Step 4 Tension & Secure Adjust tension evenly and secure the fencing for a cleaner, more stable installation. Brand GARVEE Product Type Farm Fence / Galvanized Field Wire Fencing Selected Size 4' × 328' Available Sizes 4' × 328' and 4' × 164' Fence Height 4 ft Fence Length 328 ft Wire Gauge 14-Gauge Wire Material Galvanized Iron Wire Surface Treatment Heavy Zinc Coating for Rust and Corrosion Resistance Knot Type Hinge Knot Field Wire Design Recommended Animals Cattle, goats, sheep, hogs, and other compatible farm animals Recommended Use Farm fences, pastures, animal pens, garden borders, yard protection, and property boundaries Installation Use with compatible fence posts, fasteners, and proper wire tensioning Item Weight 76.3 lb Package Quantity 1 Roll",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1_b589ade1-519e-450b-bfbf-71cb06cfbfa8.jpg?v=1760509642",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/4_19c69d28-e9a2-4189-a5f9-9d509a7c9a1e.jpg?v=1760509642",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_9ddae17c-fa2e-4b74-bd7c-da3a994ed01f.jpg?v=1760509642",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/731779347279458467.jpg?v=1779347311",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/8_4287c36f-3876-4d9f-9b24-0abf2583176a.jpg?v=1760509642",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/2_a34d7899-69d5-4b47-b3a6-298765c3666c.jpg?v=1760509642",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/6_3ea78d1d-1850-4a80-8a14-75d64bce55ce.jpg?v=1760509642",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/5_6ff22aec-91b6-4f24-ab2e-7c675633ca7f.jpg?v=1760509642"
+      ],
+      "sku": "PPG_33NSAU74",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-farm-fence-4x328ft-heavy-zinc-ppg-33nsau74?variant=51238262997305",
+        "price": "121.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

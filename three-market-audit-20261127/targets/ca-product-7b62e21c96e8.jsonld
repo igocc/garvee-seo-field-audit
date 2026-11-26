@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-mini-skid-steer-hitch-plate-ppg-33dpq5ak#webpage",
+      "url": "https://www.garvee.ca/products/garvee-mini-skid-steer-hitch-plate-ppg-33dpq5ak",
+      "name": "Garvee Mini Skid Steer Hitch Plate - 2\" Receiver, 1/4\" Steel w/Weld or Bolt-On Options (Heavy-Duty for Towing Farm/Construction)",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-mini-skid-steer-hitch-plate-ppg-33dpq5ak#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-mini-skid-steer-hitch-plate-ppg-33dpq5ak#product",
+      "name": "Garvee Mini Skid Steer Hitch Plate - 2\" Receiver, 1/4\" Steel w/Weld or Bolt-On Options (Heavy-Duty for Towing Farm/Construction)",
+      "url": "https://www.garvee.ca/products/garvee-mini-skid-steer-hitch-plate-ppg-33dpq5ak",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-mini-skid-steer-hitch-plate-ppg-33dpq5ak#webpage"
+      },
+      "description": ".product-section{ margin-bottom:45px; font-family:Arial,Helvetica,sans-serif; } .product-section h2{ color:#2c3e50; border-bottom:2px solid #3498db; padding-bottom:10px; margin-bottom:20px; font-size:26px; font-weight:700; } .product-section h3{ color:#34495e; font-size:22px; margin:20px 0 15px; } .product-section p{ color:#555; font-size:16px; line-height:1.7; } /* Image Hover */ .zoom-image{ width:100%; height:auto; border-radius:10px; transition:all .35s ease; cursor:pointer; } .zoom-image:hover{ transform:scale(1.05); box-shadow:0 12px 28px rgba(0,0,0,.25); } .feature-list{ list-style:none; padding-left:0; } .feature-list li{ position:relative; padding-left:30px; margin-bottom:15px; line-height:1.6; } .feature-list li:before{ content:\"✓\"; color:#27ae60; font-weight:bold; position:absolute; left:0; } .highlight-box{ background:#f1f8ff; border:1px solid #b8daff; border-radius:8px; padding:18px; margin-bottom:25px; } .specifications{ background:#f9f9f9; padding:25px; border-radius:10px; } .specifications table{ width:100%; border-collapse:collapse; } .specifications td{ padding:14px; border-bottom:1px solid #ddd; } .specifications tr:nth-child(odd){ background:#f2f2f2; } .specifications tr:hover{ background:#eaf5ff; } /* CTA */ .cta-button{ display:inline-block; background:#e74c3c; color:#fff; padding:16px 35px; border-radius:8px; text-decoration:none; font-size:18px; font-weight:bold; transition:transform .35s ease,box-shadow .35s ease; } .cta-button:hover{ transform:scale(1.08); box-shadow:0 8px 20px rgba(231,76,60,.35); } GARVEE Mini Skid Steer Hitch Plate Reliable Attachment Solution For Mini Skid Steers The GARVEE mini skid steer hitch plate is designed to provide a secure mounting solution for various attachments and towing applications. Built with heavy-duty steel construction, this hitch plate delivers reliable strength and durability for landscaping, construction, agriculture, and property maintenance tasks. Heavy Duty Skid Steer Hitch Plate Expand Your Equipment Capability!Designed for mini skid steers, this attachment plate helps improve versatility by providing a durable connection point for different tools and accessories. Heavy Duty Steel Construction Secure Attachment Mount Mini Skid Steer Compatible Durable Welded Design Multiple Application Uses Strong Steel Construction Made from durable steel material, the hitch plate is built to handle demanding outdoor environments. The sturdy structure provides excellent stability and long-lasting performance during attachment operations. Secure Attachment Connection The precision-designed mounting plate provides a reliable connection between your mini skid steer and compatible attachments, helping improve equipment flexibility and working efficiency. Built For Everyday Performance Designed for professional and personal use, the compact yet durable design makes installation and operation convenient while providing dependable performance for various attachment needs. Key Features Heavy Duty Steel: Provides strength and durability for demanding tasks. Secure Mounting: Creates a stable attachment connection. Mini Skid Steer Fit: Designed for compatible compact equipment. Versatile Applications: Suitable for construction, farm, and landscaping work. Durable Design: Built for long-term outdoor use. Specifications Brand GARVEE Product Type Hitch Plate Material Steel Equipment Type Mini Skid Steer Design Heavy Duty Application Attachment Mount Use Area Construction & Farm Installation Easy Setup Why Choose GARVEE Mini Skid Steer Hitch Plate? Increase equipment versatility with reliable attachment support Built with strong steel for demanding environments Improve workflow efficiency across multiple applications Designed for outdoor projects and heavy-duty tasks Dependable solution for mini skid steer owners Upgrade Your Skid Steer Today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/2025071616001600EDDFF87F3F3C42D295-2983-0_tplv-vuqhorh59i-image.jpg?v=1763516219",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/cimage_88c67f5d505df99c.jpg?v=1763516219",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/cimage_2b22bdc35911df77.jpg?v=1763516219",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/cimage_31ad077a74a5ea8a.jpg?v=1763516219",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/cimage_f4abb5f0641202eb.jpg?v=1763516219",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/cimage_c9e65309a4bc33d1.jpg?v=1763516219",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/cimage_79ab4b81af27e4f5.jpg?v=1763516219",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/cimage_2231944660992fb5.jpg?v=1763516219"
+      ],
+      "sku": "PPG_33DPQ5AK",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-mini-skid-steer-hitch-plate-ppg-33dpq5ak?variant=50943161598240",
+        "price": "183.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

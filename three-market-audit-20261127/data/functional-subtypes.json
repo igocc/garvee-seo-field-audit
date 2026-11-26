@@ -1,0 +1,252 @@
+[
+  {
+    "market": "CA",
+    "sample_id": "ca-content-e7dc140057c8",
+    "url": "https://www.garvee.ca/pages/affiliate",
+    "subtype": "联盟合作",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "CA",
+    "sample_id": "ca-content-90e6017030fa",
+    "url": "https://www.garvee.ca/pages/influencer-program",
+    "subtype": "达人合作",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "CA",
+    "sample_id": "ca-content-b4b5c72c2199",
+    "url": "https://www.garvee.ca/pages/about-garvee",
+    "subtype": "品牌介绍",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "CA",
+    "sample_id": "ca-support-5b1c189cd641",
+    "url": "https://www.garvee.ca/pages/contact-us",
+    "subtype": "联系入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "CA",
+    "sample_id": "ca-support-eb4872f050ef",
+    "url": "https://www.garvee.ca/pages/track-your-order",
+    "subtype": "订单查询入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "CA",
+    "sample_id": "ca-support-08cb912c5250",
+    "url": "https://www.garvee.ca/pages/carebox-package-protection",
+    "subtype": "包裹保障说明",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "UK",
+    "sample_id": "uk-content-b03730f2e871",
+    "url": "https://garvee.co.uk/pages/about-garvee",
+    "subtype": "品牌介绍",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "UK",
+    "sample_id": "uk-content-bd1f29bdd265",
+    "url": "https://garvee.co.uk/pages/diy-ideas",
+    "subtype": "DIY内容入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "UK",
+    "sample_id": "uk-support-386c22f67273",
+    "url": "https://garvee.co.uk/pages/contact-us",
+    "subtype": "联系入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "UK",
+    "sample_id": "uk-support-8db56b7f7f1d",
+    "url": "https://garvee.co.uk/pages/track-your-order",
+    "subtype": "订单查询入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-content-05abcf3e05dc",
+    "url": "https://www.garvee.com/pages/business",
+    "subtype": "B2B批发",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-content-4cd0ce8256e2",
+    "url": "https://www.garvee.com/pages/influencer-program",
+    "subtype": "达人合作",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-content-92261a22efbf",
+    "url": "https://www.garvee.com/pages/diy-ideas",
+    "subtype": "DIY内容入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-content-8a8d322b4f5d",
+    "url": "https://www.garvee.com/pages/Become-a-Garvee-Dealer",
+    "subtype": "经销合作",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-content-04c1f3fb4116",
+    "url": "https://www.garvee.com/pages/about-garvee",
+    "subtype": "品牌介绍",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-content-3dae9dd92549",
+    "url": "https://www.garvee.com/pages/mygarvees-rewards",
+    "subtype": "会员积分",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-content-90ba1e753570",
+    "url": "https://www.garvee.com/pages/affiliate",
+    "subtype": "联盟合作",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-support-9d091a5153a3",
+    "url": "https://www.garvee.com/pages/track-your-order",
+    "subtype": "订单查询入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-support-87ce79523c0e",
+    "url": "https://www.garvee.com/pages/carebox-package-protection",
+    "subtype": "包裹保障说明",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-support-adbecd873182",
+    "url": "https://www.garvee.com/pages/extended-service-protection",
+    "subtype": "延保服务说明",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-support-a3445c28a4f3",
+    "url": "https://www.garvee.com/pages/contact",
+    "subtype": "联系入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "CA",
+    "sample_id": "ca-content-e756c2c8f5af",
+    "url": "https://www.garvee.ca/pages/diy-ideas",
+    "subtype": "DIY内容入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-content-1c4fc10e676f",
+    "url": "https://www.garvee.com/pages/news-room",
+    "subtype": "新闻中心",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "CA",
+    "sample_id": "ca-support-732980a44eac",
+    "url": "https://www.garvee.ca/pages/contact",
+    "subtype": "联系入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  },
+  {
+    "market": "US",
+    "sample_id": "us-content-b6f5d7e01bcf",
+    "url": "https://www.garvee.com/pages/data-sharing-opt-out",
+    "subtype": "隐私选择入口",
+    "source_captured": true,
+    "E3": true,
+    "E4": true,
+    "interaction_scope": "入口及页面内容取证；未提交联系、申请、订单查询、隐私偏好或保障购买。"
+  }
+]

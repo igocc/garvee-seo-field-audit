@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026#webpage",
+      "url": "https://www.garvee.com/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026",
+      "name": "GARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026#article",
+      "headline": "GARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026",
+      "url": "https://www.garvee.com/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026#webpage"
+      },
+      "datePublished": "2026-11-06T09:00:00Z",
+      "dateModified": "2026-11-25T05:21:19Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/2_428103a7-49d4-4933-a9e1-5af09d9750d1.png?v=1794387417"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-golf-bag-storage-stand-wheels-garage-pou_0ahq8v4l#webpage",
+      "url": "https://garvee.co.uk/products/garvee-golf-bag-storage-stand-wheels-garage-pou_0ahq8v4l",
+      "name": "Garvee Golf Bag Storage Organiser Rack Garage Stand Dual Bag Holder with Shelves and Wheels for Sports Equipment Black, 146 X 40 X 113 cm",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-golf-bag-storage-stand-wheels-garage-pou_0ahq8v4l#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-golf-bag-storage-stand-wheels-garage-pou_0ahq8v4l#product",
+      "name": "Garvee Golf Bag Storage Organiser Rack Garage Stand Dual Bag Holder with Shelves and Wheels for Sports Equipment Black, 146 X 40 X 113 cm",
+      "url": "https://garvee.co.uk/products/garvee-golf-bag-storage-stand-wheels-garage-pou_0ahq8v4l",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-golf-bag-storage-stand-wheels-garage-pou_0ahq8v4l#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* 🔥 图片样式优化：15px 下间距 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 15px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* 板块间距 */ .garvee-product-section { margin-bottom: 30px; } /* ✅ 图片标题样式：使用 p 标签确保居中 */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; margin-top: 0; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 20px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; /* 🔥 核心修复：抵消掉最后一行 item 多余的 30px 下边距 */ margin-bottom: -30px; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; font-size: 1.1em; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 📱 手机端专属优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } .garvee-product-image { margin-bottom: 15px; } } Keep your golf gear organised and ready for the next round. The Ultimate Home for Your Golf Equipment Stop tripping over golf bags in the hallway or garage. The Garvee Golf Bag Storage Organiser is a comprehensive storage solution designed to hold two full-sized golf bags along with all your accessories. From shoes and balls to towels and hats, everything has its place, keeping your gear neat, accessible, and in top condition. Why Choose Garvee? Built to Last Constructed from industrial-grade steel with a rust-resistant coating, ensuring it stands up to the damp conditions of a shed or garage. Total Organisation Combines a designated bag stand with multiple shelving tiers, eliminating clutter and freeing up valuable floor space. Easy Mobility Equipped with smooth-rolling wheels that allow you to move the entire rack effortlessly for cleaning or rearranging. Turns a messy corner into a professional sports locker. Designed for the Avid Golfer Whether you are a weekend warrior or a daily player, convenience is key. This rack features a wide main compartment that fits two standard tour bags or carry bags side-by-side. The open design allows for quick grab-and-go access, so you can load your gear into the car boot without hassle before your tee time. Side shelves provide the perfect spot for shoes, hats, and boxes of balls. Smart Storage Features It's not just about the bags. The side storage module includes multiple shelves specifically sized for golf shoes, hat boxes, and accessories. The bottom of the rack is elevated to prevent your bags from sitting on damp concrete floors, protecting your expensive equipment from moisture damage. Details Room for two. The main storage section is spacious enough to accommodate 2 standard golf bags securely. It features a retaining bar or strap to keep the bags upright and prevent them from tipping over. Everything in its place. Adjacent to the bag holder is a vertical shelving unit. These wire mesh shelves are perfect for storing golf shoes, spare balls, tees, gloves, and other small essentials, keeping them organised and aired out. Sturdy construction. Made from high-quality metal tubes, the frame is rigid and stable. It won't buckle under the weight of heavy clubs. The black powder-coated finish provides a sleek look while protecting against rust and scratches. Move with ease. Four heavy-duty castor wheels allow you to manoeuvre the rack around your garage or shed easily. Once positioned, simply engage the locking mechanism on the wheels to keep the stand firmly in place. Protects your gear. The smooth edges and high-quality finish ensure that your golf bags won't get snagged or scratched when you slide them in and out. It's a safe and secure harbour for your valuable clubs. Product Specifications Brand Garvee Capacity 2 Golf Bags + Accessories Material Alloy Steel Shelves 3-4 Tier Storage (Varies by model) Mobility 4x Lockable Wheels Finish Black Powder Coated Assembly Required (Tools Included) Application Garage, Shed, Indoors, Club House Tee Off with an Organised Home Transform your storage space today. The Garvee Golf Bag Storage Organiser is the durable, stylish, and practical way to store your clubs. Keep your passion for golf organised and your garage clutter-free.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81G5xGshxTL.jpg?v=1761812419",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81kbi4SXHmL.jpg?v=1761812419",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81FT4S2o5ZL.jpg?v=1761812420",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81sFmKkIL0L.jpg?v=1761812419",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81KINREZV5L.jpg?v=1761812420",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81s3g4NCB5L.jpg?v=1761812420",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81TRHzIuhRL.jpg?v=1761812420"
+      ],
+      "sku": "POU_0AHQ8V4L",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-golf-bag-storage-stand-wheels-garage-pou_0ahq8v4l?variant=54804326187081",
+        "price": "99.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

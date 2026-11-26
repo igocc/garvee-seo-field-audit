@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.garvee.com/collections/living-room#webpage",
+      "url": "https://www.garvee.com/collections/living-room",
+      "name": "Living Room",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/pages/diy-ideas#webpage",
+      "url": "https://garvee.co.uk/pages/diy-ideas",
+      "name": "DIY Projects and Tutorials by Garvee",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      }
+    }
+  ]
+}

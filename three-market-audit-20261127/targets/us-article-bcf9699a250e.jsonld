@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/power-hand-tools/find-the-perfect-fit-with-garvee#webpage",
+      "url": "https://www.garvee.com/blogs/power-hand-tools/find-the-perfect-fit-with-garvee",
+      "name": "Find the Perfect Fit with GARVEE",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/power-hand-tools/find-the-perfect-fit-with-garvee#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/power-hand-tools/find-the-perfect-fit-with-garvee#article",
+      "headline": "Find the Perfect Fit with GARVEE",
+      "url": "https://www.garvee.com/blogs/power-hand-tools/find-the-perfect-fit-with-garvee",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/power-hand-tools/find-the-perfect-fit-with-garvee#webpage"
+      },
+      "datePublished": "2023-09-20T11:24:09Z",
+      "dateModified": "2026-11-05T03:25:05Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/pipe-fittings-4-155231.jpg?v=1712985014"
+    }
+  ]
+}

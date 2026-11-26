@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-4x7-ft-stickball-rebounder-net-pss-33yhh5wq#webpage",
+      "url": "https://garvee.co.uk/products/garvee-4x7-ft-stickball-rebounder-net-pss-33yhh5wq",
+      "name": "Garvee Stickball and Hockey Rebounder Net Adjustable Pitchback Practice Screen Heavy Duty PE Mesh Frame Black and Red 213 x 122 x 125 cm",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-4x7-ft-stickball-rebounder-net-pss-33yhh5wq#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-4x7-ft-stickball-rebounder-net-pss-33yhh5wq#product",
+      "name": "Garvee Stickball and Hockey Rebounder Net Adjustable Pitchback Practice Screen Heavy Duty PE Mesh Frame Black and Red 213 x 122 x 125 cm",
+      "url": "https://garvee.co.uk/products/garvee-4x7-ft-stickball-rebounder-net-pss-33yhh5wq",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-4x7-ft-stickball-rebounder-net-pss-33yhh5wq#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 10px 20px; color: #333; line-height: 1.5; } /* Image Styles - Compact Margins */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Styles - Compact Margins */ .garvee-product-section { margin-bottom: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-product-section h2, .garvee-product-section p, .garvee-product-section span, .garvee-product-section ul, .garvee-product-section table { width: 100%; margin-bottom: 8px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 8px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 5px; margin-bottom: 10px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 10px; background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); box-sizing: border-box; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 10px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Elevate solo and team training sessions with a large 213 x 122 x 125 cm black and red PE mesh hockey and stickball rebounder net. GARVEE Stickball & Hockey Rebounder Net (High-Tensile Black & Red PE Mesh, Adjustable Return Angle, Steel Frame, 213 x 122 x 125 cm) Sharpen your reflexes, passing accuracy, and shot power anywhere with the GARVEE Stickball and Hockey Rebounder Net. Expansively sized at 213 x 122 x 125 cm, this multi-sport pitchback trainer features a tear-resistant black and red polyethylene (PE) net tensioned with heavy-duty elastic bungees over a rustproof steel frame. With adjustable tilt angles and included ground anchoring pegs, it returns balls and pucks with realistic speed for solo drills in back gardens, school sports fields, driveways, and clubs. High-Tensile PE Mesh & Adjustable Rebound Angles Focused High-Bounce PE Netting Weather-resistant black and red PE mesh secured by heavy-duty bungee cords delivers crisp, responsive ball return shot after shot. Adjustable Return Angles Quick-lock rear support struts modify screen tilt effortlessly to practice ground passes, mid-height drives, and high aerial catches. Powder-Coated Steel Frame Sturdy tubular steel construction with ground stakes prevents tipping or sliding during high-velocity hockey, cricket, and stickball drills. Tool-free push-button locking joints snap together in minutes and collapse flat for easy car boot transport or shed storage. Essential Solo Practice Screen for Hockey, Cricket, Baseball & Lacrosse Say goodbye to chasing stray balls across the garden when training without a partner. Designed with a bold high-visibility red strike zone border over durable black netting, this all-weather pitchback screen lets junior and adult athletes build muscle memory, hand-eye coordination, and first-touch control at their own pace. Generous 213 x 122 x 125 cm catching surface provides ample target area for confident shooting and fielding drills outdoors. Details Large-format sports pitchback rebounder net measuring 213 x 122 x 125 cm, engineered to sharpen shooting accuracy, passing control, catching reflexes, and fielding reactions across hockey, stickball, cricket, and lacrosse training. Fitted with a high-tension, UV-resistant polyethylene (PE) braided mesh net in bold black and red, anchored by heavy-duty bungee cords that deliver crisp, consistent ball and puck rebound velocity. Built on a powder-coated tubular steel frame that resists rust, impact warping, and outdoor weather, staying firmly planted across garden lawns, tarmac driveways, astroturf pitches, and sports halls. Features an adjustable angle-locking rear support bracket that lets players switch effortlessly between grounders, line drives, and high pop-fly trajectories for solo or team drills. Tool-free push-pin frame assembly and included U-shaped ground stakes allow rapid setup and stable anchoring in minutes, collapsing flat for convenient garage or car boot transport. Product Specifications Brand GARVEE Type Multi-Sport Pitchback Rebounder Net / Hockey & Stickball Practice Screen Netting Material High-Tensile UV-Resistant Braided Polyethylene (PE) Mesh Frame Material Heavy-Duty Powder-Coated Tubular Carbon Steel Colour Black Mesh with High-Visibility Red Trim & Target Border Assembled Dimensions (H x W x D) 213 x 122 x 125 cm (Nominal 4 x 7 ft Class) Angle Adjustment Multi-Position Rear Tilt Adjustment Bracket Assembly & Anchoring Tool-Free Push-Pin Frame + Elastic Bungee Tension Cords + Ground Stakes Included Ideal For Field & Street Hockey, Stickball, Cricket Fielding, Baseball, Softball, Lacrosse, Back Gardens & Sports Clubs Upgrade Your Sports Training Setup Today Invest in a durable, responsive, and adjustable 213 x 122 x 125 cm pitchback rebounder net designed to elevate solo practice and sharpen athletic reflexes. The GARVEE Stickball and Hockey Rebounder Net in Black and Red is the ultimate training equipment upgrade. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmppkgn3w3i.jpg?v=1792114153",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpw3vhka5q.jpg?v=1792114152",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpr9mm_hu9.jpg?v=1792114152",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp46wixo9c.jpg?v=1792114152",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpvm87q6w5.jpg?v=1792114153"
+      ],
+      "sku": "PSS_33YHH5WQ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-4x7-ft-stickball-rebounder-net-pss-33yhh5wq?variant=67944150859849",
+        "price": "71.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

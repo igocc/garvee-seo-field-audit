@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-2-in-1-hay-feeder-ppg-346bkkhj#webpage",
+      "url": "https://www.garvee.ca/products/garvee-2-in-1-hay-feeder-ppg-346bkkhj",
+      "name": "Garvee 2-in-1 Hay Feeder, Wall Mount Hay Rack for Horses, Heavy Duty Steel Hanging Livestock Feeder for Small Goats Sheep Cattle, Easy Assembly, Dark Green",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-2-in-1-hay-feeder-ppg-346bkkhj#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-2-in-1-hay-feeder-ppg-346bkkhj#product",
+      "name": "Garvee 2-in-1 Hay Feeder, Wall Mount Hay Rack for Horses, Heavy Duty Steel Hanging Livestock Feeder for Small Goats Sheep Cattle, Easy Assembly, Dark Green",
+      "url": "https://www.garvee.ca/products/garvee-2-in-1-hay-feeder-ppg-346bkkhj",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-2-in-1-hay-feeder-ppg-346bkkhj#webpage"
+      },
+      "description": "Upgrade Your Livestock Feeding – 2-in-1 Wall Mount Hay & Grain FeederDesigned for modern barns, stables, and pastures, this heavy-duty hay and grain feeder combines convenience, efficiency, and durability for your goats, sheep, horses, or cattle. Its versatile 2-in-1 design lets you serve both hay and grain in one compact unit, keeping your feeding area tidy and organized. Smart Dual-Use Feeder: Feed hay and grain from one space-saving rack, tailored for farm and ranch needs. Heavy-Duty Carbon Steel: Crafted from robust carbon steel, this feeder is built to withstand years of outdoor use, resisting rust and deformation. Efficient Mesh Design: The mesh construction minimizes feed waste and keeps hay clean and dry, promoting healthier, happier livestock. Easy Wall Mount Installation: Securely mounts to any barn, stable, or fence, optimizing your space and preventing accidental tipping by animals. Convenient Maintenance: Simple to hang, remove, and clean—making feed management hassle-free for everyday chores. Specifications: Material: Carbon Steel Dimensions: 22.4 x 14.6 x 23.7 inches Package Includes: 1 x Hay & Grain Feeder 1 x User Manual Installation Suggestions: Mount the feeder securely to a stable wall or fence for safe use. Follow the included instructions to ensure proper assembly. Adjust the installation height for comfortable access by goats, sheep, horses, or cattle. Perfect for any farm or ranch looking to improve feeding efficiency and cleanliness, this hay and grain feeder is a reliable choice for professional livestock care.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17661362170208871.jpg?v=1768446691",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17661362169797595.jpg?v=1768446691",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17661362169908835.jpg?v=1768446691",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17661362169662151.jpg?v=1768446691",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17661362169634581.jpg?v=1768446691",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17661362170112562.jpg?v=1768446691",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17661362170328814.jpg?v=1768446691"
+      ],
+      "sku": "PPG_346BKKHJ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-2-in-1-hay-feeder-ppg-346bkkhj?variant=51126872441120",
+        "price": "128.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/blogs/trending-now/best-log-handling-tools-for-canadian-timber#webpage",
+      "url": "https://www.garvee.ca/blogs/trending-now/best-log-handling-tools-for-canadian-timber",
+      "name": "Best Log Handling Tools for Canadian Timber: Skidding, Lifting & Winter Work Guide",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/blogs/trending-now/best-log-handling-tools-for-canadian-timber#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.ca/blogs/trending-now/best-log-handling-tools-for-canadian-timber#article",
+      "headline": "Best Log Handling Tools for Canadian Timber: Skidding, Lifting & Winter Work Guide",
+      "url": "https://www.garvee.ca/blogs/trending-now/best-log-handling-tools-for-canadian-timber",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/blogs/trending-now/best-log-handling-tools-for-canadian-timber#webpage"
+      },
+      "datePublished": "2026-05-13T03:20:54Z",
+      "dateModified": "2026-05-13T03:20:59Z",
+      "image": "https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/Best_Log_Handling_Tools_for_Canadian_Timber_e2a1301f-9a5b-457c-abd6-59e23d2db9ff.jpg?v=1778642459"
+    }
+  ]
+}

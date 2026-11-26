@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-1-83m-91-43m-heavy-pho-0yzx9ybn#webpage",
+      "url": "https://garvee.co.uk/products/garvee-1-83m-91-43m-heavy-pho-0yzx9ybn",
+      "name": "Garvee 1.83m x 91.43m Heavy Duty Metal Pegboard Wall Organizer Kit Garage Tool Storage Panel Workshop Hanging Board System Set Matte Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-1-83m-91-43m-heavy-pho-0yzx9ybn#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-1-83m-91-43m-heavy-pho-0yzx9ybn#product",
+      "name": "Garvee 1.83m x 91.43m Heavy Duty Metal Pegboard Wall Organizer Kit Garage Tool Storage Panel Workshop Hanging Board System Set Matte Black",
+      "url": "https://garvee.co.uk/products/garvee-1-83m-91-43m-heavy-pho-0yzx9ybn",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-1-83m-91-43m-heavy-pho-0yzx9ybn#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 10px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 25px; color: #666; display: block; font-size: 0.95em; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Introduce immaculate organizational logic and slick industrial aesthetics to your workshop bay with our grand 1.83m x 91.43cm steel pegboard system. Commercial-Grade 1.83m x 91.43m Heavy-Duty Cold-Rolled Steel Wall Pegboard Tool Storage Station Banish cluttered workbench tabletops, flimsy plastic pegboards that break under heavy tool loads, and the endless frustration of digging through deep toolboxes with the GARVEE Professional Heavy-Duty Metal Pegboard Organizer Kit. Masterfully engineered to balance vast vertical hanging density with an unshakeable architectural stability, this premium storage panel array entirely redefines workspace productivity. Forged from thickened structural cold-rolled steel sheet matrices coated in a protective matte black finish, it builds the ultimate fortress for your workshop gear. High-Capacity Steel Armor & Universal Precision Hole Configuration Matrices Vast Vertical Canvas Features an optimized 1.83m by 91.43cm panoramic layout dimension block, designed specifically for extensive arrangements of heavy wrenches, hammers, saws, and electric power drivers. Cold-Rolled Steel Core Constructed entirely from premium reinforced structural steel panels undergoing intense mechanical tempering to actively reject warping, dimpling, or axial detachment tracks. Universal Grid Alignment Precision-punched standard mounting holes allow users to effortlessly anchor standard peg hooks, heavy tool clips, multi-prong racks, and magnetic strip lines safely. The premium anti-rust electrostatic powder layer provides a thick barrier shield against moisture pitting and deep metallic scratch marks. Enduring Anti-Corrosion Protection Coupled with Adaptable Modular Sizing Flexibility This professional-grade industrial workspace installation is sculpted around lifelong material survival and fluid ergonomics. The thick matte black chemical finish forms a tough boundary skin that confidently rejects oil splashes, chemical garage solvents, and the typical tool friction wear common in automotive workshops. The multi-panel design can be broken down or locked together in customizable horizontal columns or vertical stacks to clear wall obstructions effortlessly. Outfitted with pre-drilled architectural wall spacing flanges for painless mounting onto plasterboard studs or solid brick walls. Key Details Timeless sophisticated monochrome styling tracks beautifully with contemporary tool cabinets, workstation benches, and modern industrial garage interiors. Built-in structural edge standoffs maintain the exact mechanical clearance needed behind the panel for seamless hook engagement. Every perimeter edge line and circular hole profile is deburred and polished smooth to secure complete physical skin safety. Stays permanently flat and unyielding under freezing winter workshop dampness or high direct summer greenhouse temperatures. Padded packing bundles include heavy-set wall screws, heavy drywall anchors, and a clear step-by-step layout configuration manual. Specifications Brand GARVEE Product Classification Heavy-Duty Metal Wall Pegboard Organizer Kit / Industrial Tool Storage Panel Set Assembled Width Capacity 1.83 m Total Modular Width Alignment Panel Profile Assembled Height Capacity 91.43 m Vertical Clearance Matrix Chassis Metallurgical Profile Industrial Cold-Rolled Structural Thickened Steel Sheets (High Weight-Bearing Stability) Surface Skin Technology High-Temperature Electrostatic Powder Coating (Rust-Proof Scratch-Resistant Matte Black Armor) Applicable Layouts Commercial Auto Repair Workshops, Residential Garages, Industrial Warehouses, DIY Craft Rooms, Retail Hardware Displays Reclaim Absolute Workshop Efficiency and Secure Your Premium Metal Canvas Today Stop wasting precious project hours searching through unorganized toolboxes or wrestling with flimsy plastic boards that crack and dump your heavy iron tools onto the hard garage floor. Upgrade your industrial facility layout with a commercial-grade, multi-panel steel wall pegboard kit built for absolute weight containment and lifelong structural survival. The GARVEE Matte Black Tool Station delivers the heavy metallurgical mass, clean spatial layout, and sleek look your workplace deserves. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp7au50auw.jpg?v=1779071558",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmphlb4hplt_24070fec-5d77-46c7-98b1-9a5204bedcb6.jpg?v=1779071558",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpwahtacg9_39982672-dfa4-437c-92ac-a9fcae328883.jpg?v=1779071558",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpoenwhsec_abea6dbc-9402-4036-ae0f-0485e026b06d.jpg?v=1779071558",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpr1z_2g0k.jpg?v=1779071559",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmppjb2li5b.jpg?v=1779071558"
+      ],
+      "sku": "PHO_0YZX9YBN",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-1-83m-91-43m-heavy-pho-0yzx9ybn?variant=55689711452233",
+        "price": "37.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

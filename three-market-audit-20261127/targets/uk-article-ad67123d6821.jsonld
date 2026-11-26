@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/blogs/buying-guides/gazebo-vs-canopy#webpage",
+      "url": "https://garvee.co.uk/blogs/buying-guides/gazebo-vs-canopy",
+      "name": "Gazebo Vs. Canopy: Which Outdoor Shelter Is Right For You?",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/blogs/buying-guides/gazebo-vs-canopy#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://garvee.co.uk/blogs/buying-guides/gazebo-vs-canopy#article",
+      "headline": "Gazebo Vs. Canopy: Which Outdoor Shelter Is Right For You?",
+      "url": "https://garvee.co.uk/blogs/buying-guides/gazebo-vs-canopy",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/blogs/buying-guides/gazebo-vs-canopy#webpage"
+      },
+      "datePublished": "2026-09-18T09:48:27Z",
+      "dateModified": "2026-10-16T07:46:27Z",
+      "image": "https://cdn.shopify.com/s/files/1/0956/1125/6905/articles/SplIt_AC_-_2026-08-03T152639.955_7a2e5222-0a3d-4905-961f-575720580161.jpg?v=1789724908"
+    }
+  ]
+}

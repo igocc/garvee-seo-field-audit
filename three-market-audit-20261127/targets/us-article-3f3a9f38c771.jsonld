@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/dresser-vs-chest-of-drawers-how-are-they-different#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/dresser-vs-chest-of-drawers-how-are-they-different",
+      "name": "Dresser Vs. Chest of Drawers: How Are They Different?",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/dresser-vs-chest-of-drawers-how-are-they-different#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/dresser-vs-chest-of-drawers-how-are-they-different#article",
+      "headline": "Dresser Vs. Chest of Drawers: How Are They Different?",
+      "url": "https://www.garvee.com/blogs/buying-guides/dresser-vs-chest-of-drawers-how-are-they-different",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/dresser-vs-chest-of-drawers-how-are-they-different#webpage"
+      },
+      "datePublished": "2024-08-08T05:51:28Z",
+      "dateModified": "2026-11-05T03:57:11Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Your_paragraph_text_4_9230ceb0-d355-4d9e-b908-03a9ea7056ec.jpg?v=1774682529"
+    }
+  ]
+}

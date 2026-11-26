@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-middle-buster-heavy-duty-steel-furrowing-plow-tractor-pho_11ixuwel#webpage",
+      "url": "https://garvee.co.uk/products/garvee-middle-buster-heavy-duty-steel-furrowing-plow-tractor-pho_11ixuwel",
+      "name": "Garvee Black Middle Buster Plough Heavy Duty Carbon Steel with Adjustable Height for Furrowing Ridging Earthing Up and Potato Lifting",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-middle-buster-heavy-duty-steel-furrowing-plow-tractor-pho_11ixuwel#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-middle-buster-heavy-duty-steel-furrowing-plow-tractor-pho_11ixuwel#product",
+      "name": "Garvee Black Middle Buster Plough Heavy Duty Carbon Steel with Adjustable Height for Furrowing Ridging Earthing Up and Potato Lifting",
+      "url": "https://garvee.co.uk/products/garvee-middle-buster-heavy-duty-steel-furrowing-plow-tractor-pho_11ixuwel",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-middle-buster-heavy-duty-steel-furrowing-plow-tractor-pho_11ixuwel#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 16px; color: #333; line-height: 1.55; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 12px; display: block; border-radius: 8px; box-shadow: 0 3px 6px rgba(0,0,0,0.08); height: auto; } .garvee-product-section { margin-bottom: 22px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 8px; margin-top: 18px; margin-bottom: 12px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; } .garvee-feature-item { flex-basis: calc(33.333% - 8px); margin-bottom: 12px; background-color: #f9f9f9; padding: 16px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); box-sizing: border-box; } .garvee-feature-item img { margin-bottom: 10px; box-shadow: none; border-radius: 6px; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 8px; font-size: 18px; } .garvee-feature-item p { margin: 0; } .garvee-product-description ul { margin: 8px 0 0; padding-left: 20px; } .garvee-product-description ul li { margin-bottom: 8px; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 10px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimisation */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0 !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } .garvee-product-image { margin-bottom: 12px; } .garvee-product-section { margin-bottom: 18px; } } Heavy-duty steel construction for dependable furrowing, ridging and potato lifting. Heavy-Duty Middle Buster Plough for Furrowing, Ridging & Soil Preparation Take on demanding ground work with the GARVEE middle buster plough. Built from heavy-duty carbon steel with a black powder-coated and painted finish, this robust tool is designed for repeated outdoor use and dependable performance in a range of soil conditions. Whether you are opening furrows, earthing up rows or lifting potatoes at harvest time, it offers a practical solution for gardens, allotments and smallholdings alike. Built for Strength & Field Versatility Replaceable Working Parts All three plough legs and the tapered teeth are individually replaceable, making routine maintenance simpler and helping extend the working life of the plough. Three Height Settings The three adjustable working heights allow you to tailor the set-up to different tasks and ground conditions, from furrowing and ridging to lifting potatoes more effectively. Durable Steel Build Made from heavy-duty carbon steel with a rust-resistant finish, this plough is designed to handle regular outdoor use while resisting scratches and weathering through the seasons. Adjustable working heights help you match the plough to different soil conditions and cultivation jobs. Practical Design for Everyday Ground Work This middle buster plough is designed to make land preparation more efficient and consistent. The adjustable structure gives you greater flexibility when working across different plots, while the sturdy steel build provides the support needed for repetitive use. From preparing planting rows in spring to harvesting root crops later in the season, it is a useful addition for growers who need a reliable and straightforward ground-working tool. Replaceable parts and a robust frame help deliver lasting performance season after season. Key Details The heavy-duty carbon steel construction provides the strength needed for regular furrowing, ridging and soil preparation, helping the plough cope with tougher ground and repeated use. A black powder-coated and painted finish adds protection against rust, surface wear and outdoor exposure, making it better suited to year-round use when properly maintained. Three adjustable working heights give you more flexibility across different cultivation tasks, allowing you to adapt the plough for varying soil depths and field conditions. Each of the three plough legs and the tapered teeth can be replaced individually, which makes maintenance easier and helps reduce the need to replace the entire unit over time. Suitable for use in gardens, allotments and smallholdings, this plough is ideal for creating furrows, earthing up crops, forming ridges and lifting potatoes during harvest. Specifications Brand GARVEE Type Middle Buster Plough / Furrowing Plough Material Heavy-Duty Carbon Steel Finish Black Powder-Coated and Painted Adjustment Three Height Settings Suitable For Furrowing, Ridging, Earthing Up, Potato Lifting and General Soil Preparation Get Your Ground Ready with Confidence Choose a practical plough that is built for dependable performance and easier land preparation. The GARVEE middle buster plough is a strong and versatile choice for growers who want efficient results across the season. Order yours today.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/51dWgom7IuL.jpg?v=1768791530",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/814f0zQSSQL.jpg?v=1768791531",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81LQMhirEZL.jpg?v=1776236039",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/61TtBC-HxhL.jpg?v=1776236039",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/617e3FyjTnL.jpg?v=1768791531",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/61oostkOL2L.jpg?v=1768791531",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/61YnGdoGl8L.jpg?v=1768791531",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/61iFrNCeiWL.jpg?v=1768791530"
+      ],
+      "sku": "PHO_11IXUWEL",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-middle-buster-heavy-duty-steel-furrowing-plow-tractor-pho_11ixuwel?variant=55441140940873",
+        "price": "96.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

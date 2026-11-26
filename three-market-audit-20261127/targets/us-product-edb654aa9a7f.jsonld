@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-garveetech-driveway-drag-4-ft-pho-15ey7zxh#webpage",
+      "url": "https://www.garvee.com/products/garvee-garveetech-driveway-drag-4-ft-pho-15ey7zxh",
+      "name": "Garvee 4FT Driveway Drag Harrow for ATV, UTV & Tractor, Heavy-Duty Tow Behind Landscape Grader with 6FT Chain for Gravel, Soil, Yard & Field Leveling",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-garveetech-driveway-drag-4-ft-pho-15ey7zxh#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-garveetech-driveway-drag-4-ft-pho-15ey7zxh#product",
+      "name": "Garvee 4FT Driveway Drag Harrow for ATV, UTV & Tractor, Heavy-Duty Tow Behind Landscape Grader with 6FT Chain for Gravel, Soil, Yard & Field Leveling",
+      "url": "https://www.garvee.com/products/garvee-garveetech-driveway-drag-4-ft-pho-15ey7zxh",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-garveetech-driveway-drag-4-ft-pho-15ey7zxh#webpage"
+      },
+      "description": ".gv-drag-page { max-width: 1100px; margin: 0 auto; padding: 24px 14px; font-family: Arial, Helvetica, sans-serif; color: #1f2933; line-height: 1.6; background: #ffffff; } .gv-drag-page * { box-sizing: border-box; } .gv-drag-section { margin-bottom: 36px; } .gv-drag-img { width: 100%; height: auto; display: block; border-radius: 14px; margin: 0 auto 18px; } .gv-drag-hero { text-align: center; padding: 28px 18px; background: linear-gradient(180deg, #f3f8f2 0%, #ffffff 100%); border-radius: 16px; } .gv-drag-hero h2 { margin: 0 0 12px; font-size: 28px; line-height: 1.25; color: #2f5130; } .gv-drag-hero p { max-width: 820px; margin: 0 auto; font-size: 16px; color: #46515c; } .gv-drag-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; } .gv-drag-badge { padding: 8px 14px; border-radius: 999px; background: #e4f1e3; color: #2f5130; font-size: 14px; font-weight: 700; } .gv-drag-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; } .gv-drag-card { padding: 18px 16px; border-radius: 14px; background: #f8fafc; border: 1px solid #e2e8f0; } .gv-drag-card h3 { margin: 0 0 8px; font-size: 17px; color: #2f5130; } .gv-drag-card p { margin: 0; font-size: 14px; color: #45515c; } .gv-drag-split { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; } .gv-drag-text h2 { margin: 0 0 12px; font-size: 24px; line-height: 1.3; color: #2f5130; } .gv-drag-text p { margin: 0 0 10px; font-size: 15px; color: #3f4a54; } .gv-drag-list { margin: 14px 0 0; padding: 0; list-style: none; } .gv-drag-list li { position: relative; padding-left: 22px; margin-bottom: 8px; font-size: 15px; color: #2f3a44; } .gv-drag-list li::before { content: \"✓\"; position: absolute; left: 0; color: #2f5130; font-weight: 700; } .gv-drag-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; } .gv-drag-step { padding: 18px 16px; border-radius: 14px; background: #ffffff; border: 1px solid #d8e0e8; box-shadow: 0 4px 14px rgba(47, 81, 48, 0.08); } .gv-drag-step span { display: inline-block; margin-bottom: 8px; padding: 4px 10px; border-radius: 999px; background: #2f5130; color: #ffffff; font-size: 13px; font-weight: 700; } .gv-drag-step h3 { margin: 0 0 6px; font-size: 17px; color: #2f5130; } .gv-drag-step p { margin: 0; font-size: 14px; color: #45515c; } .garvee-specifications { width: 100%; max-width: 900px; margin: 0 auto; border-collapse: separate; border-spacing: 0; border: 1px solid #d8e0e8; border-radius: 12px; overflow: hidden; font-family: Arial, Helvetica, sans-serif; color: #1f2933; background: #ffffff; } .garvee-specifications td { padding: 13px 16px; border-bottom: 1px solid #e5eaf0; text-align: left; font-size: 15px; line-height: 1.45; vertical-align: top; word-break: break-word; } .garvee-specifications tr:last-child td { border-bottom: none; } .garvee-specifications td:first-child { width: 38%; font-weight: 600; color: #374151; background: #f8fafc; } .garvee-specifications td:last-child { color: #074174; font-weight: 600; } @media (max-width: 768px) { .gv-drag-page { padding: 18px 10px; } .gv-drag-hero h2 { font-size: 23px; } .gv-drag-grid, .gv-drag-split, .gv-drag-steps { grid-template-columns: 1fr; } .gv-drag-card, .gv-drag-step { padding: 15px 14px; } .garvee-specifications td { padding: 11px 12px; font-size: 14px; } .garvee-specifications td:first-child { width: 42%; } } GARVEE 4FT Driveway Drag Harrow for Gravel, Soil & Yard Leveling Built for driveway maintenance, yard grading, soil leveling, and field care, this 4FT tow-behind drag harrow helps smooth gravel, break up loose clumps, and level outdoor surfaces with less effort. 4 ft Working Width 6 ft Heavy-Duty Chain Up to 50 lb Added Weight ATV / UTV / Tractor Compatible 4FT Wide Coverage Helps smooth driveways, yards, fields, and parking areas with fewer passes. Heavy-Duty Steel Steel frame with green powder coating supports regular outdoor use. Tow-Behind Use Connects to ATVs, UTVs, tractors, and lawn mowers with compatible tow setup. Better Ground Contact Supports up to 50 lb of block weight for deeper and more effective grading. Connect to ATV, UTV, Tractor or Lawn Mower The tow-behind design makes this driveway drag practical for homeowners, farms, barns, and property maintenance. The 6 ft chain helps provide a flexible connection for leveling different outdoor surfaces. Compatible with ATVs, UTVs, tractors, and lawn mowers 6 ft heavy-duty chain for flexible towing Quick bolt-and-chain assembly Suitable for gravel, soil, grass, sand, and loose ground Add Weight for Deeper Grading The adjustable bar design supports up to 50 lb of added block weight, helping improve ground contact when you need stronger leveling performance on gravel driveways, soil, or uneven ground. Supports up to 50 lb of added block weight Improves pressure for deeper grading Helps smooth rough driveway and yard surfaces Ideal for regular property and field maintenance Built for Driveways, Fields, Yards & Parking Areas Use this drag harrow to maintain gravel driveways, level loose soil, smooth sand, break up small clumps, and prepare outdoor areas for cleaner, more even surfaces. Smooths gravel driveways and parking lots Levels soil, sand, grass, and loose ground Helps with yard grading and field maintenance Useful for farms, homes, barns, and large properties Simple Setup, Easy Storage The compact 4 ft structure is easier to move and store than larger graders, making it a practical choice for routine driveway and yard maintenance. Compact 4 ft width for easier handling Simple chain connection for quick use Stores more easily in a garage, shed, or barn Good fit for homeowners and small farm use Step 1 Attach the Chain Connect the drag harrow to a compatible ATV, UTV, tractor, or lawn mower tow point. Step 2 Add Weight If Needed Place up to 50 lb of block weight on the frame for stronger ground contact. Step 3 Start Leveling Tow across gravel, soil, grass, sand, or field areas to smooth and level the surface. Brand GARVEE Product Type Driveway Drag / Drag Harrow / Landscape Grader Working Width 4 ft Product Dimensions 48 × 20 × 3 in Item Weight 46 lb Chain Length 6 ft Block Weight Capacity Up to 50 lb Material Heavy-Duty Steel with Green Powder Coating Compatibility ATVs, UTVs, tractors, and lawn mowers with compatible tow connection Recommended Use Gravel driveways, soil leveling, yard grading, field maintenance, sand, grass, and parking lots Assembly Quick bolt-and-chain assembly Color Green",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61PrbY5JX9L_c369eef3-2f46-4c96-a8f4-9a0d2bbf5c42.jpg?v=1755056574",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81ufDRqmw1L_6c53e675-eb90-4a5a-8968-3f6138fbc6eb.jpg?v=1755056574",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91Z8Wl7O49L_efb66f52-bfd3-4de3-9764-3890bafae77d.jpg?v=1755056584",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81AUpxJipsL_a0511981-716f-4cf0-88a5-b28f588f459d.jpg?v=1755056584",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91BIj9c29xL_7c4763dc-688b-485a-b7f1-2eaaf28d2ee2.jpg?v=1755056584",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71GvzqMEIdL_be36c006-c0d2-4804-9443-8bebe0e64fc5.jpg?v=1755056584"
+      ],
+      "sku": "PHO_15EY7ZXH",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-garveetech-driveway-drag-4-ft-pho-15ey7zxh?variant=49931028562233",
+        "price": "89.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

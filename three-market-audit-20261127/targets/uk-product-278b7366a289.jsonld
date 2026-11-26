@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-artificial-cedar-topiary-trees-for-pho-34j5mpwr#webpage",
+      "url": "https://garvee.co.uk/products/garvee-artificial-cedar-topiary-trees-for-pho-34j5mpwr",
+      "name": "Garvee 122cm Artificial Cedar Topiary Trees Set of 2 Premium Faux Cypress Plants for Indoor Outdoor Home Decor and Front Porch",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-artificial-cedar-topiary-trees-for-pho-34j5mpwr#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-artificial-cedar-topiary-trees-for-pho-34j5mpwr#product",
+      "name": "Garvee 122cm Artificial Cedar Topiary Trees Set of 2 Premium Faux Cypress Plants for Indoor Outdoor Home Decor and Front Porch",
+      "url": "https://garvee.co.uk/products/garvee-artificial-cedar-topiary-trees-for-pho-34j5mpwr",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-artificial-cedar-topiary-trees-for-pho-34j5mpwr#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* 🔥 Key Modification: Auto Image Border Radius */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 📱 Mobile Optimisation */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } /* 🔥 Adjust spacing on mobile */ .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } .garvee-product-image { margin-bottom: 15px; } } Realistic faux evergreen tree available in 122cm heights for versatile decorating. Artificial Evergreen Tree Year-Round Greenery for UK Homes Patios Bring the freshness of nature into your home or outdoor space with the GARVEE Artificial Evergreen Tree. Designed to mimic the classic appearance of Pine, Cedar, or Cypress topiary, this faux plant offers continuous, vibrant greenery without the hassle of real plant maintenance. Available in 122cm sizes, you can choose the perfect height to accent your entryway, living room corner, or patio. Durable Design and Flexible Decor UV-Resistant Outdoor Durability Constructed with UV-resistant materials, these trees are suitable for both indoor settings and exposed outdoor areas like porches and patios, resisting sun fade and weathering. Ideal Height Assortment The 122cm options allow for varied placement, whether used individually as a statement piece or as a pair flanking a doorway for a balanced, welcoming look. Ready to Display Each tree comes pre-potted in a stable, weighted plastic nursery pot. Simply adjust the branches for fullness and place it into a decorative container of your choice. The branches contain internal wires for easy shaping, helping you achieve a natural, voluminous look. Perfect for Entryways, Patios, and Indoors This artificial tree series is perfect for adding vertical interest and a touch of timeless elegance to any setting. They are an excellent solution for spaces lacking natural light, high-traffic areas, or locations where maintaining live plants is impractical. Enjoy the look of meticulously manicured foliage without ever needing a pair of shears. Creates a defined, neat, and effortlessly green accent for exterior entrances. Maintenance and Specifications Maintenance is limited to occasional dusting. Upon arrival, gently bend and shape the wired branches to achieve maximum density and realism. For outdoor use, while UV-resistant, placing them in areas with partial cover can prolong their vibrant color. Details With extremely realistic texture and finely carved branches and leaves, our artificial tree highly restores the unique form and verve of cypress, exhibiting elegance. It seamlessly integrates into both modern simple courtyards and classical elegant gardens, enhancing the space style and taste to easily create an elegant, symmetrical decorative effect. This artificial tree offers evergreen beauty, appearing like a real cypress. It always maintains its green and fresh look, infusing the space with vitality that never fades. The carefully carved branches and leaves ensure highly realistic details, and since it is unaffected by seasonal changes, your space remains vibrant all four seasons. Our artificial faux cypress trees are made of high-quality, weather-resistant material that is anti-ultraviolet, anti-corrosion, and anti-wear. This durable, anti-aging material can be used in indoor and outdoor environments for a long time without easily deforming or fading, making it ideal for placing on porches, patios, or inside living rooms and studies. These fake plants impose zero maintenance burden. There is no need to water, fertilize, prune branches, or worry about pests and diseases, saving you a significant amount of time and effort. This makes them ideal for convenient decoration and easy enjoyment. Our evergreen artificial plants can be perfectly integrated with all kinds of decorative settings, including modern courtyards, elegant gardens, or warm indoor living rooms. They are designed for easy deployment and instantly improve the space style and taste, allowing you to easily create a unique landscape atmosphere right away. Universal Specifications Brand GARVEE Product Type Artificial Evergreen Tree / Topiary Available Heights 122cm Item Weight 7.4 kg Material UV-Resistant Plastic, Wire Potted Yes Usage Indoor & Outdoor Decoration Key Feature Zero Maintenance, Realistic Appearance, Multi-Size Options",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_7_0ba9e3ec-f21e-442e-8abe-79c50d51acae.jpg?v=1761731347",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_1_637d88df-fc8b-4788-87b5-5bf94308e593.jpg?v=1761731347",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_3_ae8fc988-66a8-4492-9904-128dcdec9853.jpg?v=1761731348",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_6_49b3d413-0cef-4fe5-b7ec-455d61628b58.jpg?v=1761731347",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_4_7e29fd23-d4cd-4529-a5ae-8ef6c4a2c553.jpg?v=1761731347",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_5_e42c4d47-d130-44af-9a97-bbff4e72eae4.jpg?v=1761731347",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_2_27aa83c3-6675-4ddf-8ffd-584d5b6f91ce.jpg?v=1761731348"
+      ],
+      "sku": "PHO_34J5MPWR",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-artificial-cedar-topiary-trees-for-pho-34j5mpwr?variant=54800062414921",
+        "price": "53.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

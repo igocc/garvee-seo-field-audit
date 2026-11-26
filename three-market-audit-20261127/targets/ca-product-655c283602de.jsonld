@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-12-ton-manual-hydraulic-log-pho-33vu7fvj#webpage",
+      "url": "https://www.garvee.ca/products/garvee-12-ton-manual-hydraulic-log-pho-33vu7fvj",
+      "name": "Garvee 12 Ton Manual Hydraulic Log Splitter – Heavy Duty Steel Wood Cutter with 2-Speed Operation – Spring-Loaded Return, Built-in Wheels, Horizontal Full Steel Beam – Hand-Powered Wood Splitter for Outdoor – Firewood Splitter 8105 Blue Top",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-12-ton-manual-hydraulic-log-pho-33vu7fvj#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-12-ton-manual-hydraulic-log-pho-33vu7fvj#product",
+      "name": "Garvee 12 Ton Manual Hydraulic Log Splitter – Heavy Duty Steel Wood Cutter with 2-Speed Operation – Spring-Loaded Return, Built-in Wheels, Horizontal Full Steel Beam – Hand-Powered Wood Splitter for Outdoor – Firewood Splitter 8105 Blue Top",
+      "url": "https://www.garvee.ca/products/garvee-12-ton-manual-hydraulic-log-pho-33vu7fvj",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-12-ton-manual-hydraulic-log-pho-33vu7fvj#webpage"
+      },
+      "description": "12 Ton Manual Hydraulic Log Splitter – Rugged, Portable & Eco-Friendly Wood CuttingUpgrade your firewood experience with our 12 Ton Manual Hydraulic Log Splitter, engineered for efficiency and built to last. Ideal for homeowners, off-grid living, and anyone needing high-performance wood splitting, this splitter combines robust power and thoughtful design for safe, effortless use year-round. Powerful 12-Ton Splitting Force: Effortlessly split dense hardwood logs up to 18.7 inches long and 8 inches in diameter – perfect for fireplaces, stoves, and woodworking projects. Ergonomic & Safe: Extra-long 37-inch handles with dual-speed operation multiply your leverage, reducing strain and making splitting safe for adults and teens alike. The spring-loaded return knob ensures fast, efficient resets. Sturdy & Portable: Built-in wheels make it easy to move across grass, mud, or uneven terrain—work directly at your woodpile or in the field. No truck or heavy lifting required. Industrial-Grade Durability: Constructed from high-strength alloy steel and QT500 ductile iron, this log splitter resists wear, rust, and harsh weather for years of reliable use. Eco-Conscious Operation: 100% manual, with zero emissions, noise, or need for gas, oil, or electricity. Enjoy peaceful, maintenance-free splitting that’s friendly to your land and environment. Product Specifications:Dimensions: 42.00\" L x 8.25\" W x 12.00\" H (some versions up to 46\" L x 11.4\" W x 14.1\" H)Max Log Size: 18.7\" L x 8\" DWeight: 97.4–98 lbsMain Material: Alloy Steel, QT500 Ductile IronPerfect For: Firewood prepping, homesteads, camping, DIY woodworking, and those seeking reliable, gas-free outdoor power equipment.Experience safe, silent, and eco-friendly log splitting—choose the 12 Ton Manual Hydraulic Log Splitter and take control of your firewood needs.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp77n7odpv.jpg?v=1782970429",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpuh_bj5if.jpg?v=1782970429",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpgmbrrpr5.jpg?v=1782970429",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp7exbtknp.jpg?v=1782970429",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmplhtdu2bi.jpg?v=1782970430",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp7az2znwg.jpg?v=1782970429"
+      ],
+      "sku": "PHO_33VU7FVJ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-12-ton-manual-hydraulic-log-pho-33vu7fvj?variant=51932453208352",
+        "price": "359.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

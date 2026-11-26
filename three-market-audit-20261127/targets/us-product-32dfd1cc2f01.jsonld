@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3-sold-out-1#webpage",
+      "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3-sold-out-1",
+      "name": "Garvee Heavy Duty Log Lifting Tongs: 36 inch 4 Claw Log Grapple for Logging Tongs,Eagle Claws Design , Lumber Skidding Logging Grabber",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3-sold-out-1#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3-sold-out-1#product",
+      "name": "Garvee Heavy Duty Log Lifting Tongs: 36 inch 4 Claw Log Grapple for Logging Tongs,Eagle Claws Design , Lumber Skidding Logging Grabber",
+      "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3-sold-out-1",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3-sold-out-1#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-section { margin-bottom: 40px; } .garvee-product-image { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; table-layout: fixed; word-wrap: break-word; word-break: break-word; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; vertical-align: top; overflow-wrap: break-word; white-space: normal; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-specifications { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } .garvee-specifications td { word-break: break-word; white-space: normal; } } Experience unmatched log handling with our 36\" 4-Claw Log Grapple 36\" 4-Claw Log Grapple: Revolutionize Your Timber Handling Transform your logging operations with our heavy-duty 4-jaw log lifting tongs. These log grapples deliver exceptional performance, perfect for hauling and transporting logs with ease and precision. Why Choose Our Log Grapple? Eagle Claw Design Sharp hooks like eagle's talons grip logs securely and won't let go, ensuring a fail-proof grip during transportation. Versatile Gripping With a maximum opening of 36 inches, these tongs can grasp logs of various sizes, up to 36 inches in diameter. Time & Back Saver Save time and reduce back stress, allowing you to focus on more important aspects of your work. Experience the power of our Heavy-Duty Log Grapple Heavy-Duty Construction Our skidding tongs are made of durable forged steel, crafted through various processes to ensure longevity. The red powder-coated finishing provides excellent anti-rust and anti-corrosion properties, making these tongs suitable for demanding work environments. Key Features 4-jaw design for secure gripping of logs Sharp hooks inspired by eagle's talons for fail-proof grip Holds up to 5500 pounds Maximum opening of 36 inches Durable forged steel construction Red powder-coated finish for anti-rust and anti-corrosion protection Suitable for various log sizes up to 36 inches in diameter Specifications Product Dimensions 7.84 x 12.99 x 36.22 inches Item Weight 45.42 pounds Load Capacity Static: 5500 pounds Dynamic: 4409 pounds Maximum Opening 36 inches Upgrade Your Timber Handling Today Don't let inefficient tools slow you down or create hazards. Upgrade to our 36\" 4-Claw Log Grapple and experience safer, more efficient log handling with every use. Embrace the power and versatility of our log tongs and transform the way you handle timber. Save time, reduce physical strain, and increase productivity in your logging operations.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1715678595130_155ff3b8-bce3-452b-aeab-0d15ef5f715c.jpg?v=1751866737",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91o5XAhQ8fL.jpg?v=1751866737",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1_d61a17e1-509b-46c3-9383-a5a58c8f9a91.png?v=1781080094",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81ixgo-Y3zL.jpg?v=1751866737",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91lSySkgZJL.jpg?v=1751866737",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81x5lqkS4tL.jpg?v=1751866737",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71JUPMv13yL.jpg?v=1751866737",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71XA20hr0wL.jpg?v=1751866737",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91ul3O_FJJL.jpg?v=1751866737",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61WNy9FjrkL.jpg?v=1751866737"
+      ],
+      "sku": "PHO_0ZJ3HK1R",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3-sold-out-1?variant=49490746409273",
+        "price": "121.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

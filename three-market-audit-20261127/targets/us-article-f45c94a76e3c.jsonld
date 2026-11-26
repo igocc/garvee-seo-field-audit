@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/can-two-people-ride-a-paddle-board#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/can-two-people-ride-a-paddle-board",
+      "name": "Can Two People Ride a Paddle Board?",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/can-two-people-ride-a-paddle-board#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/can-two-people-ride-a-paddle-board#article",
+      "headline": "Can Two People Ride a Paddle Board?",
+      "url": "https://www.garvee.com/blogs/buying-guides/can-two-people-ride-a-paddle-board",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/can-two-people-ride-a-paddle-board#webpage"
+      },
+      "datePublished": "2026-11-18T06:55:49Z",
+      "dateModified": "2026-11-25T05:20:45Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/paddle_board.jpg?v=1794984950"
+    }
+  ]
+}

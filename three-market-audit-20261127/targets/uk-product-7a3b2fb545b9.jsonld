@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-mobile-metal-raised-garden-bed-195x60x50cm-self-watering-steel-balcony-greenhouse-pho_3496lxqn#webpage",
+      "url": "https://garvee.co.uk/products/garvee-mobile-metal-raised-garden-bed-195x60x50cm-self-watering-steel-balcony-greenhouse-pho_3496lxqn",
+      "name": "Garvee Mobile Metal Raised Garden Bed with Greenhouse Cover 195x60x50cm Self-Watering Planter Box with Steel Frame Beige",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-mobile-metal-raised-garden-bed-195x60x50cm-self-watering-steel-balcony-greenhouse-pho_3496lxqn#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-mobile-metal-raised-garden-bed-195x60x50cm-self-watering-steel-balcony-greenhouse-pho_3496lxqn#product",
+      "name": "Garvee Mobile Metal Raised Garden Bed with Greenhouse Cover 195x60x50cm Self-Watering Planter Box with Steel Frame Beige",
+      "url": "https://garvee.co.uk/products/garvee-mobile-metal-raised-garden-bed-195x60x50cm-self-watering-steel-balcony-greenhouse-pho_3496lxqn",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-mobile-metal-raised-garden-bed-195x60x50cm-self-watering-steel-balcony-greenhouse-pho_3496lxqn#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 5px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 5px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 5px; background-color: #f9f9f9; padding: 5px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Optimise your urban gardening with a professional mobile raised garden bed featuring a self-watering system and greenhouse cover. Professional Planting Solution for Modern Outdoor Spaces Optimise your balcony or patio gardening with the GARVEE Mobile Raised Garden Bed. Specifically designed for vegetables, herbs, and flowers, this robust unit provides a clean and versatile planting solution. Measuring approximately 25.59 x 18.50 x 14.57 inches in its package form, its reinforced galvanised steel construction and contemporary beige finish ensure a professional look while providing a maintenance-free growing environment. Industrial Grade Quality & Weatherproof Design Self-Watering System Features a customisable irrigation layout that allows you to keep your preparation work professional and organised for optimal root hydration. Greenhouse Protection Expertly crafted with a transparent cover that ensures structural integrity and professional-grade protection against frost and pests. Effortless Mobility Equipped with high-strength swivel wheels to keep your spatial arrangement professional and organised with minimal movement effort. The high-density galvanised steel and reinforced frame provide a professional and organised solution for modern property management. Reliable Performance for Modern Garden Facility This mobile planter box is more than just a garden bed; it is a vital tool for professional property management and urban farming. Unlike standard wooden boxes, the reinforced metal construction is built for long-term daily intensive use in outdoor environments. Its sleek Beige finish ensures it fits perfectly on your balcony or terrace, providing a professional aesthetic while performing a vital role in your sustainability and comfort. Achieve ultimate stability and growth with a high-strength raised garden bed designed for modern environments. Details Features a heavy-duty galvanised metal construction with a sophisticated beige finish, providing a professional and stylish planting solution for balconies, patios, and gardens. Specifically engineered with a self-watering system and drainage holes to ensure an organised solution for optimal soil moisture and root health management. Constructed with a robust steel frame and an integrated greenhouse cover to ensure exceptional structural integrity and professional-grade protection against frost and pests. Equipped with industrial-strength swivel wheels and ergonomic handles, providing a portable and maintenance-free tool for flexible spatial arrangement and sun exposure. Robust 195x60x50cm dimensions serve as a vital tool for urban farming, performing a vital role in your home sustainability and professional garden aesthetic. Specifications Brand GARVEE Type Mobile Raised Garden Bed / Planter Box Dimensions 195 x 60 x 50 cm Package Dimensions 25.59 x 18.50 x 14.57 Inches Material Galvanised Steel + PE Greenhouse Cover Colour Sophisticated Beige Features Self-Watering, Greenhouse Cover, Swivel Wheels, Drainage Holes",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71cyTuHEDqL.jpg?v=1776322442",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81AgHMBuDVL.jpg?v=1776322442",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81jq2Ejnk5L.jpg?v=1776322443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81MIdvVfCtL.jpg?v=1776322443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81VWIdmHhcL.jpg?v=1776322442",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/61MceUQmiWL.jpg?v=1776322442"
+      ],
+      "sku": "PHO_3496LXQN",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-mobile-metal-raised-garden-bed-195x60x50cm-self-watering-steel-balcony-greenhouse-pho_3496lxqn?variant=55632810016841",
+        "price": "116.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

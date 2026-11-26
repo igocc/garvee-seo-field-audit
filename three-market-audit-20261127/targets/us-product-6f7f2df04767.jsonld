@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-livestock-feeder-45-13-hay-pps-3393dce5#webpage",
+      "url": "https://www.garvee.com/products/garvee-livestock-feeder-45-13-hay-pps-3393dce5",
+      "name": "Garvee Livestock Feeder, 45.13\" Hay Feeder for 10 Sheep Once, Heavy Duty 22 Gallon Capacity Livestock Feeding Trough for Horse, Goat, Sheep, Cattle, Cow, Alpaca, Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-livestock-feeder-45-13-hay-pps-3393dce5#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-livestock-feeder-45-13-hay-pps-3393dce5#product",
+      "name": "Garvee Livestock Feeder, 45.13\" Hay Feeder for 10 Sheep Once, Heavy Duty 22 Gallon Capacity Livestock Feeding Trough for Horse, Goat, Sheep, Cattle, Cow, Alpaca, Black",
+      "url": "https://www.garvee.com/products/garvee-livestock-feeder-45-13-hay-pps-3393dce5",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-livestock-feeder-45-13-hay-pps-3393dce5#webpage"
+      },
+      "description": ".aplus_module STANDARD_PRODUCT_ATTRIBUTES h3{ margin-bottom: 10px; } .responsive-table { border-collapse: collapse; width: 100%; margin-bottom: 20px; } .responsive-table td { border: 1px solid #ddd; padding: 8px; text-align: left; } .responsive-table tr:nth-child(odd) { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) { background-color: #E6E6E6; } .responsive-table tr:hover { background-color: #DDDDDD; } @media screen and (max-width: 800px) { .responsive-table td { box-sizing: border-box; width: 100%; text-align: left; padding: 10px; } .responsive-table tr:nth-child(odd) td { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) td { background-color: #E6E6E6; } .responsive-table tr:hover td { background-color: #DDDDDD; } } .aplus_module{ margin-bottom:24px; } .aplus_module img{ width:100%; } .aplus_module h1,h2,h3,h4,h5,h6{ margin:0 !important; } .count_imgs_wrap{ display:flex; } .count_imgs_wrap>div{ flex: 1; margin-right: 30px; } .count_imgs_wrap>div:last-child { margin-right: 0; } @media screen and (max-width:800px){ .count_imgs_wrap{ flex-direction: column; } .count_imgs_wrap>div{ margin-right: 0; } .count_imgs{ display:flex; justify-content: center; } .count_imgs>img{ width:auto; max-width:100%; } } .img_floatleft{ display:flex; justify-content:space-between; } .leftwrap{ flex:3; display:flex; } .lefttext{ margin:0 30px; } .lefttext>ul{ padding:0; } .lefttext>ul>li{ padding-bottom:18px; } .rightwrap{ flex:1; } .rightwrap_inner{ border-left:1px solid #dddddd; padding-left:30px; } .rightwrap_inner>ul{ background-color: white; padding:18px 32px; border-radius: 8px; } @media screen and (max-width:800px){ .img_floatleft{ flex-direction: column; } .leftwrap{ flex-direction: column; flex: initial; } .leftimage{ display:flex; justify-content: center; } .leftimage>img{ max-width:100%; width:auto; } .lefttext{ margin:0; } .lefttext>ul{ padding-left:32px; } .rightwrap{ flex: initial; } .rightwrap_inner{ border-left:0; padding-left:0; } .rightwrap_inner>ul{ padding-right:0; } }",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpbgkl90t9.jpg?v=1767773494",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp87lkq6x0.jpg?v=1767773494",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp8dq51tms.jpg?v=1767773494",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpl33d1_5c.jpg?v=1767773494",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpbqf4lxnm.jpg?v=1767773494",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpfkvv5smm.jpg?v=1767773494",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpigfmvhxt.jpg?v=1767773494",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpnczz0lbo.jpg?v=1767773494"
+      ],
+      "sku": "PPS_3393DCE5",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-livestock-feeder-45-13-hay-pps-3393dce5?variant=51665603363129",
+        "price": "70.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

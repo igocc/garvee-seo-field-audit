@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://garvee.co.uk/collections/modern-rugs#webpage",
+      "url": "https://garvee.co.uk/collections/modern-rugs",
+      "name": "Modern Rugs",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-4-step-carbon-steel-egress-pth-33g44kmh#webpage",
+      "url": "https://garvee.co.uk/products/garvee-4-step-carbon-steel-egress-pth-33g44kmh",
+      "name": "Garvee 4-Step Carbon Steel Egress Window Well Ladder - Heavy Duty Hooked Urgent Escape for Basement & Balcony - Wall Mounted, Reusable - Black, 4-step hook",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-4-step-carbon-steel-egress-pth-33g44kmh#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-4-step-carbon-steel-egress-pth-33g44kmh#product",
+      "name": "Garvee 4-Step Carbon Steel Egress Window Well Ladder - Heavy Duty Hooked Urgent Escape for Basement & Balcony - Wall Mounted, Reusable - Black, 4-step hook",
+      "url": "https://garvee.co.uk/products/garvee-4-step-carbon-steel-egress-pth-33g44kmh",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-4-step-carbon-steel-egress-pth-33g44kmh#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* 图片样式 - 极致缩紧下间距 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* 板块间距极致缩紧 */ .garvee-product-section { margin-bottom: 20px; } /* 图片标题样式 */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* 标题样式 */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* 特性列表布局 */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; flex-direction: column; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; font-size: 0.95em; } /* Key Details 列表样式：极致收紧 */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 4px; line-height: 1.4; } /* 规格表格样式 */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 手机端优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Ensure swift, dependable emergency exits with this heavy-duty 4-step carbon steel hooked window well ladder. Heavy-Duty 4-Step Carbon Steel Emergency Window Well Ladder Prioritise your household's safety with the GARVEE 4-Step Heavy-Duty Carbon Steel Egress Ladder. Expertly engineered for rapid emergency escape through basement window wells, balconies, attics, and upper-floor exits, this robust safety ladder provides a stable, wobble-free climbing route when every second counts. Forged from high-strength carbon steel with an 8.0 mm thick wall panel and finished in a rust-resistant black powder coating, it offers exceptional load-bearing support for both adults and children. Reinforced Carbon Steel Built with an 8.0 mm thick wall panel and secure splice connections to deliver heavy-duty stability during emergency escapes. Rustproof Powder Coating Finished with a high-temperature baked black coating that resists rust, corrosion, scratching, UV rays, and weather damage. Hooked & Wall-Mounted Versatility Features an adaptable design supporting both hooked rim hanging and direct wall mounting for various egress well heights. Thick-walled carbon steel structure with secure screw-fixed splices provides solid footing and long-lasting safety assurance. Compact, Space-Saving Build with Quick Assembly Designed for seamless integration into home egress points, this 4-step emergency ladder features a compact, detachable structure that remains unobtrusive until needed. Complete with all essential installation hardware, simply tighten the bolts connecting the rungs and base plate to achieve a rock-solid setup in minutes. Whether placed in a deep basement window well, attached to a balcony railing, or stored near an attic hatch, it ensures immediate readiness for any urgent situation. Sleek, low-profile design keeps your exit route clear and unobtrusive while remaining instantly accessible in an emergency. Key Details Constructed from heavy-duty carbon steel with an 8.0 mm thick wall panel for dependable load capacity and structural rigidity. Features 4 wide non-slip steel rungs offering comfortable step spacing and firm footing for children and adults alike. Protected by a high-temperature baked black powder-coated finish that guards against rust peeling scratches and UV fading. Supports versatile installation as a hooked window well ladder or securely anchored wall-mounted emergency exit. Includes all required mounting hardware for quick straightforward assembly near designated home safety escape routes. Specifications Brand GARVEE Type Emergency Egress Window Well Escape Ladder Material Heavy-Duty Carbon Steel (8.0 mm Wall Panel) Step Quantity 4 Non-Slip Steel Rungs Mounting System Hooked Rim Hanging / Wall-Mounted Screw Fixing Colour & Finish Matte Black Baked Powder Coating Reusability Fully Reusable & Detachable Ideal For Basement Window Wells, Balconies, Attics, Emergency Access Points, Home Renovations Upgrade Your Home Safety Equipment Today Invest in professional home emergency equipment that brings exceptional strength, quick installation, and peace of mind to your household setup. The GARVEE 4-Step Heavy-Duty Carbon Steel Window Well Ladder is the reliable, sturdy, and highly practical choice for every British homeowner. Order yours today and effortlessly elevate your everyday emergency readiness!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp_l6215hg.jpg?v=1782191804",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp0o45gxmc.jpg?v=1782191806",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpvkpkt95d.jpg?v=1782191804",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmps8xtbeu7.jpg?v=1782191806",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpcwzqdnae.jpg?v=1782191803",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpdq_q38rb.jpg?v=1782191805",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpddcm_t74.jpg?v=1782191805",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpgv5pu7sj.jpg?v=1782191805"
+      ],
+      "sku": "PTH_33G44KMH",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-4-step-carbon-steel-egress-pth-33g44kmh?variant=55758524022857",
+        "price": "68.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

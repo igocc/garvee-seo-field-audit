@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/blogs/how-tos/how-to-teach-kids-road-safety-with-ride-on-toys-canada#webpage",
+      "url": "https://www.garvee.ca/blogs/how-tos/how-to-teach-kids-road-safety-with-ride-on-toys-canada",
+      "name": "How to Teach Kids Road Safety with Ride-On Toys in Canada",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/blogs/how-tos/how-to-teach-kids-road-safety-with-ride-on-toys-canada#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.ca/blogs/how-tos/how-to-teach-kids-road-safety-with-ride-on-toys-canada#article",
+      "headline": "How to Teach Kids Road Safety with Ride-On Toys in Canada",
+      "url": "https://www.garvee.ca/blogs/how-tos/how-to-teach-kids-road-safety-with-ride-on-toys-canada",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/blogs/how-tos/how-to-teach-kids-road-safety-with-ride-on-toys-canada#webpage"
+      },
+      "datePublished": "2026-05-13T03:21:08Z",
+      "dateModified": "2026-05-13T03:21:21Z",
+      "image": "https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/How_to_Teach_Kids_Road_Safety_with_Ride-On_Toys_in_Canada_99c8f704-6fe4-496d-ad4d-4088e23505cb.jpg?v=1778642481"
+    }
+  ]
+}

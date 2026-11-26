@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-26T22:02:11.695116+00:00",
+  "assertions": 3361,
+  "by_rule_verdict": {
+    "og.core.og:title/正确": 653,
+    "og.core.og:type/正确": 195,
+    "og.core.og:image/正确": 269,
+    "og.core.og:url/错误": 590,
+    "og.locale.format/错误": 87,
+    "canonical.url_form/正确": 631,
+    "og.core.og:image/错误": 384,
+    "og.core.og:url/正确": 63,
+    "og.core.og:type/错误": 458,
+    "image.alt_presence/人工复核": 31
+  },
+  "error_request_states": 653,
+  "error_sample_identities": 435,
+  "og_locale_error_states": 87,
+  "scope": "有限标记断言，不是全部SEO/GEO规则分母；正确须连同reason阅读。"
+}

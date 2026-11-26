@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x2x15ft-galvanized-steel-outdoor-pho_15fz3pq8#webpage",
+      "url": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x2x15ft-galvanized-steel-outdoor-pho_15fz3pq8",
+      "name": "Garvee 2-Pack 244*61*46 cm Galvanised Metal Raised Garden Beds Large Deep Planter Boxes for Allotments, Vegetables & Flowers Green",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x2x15ft-galvanized-steel-outdoor-pho_15fz3pq8#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x2x15ft-galvanized-steel-outdoor-pho_15fz3pq8#product",
+      "name": "Garvee 2-Pack 244*61*46 cm Galvanised Metal Raised Garden Beds Large Deep Planter Boxes for Allotments, Vegetables & Flowers Green",
+      "url": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x2x15ft-galvanized-steel-outdoor-pho_15fz3pq8",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x2x15ft-galvanized-steel-outdoor-pho_15fz3pq8#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* Image Styles - Margins significantly reduced for tighter spacing */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Spacing Tightened */ .garvee-product-section { margin-bottom: 20px; } /* Image Caption Styles */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* Heading Styles */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* Feature List Flexbox */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; } /* Key Details List Styling - Tightened Spacing */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 6px; line-height: 1.5; } /* Table Styles */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Maximise your harvest with this extra-deep, highly durable galvanised metal planter. Professional Growing Space for Your Garden The GARVEE 243.8 x 61 x 45.7 cm (8 x 2 x 1.5 ft) Raised Garden Bed is the ultimate solution for gardeners who want to grow serious volumes of organic produce. At 45.7 cm (1.5 ft) deep, this bed provides ample soil depth, making it perfect for root vegetables that struggle in shallow containers. Its elongated footprint allows you to create a beautiful, organised row of crops along a fence or garden path, turning any unused space into a highly productive mini-farm. Engineered for Durability & Plant Health Extra Soil Depth The 45.7 cm (1.5-foot) height is ideal for deep-rooting plants like carrots and potatoes, providing superior drainage and root insulation. Heavy-Duty Steel Constructed from thickened galvanised metal panels that resist rust, rot, and high soil pressure for years of year-round gardening. Comfortable Gardening The raised height means significantly less bending and kneeling, making it much easier on your back and knees during planting and harvest seasons. Easily compartmentalise your crops and practice effective crop rotation in this spacious planter. The Perfect Allotment Companion Managing soil quality is the key to a bountiful harvest. With an intelligent open-bottom design, this bed prevents waterlogging while allowing beneficial organisms to enrich your compost from below. The 243.8 cm (8-foot) length provides ample space to practice crop rotation or interplanting, allowing you to grow tomatoes at one end and salad greens at the other. It is a highly durable, permanent fixture that will easily withstand the British winter and keep your garden productive year after year. Features reinforced corners and rolled safety edges to ensure long-lasting stability and safe daily use. Key Details The generous 45.7 cm (1.5-foot) depth allows for incredibly healthy root development and significantly better moisture retention for high-yield vegetable gardening. The expansive 243.8 cm (8-foot) length creates a professional-grade growing area that can easily accommodate multiple varieties of herbs, flowers, or vegetables in one single bed. Manufactured from premium corrugated galvanised steel to ensure this planter completely survives the harsh outdoor elements without the rot or pest issues commonly associated with wooden alternatives. The highly practical elevated profile actively keeps your crops away from ground-dwelling pests like slugs whilst providing a far more comfortable working height for your daily maintenance. Intelligently designed with reinforced corners and rolled top edges to ensure the long span remains perfectly straight under heavy soil pressure whilst protecting your hands from sharp metal. Specifications Brand GARVEE Product Type Raised Garden Bed Dimensions (L x W x H) 243.8 x 61 x 45.7 cm (8 x 2 x 1.5 ft) Material Thickened Galvanised Steel Base Design Open Bottom (Bottomless) Panel Style Corrugated for Extra Strength Colour Green Ideal Application Potatoes, Carrots, Tomatoes, Flowers Elevate Your Gardening Game Today Invest in a garden bed that works as hard as you do. The GARVEE Galvanised Raised Garden Bed is the perfect choice for creating a clean, high-yield, and permanent growing space. Whether you are an allotment veteran or a backyard beginner, this bed is built to help you grow your best harvest yet. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpqf_8y9kz.webp?v=1772702695",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpusobew7l.webp?v=1772702695",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp367a8w6q.webp?v=1772702695",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpt7qiqgxb.webp?v=1772702695",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/PHO_15FZ3PQ8_13.jpg?v=1772702695",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/PHO_15FZ3PQ8_14.jpg?v=1772702695",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp1hz6dj41.webp?v=1772702695",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpweiqqs4k.webp?v=1772702660"
+      ],
+      "sku": "PHO_15FZ3PQ8",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x2x15ft-galvanized-steel-outdoor-pho_15fz3pq8?variant=55484606480457",
+        "price": "97.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

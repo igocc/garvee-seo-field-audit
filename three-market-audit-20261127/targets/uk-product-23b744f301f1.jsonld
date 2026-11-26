@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-set-of-4-swivel-bar-phk-37byt9pf#webpage",
+      "url": "https://garvee.co.uk/products/garvee-set-of-4-swivel-bar-phk-37byt9pf",
+      "name": "Garvee Swivel Bar Stools Set of 4 Adjustable Height PU Leather Breakfast Kitchen Bar Stools Brown Steel 68 x 62 x 45 cm",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-set-of-4-swivel-bar-phk-37byt9pf#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-set-of-4-swivel-bar-phk-37byt9pf#product",
+      "name": "Garvee Swivel Bar Stools Set of 4 Adjustable Height PU Leather Breakfast Kitchen Bar Stools Brown Steel 68 x 62 x 45 cm",
+      "url": "https://garvee.co.uk/products/garvee-set-of-4-swivel-bar-phk-37byt9pf",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-set-of-4-swivel-bar-phk-37byt9pf#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 10px 20px; color: #333; line-height: 1.5; } /* Image Styles - Compact Margins */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Styles - Compact Margins */ .garvee-product-section { margin-bottom: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-product-section h2, .garvee-product-section p, .garvee-product-section span, .garvee-product-section ul, .garvee-product-section table { width: 100%; margin-bottom: 8px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 8px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 5px; margin-bottom: 10px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 10px; background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); box-sizing: border-box; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 10px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Elevate your kitchen island or breakfast bar with a set of 4 modern height-adjustable swivel bar stools in coffee brown PU leather. GARVEE Set of 4 Swivel Bar Stools with Height Adjustment (Coffee Brown PU Leather, S-Shape Back, Black Steel Base, 68 x 62 x 45 cm) Bring contemporary style and versatile seating comfort to your dining space with the GARVEE Set of 4 Swivel Bar Stools. Upholstered in soft coffee brown PU leather with plush high-density foam padding, these 68 x 62 x 45 cm bar stools feature an ergonomic S-shape curved backrest and 360-degree swivel action. Equipped with a smooth hydraulic gas-lift lever and a sturdy black steel pedestal base with a built-in footrest, they adapt effortlessly to kitchen counters and breakfast bars. Hydraulic Height Adjustment & Ergonomic S-Shape Build Focused Smooth Hydraulic Height Adjustment Easy-access gas lift handle raises or lowers the seat height smoothly to match various counter and pub table heights. 360° Swivel & Built-in Footrest Enjoy effortless full-circle rotation while resting your feet comfortably on the integrated steel crescent footrest ring. Coffee Brown PU Leather Upholstery Water-resistant, stain-resistant faux leather surface wipes clean quickly, making it ideal for daily family kitchen meals. Wide circular steel base plate with a protective bottom rubber ring keeps stools stable while preventing floor scratches. Essential Modern Seating for Kitchen Islands, Bars & Dining Rooms Say goodbye to rigid, uncomfortable wooden stools. The padded S-contour back support relieves lumbar tension during long conversations, while the matte black powder-coated frame adds a sleek industrial look to home bars and kitchen islands. Proportional 68 x 62 x 45 cm footprint provides generous seat room without overcrowding kitchen island counters. Details Complete value pack of 4 modern S-shaped ergonomic bar stools with 360-degree smooth swivel seats for social kitchen and bar dining. Upholstered in rich coffee brown PU leather with high-resilience sponge padding, offering liquid-resistant, easy-to-wipe seating comfort. Integrated hydraulic gas-lift mechanism enables effortless seat height adjustment to fit kitchen counter, breakfast bar, and pub tables. Constructed with a heavy-duty black powder-coated steel pedestal frame, built-in footrest ring, and a wide weighted anti-slip circular base plate. Overall stool dimensions measure 68 x 62 x 45 cm, featuring an ergonomic curved backrest contour for optimal lower back posture support. Product Specifications Brand GARVEE Type Swivel Kitchen Bar Stools / Adjustable Breakfast Counter Stools Pack Quantity Set of 4 Bar Stools Upholstery Material Coffee Brown PU Faux Leather + High-Resilience Sponge Frame & Base Heavy-Duty Black Powder-Coated Steel Pedestal Base Overall Footprint (H x W x D) 68 x 62 x 45 cm Mechanism Hydraulic Gas-Lift Height Adjustment + 360° Swivel Rotation Base Protection Weighted Circular Steel Base with Rubber Anti-Scratch Ring Ideal For Kitchen Islands, Breakfast Bars, Home Pubs, Bistro Counters, Dining Rooms, Coffee Corners Upgrade Your Kitchen Dining Experience Today Invest in stylish, comfortable, and height-adjustable swivel bar stools designed to transform your kitchen island into a cozy social hub. The GARVEE Swivel Bar Stools Set of 4 in Coffee Brown is the ultimate home dining upgrade. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpdtxfeut8.jpg?v=1780369598",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpx9k5n_0u.jpg?v=1780369598",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpxemgwdxy.jpg?v=1780369599",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpxq989j5f.jpg?v=1780369598",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpr7cprzoe.jpg?v=1780369598"
+      ],
+      "sku": "PHK_37BYT9PF",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-set-of-4-swivel-bar-phk-37byt9pf?variant=55714858565705",
+        "price": "193.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

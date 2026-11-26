@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-cartoon-cat-12v-kids-electric-ptg-33ck86cz#webpage",
+      "url": "https://www.garvee.com/products/garvee-cartoon-cat-12v-kids-electric-ptg-33ck86cz",
+      "name": "Garvee Cartoon Cat 12V Kids Electric Wiggle Ride-On Car – Battery Powered, Pedal Operated, Smooth & Safe – Indoor/Outdoor Toy – Brown - US Standard",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-cartoon-cat-12v-kids-electric-ptg-33ck86cz#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-cartoon-cat-12v-kids-electric-ptg-33ck86cz#product",
+      "name": "Garvee Cartoon Cat 12V Kids Electric Wiggle Ride-On Car – Battery Powered, Pedal Operated, Smooth & Safe – Indoor/Outdoor Toy – Brown - US Standard",
+      "url": "https://www.garvee.com/products/garvee-cartoon-cat-12v-kids-electric-ptg-33ck86cz",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-cartoon-cat-12v-kids-electric-ptg-33ck86cz#webpage"
+      },
+      "description": "2-in-1 Electric & Manual Wiggle Car: This kids electric wiggle car gives children two fun ways to ride. Turn on the power switch and press the pedal for electric riding, or use manual mode by twisting the steering wheel or pushing with their feet. The 360 degree steering design helps kids enjoy smooth turns indoors or outdoors. 2 Speeds with Anti-Tip Support: Powered by a 6V rechargeable battery and 45W motor, this ride on swing car reaches up to 3.2 km/h for steady everyday play. A low-speed mode can be selected through the bottom switch, while the pyramid-style dual-triangle base, upgraded rear support wheels, and spring shock system help improve riding stability. Flashing Wheels, Front Light & Bluetooth Fun: The front light helps guide the ride, while the magnetic flashing wheels light up as the car moves, adding extra excitement without extra wheel batteries. Smooth PU wheels help absorb bumps and glide gently on indoor floors. Bluetooth music lets kids enjoy songs and adjustable sound during playtime. Designed for Kids’ Balance & Coordination: This electric ride on toy encourages kids to steer, turn, balance, and coordinate movement while having fun. The wide ergonomic seat is designed for comfortable riding and can support up to 150 lbs, making it suitable for growing kids and shared play under adult supervision. Easy Assembly & Great Gift Choice: With a simple structure and clear setup steps, this kids wiggle car is easy to assemble and ready for play after charging. It runs up to about 55 minutes per charge after an 8–12 hour charging time, making it a fun gift choice for boys and girls ages 3+ for birthdays, holidays, and special occasions.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpvp2jp_c6.jpg?v=1779868447",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpoe2g7k7i.jpg?v=1779868446",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp668fwvsp.jpg?v=1779868447",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpo8c5ow2h.jpg?v=1779868447",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmph_d15nxl.jpg?v=1779868448",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpv__1tf56.jpg?v=1779868448",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp4l_g7wrd.jpg?v=1779868446",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpz6waawy8.jpg?v=1779868447"
+      ],
+      "sku": "PTG_33CK86CZ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-cartoon-cat-12v-kids-electric-ptg-33ck86cz?variant=53333265416505",
+        "price": "99.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

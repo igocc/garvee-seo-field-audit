@@ -1,0 +1,26 @@
+[
+  {
+    "sku": "garvee-gift-card-200",
+    "primary_price": "225.00",
+    "observed_at": "2026-11-26T20:04:28.139Z",
+    "snapshot_sha256": "34f7da19141b0a0b0b4e60ed36a0ff86dff5da9dfdac7c11f520ffeb2572de48"
+  },
+  {
+    "sku": "garvee-gift-card-300",
+    "primary_price": "340.00",
+    "observed_at": "2026-11-26T20:05:39.588Z",
+    "snapshot_sha256": "1daea2426ca5c56350db6cb5378e7f9b625bbeeb28724788928c7edd3f039669"
+  },
+  {
+    "sku": "garvee-gift-card-1000",
+    "primary_price": "1120.00",
+    "observed_at": "2026-11-26T20:05:40.131Z",
+    "snapshot_sha256": "53aeef1c48a17e0bd6264f0af4791128290191996205cccb270cc96f0b089c33"
+  },
+  {
+    "sku": "garvee-gift-card-100",
+    "primary_price": "110.00",
+    "observed_at": "2026-11-26T20:05:40.736Z",
+    "snapshot_sha256": "24a18e98fd970f648e170ed7f0f8a63205834502dcf730584b0131bcb43dbaa2"
+  }
+]

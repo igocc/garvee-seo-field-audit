@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-metal-chicken-nesting-box-with-pho-348sevxw#webpage",
+      "url": "https://garvee.co.uk/products/garvee-metal-chicken-nesting-box-with-pho-348sevxw",
+      "name": "GARVEE 10 Compartment Metal Chicken Nesting Box Roll Out Egg Laying System with Ventilation and Removable Trays for Hen Coops, Red",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-metal-chicken-nesting-box-with-pho-348sevxw#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-metal-chicken-nesting-box-with-pho-348sevxw#product",
+      "name": "GARVEE 10 Compartment Metal Chicken Nesting Box Roll Out Egg Laying System with Ventilation and Removable Trays for Hen Coops, Red",
+      "url": "https://garvee.co.uk/products/garvee-metal-chicken-nesting-box-with-pho-348sevxw",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-metal-chicken-nesting-box-with-pho-348sevxw#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; /* 电脑端保持舒适的留白 */ color: #333; line-height: 1.6; } /* 🔥 核心修改：图片自动圆角，无需改链接 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 📱 手机端专属优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } /* 🔥 修复大间隙问题 */ .garvee-product-description { padding-top: 0px !important; /* 强制去掉顶部内边距 */ margin-top: -10px; /*稍微往上提一点，抵消主题自带的间距 */ padding-left: 10px; /* 手机左右留白改小一点，视野更大 */ padding-right: 10px; } /* 手机端图片下方的间距也稍微收紧一点 */ .garvee-product-image { margin-bottom: 15px; } } Maximize egg production for large flocks with the GARVEE 10-Hole Nesting Box The Ultimate Solution for Larger Flocks Upgrade your coop with the spacious GARVEE 10-Compartment Chicken Nesting Box. Designed for serious egg production and hygiene, this large-capacity unit provides a comfortable, private space for your hens to lay, whilst ensuring your eggs remain clean and unbroken. It is the essential addition for any substantial backyard farm or smallholding. Why Choose GARVEE? Built to Last Constructed from heavy-duty galvanised steel, this nesting box is rust-resistant, rot-proof, and chew-proof, ensuring years of reliable service in any weather. Protected Eggs Features a slightly tilted floor design that gently rolls eggs away into a covered collection tray, preventing hens from pecking, breaking, or dirtying them. Comfortable Perch Equipped with turned-up perches that allow hens to inspect the nest before entering. These can also be flipped up to close the box at night to prevent sleeping inside. Clean, safe, and easily accessible eggs every morning. Healthier Hens, Better Eggs Hygiene is critical for a productive flock. The smooth metal surfaces are incredibly easy to clean—simply hose them down or wipe them clean. Unlike wooden boxes, metal does not harbour mites or bacteria, creating a healthier environment for your poultry and safer eggs for your family. Thoughtful design features for maximum ventilation and egg safety. Smart Design Features The GARVEE Nesting Box is engineered with ventilation holes in each partition to keep fresh air circulating, keeping the nest dry and cool. The bottom tray is removable, making it effortless to collect eggs and clean out debris without disturbing your flock. Details Designed to accommodate large flocks, this unit features 10 separate laying compartments arranged in 2 tiers. We generally recommend one nesting hole for every 4-5 hens, making this box perfect for a flock of up to 40-50 birds, ensuring everyone has a spot to lay without overcrowding. Say goodbye to dirty or broken eggs. The floor of each compartment is angled so that once an egg is laid, it gently rolls forward into a secure, covered collection area. This keeps the egg safe from pecking hens and makes collection a breeze. Invest in quality that endures. Made from premium galvanised sheets, this nesting box is robust and sturdy. It resists corrosion and rust significantly better than plastic alternatives and will not rot or harbour red mites like wooden boxes often do. We know that chickens love to perch on high surfaces, which leads to a messy coop. Our nesting box features a steep, anti-roosting sloped roof that prevents birds from sitting on top, keeping the unit clean and free from droppings. Setting up your coop shouldn't be a headache. This nesting box comes flat-packed with all necessary hardware and straightforward instructions. It is designed to be easily mounted to the wall of your coop, saving valuable floor space. Product Specifications Brand GARVEE Compartments 10 Holes (2 Tiers) Material Galvanised Steel Mounting Type Wall Mount Feature Roll-Away Egg Collection Ventilation Side & Back Air Holes Cleaning Removable Tray / Washable Suitable For Up to 40-50 Hens Assembly Required Yes (Hardware Included) Professional Egg Production Starts Here Maximize your egg yield and minimize your workload. The GARVEE 10-Compartment Nesting Box offers the perfect balance of comfort for your hens and convenience for you. Order today and transform your daily egg collection routine.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17406404266692106.jpg?v=1761731443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17406404266557040.jpg?v=1761731443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/na301743418531397498.jpg?v=1761731443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17406404265667968.jpg?v=1761731443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17406404265957106.jpg?v=1761731443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17406404266194414.jpg?v=1761731443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17406404266349102.jpg?v=1761731443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17406404266478737.jpg?v=1761731443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/na551743418531289081.jpg?v=1761731443",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/na991743418531520553.jpg?v=1761731443"
+      ],
+      "sku": "PHO_348SEVXW",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-metal-chicken-nesting-box-with-pho-348sevxw?variant=54800068247625",
+        "price": "109.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

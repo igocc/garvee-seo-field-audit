@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-set-of-2-adjustable-reclining-ppg-3579canh#webpage",
+      "url": "https://garvee.co.uk/products/garvee-set-of-2-adjustable-reclining-ppg-3579canh",
+      "name": "Garvee Set of 2 Reclining Garden Chairs Silver Light Grey 66 x 58 x 107 cm Adjustable Folding Patio Chairs",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-set-of-2-adjustable-reclining-ppg-3579canh#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-set-of-2-adjustable-reclining-ppg-3579canh#product",
+      "name": "Garvee Set of 2 Reclining Garden Chairs Silver Light Grey 66 x 58 x 107 cm Adjustable Folding Patio Chairs",
+      "url": "https://garvee.co.uk/products/garvee-set-of-2-adjustable-reclining-ppg-3579canh",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-set-of-2-adjustable-reclining-ppg-3579canh#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); box-sizing: border-box; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } .garvee-product-image { margin-bottom: 15px; } } Relax outdoors with a set of 2 adjustable aluminium folding recliner chairs. Set of 2 Reclining Garden Chairs with Adjustable Backrest Enhance your outdoor relaxation with the GARVEE Set of 2 Reclining Garden Chairs. Designed with a widened seat structure measuring 66 x 58 x 107 cm, these chairs offer superior ergonomic comfort for relaxing on the patio, lawn, decking, or balcony. Built with a lightweight, rustproof bright silver aluminium frame and high-grade light grey Teslin mesh, this set seamlessly combines modern style with long-lasting outdoor durability. Comfort & All-Weather Durability Focused Rustproof Aluminium Frame Engineered with heavy-duty yet lightweight aluminium featuring a bright silver finish that resists weather, rust, and outdoor wear. Breathable Teslin Fabric Premium light grey Teslin mesh provides quick-drying, tear-resistant, and flexible support, ensuring a cool seating experience even in summer heat. Adjustable Reclining Positions Features a multi-position backrest mechanism, allowing you to easily switch between dining upright and relaxing in a reclined position. Folding design ensures compact storage and effortless transport for outdoor trips. Portable Folding Design & Versatile Outdoor Use Whether hosting a garden barbecue, lounging by the poolside, or packing for a camping trip, these chairs fold flat in seconds for hassle-free storage and transportation. The extra-wide seat and sturdy armrests make them an indispensable addition to any UK garden setup. Widened design provides generous seating space and ergonomic back support. Details Set of 2 widened reclining chairs featuring multi-position adjustable backrests for customized outdoor comfort. Lightweight yet durable aluminium frame with a bright silver finish ensures rustproof weather resistance. High-grade light grey Teslin fabric offers breathable, quick-drying, and tear-resistant seating support. Space-saving folding design enables effortless storage, quick setup, and hassle-free portability. Generous dimensions of 66 x 58 x 107 cm provide ergonomic support, ideal for gardens, patios, and camping trips. Specifications Brand GARVEE Type Set of 2 Reclining Folding Garden Chairs Frame Material Lightweight Aluminium (Bright Silver Finish) Fabric Material Weatherproof Teslin Mesh Colour Silver Frame & Light Grey Fabric Dimensions 66 x 58 x 107 cm Package Includes 2 x Reclining Garden Chairs (1 Box) Ideal For Patio, Garden, Decking, Balcony, Camping, Poolside Upgrade Your Garden Lounging Today Invest in lightweight, comfortable, and weather-resistant outdoor seating designed for summer relaxation. The GARVEE Set of 2 Reclining Garden Chairs is the perfect choice for your patio. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpnvu7qfnl.jpg?v=1782964225",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp2eaeywoo.jpg?v=1782964224",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmptkhpgnlp.jpg?v=1782964225",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpd8rt247n.jpg?v=1782964226",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpzoguadwo.jpg?v=1782964226",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpp2x82inr.jpg?v=1782964226",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpt3cqota7.jpg?v=1782964225",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpf4g6bipx.jpg?v=1782964224"
+      ],
+      "sku": "PPG_3579CANH",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-set-of-2-adjustable-reclining-ppg-3579canh?variant=55779830628425",
+        "price": "62.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

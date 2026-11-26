@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-rocking-chair-seat-cushion-for-ppg-35devbcg#webpage",
+      "url": "https://www.garvee.ca/products/garvee-rocking-chair-seat-cushion-for-ppg-35devbcg",
+      "name": "Garvee Rocking Chair Seat Cushion for Porch & Garden, 18 x 18 in Water-Resistant High-Elastic Outdoor Patio Chair Pad, Navy Blue",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-rocking-chair-seat-cushion-for-ppg-35devbcg#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-rocking-chair-seat-cushion-for-ppg-35devbcg#product",
+      "name": "Garvee Rocking Chair Seat Cushion for Porch & Garden, 18 x 18 in Water-Resistant High-Elastic Outdoor Patio Chair Pad, Navy Blue",
+      "url": "https://www.garvee.ca/products/garvee-rocking-chair-seat-cushion-for-ppg-35devbcg",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-rocking-chair-seat-cushion-for-ppg-35devbcg#webpage"
+      },
+      "description": "Upgrade your outdoor seating with these patio furniture cushions designed for everyday comfort and outdoor use. Ideal as a rocking chair cushion or patio chair cushion, they add support and a refreshed look to your porch, garden, or backyard setup. Comfortable seat support: A soft chair seat cushion helps reduce pressure and makes long lounging sessions more relaxing. Made for outdoor spaces: Outdoor chair cushion covers are designed for patio conditions, helping keep your seating area looking neat and inviting. Waterproof cover option: Waterproof outdoor chair cushion covers help protect the cushion surface from spills and light moisture for easier everyday maintenance. Versatile fit: Use as a cushion for chair seating on patio dining chairs, porch chairs, and rocking chairs. Easy style refresh: A quick way to update worn seating—great for seasonal decorating or replacing older patio furniture cushions. Perfect for patios, decks, balconies, and sunrooms—add comfort and a clean, finished look to your outdoor furniture.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpbrjd8ko1_7162f21a-3342-41b1-845b-055a54f361a4.jpg?v=1790787230",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpc5nsahdx_0bf632ab-3509-4f96-acba-9ed5dd58c35e.jpg?v=1790787231",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpje86ckzr_8328b420-bef9-4a99-ba00-d7bf2c141cd0.jpg?v=1790787232",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp60zhzcm6.jpg?v=1790787231",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpupvdwdhk_66e5bf92-fccf-44e0-8bb0-584f0a7bad2f.jpg?v=1790787231",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp05nyk_3u_a5313618-85c4-4747-99b0-5a5c1b64b28f.jpg?v=1790787231",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpbso2d54r_0c81e378-6fbe-4068-8c2d-40a6ced67648.jpg?v=1790787231",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpcmrm04_bb989cae-ca98-4519-b381-0d4ea012e792.jpg?v=1790787230"
+      ],
+      "sku": "PPG_35DEVBCG",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-rocking-chair-seat-cushion-for-ppg-35devbcg?variant=67612899672352",
+        "price": "159.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

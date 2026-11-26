@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-15-gallon-portable-fuel-caddy-pau-0j350zm4#webpage",
+      "url": "https://garvee.co.uk/products/garvee-15-gallon-portable-fuel-caddy-pau-0j350zm4",
+      "name": "GARVEE 57 Litre Portable Fuel Caddy for Workshop Garage and Farm Diesel Petrol Storage,Without Tie-Down Straps,Yellow",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-15-gallon-portable-fuel-caddy-pau-0j350zm4#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-15-gallon-portable-fuel-caddy-pau-0j350zm4#product",
+      "name": "GARVEE 57 Litre Portable Fuel Caddy for Workshop Garage and Farm Diesel Petrol Storage,Without Tie-Down Straps,Yellow",
+      "url": "https://garvee.co.uk/products/garvee-15-gallon-portable-fuel-caddy-pau-0j350zm4",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-15-gallon-portable-fuel-caddy-pau-0j350zm4#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; /* 电脑端保持舒适的留白 */ color: #333; line-height: 1.6; } /* 🔥 核心修改：图片自动圆角，无需改链接 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 📱 手机端专属优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } /* 🔥 修复大间隙问题 */ .garvee-product-description { padding-top: 0px !important; /* 强制去掉顶部内边距 */ margin-top: -10px; /*稍微往上提一点，抵消主题自带的间距 */ padding-left: 10px; /* 手机左右留白改小一点，视野更大 */ padding-right: 10px; } /* 手机端图片下方的间距也稍微收紧一点 */ .garvee-product-image { margin-bottom: 15px; } } The safe, professional solution for transporting petrol and diesel on site. 57L Portable Fuel Caddy for UK Workshops Garages Farms Streamline your refuelling process and eliminate tedious trips to the station with the GARVEE 57 Litre Portable Fuel Caddy. Designed for workshop, farm, and fleet maintenance across the UK, this robust caddy provides a safe, large capacity, and effortless way to store and dispense fuel directly where you need it. Unmatched Convenience for Commercial Operations Built to Handle Any Terrain Equipped with large, heavy duty wheels, the caddy handles gravel, grass, and uneven ground with ease, making it genuinely portable across any job site or expansive property. Reduced Downtime The efficient manual pump and long hose allow for rapid refuelling of machinery and vehicles, significantly reducing equipment downtime and increasing operational efficiency throughout the workday. Multi Fuel Versatility Suitable for storing and dispensing petrol, diesel, or kerosene, this versatile caddy is the single solution you need to power generators, tractors, ATVs, and other demanding equipment. Fast flow pump and anti spill nozzle ensure clean, efficient dispensing. Durability and Safety Built In Safety is non negotiable when handling fuel. The GARVEE Caddy meets stringent standards with its rugged, high density material construction and essential built in safety features. This design protects your valuable fuel from contamination and ensures complete operator confidence during transport and dispensing. The perfect companion for fleet management and domestic machinery upkeep. The Smart Solution for Site Refuelling Stop risking spills and back injuries from lifting heavy jerrycans. The wheeled design and rotary pump make refuelling ergonomic and safe. Choose the colour that suits your operation best—Red for Petrol, Yellow for Diesel, or Green for multi purpose—and take control of your fuel logistics. Details This robust caddy offers a large 57 litre capacity, providing a safe and convenient solution for storing and transferring large volumes of petrol, diesel, or kerosene on site, reducing trips to the petrol station. Built from rugged, high density polyethylene or commercial grade steel, the tank is fully leak proof and corrosion resistant, designed to withstand demanding workshop and farm environments safely. Features a high quality, easy to use rotary or manual pump mechanism that delivers a rapid flow rate, ensuring fast and clean refuelling of vehicles, machinery, or generators without spillage or mess. Equipped with heavy duty, puncture proof wheels and an ergonomic, long handle, this caddy can be effortlessly tilted and transported across rough surfaces, ensuring true portability around your garage or property. Includes critical safety components such as an anti spill shut off valve, an internal filter screen to keep fuel clean, and a venting system to prevent pressure build up, ensuring compliant and safe refuelling every time. Specifications Brand GARVEE Product Type Portable Fuel Transfer Caddy Material Heavy Duty High Density Polyethylene (HDPE) Capacity 57 Litres Fuel Compatibility Petrol, Diesel, Kerosene (Multi-Fuel) Pump Mechanism Rotary or Manual Crank Pump Hose Length 3.05 m Wheels Heavy Duty, Puncture Resistant Safety Features Anti Spill Valve, Integrated Filter Screen, Air Vent Weight 10.2 kg Ideal Use Garage, Workshop, Farm & Fleet Refuelling",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Yellow-01_a186da2d-ab55-40f3-b28c-eecdf47417ab.jpg?v=1761731978",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Yellow-04_c622729e-05d9-4abf-9c53-2d9513a25c0a.jpg?v=1761731977",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Yellow-02_2a6950b8-e9dc-4e3d-9a5c-7aa5748fd4b2.jpg?v=1761731978",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Yellow-06_9fe135c2-8cd8-41d2-845f-4d229b5eb55b.jpg?v=1761731978",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Yellow-05_d484b402-c612-4404-840d-978390086d35.jpg?v=1761731978",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Yellow-03_833ac5d1-5440-41c0-8731-04e0e4d3b289.jpg?v=1761731978"
+      ],
+      "sku": "PAU_0J350ZM4",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-15-gallon-portable-fuel-caddy-pau-0j350zm4?variant=54800104620105",
+        "price": "113.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

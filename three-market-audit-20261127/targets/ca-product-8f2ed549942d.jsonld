@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-kids-ride-on-car-24v-2seater-electric-toys-ages3-8-ptg_338pqe3f#webpage",
+      "url": "https://www.garvee.ca/products/garvee-kids-ride-on-car-24v-2seater-electric-toys-ages3-8-ptg_338pqe3f",
+      "name": "Garvee 24V Licensed Kids Ride On Car, 2 Seater Electric Truck for Big Kids, Bluetooth Music, LED Lights, Ages 3-8",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-kids-ride-on-car-24v-2seater-electric-toys-ages3-8-ptg_338pqe3f#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-kids-ride-on-car-24v-2seater-electric-toys-ages3-8-ptg_338pqe3f#product",
+      "name": "Garvee 24V Licensed Kids Ride On Car, 2 Seater Electric Truck for Big Kids, Bluetooth Music, LED Lights, Ages 3-8",
+      "url": "https://www.garvee.ca/products/garvee-kids-ride-on-car-24v-2seater-electric-toys-ages3-8-ptg_338pqe3f",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-kids-ride-on-car-24v-2seater-electric-toys-ages3-8-ptg_338pqe3f#webpage"
+      },
+      "description": "【OFFICIALLY LICENSED - AUTHENTIC DESIGN】 Your child can cruise in style with this officially licensed kids electric car! It features realistic details, robust styling, and LED headlights, providing an immersive and exciting ride on truck experience that little adventurers will love. It’s more than a toy; it’s their first real SUV. 【POWERFUL 24V PERFORMANCE & 3-SPEED OPTIONS】 Powered by a reliable 24v battery with dual motors, this electric car for kids offers impressive power for outdoor adventures. Choose from three speed settings (2.0, 2.7, 4.3 MPH) to match your child's skill level. Perfect for big kids aged 3-8, it handles grass, driveways, and slight inclines with ease, offering extended playtime of 50 minutes to 2 hours 【DUAL MODES FOR SAFETY & FUN: REMOTE CONTROL & SELF-DRIVE】Take full control with the included parental remote control (98ft range) to steer, stop, and guide the car for worry-free fun. As your child gains confidence, they can switch to independent driving. The soft-start function and rear shock absorption ensure a smooth and safe ride every time. 【SPACIOUS 2-SEATER WITH PREMIUM SAFETY FEATURES】Designed for sharing fun, this 2 seater ride on car features a roomy 21-inch bench with anti-slip material and individual 3-point seatbelts. The left-side driving position adds to the realism, making it the perfect ride on toys for siblings to enjoy together, fostering social play and creating lasting memories. 【IMMERSIVE ENTERTAINMENT & SUPERIOR COMFORT】 Turn every drive into a party! The built-in Bluetooth speaker allows kids to play their favorite music and stories from your phone. Combined with the built-in radio, MP3 connectivity, and cool LED lights, this kids electric truck creates a fun-filled road trip adventure right in your backyard, keeping them entertained for hours.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71RWgZ4N1-L.jpg?v=1772001806",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/91pLZBecFlL.jpg?v=1772001806",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/911EWGZ9DYL.jpg?v=1772001806",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/815U0RjwwkL.jpg?v=1772001805",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81e4qomFkzL.jpg?v=1772001806",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/91eeyFK507L.jpg?v=1772001806",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/818SjaZ0caL.jpg?v=1772001806",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81Zi1HMxwiL.jpg?v=1772001806",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81UkHtpQEdL.jpg?v=1772001806"
+      ],
+      "sku": "PTG_338PQE3F",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-kids-ride-on-car-24v-2seater-electric-toys-ages3-8-ptg_338pqe3f?variant=51265280606496",
+        "price": "526.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

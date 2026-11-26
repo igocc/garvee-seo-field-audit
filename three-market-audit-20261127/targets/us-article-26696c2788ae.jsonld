@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/power-hand-tools/the-benefits-of-stainless-steel-floor-drains#webpage",
+      "url": "https://www.garvee.com/blogs/power-hand-tools/the-benefits-of-stainless-steel-floor-drains",
+      "name": "The Benefits of Stainless Steel Floor Drains",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/power-hand-tools/the-benefits-of-stainless-steel-floor-drains#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/power-hand-tools/the-benefits-of-stainless-steel-floor-drains#article",
+      "headline": "The Benefits of Stainless Steel Floor Drains",
+      "url": "https://www.garvee.com/blogs/power-hand-tools/the-benefits-of-stainless-steel-floor-drains",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/power-hand-tools/the-benefits-of-stainless-steel-floor-drains#webpage"
+      },
+      "datePublished": "2023-09-20T11:24:26Z",
+      "dateModified": "2026-11-05T03:25:16Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/floor-drain-51-113175.jpg?v=1712985011"
+    }
+  ]
+}

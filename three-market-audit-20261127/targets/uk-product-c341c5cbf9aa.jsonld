@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-narrow-side-table-3tier-walnut-living-bedroom-phk_36sxmrtn#webpage",
+      "url": "https://garvee.co.uk/products/garvee-narrow-side-table-3tier-walnut-living-bedroom-phk_36sxmrtn",
+      "name": "Garvee Narrow Side Table 3-Tier Walnut End Table Slim Bedside Stand with Storage Shelves for Living Room and Bedroom Wood & Metal",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-narrow-side-table-3tier-walnut-living-bedroom-phk_36sxmrtn#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-narrow-side-table-3tier-walnut-living-bedroom-phk_36sxmrtn#product",
+      "name": "Garvee Narrow Side Table 3-Tier Walnut End Table Slim Bedside Stand with Storage Shelves for Living Room and Bedroom Wood & Metal",
+      "url": "https://garvee.co.uk/products/garvee-narrow-side-table-3tier-walnut-living-bedroom-phk_36sxmrtn",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-narrow-side-table-3tier-walnut-living-bedroom-phk_36sxmrtn#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* 🔥 图片样式优化：15px 下间距 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 15px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* 板块间距 */ .garvee-product-section { margin-bottom: 30px; } /* ✅ 图片标题样式：使用 p 标签确保居中 */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; margin-top: 0; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 20px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; /* 🔥 核心修复：抵消掉最后一行 item 多余的 30px 下边距 */ margin-bottom: -30px; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; font-size: 1.1em; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 📱 手机端专属优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } .garvee-product-image { margin-bottom: 15px; } } The stylish solution for tight corners and small spaces. Maximise Every Inch of Your Home Make the most of limited space with the Garvee 3-Tier Narrow Side Table. Designed specifically for compact modern living, this slim unit slides effortlessly into tight gaps between furniture or beside your bed. Finished in a rich walnut tone with a sleek metal frame, it adds a touch of industrial elegance while providing three levels of essential storage. Why Choose Garvee? Designed for Gaps Its ultra-slim width allows it to fit perfectly next to sofas, armchairs, or beds where standard tables won't go. Triple Storage Features three open shelves to hold your lamp, morning cuppa, remote controls, and favourite books all in one spot. Premium Look The high-quality walnut wood grain finish pairs beautifully with the black metal frame, suiting any decor from rustic to modern. Keeps your essentials within arm's reach without cluttering the room. Versatility for Every Room This isn't just a living room table. In the bedroom, it serves as a space-saving nightstand perfect for a reading lamp and phone charger. In the hallway, it acts as a telephone table or plant stand. Its lightweight design means you can easily move it around your flat to wherever you need an extra surface. Sturdy steel frame ensures stability even on carpeted floors. Sturdy and Easy to Assemble Built to last, the Garvee side table features a robust steel frame that supports the wooden shelves securely. Adjustable feet are included to keep the table level on uneven floors and prevent scratches. Plus, with clear instructions and simple parts, you can have it assembled and ready to use in minutes. Details Fits anywhere. With a narrow footprint, this table is designed to conquer \"dead space\". It slides snugly between a recliner and the wall, turning a useless gap into a functional storage area. Organise clutter. Three vertical shelves provide ample room. Use the top tier for your drink or glasses, the middle for a tablet or journal, and the bottom shelf for a storage basket or stack of books. Classic aesthetic. The shelves feature a realistic Walnut wood grain veneer. This warm, dark tone adds depth and sophistication to your interior, contrasting perfectly with the matte black frame. Reliable support. The structure is reinforced with a powder-coated metal frame. This ensures the table doesn't wobble when you place a heavy lamp on it, offering a stable surface for your valuables. Multi-functional. Whether used as a bedside table, an end table in the lounge, or a printer stand in a home office, its neutral industrial design blends seamlessly with various furniture styles. Product Specifications Brand Garvee Type Narrow Side Table / End Table Tiers 3 Shelves Material Engineered Wood & Metal Finish Walnut (Wood Grain) Frame Colour Black Feature Adjustable Feet Application Living Room, Bedroom, Hallway Smart Style for Small Spaces Don't let a small room limit your style. The Garvee 3-Tier Narrow Walnut Side Table delivers function and fashion in a compact package. Order yours today and declutter your living space with elegance.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/61T9XypgOJL.jpg?v=1764566920",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/8161vYtRNSL.jpg?v=1764566934",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71J55LYGjDL.jpg?v=1764566920",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71CgCYfcEoL.jpg?v=1764566920",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71kC5FgkSDL.jpg?v=1764566920",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71z3de99GtL.jpg?v=1764566920",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71jMPnJeNTL.jpg?v=1764566920",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81hnIOd4d9L.jpg?v=1764566920"
+      ],
+      "sku": "PHK_36SXMRTN",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-narrow-side-table-3tier-walnut-living-bedroom-phk_36sxmrtn?variant=54932960215113",
+        "price": "26.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

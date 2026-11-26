@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/automotive/choosing-the-right-oil-filter#webpage",
+      "url": "https://www.garvee.com/blogs/automotive/choosing-the-right-oil-filter",
+      "name": "Choosing the Right Oil Filter",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/automotive/choosing-the-right-oil-filter#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/automotive/choosing-the-right-oil-filter#article",
+      "headline": "Choosing the Right Oil Filter",
+      "url": "https://www.garvee.com/blogs/automotive/choosing-the-right-oil-filter",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/automotive/choosing-the-right-oil-filter#webpage"
+      },
+      "datePublished": "2023-05-22T03:34:01Z",
+      "dateModified": "2026-11-05T03:20:18Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/oil-filters-161968.jpg?v=1712984880"
+    }
+  ]
+}

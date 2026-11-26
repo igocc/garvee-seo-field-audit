@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/trending-now/outdoor-games-for-teens#webpage",
+      "url": "https://www.garvee.com/blogs/trending-now/outdoor-games-for-teens",
+      "name": "Outdoor Games For Teens That Actually Get Kids Off Screens This Summer",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/trending-now/outdoor-games-for-teens#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/trending-now/outdoor-games-for-teens#article",
+      "headline": "Outdoor Games For Teens That Actually Get Kids Off Screens This Summer",
+      "url": "https://www.garvee.com/blogs/trending-now/outdoor-games-for-teens",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/trending-now/outdoor-games-for-teens#webpage"
+      },
+      "datePublished": "2026-06-24T09:19:25Z",
+      "dateModified": "2026-11-05T04:00:43Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-06-25T114701.020_457aee3b-8a56-440d-8853-c854fad9858a.jpg?v=1782884478"
+    }
+  ]
+}

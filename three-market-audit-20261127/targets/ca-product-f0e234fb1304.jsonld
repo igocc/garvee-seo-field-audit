@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-kids-vanity-lighted-mirror-purple-makeup-playset-pto_0xmje27g#webpage",
+      "url": "https://www.garvee.ca/products/garvee-kids-vanity-lighted-mirror-purple-makeup-playset-pto_0xmje27g",
+      "name": "Garvee Kids Vanity with Lighted Mirror and Stool, Toddler Vanity Table and Chair Set for Girls, Purple, 37\"H x 23.6\"L x 11.8\"W",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-kids-vanity-lighted-mirror-purple-makeup-playset-pto_0xmje27g#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-kids-vanity-lighted-mirror-purple-makeup-playset-pto_0xmje27g#product",
+      "name": "Garvee Kids Vanity with Lighted Mirror and Stool, Toddler Vanity Table and Chair Set for Girls, Purple, 37\"H x 23.6\"L x 11.8\"W",
+      "url": "https://www.garvee.ca/products/garvee-kids-vanity-lighted-mirror-purple-makeup-playset-pto_0xmje27g",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-kids-vanity-lighted-mirror-purple-makeup-playset-pto_0xmje27g#webpage"
+      },
+      "description": "The pink girls' vanity set measures 37\"(H) x 23.6\"(L) x 11.8\"(W), while the stool is 10.2\"(H) x 11.4\"(L) x 11.4\"(W), perfect for 4-9 yr princesses. The makeup table set for kids is made of MDF with round-edge design, is safe and durable. ASTM and CPSIA certified, it ensures a worry-free play experience for kids. Our vanity desk will come to your girls, including a vanity , a stool and a wood makeup play set for endless fun. It allows children to experiment with different looks and have their own space and tools for grooming can promote a sense of independence and responsibility for their personal care routines. This makeup dressing table is a wonderful addition to any living room, bedroom, or playroom. can provide a fun and educational play experience for little girl, supporting her cognitive, social, and emotional development in an engaging and enjoyable way. It makes for a delightful birthday or Christmas gift for your little princess. Detailed installation instructions are included for adult assembly. If you encounter any issues, please contact us for guaranteed service and support. Experience magical moments with this enchanting vanity set.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17483158112281522.jpg?v=1765716357",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17483158111995912.jpg?v=1765716357",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17483158112431806.jpg?v=1765716357",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17483158110797766.jpg?v=1760685124",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/fe17483158111128831.jpg?v=1760685125"
+      ],
+      "sku": "PTO_0XMJE27G",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-kids-vanity-lighted-mirror-purple-makeup-playset-pto_0xmje27g?variant=50809156895008",
+        "price": "128.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

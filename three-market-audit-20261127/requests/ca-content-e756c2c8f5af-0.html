@@ -1,0 +1,558 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>DIY Projects &amp; Tutorials | GARVEE · CA | GARVEE 抽样审计</title><link rel="stylesheet" href="../report.css"><script defer src="../filters.js"></script></head><body><a class="skip" href="#main">跳到正文</a><header><nav aria-label="审计报告"><a href="../index.html">三站报告</a><a href="../states.html">参数与请求</a><a href="../footer.html">首页页脚</a><a href="../method.html">方法与边界</a><a href="../rules.html">规则与验证</a></nav></header><main id="main"><h1>DIY Projects &amp; Tutorials | GARVEE · CA</h1><p class="eyebrow">CA / 内容页</p><div class="request-summary"><a href="https://www.garvee.ca/pages/diy-ideas">https://www.garvee.ca/pages/diy-ideas</a><p>HTTP 200 · 文档响应 416461 字节 · 2026-11-26T18:00:53.116900+00:00</p><p class="source-id">原始文档 SHA-256：e3ca0e623583cd5552170a5a3017cc07e87b7d3c6a8791ee64504d2ba1361d67</p></div><details class="section" open><summary>取证层与校验状态</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="该请求的证据层"><table><caption>该请求的证据层</caption><thead><tr><th scope="col">层级</th><th scope="col">已取得的证据</th></tr></thead><tbody><tr><th scope="row">E0 HTTP / 完整初始字节</th><td>已归档并核对哈希</td></tr><tr><th scope="row">E1 普通 HTML</th><td>已解析，排除脚本、模板、标题等元数据后的正文单列</td></tr><tr><th scope="row">E2 JSON-LD / 其他内嵌数据</th><td>1 个原生JSON-LD块；其他内嵌脚本有位置摘要，未一律视为可见正文</td></tr><tr><th scope="row">E3 禁用脚本 DOM</th><td>已归档 · 2026-11-26T21:22:39.433Z · load</td></tr><tr><th scope="row">E4 启用脚本 DOM</th><td>已归档 · 2026-11-26T21:22:43.296Z · load</td></tr><tr><th scope="row">E5 交互后状态</th><td>未有该精确URL状态的独立回执</td></tr></tbody></table></div><p>DOMContentLoaded 快照不保证全部异步模块已经稳定；交互与平台展示另核。</p><p>Schema.org 官方：本请求尚无成功校验回执；批次在 HTTP 405 后停止。</p></div></details><details class="section"><summary>浏览器快照逐次记录（同URL的交互不合并）</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="快照与交互证据"><table><caption>快照与交互证据</caption><thead><tr><th scope="col">层级 / 时间</th><th scope="col">观察条件或交互</th><th scope="col">DOM哈希</th></tr></thead><tbody><tr><th scope="row">E3<br>2026-11-26T21:22:39.433Z</th><td>load</td><td><pre>88621a4453836e9955c4bfbb59aeae243cd202ea3acf7cdeaaa48371538a6c00</pre></td></tr><tr><th scope="row">E4<br>2026-11-26T21:22:43.296Z</th><td>load</td><td><pre>444e8024c0dc02251eb5910aff90c5d1dad1b76ab92bdb961667b0616aebf1fb</pre></td></tr></tbody></table></div></div></details><details class="section"><summary>HTML与Open Graph的限定范围判定</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="每条结论须连同范围阅读"><table><caption>每条结论须连同范围阅读</caption><thead><tr><th scope="col">规则 / 状态</th><th scope="col">当前值与节点</th><th scope="col">判定范围与依据</th></tr></thead><tbody><tr><th scope="row">og.core.og:title<p>正确</p></th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[8]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.core.og:type<p>正确</p></th><td><pre>[
+  {
+    &quot;value&quot;: &quot;website&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[13]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.core.og:image<p>错误</p></th><td><pre>[]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.core.og:url<p>正确</p></th><td><pre>[
+  {
+    &quot;value&quot;: &quot;https://www.garvee.ca&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[10]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.locale.format<p>错误</p></th><td><pre>{
+  &quot;property&quot;: &quot;og:locale&quot;,
+  &quot;value&quot;: &quot;en&quot;,
+  &quot;xpath&quot;: &quot;/html/head/meta[12]&quot;,
+  &quot;line&quot;: 1
+}</pre></td><td>显式声明的locale使用language_TERRITORY格式；en不满足此格式。缺省该可选字段不会因此判错。此规则不套用于html.lang或hreflang。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">canonical.url_form<p>正确</p></th><td><pre>{
+  &quot;rel&quot;: &quot;canonical&quot;,
+  &quot;href&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+  &quot;hreflang&quot;: null,
+  &quot;as&quot;: null,
+  &quot;xpath&quot;: &quot;/html/head/link[18]&quot;,
+  &quot;line&quot;: 1
+}</pre></td><td>这里只验证绝对HTTP(S)地址且不含片段；相对地址需要文档base解析。别名、参数策略和目标内容尚须单独核验。<p><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls">原始规范</a></p></td></tr></tbody></table></div></div></details><details class="section"><summary>禁用与启用脚本的DOM对照</summary><div class="section-body"><p>初始HTML与序列化DOM的有限结构对照；不包含全部iframe与Shadow DOM内部。不证明可见性、稳定水合、索引、卡片数量或因果。不同时间响应、A/B及已有cookie可能影响内容。</p><pre>{
+  &quot;market&quot;: &quot;CA&quot;,
+  &quot;sample_id&quot;: &quot;ca-content-e756c2c8f5af&quot;,
+  &quot;url&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+  &quot;page_type&quot;: &quot;content&quot;,
+  &quot;initial_http&quot;: {
+    &quot;at&quot;: &quot;2026-11-26T18:00:53.116900+00:00&quot;,
+    &quot;sha256&quot;: &quot;e3ca0e623583cd5552170a5a3017cc07e87b7d3c6a8791ee64504d2ba1361d67&quot;,
+    &quot;requested_url&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+    &quot;final_url&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+    &quot;ready&quot;: null,
+    &quot;lifecycle&quot;: &quot;complete_initial_HTTP_bytes&quot;,
+    &quot;viewport&quot;: null,
+    &quot;main_elements&quot;: 2,
+    &quot;title&quot;: [
+      &quot;DIY Projects &amp; Tutorials | GARVEE&quot;
+    ],
+    &quot;h1&quot;: [
+      &quot;DIY Projects &amp; Ideas&quot;
+    ],
+    &quot;canonical&quot;: [
+      &quot;https://www.garvee.ca/pages/diy-ideas&quot;
+    ],
+    &quot;main_or_document_product_hrefs&quot;: [],
+    &quot;images&quot;: 4,
+    &quot;images_with_nonempty_src_or_srcset&quot;: 4,
+    &quot;images_with_detected_deferred_attributes&quot;: 0,
+    &quot;images_with_detected_script_only_source&quot;: 0,
+    &quot;image_scope&quot;: &quot;仅核对非空属性和列明的常见延迟属性；src可能仍为占位图，不证明图片加载、可见或已提供真实主图。&quot;,
+    &quot;schema_type_instances&quot;: {
+      &quot;CollectionPage&quot;: 1
+    },
+    &quot;invalid_jsonld_blocks&quot;: 0,
+    &quot;invalid_type_values&quot;: 0,
+    &quot;iframe_count&quot;: 0,
+    &quot;extraction_scope&quot;: &quot;有main时取第一个main的链接和图片，否则取全文件；排除template，E4另排除noscript。E1/E3中noscript仍可能参与计数。&quot;
+  },
+  &quot;layers&quot;: {
+    &quot;E3&quot;: {
+      &quot;at&quot;: &quot;2026-11-26T21:22:39.433Z&quot;,
+      &quot;sha256&quot;: &quot;88621a4453836e9955c4bfbb59aeae243cd202ea3acf7cdeaaa48371538a6c00&quot;,
+      &quot;requested_url&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+      &quot;final_url&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+      &quot;ready&quot;: &quot;complete&quot;,
+      &quot;lifecycle&quot;: &quot;load&quot;,
+      &quot;viewport&quot;: {
+        &quot;width&quot;: 1900,
+        &quot;height&quot;: 845,
+        &quot;dpr&quot;: 1
+      },
+      &quot;main_elements&quot;: 2,
+      &quot;title&quot;: [
+        &quot;DIY Projects &amp; Tutorials | GARVEE&quot;
+      ],
+      &quot;h1&quot;: [
+        &quot;DIY Projects &amp; Ideas&quot;
+      ],
+      &quot;canonical&quot;: [
+        &quot;https://www.garvee.ca/pages/diy-ideas&quot;
+      ],
+      &quot;main_or_document_product_hrefs&quot;: [],
+      &quot;images&quot;: 4,
+      &quot;images_with_nonempty_src_or_srcset&quot;: 4,
+      &quot;images_with_detected_deferred_attributes&quot;: 0,
+      &quot;images_with_detected_script_only_source&quot;: 0,
+      &quot;image_scope&quot;: &quot;仅核对非空属性和列明的常见延迟属性；src可能仍为占位图，不证明图片加载、可见或已提供真实主图。&quot;,
+      &quot;schema_type_instances&quot;: {
+        &quot;CollectionPage&quot;: 1
+      },
+      &quot;invalid_jsonld_blocks&quot;: 0,
+      &quot;invalid_type_values&quot;: 0,
+      &quot;iframe_count&quot;: 0,
+      &quot;extraction_scope&quot;: &quot;有main时取第一个main的链接和图片，否则取全文件；排除template，E4另排除noscript。E1/E3中noscript仍可能参与计数。&quot;
+    },
+    &quot;E4&quot;: {
+      &quot;at&quot;: &quot;2026-11-26T21:22:43.296Z&quot;,
+      &quot;sha256&quot;: &quot;444e8024c0dc02251eb5910aff90c5d1dad1b76ab92bdb961667b0616aebf1fb&quot;,
+      &quot;requested_url&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+      &quot;final_url&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+      &quot;ready&quot;: &quot;complete&quot;,
+      &quot;lifecycle&quot;: &quot;load&quot;,
+      &quot;viewport&quot;: {
+        &quot;width&quot;: 1900,
+        &quot;height&quot;: 845,
+        &quot;dpr&quot;: 1
+      },
+      &quot;main_elements&quot;: 2,
+      &quot;title&quot;: [
+        &quot;DIY Projects &amp; Tutorials | GARVEE&quot;
+      ],
+      &quot;h1&quot;: [
+        &quot;DIY Projects &amp; Ideas&quot;
+      ],
+      &quot;canonical&quot;: [
+        &quot;https://www.garvee.ca/pages/diy-ideas&quot;
+      ],
+      &quot;main_or_document_product_hrefs&quot;: [],
+      &quot;images&quot;: 15,
+      &quot;images_with_nonempty_src_or_srcset&quot;: 15,
+      &quot;images_with_detected_deferred_attributes&quot;: 0,
+      &quot;images_with_detected_script_only_source&quot;: 0,
+      &quot;image_scope&quot;: &quot;仅核对非空属性和列明的常见延迟属性；src可能仍为占位图，不证明图片加载、可见或已提供真实主图。&quot;,
+      &quot;schema_type_instances&quot;: {
+        &quot;CollectionPage&quot;: 1
+      },
+      &quot;invalid_jsonld_blocks&quot;: 0,
+      &quot;invalid_type_values&quot;: 0,
+      &quot;iframe_count&quot;: 1,
+      &quot;extraction_scope&quot;: &quot;有main时取第一个main的链接和图片，否则取全文件；排除template，E4另排除noscript。E1/E3中noscript仍可能参与计数。&quot;
+    }
+  },
+  &quot;comparison_status&quot;: &quot;paired&quot;,
+  &quot;difference&quot;: {
+    &quot;added_product_hrefs&quot;: [],
+    &quot;removed_product_hrefs&quot;: [],
+    &quot;title_changed&quot;: false,
+    &quot;h1_changed&quot;: false,
+    &quot;schema_type_counts_changed&quot;: false,
+    &quot;canonical_changed&quot;: false
+  },
+  &quot;verdict&quot;: &quot;人工复核&quot;,
+  &quot;scope&quot;: &quot;初始HTML与序列化DOM的有限结构对照；不包含全部iframe与Shadow DOM内部。不证明可见性、稳定水合、索引、卡片数量或因果。不同时间响应、A/B及已有cookie可能影响内容。&quot;,
+  &quot;same_final_document_url&quot;: true,
+  &quot;difference_scope&quot;: &quot;相同最终URL的有限结构对照&quot;
+}</pre></div></details><details class="section"><summary>Head、标题与元数据</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="元数据原值与定位"><table><caption>元数据原值与定位</caption><thead><tr><th scope="col">字段</th><th scope="col">原值 / 节点</th></tr></thead><tbody><tr><th scope="row">title</th><td><pre>[
+  &quot;DIY Projects &amp; Tutorials | GARVEE&quot;
+]</pre></td></tr><tr><th scope="row">html.lang</th><td><pre>en</pre></td></tr><tr><th scope="row">canonical</th><td><pre>[
+  {
+    &quot;rel&quot;: &quot;canonical&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+    &quot;hreflang&quot;: null,
+    &quot;as&quot;: null,
+    &quot;xpath&quot;: &quot;/html/head/link[18]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">H1</th><td><pre>[
+  {
+    &quot;level&quot;: &quot;h1&quot;,
+    &quot;text&quot;: &quot;DIY Projects &amp; Ideas&quot;,
+    &quot;xpath&quot;: &quot;/html/body/div/main/main/section[1]/div[2]/div/div/h1&quot;,
+    &quot;line&quot;: 556
+  }
+]</pre></td></tr><tr><th scope="row">charset</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;utf-8&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[1]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">viewport</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[2]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">garvee-build-id</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;0b5b3000a962d4cfa88fa94d54fd5a9ace58fbc6&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[3]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">theme-color</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;#ffffff&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[4]&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;value&quot;: &quot;#ffffff&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[5]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">description</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;Discover guides and creative suggestions tailored for tools and home projects at GARVEE.&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[6]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">robots</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;index,follow&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[7]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:title</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[8]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:description</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;Shop GARVEE Canada for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies, furniture, and home improvement essentials.&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[9]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:url</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;https://www.garvee.ca&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[10]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:site_name</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[11]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:locale</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;en&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[12]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:type</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;website&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[13]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">twitter:card</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;summary&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[14]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">twitter:title</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[15]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">twitter:description</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;Shop GARVEE Canada for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies, furniture, and home improvement essentials.&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[16]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">next-size-adjust</th><td><pre>[
+  {
+    &quot;value&quot;: null,
+    &quot;xpath&quot;: &quot;/html/head/meta[17]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr></tbody></table></div></div></details><details class="section"><summary>正文、链接与媒体</summary><div class="section-body"><p>普通 HTML 正文文本 1966 字符；商品链接 0 个（全页去重，含导航等模块，不能当成主列表卡片数）。</p><div class="table " role="region" tabindex="0" aria-label="标题层级"><table><caption>标题层级</caption><thead><tr><th scope="col">标签</th><th scope="col">文本</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row">h1</th><td>DIY Projects &amp; Ideas</td><td><pre>/html/body/div/main/main/section[1]/div[2]/div/div/h1</pre></td></tr><tr><th scope="row">h2</th><td>Buying Guides</td><td><pre>/html/body/div/main/main/section[2]/div/h2</pre></td></tr><tr><th scope="row">h3</th><td>Is a Cordless Snow Blower Worth It for Canadian Homeowners? Costs, Benefits &amp; Buying Tips</td><td><pre>/html/body/div/main/main/section[2]/div/div/div[1]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Chafing Dish Fuel vs Electric Warmers: Real Cost Comparison for Canadian Catering</td><td><pre>/html/body/div/main/main/section[2]/div/div/div[2]/article/div/a/h3</pre></td></tr><tr><th scope="row">h2</th><td>How Tos</td><td><pre>/html/body/div/main/main/section[3]/div/h2</pre></td></tr><tr><th scope="row">h3</th><td>How to Teach Kids Road Safety with Ride-On Toys in Canada</td><td><pre>/html/body/div/main/main/section[3]/div/div/div/article/div/a/h3</pre></td></tr><tr><th scope="row">h2</th><td>Trending Now</td><td><pre>/html/body/div/main/main/section[4]/div/h2</pre></td></tr><tr><th scope="row">h3</th><td>Best Log Handling Tools for Canadian Timber: Skidding, Lifting &amp; Winter Work Guide</td><td><pre>/html/body/div/main/main/section[4]/div/div/div/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE News</td><td><pre>/html/body/div/main/main/section[5]/div/div/h3</pre></td></tr><tr><th scope="row">h2</th><td>Have Any Questions?</td><td><pre>/html/body/div/main/main/section[6]/div/div/div[1]/h2</pre></td></tr><tr><th scope="row">h3</th><td>Follow us on social media</td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/h3</pre></td></tr><tr><th scope="row">h3</th><td>Garvee Info</td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/h3</pre></td></tr><tr><th scope="row">h3</th><td>Customer Service</td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/h3</pre></td></tr><tr><th scope="row">h3</th><td>Partner &amp; Program</td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/h3</pre></td></tr><tr><th scope="row">h3</th><td>Subscribe Now</td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[1]/h3</pre></td></tr></tbody></table></div><div class="table " role="region" tabindex="0" aria-label="图片与媒体的原生属性"><table><caption>图片与媒体的原生属性</caption><thead><tr><th scope="col">元素</th><th scope="col">原值</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/ca.svg&quot;,
+  &quot;alt&quot;: &quot;Canada&quot;,
+  &quot;loading&quot;: &quot;eager&quot;
+}</pre></td><td><pre>/html/body/div/div[1]/div/div[3]/div[1]/button/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/LOGO.svg&quot;,
+  &quot;alt&quot;: &quot;GARVEE&quot;
+}</pre></td><td><pre>/html/body/div/header/div[1]/div[1]/div/div[1]/a/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/LOGO.svg&quot;,
+  &quot;alt&quot;: &quot;GARVEE&quot;
+}</pre></td><td><pre>/html/body/div/header/div[2]/div[1]/div[2]/a/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+  &quot;alt&quot;: &quot;GARVEE&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[1]/div/a/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/ca.svg&quot;,
+  &quot;alt&quot;: &quot;Canada&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[4]/div[1]/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/Is_a_Cordless_Snow_Blower_Worth_It_for_Canadian_Homeowners_5af8c8b3-8ac6-4218-bd1f-6acdeb835fbb.jpg?v=1779861809&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/Is_a_Cordless_Snow_Blower_Worth_It_for_Canadian_Homeowners_5af8c8b3-8ac6-4218-bd1f-6acdeb835fbb.jpg?v=1779861809&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/Is_a_Cordless_Snow_Blower_Worth_It_for_Canadian_Homeowners_5af8c8b3-8ac6-4218-bd1f-6acdeb835fbb.jpg?v=1779861809&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Cordless Snow Blower&quot;,
+  &quot;loading&quot;: &quot;eager&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div/div[1]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/CA26-001-Chafing_Dish_Fuel_vs_Electric_Warmers-Real_Cost_Comparison_for_Canadian_Catering_e7f501a6-bf61-49ab-b0ed-c129e21ab8b0.jpg?v=1775888714&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/CA26-001-Chafing_Dish_Fuel_vs_Electric_Warmers-Real_Cost_Comparison_for_Canadian_Catering_e7f501a6-bf61-49ab-b0ed-c129e21ab8b0.jpg?v=1775888714&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/CA26-001-Chafing_Dish_Fuel_vs_Electric_Warmers-Real_Cost_Comparison_for_Canadian_Catering_e7f501a6-bf61-49ab-b0ed-c129e21ab8b0.jpg?v=1775888714&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Chafing Dish Fuel vs Electric Warmers&quot;,
+  &quot;loading&quot;: &quot;eager&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div/div[2]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/How_to_Teach_Kids_Road_Safety_with_Ride-On_Toys_in_Canada_99c8f704-6fe4-496d-ad4d-4088e23505cb.jpg?v=1778642481&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/How_to_Teach_Kids_Road_Safety_with_Ride-On_Toys_in_Canada_99c8f704-6fe4-496d-ad4d-4088e23505cb.jpg?v=1778642481&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/How_to_Teach_Kids_Road_Safety_with_Ride-On_Toys_in_Canada_99c8f704-6fe4-496d-ad4d-4088e23505cb.jpg?v=1778642481&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;How to Teach Kids Road Safety with Ride-On Toys in Canada&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div/div/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/Best_Log_Handling_Tools_for_Canadian_Timber_e2a1301f-9a5b-457c-abd6-59e23d2db9ff.jpg?v=1778642459&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/Best_Log_Handling_Tools_for_Canadian_Timber_e2a1301f-9a5b-457c-abd6-59e23d2db9ff.jpg?v=1778642459&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/Best_Log_Handling_Tools_for_Canadian_Timber_e2a1301f-9a5b-457c-abd6-59e23d2db9ff.jpg?v=1778642459&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Best Log Handling Tools&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div/div/article/a/div/img</pre></td></tr></tbody></table></div><p>src / srcset 与 loading="lazy" 可属于原生加载；只有 data-src 等属性时，不能据此认定已有原生图片源。图片实际可达性、视觉内容与可访问名称还需各自证据。</p></div></details><details class="section"><summary>全页链接、正文节点与其他内嵌脚本</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="链接实例与来源节点"><table><caption>链接实例与来源节点</caption><thead><tr><th scope="col">文本 / 辅助名称</th><th scope="col">原始href</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row"><br>Pinterest</th><td><pre>https://www.pinterest.com/garvee_official/</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[1]</pre></td></tr><tr><th scope="row"><br>Facebook</th><td><pre>https://www.facebook.com/garveeglobal</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[2]</pre></td></tr><tr><th scope="row"><br>Instagram</th><td><pre>https://www.instagram.com/garvee_official/</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[3]</pre></td></tr><tr><th scope="row"><br>Youtube</th><td><pre>https://www.youtube.com/channel/UCvt0kZI7qgY2leAZrwI9DKA</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[4]</pre></td></tr><tr><th scope="row"><br>Tiktok</th><td><pre>https://www.tiktok.com/@garvee_official</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[5]</pre></td></tr><tr><th scope="row">Get now<br>—</th><td><pre>/pages/black-friday-sale-garvee-2026</pre></td><td><pre>/html/body/div/div[1]/div/div[2]/div/div/a</pre></td></tr><tr><th scope="row"><br>Garvee Home</th><td><pre>/</pre></td><td><pre>/html/body/div/header/div[1]/div[1]/div/div[1]/a</pre></td></tr><tr><th scope="row">WelcomeSign In/Register<br>—</th><td><pre>/api/auth/login?returnTo=%2F</pre></td><td><pre>/html/body/div/header/div[1]/div[1]/div/div[3]/div/a</pre></td></tr><tr><th scope="row">Black Friday Sale🔥<br>—</th><td><pre>https://www.garvee.ca/pages/black-friday-sale-garvee-2026</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[1]/a</pre></td></tr><tr><th scope="row">New Arrivals<br>—</th><td><pre>/collections/new-arrivals</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[2]/a</pre></td></tr><tr><th scope="row">Best Sellers🔥<br>—</th><td><pre>/collections/best-sellers</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[3]/a</pre></td></tr><tr><th scope="row">Flash Sale⚡<br>—</th><td><pre>/collections/flash-sale</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[4]/a</pre></td></tr><tr><th scope="row">Clearance<br>—</th><td><pre>/collections/clearance</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[5]/a</pre></td></tr><tr><th scope="row">DIY Projects &amp; Ideas<br>—</th><td><pre>/pages/diy-ideas</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[6]/a</pre></td></tr><tr><th scope="row">About Us<br>—</th><td><pre>/pages/about-garvee</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[7]/a</pre></td></tr><tr><th scope="row"><br>Garvee Home</th><td><pre>/</pre></td><td><pre>/html/body/div/header/div[2]/div[1]/div[2]/a</pre></td></tr><tr><th scope="row">WelcomeSign In/Register<br>—</th><td><pre>/api/auth/login?returnTo=%2F</pre></td><td><pre>/html/body/div/header/div[2]/div[1]/div[3]/div/div/a</pre></td></tr><tr><th scope="row"><br>Garvee Home</th><td><pre>/</pre></td><td><pre>/html/body/div/div[4]/div[1]/div/a</pre></td></tr><tr><th scope="row">Black Friday Sale🔥<br>—</th><td><pre>https://www.garvee.ca/pages/black-friday-sale-garvee-2026</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[1]</pre></td></tr><tr><th scope="row">New Arrivals<br>—</th><td><pre>/collections/new-arrivals</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[2]</pre></td></tr><tr><th scope="row">Best Sellers🔥<br>—</th><td><pre>/collections/best-sellers</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[3]</pre></td></tr><tr><th scope="row">Flash Sale⚡<br>—</th><td><pre>/collections/flash-sale</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[4]</pre></td></tr><tr><th scope="row">Clearance<br>—</th><td><pre>/collections/clearance</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[5]</pre></td></tr><tr><th scope="row">DIY Projects &amp; Ideas<br>—</th><td><pre>/pages/diy-ideas</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[6]</pre></td></tr><tr><th scope="row">About Us<br>—</th><td><pre>/pages/about-garvee</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[7]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/is-a-cordless-snow-blower-worth-it-for-canadian-homeowners</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div/div[1]/article/a</pre></td></tr><tr><th scope="row">Is a Cordless Snow Blower Worth It for Canadian Homeowners? Costs, Benefits &amp; Buying Tips<br>—</th><td><pre>/blogs/buying-guides/is-a-cordless-snow-blower-worth-it-for-canadian-homeowners</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div/div[1]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/chafing-dish-fuel-vs-electrice-warmers</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div/div[2]/article/a</pre></td></tr><tr><th scope="row">Chafing Dish Fuel vs Electric Warmers: Real Cost Comparison for Canadian Catering<br>—</th><td><pre>/blogs/buying-guides/chafing-dish-fuel-vs-electrice-warmers</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div/div[2]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/how-to-teach-kids-road-safety-with-ride-on-toys-canada</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div/div/article/a</pre></td></tr><tr><th scope="row">How to Teach Kids Road Safety with Ride-On Toys in Canada<br>—</th><td><pre>/blogs/how-tos/how-to-teach-kids-road-safety-with-ride-on-toys-canada</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div/div/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/best-log-handling-tools-for-canadian-timber</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div/div/article/a</pre></td></tr><tr><th scope="row">Best Log Handling Tools for Canadian Timber: Skidding, Lifting &amp; Winter Work Guide<br>—</th><td><pre>/blogs/trending-now/best-log-handling-tools-for-canadian-timber</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div/div/article/div/a</pre></td></tr><tr><th scope="row">Facebook<br>—</th><td><pre>https://www.facebook.com/garveeglobal</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[1]</pre></td></tr><tr><th scope="row">Instagram<br>—</th><td><pre>https://www.instagram.com/garvee_official/</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[2]</pre></td></tr><tr><th scope="row">X<br>—</th><td><pre>https://twitter.com/garveestore</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[3]</pre></td></tr><tr><th scope="row">Pinterest<br>—</th><td><pre>https://www.pinterest.com/garvee_official/</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[4]</pre></td></tr><tr><th scope="row">YouTube<br>—</th><td><pre>https://www.youtube.com/channel/UCvt0kZI7qgY2leAZrwI9DKA</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[5]</pre></td></tr><tr><th scope="row">About Garvee<br>—</th><td><pre>/pages/about-garvee</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[1]/a</pre></td></tr><tr><th scope="row">Terms Of Service<br>—</th><td><pre>/pages/terms-of-service</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[2]/a</pre></td></tr><tr><th scope="row">Privacy Policy<br>—</th><td><pre>/pages/privacy-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[3]/a</pre></td></tr><tr><th scope="row">Accessibility<br>—</th><td><pre>/pages/accessibility-statement</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[4]/a</pre></td></tr><tr><th scope="row">Track Your Order<br>—</th><td><pre>/pages/track-your-order</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[1]/a</pre></td></tr><tr><th scope="row">Payments Policy<br>—</th><td><pre>/pages/payments-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[2]/a</pre></td></tr><tr><th scope="row">Shipping Policy<br>—</th><td><pre>/pages/shipping-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[3]/a</pre></td></tr><tr><th scope="row">Warranty Policy<br>—</th><td><pre>/pages/warranty-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[4]/a</pre></td></tr><tr><th scope="row">Refund &amp; Return Policy<br>—</th><td><pre>/pages/refund-return-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[5]/a</pre></td></tr><tr><th scope="row">Worry-Free Purchase<br>—</th><td><pre>/pages/carebox-package-protection</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[6]/a</pre></td></tr><tr><th scope="row">Contact Us<br>—</th><td><pre>/pages/contact-us</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[7]/a</pre></td></tr><tr><th scope="row">Affiliate Program<br>—</th><td><pre>/pages/affiliate</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[1]/a</pre></td></tr><tr><th scope="row">Influencer Program<br>—</th><td><pre>/pages/influencer-program</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[2]/a</pre></td></tr><tr><th scope="row"><br>Pinterest</th><td><pre>https://www.pinterest.com/garvee_official/</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[1]</pre></td></tr><tr><th scope="row"><br>Facebook</th><td><pre>https://www.facebook.com/garveeglobal</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[2]</pre></td></tr><tr><th scope="row"><br>Instagram</th><td><pre>https://www.instagram.com/garvee_official/</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[3]</pre></td></tr><tr><th scope="row"><br>Youtube</th><td><pre>https://www.youtube.com/channel/UCvt0kZI7qgY2leAZrwI9DKA</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[4]</pre></td></tr><tr><th scope="row"><br>TikTok</th><td><pre>https://www.tiktok.com/@garvee_official</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[5]</pre></td></tr><tr><th scope="row"><br>Google Customer Reviews</th><td><pre>https://www.google.com/storepages?q=garvee.com&amp;c=US&amp;v=19</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/a</pre></td></tr><tr><th scope="row">About Garvee<br>—</th><td><pre>/pages/about-garvee</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[1]/a</pre></td></tr><tr><th scope="row">Terms Of Service<br>—</th><td><pre>/pages/terms-of-service</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[2]/a</pre></td></tr><tr><th scope="row">Privacy Policy<br>—</th><td><pre>/pages/privacy-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[3]/a</pre></td></tr><tr><th scope="row">Accessibility<br>—</th><td><pre>/pages/accessibility-statement</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[4]/a</pre></td></tr><tr><th scope="row">Track Your Order<br>—</th><td><pre>/pages/track-your-order</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[1]/a</pre></td></tr><tr><th scope="row">Payments Policy<br>—</th><td><pre>/pages/payments-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[2]/a</pre></td></tr><tr><th scope="row">Shipping Policy<br>—</th><td><pre>/pages/shipping-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[3]/a</pre></td></tr><tr><th scope="row">Warranty Policy<br>—</th><td><pre>/pages/warranty-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[4]/a</pre></td></tr><tr><th scope="row">Refund &amp; Return Policy<br>—</th><td><pre>/pages/refund-return-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[5]/a</pre></td></tr><tr><th scope="row">Worry-Free Purchase<br>—</th><td><pre>/pages/carebox-package-protection</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[6]/a</pre></td></tr><tr><th scope="row">Contact Us<br>—</th><td><pre>/pages/contact-us</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[7]/a</pre></td></tr><tr><th scope="row">Affiliate Program<br>—</th><td><pre>/pages/affiliate</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[1]/a</pre></td></tr><tr><th scope="row">Influencer Program<br>—</th><td><pre>/pages/influencer-program</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[2]/a</pre></td></tr><tr><th scope="row"><br>Pinterest</th><td><pre>https://www.pinterest.com/garvee_official/</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[1]</pre></td></tr><tr><th scope="row"><br>Facebook</th><td><pre>https://www.facebook.com/garveeglobal</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[2]</pre></td></tr><tr><th scope="row"><br>Instagram</th><td><pre>https://www.instagram.com/garvee_official/</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[3]</pre></td></tr><tr><th scope="row"><br>Youtube</th><td><pre>https://www.youtube.com/channel/UCvt0kZI7qgY2leAZrwI9DKA</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[4]</pre></td></tr><tr><th scope="row"><br>TikTok</th><td><pre>https://www.tiktok.com/@garvee_official</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[5]</pre></td></tr></tbody></table></div><div class="table " role="region" tabindex="0" aria-label="段落、列表项与表格文字"><table><caption>段落、列表项与表格文字</caption><thead><tr><th scope="col">文字</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row"><pre>Discover a plethora of guides and creative suggestions tailored for MRO products at Garvee.</pre></th><td><pre>/html/body/div/main/main/section[1]/div[2]/div/div/p</pre></td></tr><tr><th scope="row"><pre>We are here to answer all of your queries</pre></th><td><pre>/html/body/div/main/main/section[6]/div/div/div[1]/p</pre></td></tr><tr><th scope="row"><pre>About Garvee</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Terms Of Service</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>Privacy Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Accessibility</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Track Your Order</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Payments Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>Shipping Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Warranty Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Refund &amp; Return Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[5]</pre></td></tr><tr><th scope="row"><pre>Worry-Free Purchase</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[6]</pre></td></tr><tr><th scope="row"><pre>Contact Us</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[7]</pre></td></tr><tr><th scope="row"><pre>Affiliate Program</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Influencer Program</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>Join the Club &amp; Get $210 Off</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/div/details/div/div/p</pre></td></tr><tr><th scope="row"><pre>About Garvee</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Terms Of Service</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>Privacy Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Accessibility</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Track Your Order</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Payments Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>Shipping Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Warranty Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Refund &amp; Return Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[5]</pre></td></tr><tr><th scope="row"><pre>Worry-Free Purchase</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[6]</pre></td></tr><tr><th scope="row"><pre>Contact Us</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[7]</pre></td></tr><tr><th scope="row"><pre>Affiliate Program</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Influencer Program</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[2]</pre></td></tr></tbody></table></div><details class="section"><summary>完整普通HTML正文文本（仅字面提取，不判可见性）</summary><div class="section-body"><pre>🎁Black Friday Sale. 🎁 EXTRA 12% OFF SITEWIDE🎁Code: CABF12🎁Black Friday Sale. 🎁 EXTRA 12% OFF SITEWIDE 🎁Code: CABF12Get nowCanada ( CAD$ ) / EnglishCACustomer ServiceSearchWelcomeSign In/RegisterCartCategoriesBlack Friday Sale🔥New ArrivalsBest Sellers🔥Flash Sale⚡ClearanceDIY Projects &amp; IdeasAbout UsWelcomeSign In/RegisterCart30 Day No-Hassle Returns12-Month Warranty30 Day No-Hassle ReturnsWelcomeSign In/RegisterBlack Friday Sale🔥New ArrivalsBest Sellers🔥Flash Sale⚡ClearanceDIY Projects &amp; IdeasAbout UsCanada ( CAD$ ) / EnglishSelect Your Country/RegionCanada( CAD$ )EnglishUnited States( USD$ )EnglishDeutschland( EUR€ )DeutschEspaña( EUR€ )EspañolFrance( EUR€ )FrançaisItalia( EUR€ )ItalianoDIY Projects &amp; IdeasDiscover a plethora of guides and creative suggestions tailored for MRO products at Garvee.Buying GuidesIs a Cordless Snow Blower Worth It for Canadian Homeowners? Costs, Benefits &amp; Buying TipsChafing Dish Fuel vs Electric Warmers: Real Cost Comparison for Canadian CateringHow TosHow to Teach Kids Road Safety with Ride-On Toys in CanadaTrending NowBest Log Handling Tools for Canadian Timber: Skidding, Lifting &amp; Winter Work GuideGARVEE NewsLoading news...Have Any Questions?We are here to answer all of your queriesFirst Name*Last Name*Email*Note*SubscribeFollow us on social mediaFacebookInstagramXPinterestYouTubeGarvee InfoAbout GarveeTerms Of ServicePrivacy PolicyAccessibilityCustomer ServiceTrack Your OrderPayments PolicyShipping PolicyWarranty PolicyRefund &amp; Return PolicyWorry-Free PurchaseContact UsPartner &amp; ProgramAffiliate ProgramInfluencer ProgramSubscribe NowSubscribeJoin the Club &amp; Get $210 Off© 2026 GARVEE All rights reserved.Garvee InfoAbout GarveeTerms Of ServicePrivacy PolicyAccessibilityCustomer ServiceTrack Your OrderPayments PolicyShipping PolicyWarranty PolicyRefund &amp; Return PolicyWorry-Free PurchaseContact UsPartner &amp; ProgramAffiliate ProgramInfluencer ProgramSubscribe NowSubscribe© 2026 GARVEE All rights reserved.</pre></div></details><div class="table " role="region" tabindex="0" aria-label="其他内嵌脚本清单"><table><caption>其他内嵌脚本清单</caption><thead><tr><th scope="col">type / id</th><th scope="col">字节与哈希</th><th scope="col">水合 / Flight 标记</th></tr></thead><tbody><tr><th scope="row">None / garvee-early-error-catcher</th><td><pre>{
+  &quot;bytes&quot;: 2034,
+  &quot;sha256&quot;: &quot;0e2c1c411ac29a168b6e2632457a378e5ee1d7a63b30205e11ea18b3394fc707&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / garvee-storage-quota-guard</th><td><pre>{
+  &quot;bytes&quot;: 5553,
+  &quot;sha256&quot;: &quot;69023027a423ffe8d9216af01cbee82c177ff48c9c19dde9ee567c8a32862bdc&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / gtm-user-id-init</th><td><pre>{
+  &quot;bytes&quot;: 195,
+  &quot;sha256&quot;: &quot;972815bc0838ea7d43c71792a7235681773697cdb946d18450959fb637971b6c&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / virtual-referrer-interceptor</th><td><pre>{
+  &quot;bytes&quot;: 860,
+  &quot;sha256&quot;: &quot;e5a01c1b05486a5dbc618c7cbd96da84e6945e520673bf01c562c60b9100fd79&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / trailing-dot-fix</th><td><pre>{
+  &quot;bytes&quot;: 508,
+  &quot;sha256&quot;: &quot;27f035ee41ee5b3876de22eb2e49a58db609cdcb9574f4f48c9f89687ba7f24a&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / dom-translation-protection</th><td><pre>{
+  &quot;bytes&quot;: 1103,
+  &quot;sha256&quot;: &quot;bf480659683e6ba2b016164da7fe200df09fbcacb72daee06411e9c38226c6dc&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / garvee-html-bust</th><td><pre>{
+  &quot;bytes&quot;: 1627,
+  &quot;sha256&quot;: &quot;b54a231009fd53e4b7ce2407d51808ff3eaf3c30b35a7c525ebe0879e93c0ea0&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / server-action-skew-protection</th><td><pre>{
+  &quot;bytes&quot;: 8189,
+  &quot;sha256&quot;: &quot;f0defa79e5dc1b683e94cee1c3e981f0c8e48620838561d99834c13617c19cfb&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / convbox-init</th><td><pre>{
+  &quot;bytes&quot;: 2701,
+  &quot;sha256&quot;: &quot;98f5ebc912a161b011b60bd1bdabe083bfa6d0e5261794634940c1e17662cac4&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 145,
+  &quot;sha256&quot;: &quot;61ad136cf882fbd578bb604d71e517b9e87e818cf8bab6868d64756d94869b83&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 72,
+  &quot;sha256&quot;: &quot;43ef2d3ec8d5b620ec8c5fc2bfc14c3a9836620f75a0a14a0c025ab753cf6f68&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 902,
+  &quot;sha256&quot;: &quot;6a1f4c62cd71231181c047ca461deb6d56e3bcdbf098e86009c792e6e98245e1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1200,
+  &quot;sha256&quot;: &quot;83892bb1cbb5fdb747f737e90f72d305d12068124ed467ea5284ade646236990&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2986,
+  &quot;sha256&quot;: &quot;a30f7a70b7bc2e1aa6cf13860b4261005bcdd1e6a3887421cbf512ce1685b892&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;bd4fa6b050f9c825661639374a4e7b8ddf1b720ee6b09553955ceaa4389dd26d&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;02523b3f67d320ffb7c8463d4b887fcca7348ff6ad5c3c2982bac4c9157f68ba&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;698a4606babbcbfa234f7ade9ccce0afa561ce190809a85629466b7b8d9e503e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;de7b3c3017cfc41e32ac36d626d66ecbeb54e6e1ccabbf9fade43c5daa444d67&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;57bcaea5a8be881e8af714120a5c89a6ecfb3de24a4efd5a1a2e1a1c68acd4a2&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;71e302a0a91d72ad5cd6ca2a2379eb50537db82ca9201630347abde5e5ac54a3&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2245,
+  &quot;sha256&quot;: &quot;f908ad89a799999f3a76f0dae080ee3d2f2cda192b1e123521dec518e1e749dd&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2202,
+  &quot;sha256&quot;: &quot;f60d0d7237820ffa2c63c5dde2cae93e9f20b8277ecd0eaa91267008c61ee7d6&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 254,
+  &quot;sha256&quot;: &quot;375f8c2ed4a0d917ff30ad714272ed6b9f536bd6808256514be3c645449e512c&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 5780,
+  &quot;sha256&quot;: &quot;17ffb6cedfb3f9ea923e820875aaefaa3ca5b1e45a57808fcce49bae71eaa140&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2235,
+  &quot;sha256&quot;: &quot;69d0463465fa0c566619c2b1199520307f08ebbf6f3d9808d6fa2d91eeb3d7c3&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 748,
+  &quot;sha256&quot;: &quot;71b2340b6c9df46821db255145ecfefafce84a8aefdc6d9f1772d40c7aa9f5ea&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 8735,
+  &quot;sha256&quot;: &quot;2ff15c0b9f31f1ad2dfa6cea16d65bf03c0f2f72bc0d22f6b785794bb8f190da&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 34,
+  &quot;sha256&quot;: &quot;3b1185186fedd79a44217e576e96e81b9cb6d109d51fb63a09e4d6eac3349109&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2780,
+  &quot;sha256&quot;: &quot;acf31d47f3e3538cc6b5510dd5865a5e3b3faede7c8a11462e09567083e5095d&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 4683,
+  &quot;sha256&quot;: &quot;e789ea59fb1639c00357603014d3835602e56a7c9914821a343b8464a8bf8799&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2684,
+  &quot;sha256&quot;: &quot;54e72a41e0d27e7f5ea96ee74c53117918ed3f8d57f76febf66c3068fc2cd825&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 34,
+  &quot;sha256&quot;: &quot;d1ba6fa6fc083c7326ea17bdd87c931a2504ba0cebe593e543fe90bb9ce37e15&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;86e55e5cdb3be99255d8c32e35a04f0d7b37745b4ab0ed68e5875396ad6b0c7d&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;69ab42c9b58dd4e9f08b2995348abf2d15713fb05ce1f1d2a2ff05dfca37659c&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;70783e7562df87c44bc9de521b09aca9423b245d9f49b851ac8f8b364df5a1fc&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2244,
+  &quot;sha256&quot;: &quot;eda65ffaf940d967a7214a9a14f4a76f876cda073ce4b82d234bf5980aa3ee9f&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2238,
+  &quot;sha256&quot;: &quot;eb29ab2455861490c5075b4dd79ded82f2786d67316c58641a41824241ecfb31&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2242,
+  &quot;sha256&quot;: &quot;7b3f2916ebca5c10b298321e2f4004eda198205cbcb595b73892f732158fe63b&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;6582f5db1074a700e3a58bd0fdfee746ca694eaeb0ddcd68d0375e8187d87dae&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2244,
+  &quot;sha256&quot;: &quot;1b6909577b9838ae49249ee7761560a9908498f3d062932d8cbbd02d7df31027&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2242,
+  &quot;sha256&quot;: &quot;e9b152dcaa0b6deed66bca09006c23eb6ec552a105140ea6eac1f644a20a5e66&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;22fa87f5d2e3de0d97b8953e8c8e8a0eb2238c2ed93bf8ff51b36b7e42c2fe08&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2550,
+  &quot;sha256&quot;: &quot;0d1df58564da434afbb5c543482ab9f25acd84ddb435b93411e03e4be69ea2b1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 745,
+  &quot;sha256&quot;: &quot;865ec546b0cf06fd929a33e2a6772ea6c29ea72079d48a986799acf76238c42a&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 99896,
+  &quot;sha256&quot;: &quot;b7dada9e401e3b6c6d709211458d74bae2467f0eebfdec73d96a87431db16d39&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1712,
+  &quot;sha256&quot;: &quot;f7c6ec0129311c707bd08b2d596957ee1949e2ecdecd4ca6d74ffded2af7a558&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2140,
+  &quot;sha256&quot;: &quot;e627bf64402e994a7b532a0af4739c5d0591c7b193387d021d9625080ac18e4f&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;0c0aec1c31a25d9dde3a80ac3da882fb3ed086b02df385911d74f92dbac8a146&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;596f250c48c661d74b8b03f5e75d3cc7029bd032e4d52ff7645d7f466cee789b&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;fc3c0de86a92847823712a43ee38679d23530b7cf78edde4474ec8b0f0b2aa7a&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2242,
+  &quot;sha256&quot;: &quot;c8593ae83e86969c9e2e3edc89af5ed8fcda4907d2baf5f17d776abc1d42532f&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;00000537012f81035f912a0f8d7015f9539a725536f639609f710941d616d02b&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;f4d1aaecb43824ccb04f78a5426dae94d512e7d6d3ded80c1167cb79828fa1bd&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;160562560f578a80329db435e9bf58744534f91c6381c2b99a715d56ae9fc8bb&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2384,
+  &quot;sha256&quot;: &quot;11b3312fc1fac0c764ebeaba2248b75082dab6bd76cecd2bc2f9db2067be5103&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2394,
+  &quot;sha256&quot;: &quot;aa78f80efb5079b0a1b63da4034c9f01ad08dd17d37bac74a20bc91ab6ee62fd&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2415,
+  &quot;sha256&quot;: &quot;768ea361facd9505c8517426ad523bf125580bf1657cf31e4153944b7ad3fc5c&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2425,
+  &quot;sha256&quot;: &quot;d5b09769ec204f2d05c6764eee49b2778ae4cd5e4dd8c7debaa4479a14eef988&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2400,
+  &quot;sha256&quot;: &quot;671c27827e866e47994d98216638d0eef9033a20b6a5bd4c66be64d341227d23&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2391,
+  &quot;sha256&quot;: &quot;5d682d26e34a91e9e03d9e01e5bb5ce7ad995bf31a6ea8903cd927d9197bab0c&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2395,
+  &quot;sha256&quot;: &quot;13b545611146c073c72eadd754ec226faf3b20b1095047896a9ad9796f9e563b&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2395,
+  &quot;sha256&quot;: &quot;e94668b67eb8f4d89c67ebc5e138b049f1008bc998db3705f8ad93326ff9bf2e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2398,
+  &quot;sha256&quot;: &quot;d192a374805f3a435258a23c62eeb09ab443a15e755e795060c16b2fb0d12239&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2384,
+  &quot;sha256&quot;: &quot;4e31aefe5a0993ad3e02cf7636947b18e43004cdac570c25d341ae68b602e0e8&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2380,
+  &quot;sha256&quot;: &quot;82aa3ad6a98757fa7b0931432fae51d7d60dad37568bed07b8f6953e14e3baf1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2413,
+  &quot;sha256&quot;: &quot;29d7685bc82a48ae5410204d10094dfda65fe01aa006da7813b740a2b80159e8&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1442,
+  &quot;sha256&quot;: &quot;382d7f38a2d4a2ba0978ffc5b3508a7dcb2f91b50a5a90abf15052bd74420316&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 38762,
+  &quot;sha256&quot;: &quot;6a379e466c1cc5f0ec36285066eb778725de0a4f0947f06478d952494f97db50&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2235,
+  &quot;sha256&quot;: &quot;7135389931defffb938c804c1e6ea89078e1ec1d1a3800ef7e295f45660e444e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 710,
+  &quot;sha256&quot;: &quot;6ee918fccb93b8a4192c0a44d38cd87c370fa9c3f80836c24aea0b6c43c3f5ff&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 9831,
+  &quot;sha256&quot;: &quot;599caa861487705237a45245cbea65a230804045a28b1309589a7b0032d12422&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1010,
+  &quot;sha256&quot;: &quot;4466d128ed8022d43f7e3777c04fe779d0f3a91573b845f0a7e52043e4f6f312&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2252,
+  &quot;sha256&quot;: &quot;bf84e2bf8ac5fb8074b4813bcdbda39b53f7c27f125f794b6576662b6a54d4e8&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2251,
+  &quot;sha256&quot;: &quot;6ee872bb3e9f7d80cc52fceecdc005f5e794319eff651bb43b3b367fec4cec46&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1630,
+  &quot;sha256&quot;: &quot;ca9aaab2f428e23bf8fb3d0c743a23042c96469fcc613d80575ccd2dff45d06f&quot;
+}</pre></td><td>True</td></tr></tbody></table></div></div></details><details class="section"><summary>后台业务字段对账</summary><div class="section-body"><p>绑定依据：sampled exact entity handle and market store</p><div class="table " role="region" tabindex="0" aria-label="后台参考与本请求的绑定对账"><table><caption>后台参考与本请求的绑定对账</caption><thead><tr><th scope="col">字段 / 后台路径</th><th scope="col">后台参考值</th><th scope="col">源码对应值 / 指针</th><th scope="col">结论范围</th></tr></thead><tbody><tr><th scope="row">Page.name<pre>sampled content.title</pre></th><td><pre>DIY IDEAS</pre></td><td><pre>[]</pre></td><td>人工复核<br>字段数值与已绑定后台快照的一致性<p>网页名称可能含品牌等附加文本；不同不自动判错。</p></td></tr><tr><th scope="row">body.title_literal<pre>content.title</pre></th><td><pre>DIY IDEAS</pre></td><td><pre>{
+  &quot;matched_in_ordinary_html&quot;: false
+}</pre></td><td>人工复核<br>普通HTML文本中存在该字面值；不代表位置、可见性或主标题通过<p>文本可能属于其他模块，需结合源节点、E3/E4及页面角色。</p></td></tr></tbody></table></div></div></details><details class="section"><summary>原生 JSON-LD 与逐字段记录</summary><div class="section-body"><p>Script 1 · 字节区间 [31684, 31936) · <a href="../native/ca-content-e756c2c8f5af-0-1.jsonld">下载该原生块（保留原始字节）</a></p><p class="source-id">SHA-256 460fb481acaf137303d75141b698c6210d36073e1e92b1f2362ba5f13331b481</p><div class="table " role="region" tabindex="0" aria-label="逐字段观察，不是全部适用规则分母"><table><caption>逐字段观察，不是全部适用规则分母</caption><thead><tr><th scope="col">位置</th><th scope="col">属性 / 所属类型</th><th scope="col">原值</th><th scope="col">词表核验</th><th scope="col">本次结论及范围</th></tr></thead><tbody><tr><th scope="row"><pre>script 1 /@context</pre></th><td>@context<br>CollectionPage</td><td><pre>https://schema.org</pre></td><td>词表已识别</td><td>正确：标准Schema.org上下文标识；不代表整个对象通过。</td></tr><tr><th scope="row"><pre>script 1 /@type</pre></th><td>@type<br>CollectionPage</td><td><pre>CollectionPage</pre></td><td>类型已识别</td><td>人工复核（业务 / 页面角色等未全部闭合）</td></tr><tr><th scope="row"><pre>script 1 /name</pre></th><td>name<br>CollectionPage</td><td><pre>DIY Projects &amp; Tutorials | GARVEE</pre></td><td>词表已识别<br><a href="https://schema.org/name">官方定义 / 指南</a></td><td>人工复核（业务 / 页面角色等未全部闭合）</td></tr><tr><th scope="row"><pre>script 1 /description</pre></th><td>description<br>CollectionPage</td><td><pre>Discover guides and creative suggestions tailored for tools and home projects at GARVEE.</pre></td><td>词表已识别<br><a href="https://schema.org/description">官方定义 / 指南</a></td><td>人工复核（业务 / 页面角色等未全部闭合）</td></tr><tr><th scope="row"><pre>script 1 /url</pre></th><td>url<br>CollectionPage</td><td><pre>https://ca.garvee.com/pages/diy-ideas</pre></td><td>词表已识别<br><a href="https://schema.org/url">官方定义 / 指南</a></td><td>人工复核（业务 / 页面角色等未全部闭合）</td></tr></tbody></table></div><p>词表识别、JSON语法正确、业务正确、Google功能资格及实际展示分别处理。未列出“不存在的字段”，不能用已观察字段数计算整体正确率。</p></div></details><details class="section"><summary>目标 Schema 候选与待补证据</summary><div class="section-body"><p><a href="../targets/ca-content-e756c2c8f5af.jsonld">下载本页目标 Schema 候选</a> · <a href="../targets/ca-content-e756c2c8f5af-notes.json">下载候选说明</a></p><ul><li>候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。</li><li>不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。</li><li>退货、运费、评论、库存与促销条件未获充分证据时不补造。</li></ul><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;WebSite&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.ca/#website&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.ca/&quot;,
+      &quot;name&quot;: &quot;GARVEE&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;WebPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.ca/pages/diy-ideas#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.ca/pages/diy-ideas&quot;,
+      &quot;name&quot;: &quot;DIY IDEAS&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.ca/#website&quot;
+      }
+    }
+  ]
+}</pre></div></details></main><footer class="report-footer">GARVEE US · UK · CA / 本轮新取证 / 结论只适用于标注样本和状态</footer></body></html>

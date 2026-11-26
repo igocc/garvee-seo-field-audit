@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-living-room-carpet-240x340-washable-foldable-cashmere-blue-phk_3368d6u4#webpage",
+      "url": "https://garvee.co.uk/products/garvee-living-room-carpet-240x340-washable-foldable-cashmere-blue-phk_3368d6u4",
+      "name": "Garvee Living Room Carpet 240x340cm Washable and Foldable Cashmere Feel Polyester Rug for Bedroom Blue",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-living-room-carpet-240x340-washable-foldable-cashmere-blue-phk_3368d6u4#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-living-room-carpet-240x340-washable-foldable-cashmere-blue-phk_3368d6u4#product",
+      "name": "Garvee Living Room Carpet 240x340cm Washable and Foldable Cashmere Feel Polyester Rug for Bedroom Blue",
+      "url": "https://garvee.co.uk/products/garvee-living-room-carpet-240x340-washable-foldable-cashmere-blue-phk_3368d6u4",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-living-room-carpet-240x340-washable-foldable-cashmere-blue-phk_3368d6u4#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 5px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 5px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 5px; background-color: #f9f9f9; padding: 5px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Enhance your expansive interior space with a professional 240x340cm washable blue carpet featuring a soft cashmere-feel design. Professional Extra-Large Area Rug for Modern Home Management Optimise your living environment with the GARVEE Washable Carpet. Specifically designed for extra-large living rooms and master bedrooms, this robust unit provides a clean and versatile flooring solution. Measuring approximately 19.69 x 18.50 x 7.87 inches in its compact package form, its reinforced cashmere-feel polyester construction and contemporary blue finish ensure a professional look while providing a stable, maintenance-free surface. Industrial Grade Quality & Space-Saving Design Foldable & Portable Features a customisable layout that allows you to keep your preparation work professional and organised for easy storage and cleaning. Anti-Slip Backing Expertly crafted with a reinforced safety backing that ensures structural integrity and professional-grade stability on hard floors. Machine Washable Equipped with maintenance-free fabric to keep your home environment professional and safe with minimal cleaning effort. The high-density soft polyester and non-slip bottom provide a professional and organised solution for modern property management. Reliable Performance for Large-Scale Facility This extra-large area rug is more than just a floor covering; it is a vital tool for professional property management and interior styling. Unlike heavyweight traditional rugs, the reinforced polyester weave is built for long-term daily intensive use in high-traffic zones. Its sleek Blue finish ensures it fits perfectly in your modern apartment or lounge, providing a professional aesthetic while performing a vital role in your safety and comfort. Achieve ultimate stability and style with a high-strength foldable carpet designed for modern environments. Details Features a high-quality cashmere-feel polyester construction with a sophisticated blue finish, providing a professional and stylish flooring solution for expansive living areas. Specifically engineered with a foldable and lightweight design that allows for an organised solution for seasonal storage and easy transport. Constructed with a professional-grade anti-slip backing to ensure exceptional structural integrity and safety on various indoor floor textures. Equipped with a machine-washable surface, providing a maintenance-free and organised environment for busy households and spacious bedrooms. Robust 240x340cm dimensions serve as a vital tool for space definition, performing a vital role in your home comfort and interior styling. Specifications Brand GARVEE Type Extra-Large Area Rug / Washable Carpet Unfolded Dimensions 240 x 340 cm Package Dimensions 19.69 x 18.50 x 7.87 Inches Material Premium Cashmere-Feel Polyester Colour Blue Features Machine Washable, Foldable, Anti-Slip Backing, Soft Texture",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81XfWJyZKBL.jpg?v=1776322915",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81PCP0zf1wL.jpg?v=1776322914",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81sHUec1JuL.jpg?v=1776322914",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/816CMqai4pL.jpg?v=1776322915",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81e5Siuy_vL.jpg?v=1776322914",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81VBofTzmTL.jpg?v=1776322915",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81fPRoeFHIL.jpg?v=1776322914",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81Ay88gt6jL.jpg?v=1776322915"
+      ],
+      "sku": "PHK_3368D6U4",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-living-room-carpet-240x340-washable-foldable-cashmere-blue-phk_3368d6u4?variant=55632815030345",
+        "price": "79.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

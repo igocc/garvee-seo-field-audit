@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/trending-now/complete-camping-setup-guide#webpage",
+      "url": "https://www.garvee.com/blogs/trending-now/complete-camping-setup-guide",
+      "name": "Complete Camping Setup Guide: Build A Comfortable, Organized, And Efficient Campsite",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/trending-now/complete-camping-setup-guide#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/trending-now/complete-camping-setup-guide#article",
+      "headline": "Complete Camping Setup Guide: Build A Comfortable, Organized, And Efficient Campsite",
+      "url": "https://www.garvee.com/blogs/trending-now/complete-camping-setup-guide",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/trending-now/complete-camping-setup-guide#webpage"
+      },
+      "datePublished": "2026-07-29T08:38:34Z",
+      "dateModified": "2026-11-05T04:00:51Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-03T154538.977_d149d54c-1d52-4231-b48b-86e623ec951d.jpg?v=1788416893"
+    }
+  ]
+}

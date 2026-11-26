@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-garden-hose-reel-130ft-retractable-ppg-34l97vui#webpage",
+      "url": "https://garvee.co.uk/products/garvee-garden-hose-reel-130ft-retractable-ppg-34l97vui",
+      "name": "Garvee Garden Hose Reel 130ft Retractable Wall Mounted Hose Pipe with 10 Pattern Spray Nozzle Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-garden-hose-reel-130ft-retractable-ppg-34l97vui#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-garden-hose-reel-130ft-retractable-ppg-34l97vui#product",
+      "name": "Garvee Garden Hose Reel 130ft Retractable Wall Mounted Hose Pipe with 10 Pattern Spray Nozzle Black",
+      "url": "https://garvee.co.uk/products/garvee-garden-hose-reel-130ft-retractable-ppg-34l97vui",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-garden-hose-reel-130ft-retractable-ppg-34l97vui#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 5px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 5px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 5px; background-color: #f9f9f9; padding: 5px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Keep your yard organised with a professional 130ft retractable wall-mounted hose reel. Professional 130ft Retractable Garden Hose Reel for Efficient Watering Optimise your garden maintenance with the GARVEE 130ft Retractable Hose Reel. Specifically engineered for large lawns and professional landscaping, this robust unit provides a tidy and versatile solution. Its reinforced metal axle and durable black finish ensure a contemporary look while providing a stable, maintenance-free watering system for your outdoor space. Industrial Durability & Smart Rewind Technology Safe Auto-Rewind Features a high-quality spring mechanism tested for over 20,000 cycles, ensuring smooth and controlled retraction every time. Leak-Proof Design Expertly crafted with a reinforced metal axle and triple-seal prevention to maintain high pressure without any messy leaks. 180° Pivot Swivel Equipped with a wall-mounted bracket that allows for flexible movement, keeping your watering tasks organised and efficient. The customisable auto-lock function and tangle-free system provide a professional and organised solution for modern gardens. Reliable Performance for All Seasons This retractable hose reel is more than just a storage case; it is a vital industrial tool for professional yard care. Unlike basic plastic reels, the UV-resistant PP shell is built for long-term daily intensive use in sun, rain, or coastal moisture. Its sleek Black finish ensures it fits perfectly against your home or garage wall, providing a professional aesthetic while performing a vital role in your property management. Achieve ultimate coverage and organisation with a high-strength watering tool designed for the toughest outdoor environments. Details Heavy-duty metal axle and reinforced PP shell ensure superior durability and leak-proof performance for long-term outdoor use. Safe auto-rewind system tested for over 20,000 cycles provides smooth retraction at a controlled speed to prevent tangling. Features an integrated auto-lock function that secures the 130ft hose at any desired length for effortless garden watering. All-season UV-resistant coating and 180-degree pivot bracket offer maximum flexibility and protection against harsh weather. Includes a versatile 10-pattern spray nozzle and quick-install wall fittings for complete yard coverage and easy setup. Specifications Brand GARVEE Type Retractable Garden Hose Reel Hose Length 130 FT (Approx. 40 Meters) Product Size 23.03 x 12.20 x 19.69 Inches Material Reinforced PP Shell & Metal Axle Colour Black Features Auto-Lock, Safe Rewind, 180° Swivel, 10-Pattern Nozzle",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp_lf6wu58.jpg?v=1776996970",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpb7i00078.jpg?v=1776996971",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpgb_bw372.jpg?v=1776996970",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp8db7iwog.jpg?v=1776996970",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmphnyymr7t.jpg?v=1776996971",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpt0p1z1bs.jpg?v=1776996971",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp8z_pyqzw.jpg?v=1776996970",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpsg_b4d0x.jpg?v=1776996970"
+      ],
+      "sku": "PPG_34L97VUI",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-garden-hose-reel-130ft-retractable-ppg-34l97vui?variant=55652781817929",
+        "price": "108.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

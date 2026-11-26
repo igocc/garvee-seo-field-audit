@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-5-pair-full-extension-drawer-pho-33blurxq#webpage",
+      "url": "https://garvee.co.uk/products/garvee-5-pair-full-extension-drawer-pho-33blurxq",
+      "name": "GARVEE 5 Pair Full Extension Drawer Slides Heavy-Duty Side Mount Runners for Cabinet Drawers",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-5-pair-full-extension-drawer-pho-33blurxq#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-5-pair-full-extension-drawer-pho-33blurxq#product",
+      "name": "GARVEE 5 Pair Full Extension Drawer Slides Heavy-Duty Side Mount Runners for Cabinet Drawers",
+      "url": "https://garvee.co.uk/products/garvee-5-pair-full-extension-drawer-pho-33blurxq",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-5-pair-full-extension-drawer-pho-33blurxq#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* 🔥 Key Modification: Auto Image Border Radius */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 📱 Mobile Optimisation */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } /* 🔥 Adjust spacing on mobile */ .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } .garvee-product-image { margin-bottom: 15px; } } Precision-engineered drawer slides for smooth operation and full access to your drawer contents. 5 Pair Full Extension Heavy Duty Smooth Glide Drawer Slides for UK Kitchens Cabinets Ensure superior performance and longevity for your cabinetry with the GARVEE 5 Pair Full Extension Drawer Slides. Perfect for replacing worn-out runners or for new furniture construction, this bulk set provides ten individual slides—enough for five complete drawers. Featuring a full extension design, these slides allow the drawer box to clear the cabinet face entirely, providing complete, easy access to every item, even those hidden in the back. Precision Engineering for Durability and Smoothness Heavy-Duty Load Capacity Constructed from industrial-grade cold-rolled steel, these runners are built to withstand significant weight, making them ideal for heavy drawers used in kitchens, workshops, or large office cabinets. Quiet, Effortless Gliding Equipped with high-quality ball-bearing mechanisms, the slides operate with exceptional smoothness, minimizing friction and noise for a quiet, gentle open and close every time. Full Extension Functionality Maximize usable storage space. The full extension feature ensures that 100% of the drawer interior is accessible, eliminating wasted space at the rear of the cabinet. The 3-fold design allows for reliable extension and contraction. Essential Hardware for Home Improvement and Cabinet Making These side-mount slides are a necessary component for any professional cabinet maker or serious DIY enthusiast. The 5-pair package is economical for tackling multiple projects, such as building a new dresser, customizing a walk-in closet, or refurbishing existing kitchen units. The durable plating (typically zinc or black) provides excellent corrosion resistance, ensuring a long lifespan. Designed for standard installation and long-term reliable use. Installation and Compatibility Installation is straightforward for most side-mount applications and requires basic tools. It is crucial to select the correct slide length based on your cabinet depth (please verify the length options available on the product page). Ensure proper clearance is maintained on both sides for optimum performance. Mounting screws are typically included with the set. Details Manufactured from 1.2mm high-quality cold-rolled steel and treated with a protective coating surface, these slides offer superior rust-proof and anti-oxidation performance. Their double material thickness ensures exceptional durability, making them highly suitable for multiple heavy-duty drawer projects, such as tool cabinets or sturdy storage units. The drawer slide features a 3-fold full extension design, meaning that when fully extended, the drawer is twice as long as when closed. This allows for complete visibility of the drawer's contents and ensures you can fully utilize all the space, making it easy to access items stored at the very back. The drawer slides are made of 1.2mm high-quality cold-rolled steel, which is twice the thickness of ordinary slides. These full-extension drawer slides are rated to hold 45kg, exceeding regular slides by 18kg. This heavy-duty construction ensures stability and smooth gliding, even when the drawer is loaded with heavy objects. The interior of the slides incorporates double industrial-grade bearing balls, allowing the drawer to slide smoothly even under heavy load. The rubber anti-collision pad is wear and impact-resistant, and the rubber mute pad at the rear end keeps the noise level as low as 35 decibels, ensuring silent operation without collision noise for a more comfortable home experience. With its 45kg high load capacity and ultra-quiet design, these slides are an ideal choice for heavy-duty applications. They are well-suited for use in kitchen cabinets, dressers, office furniture, or even workshop tool cabinets, perfect for any application where high load bearing and silent operation are required. Universal Specifications Brand GARVEE Product Type Full Extension Drawer Slides (Runners) Quantity 5 Pairs (10 Slides) Size 35.6×4.5×1.3 cm;5pair Item Weight 4.9kg Material Cold-Rolled Steel Extension Type 100% Full Extension Mounting Type Side Mount Key Feature Ball-Bearing Mechanism for Smooth, Silent Glide Ideal For New Cabinetry Construction, Drawer Repair, Heavy-Duty Drawers",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71DEsZeTevL_fee26811-7d2b-474b-a1be-0cc8a39eb446.jpg?v=1761731666",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71ieCEIEgeL_583d5785-8e8e-4796-b79f-77deeb91e0ad.jpg?v=1761731666",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71M9bnlICnL_0e7ee8d0-487c-43fa-864e-e118e683a672.jpg?v=1761731666",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71HbjPm_TOL_3cdc356d-752c-4154-b9de-de4e58a2fa8e.jpg?v=1761731666",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71f5n1ztDpL_c0b97a71-9c14-4c8c-910b-ff1f4e6c8067.jpg?v=1761731666",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71MoqnfmDUL_bee64e86-e82b-44f4-88c7-dab964e3c06e.jpg?v=1761731666",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71HEXFnb6bL_4e8c9561-1f60-425e-902f-dd391f59bb66.jpg?v=1761731666",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81YvtdUTUuL_8fbd3f25-e4e6-4cb8-8e94-17ad2128f6bf.jpg?v=1761731666",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71VoiEoRsoL_0c58da73-a536-4ea7-b6dd-54cab3185e47.jpg?v=1761731666"
+      ],
+      "sku": "PHO_33BLURXQ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-5-pair-full-extension-drawer-pho-33blurxq?variant=54800082108489",
+        "price": "21.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

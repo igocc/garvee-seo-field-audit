@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/a-comprehensive-guide-on-how-to-choose-the-right-air-conditioner-for-your-home#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/a-comprehensive-guide-on-how-to-choose-the-right-air-conditioner-for-your-home",
+      "name": "A Comprehensive Guide on How to Choose the Right Air Conditioner for Your Home",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/a-comprehensive-guide-on-how-to-choose-the-right-air-conditioner-for-your-home#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/a-comprehensive-guide-on-how-to-choose-the-right-air-conditioner-for-your-home#article",
+      "headline": "A Comprehensive Guide on How to Choose the Right Air Conditioner for Your Home",
+      "url": "https://www.garvee.com/blogs/buying-guides/a-comprehensive-guide-on-how-to-choose-the-right-air-conditioner-for-your-home",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/a-comprehensive-guide-on-how-to-choose-the-right-air-conditioner-for-your-home#webpage"
+      },
+      "datePublished": "2024-07-15T06:15:06Z",
+      "dateModified": "2026-11-05T03:57:07Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/24-040-How_to_Choose_the_Right_Air_Conditioner_for_Your_Home-cover.png?v=1721026053"
+    }
+  ]
+}

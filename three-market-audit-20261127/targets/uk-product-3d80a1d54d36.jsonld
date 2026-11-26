@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-bar-stools-262-upholstered-wood-kitchen-brown-ppg_34kffm59#webpage",
+      "url": "https://garvee.co.uk/products/garvee-bar-stools-262-upholstered-wood-kitchen-brown-ppg_34kffm59",
+      "name": "Garvee 66cm(26.2\") Counter Height Bar Stools Set of 4 with Upholstered Low Back and Footrest, Wood Legs, Modern Kitchen and Dining Room, Dark Brown",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-bar-stools-262-upholstered-wood-kitchen-brown-ppg_34kffm59#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-bar-stools-262-upholstered-wood-kitchen-brown-ppg_34kffm59#product",
+      "name": "Garvee 66cm(26.2\") Counter Height Bar Stools Set of 4 with Upholstered Low Back and Footrest, Wood Legs, Modern Kitchen and Dining Room, Dark Brown",
+      "url": "https://garvee.co.uk/products/garvee-bar-stools-262-upholstered-wood-kitchen-brown-ppg_34kffm59",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-bar-stools-262-upholstered-wood-kitchen-brown-ppg_34kffm59#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 10px 20px; /* 缩小顶部内边距 */ color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 10px; /* 缩小图片下边距 */ display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 20px; /* 缩小部分之间的间距，原为40px */ } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 15px; /* 缩小文案下边距 */ color: #666; display: block; font-size: 0.9em; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 8px; margin-top: 20px; /* 缩小标题上边距，原为30px */ margin-bottom: 15px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 15px; /* 缩小特征项下边距 */ background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; font-size: 1.1em; } .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 10px; } .garvee-specifications td { border: 1px solid #ddd; padding: 10px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -5px; padding-left: 10px; padding-right: 10px; } .garvee-product-image { margin-bottom: 10px; } } Elevate your home dining area with these elegantly crafted mid-century upholstered stools. Modern Upholstered Bar Stools with Solid Wood Legs Modernise your kitchen island or breakfast bar with the GARVEE Counter Height Bar Stools. Designed with a perfect seat height of 66.5 cm, these stools are tailored for standard British kitchen counters. Combining a sleek mid-century aesthetic with functional durability, they feature premium upholstered seating and sturdy wooden legs. Whether you are enjoying a quick morning tea or hosting a dinner party, these stools provide the perfect balance of style and stability for your contemporary home. Craftsmanship & Ergonomic Comfort Timeless Design The mid-century silhouette features clean lines and a low-back profile that effortlessly complements both minimalist and traditional interiors. Solid Wood Stability Built with high-quality wooden legs to ensure long-lasting durability and a steady foundation for daily use in busy family kitchens. Integrated Support Each stool includes a practical built-in footrest, allowing you to maintain a comfortable posture while sitting for extended periods. The upholstered low-back design provides essential lumbar support without cluttering your visual space. Premium Seating Experience Each stool is meticulously upholstered with soft, high-quality fabric that is both comfortable to the touch and easy to maintain. The low-back design offers just the right amount of support while maintaining a slim profile that can be easily tucked under the counter when not in use. These stools are not just furniture; they are a lifestyle upgrade, bringing a touch of sophisticated charm to your daily routine. Simple, stress-free assembly with all components included for your convenience. Key Details The 66.5 cm seat height is specifically engineered to fit standard UK kitchen islands and breakfast bars for an ideal seating posture. Constructed with premium solid wood legs and reinforced bracing to provide a safe and stable foundation that supports up to 120 kg. Soft upholstered cushioning combined with a contoured low-back design ensures maximum comfort during long family meals or social gatherings. The sleek mid-century modern aesthetic adds a sophisticated touch to your kitchen decor while the compact design saves valuable floor space. Comes as a complete kit with easy-to-follow instructions and all necessary tools included for a quick assembly in under fifteen minutes. Specifications Brand GARVEE Seat Height 66.5 cm (approx. 26.2 inches) Material Solid Wood Legs & Upholstered Fabric Style Mid-Century Modern / Contemporary Suitability Kitchen Island, Breakfast Bar, Home Bar Refresh Your Kitchen Decor Today Enhance your home with a blend of comfort and timeless style. The GARVEE Modern Upholstered Bar Stools are the perfect addition to any stylish British kitchen. Order your set today and dine in comfort!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/5_77c49457-e141-4415-8280-35105fad58f2.jpg?v=1779177882",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/2_ef125221-7066-4510-ae32-ab7d30f8dde6.jpg?v=1779176895",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/7_3777c99a-258a-49c3-9389-d684c2595576.jpg?v=1779177942",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71yAZ4MOHaL_94bff4e0-f96d-42da-9cc9-742b982591a6.jpg?v=1776322385",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Gemini_Generated_Image_xx7jdzxx7jdzxx7j_1.png?v=1779176877",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Gemini_Generated_Image_yt8xgzyt8xgzyt8x.png?v=1779176878",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Gemini_Generated_Image_hpg6ibhpg6ibhpg6.png?v=1779177611"
+      ],
+      "sku": "PPG_34KFFM59",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-bar-stools-262-upholstered-wood-kitchen-brown-ppg_34kffm59?variant=55632809230409",
+        "price": "89.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

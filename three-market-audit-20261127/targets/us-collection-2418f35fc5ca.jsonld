@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.garvee.com/collections/utv-atv-tires#webpage",
+      "url": "https://www.garvee.com/collections/utv-atv-tires",
+      "name": "UTV ATV Tires",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      }
+    }
+  ]
+}

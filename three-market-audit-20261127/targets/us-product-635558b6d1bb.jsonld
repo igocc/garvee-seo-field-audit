@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkxzj6h#webpage",
+      "url": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkxzj6h",
+      "name": "Garvee Heavy Duty 5oz Weed Barrier, 4ft x 250ft Landscape Fabric",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkxzj6h#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkxzj6h#product",
+      "name": "Garvee Heavy Duty 5oz Weed Barrier, 4ft x 250ft Landscape Fabric",
+      "url": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkxzj6h",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkxzj6h#webpage"
+      },
+      "description": "GARVEE weed barrier fabric, also a geotextile fabric, features premium material and a solid structure to withstand various weather conditions for long-lasting use, effectively inhibit weed or grass growth, and avoid direct sunlight. It is a great helper to thrive your plants and reduce soil erosion. Easy to Install Step 1: Remove weed and rake smoothly Step 2: Place the fabric (the plush surface faces down) around existing plants or cut holes for plants to grow Step 3: For better use, you can use it with garden staples to hold the fabric in place Step 4: You may cover the space area with bark, mulch or decorative stones Large Weed Barrier The weed barrier fabric measures 6ft x 300ft, large enough to cover 1800 square feet. As a result, you will not worry about your plants being disturbed by pesky weeds. In addition, excellent tear-proof and easily cut performance will provide you with high convenience. Soil-friendly Polypropylene The landscaping fabric is composed of high-quality woven polypropylene fabric, high density in 3.2oz, which is weatherproof, lightweight, and corrosion-proof can last for a long time uses. Excellent Permeability Our garden fabric is designed to let air and water through; thus, it can conserve your soil's humidity, saving your water time but keeping water not being puddled on the top of the fabric. Specifications Brand GARVEE Product Dimensions 250FT*4FT Item Weight ‎27 pounds",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61R3cx_1WgL.jpg?v=1718889896",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61jIckG-fyL.jpg?v=1718889896",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81m_Qf0H7SL_d43ed993-1502-4bb2-9f9c-1e052096b5af.jpg?v=1718889896",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81_vAIONCVL_37bbecf1-5b9d-4b38-9aaf-4c778e875c16.jpg?v=1718889897",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81fwCcQIedL_09db8cd3-883f-4198-bebc-06ef478a4976.jpg?v=1718889897",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81OwSUiYjvL_a9159234-1f5a-4289-b7ba-5a5e984ee664.jpg?v=1718889897",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81XxZKBkwoL_15499856-3110-4c9f-94e9-a9af001eea17.jpg?v=1718889897"
+      ],
+      "sku": "PHO_0XKXZJ6H",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkxzj6h?variant=49451080909113",
+        "price": "86.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

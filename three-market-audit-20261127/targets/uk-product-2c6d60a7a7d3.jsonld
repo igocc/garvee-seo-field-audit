@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-2person-outdoor-hammock-heavy-duty-patio-pho_356ea3wv#webpage",
+      "url": "https://garvee.co.uk/products/garvee-2person-outdoor-hammock-heavy-duty-patio-pho_356ea3wv",
+      "name": "Garvee 2 Person Outdoor Hammock with Stand, Heavy Duty Portable Double Hammock for Patio Backyard Garden Beach, Adjustable Steel Stand, Blue",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-2person-outdoor-hammock-heavy-duty-patio-pho_356ea3wv#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-2person-outdoor-hammock-heavy-duty-patio-pho_356ea3wv#product",
+      "name": "Garvee 2 Person Outdoor Hammock with Stand, Heavy Duty Portable Double Hammock for Patio Backyard Garden Beach, Adjustable Steel Stand, Blue",
+      "url": "https://garvee.co.uk/products/garvee-2person-outdoor-hammock-heavy-duty-patio-pho_356ea3wv",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-2person-outdoor-hammock-heavy-duty-patio-pho_356ea3wv#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* Image Styles - Margins significantly reduced for tighter spacing */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Spacing Tightened */ .garvee-product-section { margin-bottom: 20px; } /* Image Caption Styles */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* Heading Styles */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* Feature List Flexbox */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; } /* Key Details List Styling - Tightened Spacing */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 6px; line-height: 1.5; } /* Table Styles */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Transform your garden or patio into a relaxing retreat with this heavy-duty two-person hammock and stand. Premium 2-Person Outdoor Hammock with Heavy-Duty Stand Create the ultimate relaxation spot in your garden, patio, or conservatory with the GARVEE 2-Person Outdoor Hammock. Expertly designed to accommodate two adults comfortably, this premium hammock comes complete with a robust, heavy-duty steel stand. Whether you are enjoying a sunny afternoon reading a book, taking a weekend nap, or simply lounging under the stars, this freestanding hammock provides the perfect blend of luxurious comfort and reliable support without the need for perfectly spaced trees. Exceptional Comfort & Structural Stability Spacious Design Generously proportioned to easily accommodate two adults, providing an incredibly comfortable and supportive lounging experience for you and a partner. Durable Construction Constructed from premium, weather-resistant materials and supported by a heavy-duty steel frame, ensuring long-lasting performance in any British garden. Fully Portable The highly practical, freestanding design allows you to effortlessly relocate the hammock from a sunny patio to a shaded lawn or a weekend camping trip. The easily adjustable heavy-duty steel stand ensures you can always find the perfect height and tension. Adjustable Support & Versatile Placement Experience tailored comfort with the highly intelligent adjustable steel frame. The stand features multiple hook settings, allowing you to completely customise the height and tension of the bed to suit your personal lounging preference. Because it is entirely freestanding, you are not restricted by your garden layout. Set it up on your decking, position it by the pool, or take it to the beach; this versatile hammock adapts perfectly to your chosen environment. Arrives complete with a remarkably simple assembly system, allowing you to set up your new relaxation space in mere minutes. Key Details Manufactured with a highly robust, powder-coated steel frame that provides exceptional resistance against rust and corrosion during unpredictable British weather conditions. Features a generously sized, premium fabric hammock bed that comfortably supports two adults simultaneously with a massive combined weight capacity of 204 kilograms (450 pounds). Engineered with a highly practical adjustable hook system that allows you to easily modify the height and tension of the hammock bed for a completely personalised lounging experience. Designed for absolute convenience with an incredibly straightforward, tool-free assembly process that allows you to set up or dismantle the entire structure in just a few minutes. The highly versatile and portable freestanding design means you can effortlessly move your relaxation area from the patio to the lawn without relying on perfectly spaced trees. Specifications Brand GARVEE Product Type 2-Person Hammock with Stand Frame Material Heavy-Duty Powder-Coated Steel Weight Capacity 204 kg (450 lbs) Adjustability Multi-Level Hook System Ideal For Gardens, Patios, Beaches, Camping Elevate Your Outdoor Living Today Invest in a premium lounging experience that beautifully combines exceptional comfort with robust structural support. The GARVEE 2-Person Hammock is the ultimate addition to any outdoor space. Order yours today and start relaxing in style!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71bhk8J-I0L.jpg?v=1776322367",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/91z51HvH1NL.jpg?v=1776322367",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/912WSjvR_RL.jpg?v=1776322367",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/91Q8-mdPb1L.jpg?v=1776322367",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/7164JH4lLdL.jpg?v=1776322367",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71tltaYrtZL.jpg?v=1776322367",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81z40ygQ9zL.jpg?v=1776322367",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71GAvYZCZEL.jpg?v=1776322367"
+      ],
+      "sku": "PHO_356EA3WV",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-2person-outdoor-hammock-heavy-duty-patio-pho_356ea3wv?variant=55632809001033",
+        "price": "74.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "market": "CA",
+    "sampled_E4_product_slug_literals": 14,
+    "found_in_all_initial_response_bytes": 0,
+    "found_in_E3_full_serialized_DOM_including_scripts": 0,
+    "e0_sha256": "a7ce1f6cae336cae35735b30b6d6563b0d19187e3a0b09e7d019cf183c33b459",
+    "e3_sha256": "bbb5951b7c6c1f3adbe9e70e02f4702830e363d69dcdc98f5ea6b5fa408e383c",
+    "e4_sha256": "38c69ea77281983bd3122fc1bd26f8dea0cf58e5b5f15dda4500b80abe090b7f",
+    "scope": "Literal slug occurrence; not a decoder for every possible embedded encoding and not proof of all product fields or visible cards."
+  },
+  {
+    "market": "UK",
+    "sampled_E4_product_slug_literals": 35,
+    "found_in_all_initial_response_bytes": 0,
+    "found_in_E3_full_serialized_DOM_including_scripts": 0,
+    "e0_sha256": "42fdae9c1a7f5c92484964468874e218efbb0373553db0424766efa0c49bb658",
+    "e3_sha256": "268bed4db29f53542d8481a86effbf4fc138db51483c9a620c56a64e09e40286",
+    "e4_sha256": "f7307d6bf8329c5196949795e8a7e94b3870976bbda7a6a95274c505b842039e",
+    "scope": "Literal slug occurrence; not a decoder for every possible embedded encoding and not proof of all product fields or visible cards."
+  },
+  {
+    "market": "US",
+    "sampled_E4_product_slug_literals": 11,
+    "found_in_all_initial_response_bytes": 11,
+    "found_in_E3_full_serialized_DOM_including_scripts": 11,
+    "e0_sha256": "ec8306e732d28a5c4e13dcbe2b5ec761ed0d11c6e057e5a8199e885d68cf4ddf",
+    "e3_sha256": "395d8ba86f8dc4c2e96b15fc39c396e6b78b94d3fb8bf21c9229896a6417331a",
+    "e4_sha256": "978b7d31e7f4992a2a3b9d1321126a611cae86334dc1a9fdc6fc18797c8e6d93",
+    "scope": "Literal slug occurrence; not a decoder for every possible embedded encoding and not proof of all product fields or visible cards."
+  }
+]

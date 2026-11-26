@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-superior-6-disposable-outdoor-gas-ppg-34jkhnfe#webpage",
+      "url": "https://www.garvee.com/products/garvee-superior-6-disposable-outdoor-gas-ppg-34jkhnfe",
+      "name": "Garvee Superior 6-Disposable Outdoor Gas Grill – Stainless Steel & Cast Iron – Side Disposable – Large Warming Rack – Storage Cabinet – Heavy-Duty BBQ for Patio, Backyard, Family Gatherings –",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-superior-6-disposable-outdoor-gas-ppg-34jkhnfe#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-superior-6-disposable-outdoor-gas-ppg-34jkhnfe#product",
+      "name": "Garvee Superior 6-Disposable Outdoor Gas Grill – Stainless Steel & Cast Iron – Side Disposable – Large Warming Rack – Storage Cabinet – Heavy-Duty BBQ for Patio, Backyard, Family Gatherings –",
+      "url": "https://www.garvee.com/products/garvee-superior-6-disposable-outdoor-gas-ppg-34jkhnfe",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-superior-6-disposable-outdoor-gas-ppg-34jkhnfe#webpage"
+      },
+      "description": "/* 基础容器 */ .garvee-aplus-container { font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif; color: #2D3748; line-height: 1.6; max-width: 1000px; margin: 0 auto; padding: 16px; box-sizing: border-box; } .garvee-aplus-container *, .garvee-aplus-container *::before, .garvee-aplus-container *::after { box-sizing: border-box; } /* 标题体系 */ .garvee-main-title { font-size: clamp(1.4rem, 3.2vw, 2rem); font-weight: 800; color: #1A365D; text-align: center; margin: 0 0 16px 0; line-height: 1.3; } .garvee-sub-title { font-size: clamp(1.2rem, 2.5vw, 1.5rem); font-weight: 700; color: #1A365D; text-align: center; margin: 32px 0 20px 0; } /* 通用图片样式 */ .garvee-img { width: 100%; height: auto; display: block; border-radius: 8px; } /* 1. Hero 主图模块 */ .garvee-hero-module { margin-bottom: 32px; text-align: center; } .garvee-hero-desc { font-size: 0.98rem; color: #4A5568; margin-top: 16px; text-align: justify; } /* 2. 三列卖点卡片网格 */ .garvee-grid-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 32px; } .garvee-card { background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 16px; display: flex; flex-direction: column; } .garvee-card h4 { color: #1A365D; font-size: 1.05rem; font-weight: 700; margin: 14px 0 8px 0; } .garvee-card p { font-size: 0.9rem; color: #4A5568; margin: 0; } /* 3. 核心卖点列表 */ .garvee-bullets-list { list-style: none; padding: 20px; margin: 0 0 32px 0; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; } .garvee-bullets-list li { position: relative; padding-left: 28px; margin-bottom: 14px; font-size: 0.95rem; color: #2D3748; } .garvee-bullets-list li:last-child { margin-bottom: 0; } .garvee-bullets-list li::before { content: \"✓\"; position: absolute; left: 0; top: 0; color: #2B6CB0; font-weight: bold; font-size: 1.1rem; } /* 4. 规格参数表格 */ .garvee-table { width: 100%; border-collapse: collapse; border-radius: 8px; overflow: hidden; border: 1px solid #E2E8F0; margin-bottom: 16px; } .garvee-table td { padding: 12px 16px; font-size: 0.92rem; border-bottom: 1px solid #E2E8F0; } .garvee-table tr:last-child td { border-bottom: none; } .garvee-table tr:nth-child(odd) { background-color: #FFFFFF; } .garvee-table tr:nth-child(even) { background-color: #F8FAFC; } .garvee-table tr td:first-child { font-weight: 700; color: #1A365D; width: 35%; background-color: rgba(43, 108, 176, 0.03); } /* 移动端响应式 */ @media screen and (max-width: 800px) { .garvee-grid-3col { grid-template-columns: 1fr; gap: 16px; } .garvee-table td { padding: 10px 12px; font-size: 0.88rem; } .garvee-table tr td:first-child { width: 45%; } } 60,000 Total BTU 6-Burner Propane Gas Grill with Side Burner & Enclosed Cabinet Command your outdoor kitchen with our high-output 60,000 Total BTU Propane Gas Grill. Featuring 6 stainless steel main burners (48,000 BTU) and a 12,000 BTU side burner, this heavy-duty barbecue grill delivers rapid, even heat distribution across a spacious cooking area with an integrated warming rack. Built with thick steel, a high-temperature powder coating, an enclosed bottom cabinet with a locked propane tank slot, and foldable side tables, it provides ultimate storage and stability for big family banquets, patio parties, and year-round backyard grilling. 60,000 Total BTU Output 6 main stainless steel burners (48,000 BTU) plus a 12,000 BTU side burner with piezo ignition for instant, high-heat searing. Large Surface & Warming Rack Extra-large heat-resistant cooking grates serve large crowds effortlessly, while the raised rack keeps cooked items warm and ready. Enclosed Storage & Fold Shelves Includes a double-door cabinet with a gas cylinder holder, collapsible side shelves, and 4 caster wheels (2 locking) for easy mobility. Powerful 60,000 Total BTU Heat Output: Features 6 stainless steel main burners delivering 48,000 BTUs plus a dedicated 12,000 BTU side burner, ensuring swift, uniform heat distribution and precise flame control. Heavy-Duty Steel Frame & Heat Retention: Constructed from thick structural steel with high-temperature powder coating for weather-proof durability. Overall dimension measures 55.51\" L x 18.89\" W x 42.52\" H. Spacious Cooking Surface & Warming Rack: Accommodates large batches of burgers, steaks, and veggies simultaneously. The elevated warming rack keeps finished dishes hot without overcooking. Ample Storage & Smooth 4-Wheel Cart: Designed with an enclosed lower cabinet containing a secure gas tank bracket, foldable side prep shelves, and 4 universal wheels (2 locking casters) for steady placement. Hassle-Free Assembly & Quick Cleanup: Includes an upgraded screw hardware pack for straightforward setup and a pull-out grease drip tray for effortless post-barbecue maintenance. Product Specifications Total Heat Output 60,000 BTU (48,000 BTU Main + 12,000 BTU Side Burner) Burner Configuration 6 Stainless Steel Main Burners + 1 Side Burner Overall Dimensions 55.51\" L x 18.89\" W x 42.52\" H Frame Material Heavy-Duty Steel with High-Temp Powder Coating Ignition Type Piezoelectric Instant Ignition Storage & Features Enclosed Double-Door Cabinet, Tank Bracket, Foldable Shelves Grease Management Pull-Out Drip Tray Mobility 4 Universal Caster Wheels (2 Lockable) Recommended Settings Backyard Patio, Lawn, Courtyard, Family Banquets, Outdoor Camping",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp3a3zdcey.jpg?v=1779368947",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp8fo21tiq.jpg?v=1779368948",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpf_8_pp12.jpg?v=1779368946",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpytddzrzf.jpg?v=1779368946",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp12qj2r3h.jpg?v=1779368947",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpfcspel0b.jpg?v=1779368947",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpjbbuob0m.jpg?v=1779368948",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp69j5qsip.jpg?v=1779368947"
+      ],
+      "sku": "PPG_34JKHNFE",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-superior-6-disposable-outdoor-gas-ppg-34jkhnfe?variant=53314821882169",
+        "price": "411.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

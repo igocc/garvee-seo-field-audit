@@ -1,0 +1,71 @@
+{
+  "at": "2026-11-26T22:23:29.864424+00:00",
+  "counts": [
+    {
+      "page_type": "content",
+      "status": "None",
+      "isPublished": "True",
+      "count": 12
+    },
+    {
+      "page_type": "policy",
+      "status": "None",
+      "isPublished": "True",
+      "count": 16
+    },
+    {
+      "page_type": "support",
+      "status": "None",
+      "isPublished": "True",
+      "count": 10
+    },
+    {
+      "page_type": "campaign",
+      "status": "None",
+      "isPublished": "True",
+      "count": 6
+    },
+    {
+      "page_type": "collection",
+      "status": "None",
+      "isPublished": "None",
+      "count": 148
+    },
+    {
+      "page_type": "article",
+      "status": "None",
+      "isPublished": "True",
+      "count": 64
+    },
+    {
+      "page_type": "blog",
+      "status": "None",
+      "isPublished": "None",
+      "count": 14
+    },
+    {
+      "page_type": "content",
+      "status": "None",
+      "isPublished": "False",
+      "count": 1
+    },
+    {
+      "page_type": "product",
+      "status": "ACTIVE",
+      "isPublished": "None",
+      "count": 150
+    }
+  ],
+  "publication_flags_needing_review": [
+    {
+      "market": "US",
+      "sample_id": "us-content-1c4fc10e676f",
+      "page_type": "content",
+      "url": "https://www.garvee.com/pages/news-room",
+      "status": null,
+      "isPublished": false,
+      "backend_at": "2026-11-26T18:36:40.258930+00:00"
+    }
+  ],
+  "scope": "Product status and content isPublished flags only; not a proof of every market/publication relationship."
+}

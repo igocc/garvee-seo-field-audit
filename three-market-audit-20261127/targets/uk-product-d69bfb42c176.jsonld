@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-4-items-4-tire-wheel-pau-3m3ke7jq#webpage",
+      "url": "https://garvee.co.uk/products/garvee-4-items-4-tire-wheel-pau-3m3ke7jq",
+      "name": "Garvee 4 Items 4 Tire Wheel Dolly Car, Premium Manganese Steel,  2721 Kg(6000 Lbs) Capacity, Heavy Duty, Antiskid & Recessed Design, 360° Rotatable Wheels, Silver",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-4-items-4-tire-wheel-pau-3m3ke7jq#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-4-items-4-tire-wheel-pau-3m3ke7jq#product",
+      "name": "Garvee 4 Items 4 Tire Wheel Dolly Car, Premium Manganese Steel,  2721 Kg(6000 Lbs) Capacity, Heavy Duty, Antiskid & Recessed Design, 360° Rotatable Wheels, Silver",
+      "url": "https://garvee.co.uk/products/garvee-4-items-4-tire-wheel-pau-3m3ke7jq",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-4-items-4-tire-wheel-pau-3m3ke7jq#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 15px; /* 图片下方间距从20px缩小至15px */ display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 25px; /* 模块下方间距从40px缩小至25px */ } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 15px; /* 文案下方间距从20px缩小至15px */ color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 8px; /* 标题内边距微调 */ margin-top: 20px; /* 标题上方间距从30px缩小至20px */ margin-bottom: 15px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); /* 微调卡片间距 */ margin-bottom: 20px; /* 卡片下方间距从30px缩小至20px */ background-color: #f9f9f9; padding: 15px; /* 卡片内边距从20px缩小至15px */ border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 10px; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 10px; /* 表格内边距缩小 */ } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } .garvee-product-description img { margin-bottom: 10px; } } Effortlessly reposition heavy vehicles in your garage or workshop with our robust tyre dolly set. Premium Heavy-Duty Vehicle Tyre Dolly Set - 2721 kg (6000 lbs) Capacity Elevate your automotive maintenance and garage organisation with the GARVEE Heavy-Duty Tyre Dolly Set. Engineered for professional mechanics and home automotive enthusiasts alike, this premium set of four dollies boasts a massive combined load capacity of 2721 kg (6000 lbs). Constructed from highly durable manganese steel, it provides unparalleled strength and absolute reliability when manoeuvring cars, trucks, or trailers into tight spaces. Unrivalled Strength & Manoeuvrability Solid Manganese Steel Crafted from premium manganese steel, delivering vastly superior durability, impact resistance, and load-bearing capacity when compared to standard carbon steel alternatives. Massive Weight Capacity Each individual dolly can safely handle up to 680 kg, offering an impressive combined total capacity of 2721 kg that perfectly accommodates heavy SUVs and pickup trucks. 360° Swivel Castors Equipped with premium multi-directional swivel wheels, including highly responsive quick-stop foot brakes, allowing for precise, single-person vehicle positioning. The concave design and anti-skid surface ensure your vehicle's tyres remain securely anchored during transit. Enhanced Stability & Safety Focused Moving heavy vehicles single-handedly requires absolute confidence in your equipment. The GARVEE tyre dollies feature a specially engineered concave centre that naturally cradles the tyre curve, completely preventing sideways slippage. Combined with an advanced anti-skid surface and round-head grip studs, this intelligent design ensures your car remains firmly planted on the dollies, providing a highly secure platform for effortless repositioning around the workshop floor without damaging your tyres. Premium multi-directional swivel castors glide smoothly over concrete floors, allowing for precise vehicle positioning. Key Details Manufactured from exceptionally high-grade manganese steel to provide vastly superior structural strength and long-term impact resistance compared to standard carbon steel alternatives on the market. Each individual tyre dolly is meticulously engineered to safely support an impressive 680 kilograms, allowing a full set of four to effortlessly transport large family SUVs, vans, and heavy pickup trucks up to 2721 kilograms. Fitted with heavy-duty, 360-degree rotating swivel castors that glide exceptionally smoothly across solid concrete floors, enabling a single person to manoeuvre an entire vehicle into tight workshop corners. An intelligently recessed, concave platform works in perfect harmony with a highly textured anti-skid surface to guarantee the vehicle tyres remain firmly and securely positioned without any risk of slipping. The comprehensive set includes four fully assembled wheeled platforms, making it immediately ready for extensive garage reorganisation, classic car restoration projects, or professional automotive storage applications. Specifications Brand GARVEE Product Type Heavy-Duty Tyre Dolly Set Colour Silver Material Premium Manganese Steel Load Capacity (Single Dolly) 680 kg (1500 lbs) Total Load Capacity (Set of 4) 2721 kg (6000 lbs) Castor Diameter 7.6 cm (3 inches) Package Includes 4 x Smooth Panel Tyre Dollies Transform Your Garage Space Today Take the immense physical strain out of moving heavy vehicles. The GARVEE Tyre Dolly Set provides the uncompromising strength, safety, and smooth mobility required for any demanding automotive task. Order your set today and experience genuinely effortless vehicle positioning!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_1_9ff9ae94-fa30-4fbb-b5e6-0501b242cb30.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_2_86dcb139-b306-4a84-a11d-4f8323ce0d30.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_7_1b8edf79-1c5a-4cce-80fb-a8edd45f5513.jpg?v=1776673156",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_3_e287dcdb-c2f2-4828-8a28-0a8a651a6091.jpg?v=1776673156",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_4_1896d0ae-6fa3-4ec5-a0cb-e56a4c701698.jpg?v=1776673156",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_5_d63fbe3a-7a99-4ca5-9de4-f107f7306d1b.jpg?v=1776673156",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_6_d5c0e2d9-747f-4629-a63c-043a42ec40a6.jpg?v=1776673156"
+      ],
+      "sku": "PAU_3M3KE7JQ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-4-items-4-tire-wheel-pau-3m3ke7jq?variant=55546484359241",
+        "price": "91.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

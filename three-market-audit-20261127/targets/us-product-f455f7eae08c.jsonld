@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-gift-card#webpage",
+      "url": "https://www.garvee.com/products/garvee-gift-card",
+      "name": "GARVEE Gift Card",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-gift-card#product-group"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-gift-card#variant-garvee-gift-card-100",
+      "name": "GARVEE Gift Card — 110.00",
+      "sku": "garvee-gift-card-100",
+      "isVariantOf": {
+        "@id": "https://www.garvee.com/products/garvee-gift-card#product-group"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688238905",
+        "price": "110.0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-gift-card#variant-garvee-gift-card-200",
+      "name": "GARVEE Gift Card — 225.00",
+      "sku": "garvee-gift-card-200",
+      "isVariantOf": {
+        "@id": "https://www.garvee.com/products/garvee-gift-card#product-group"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688271673",
+        "price": "225.0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-gift-card#variant-garvee-gift-card-300",
+      "name": "GARVEE Gift Card — 340.00",
+      "sku": "garvee-gift-card-300",
+      "isVariantOf": {
+        "@id": "https://www.garvee.com/products/garvee-gift-card#product-group"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688304441",
+        "price": "340.0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-gift-card#variant-garvee-gift-card-1000",
+      "name": "GARVEE Gift Card — $1120.00",
+      "sku": "garvee-gift-card-1000",
+      "isVariantOf": {
+        "@id": "https://www.garvee.com/products/garvee-gift-card#product-group"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688337209",
+        "price": "1120.0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "ProductGroup",
+      "@id": "https://www.garvee.com/products/garvee-gift-card#product-group",
+      "name": "GARVEE Gift Card",
+      "url": "https://www.garvee.com/products/garvee-gift-card",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-gift-card#webpage"
+      },
+      "description": "DESCRIPTION Give the Gift of Choice with GARVEE! Shopping for someone who loves home upgrades, garage projects, outdoor living, or everyday essentials? Give them the freedom to choose what they really need with a GARVEE Gift Card. Whether it's for family, friends, or someone special, a GARVEE Gift Card makes every occasion more special. BLACK FRIDAY GIFT CARD BONUS Buy More, Get More! Enjoy extra value with every qualifying gift card purchase: Pay $100, Get $110 in Total Value Pay $200, Get $225 in Total Value Pay $300, Get $340 in Total Value Pay $1,000, Get $1,120 in Total Value Promotional Period: November 9–26, 2026 GIFT CARD DELIVERY Your GARVEE Gift Card details will be sent to the email address provided at checkout. Please make sure your email address is correct and check your inbox after completing your purchase. TERMS & CONDITIONS This promotion is valid from November 9 through November 26, 2026. Limit one gift card per denomination per customer during the promotional period. Customers may purchase one gift card of each available denomination. Gift card details will be delivered via email to the address provided at checkout. Purchased gift card balances and promotional bonus amounts are subject to their respective terms and applicable laws. Gift card redemption is subject to GARVEE's gift card policy. Discount code compatibility and other promotional restrictions may apply. For assistance with your GARVEE Gift Card, please contact our Customer Support team. Give More. Get More. Gift GARVEE!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/c9904d50-0a4f-44ae-bfe1-889fc6521a09.png?v=1794887627"
+      ],
+      "variesBy": [
+        "denomination"
+      ],
+      "hasVariant": [
+        {
+          "@id": "https://www.garvee.com/products/garvee-gift-card#variant-garvee-gift-card-100"
+        },
+        {
+          "@id": "https://www.garvee.com/products/garvee-gift-card#variant-garvee-gift-card-200"
+        },
+        {
+          "@id": "https://www.garvee.com/products/garvee-gift-card#variant-garvee-gift-card-300"
+        },
+        {
+          "@id": "https://www.garvee.com/products/garvee-gift-card#variant-garvee-gift-card-1000"
+        }
+      ]
+    }
+  ]
+}

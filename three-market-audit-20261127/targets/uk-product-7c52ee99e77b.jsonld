@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-heavy-duty-non-slip-motorcycle-pho-13zguq48#webpage",
+      "url": "https://garvee.co.uk/products/garvee-heavy-duty-non-slip-motorcycle-pho-13zguq48",
+      "name": "Garvee 90x45x7.6cm Black Heavy Duty Rubber Threshold Ramp 1135kg Capacity Non Slip Three Channel Wire Cover for Motorcycles Cars and Wheelchairs",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-heavy-duty-non-slip-motorcycle-pho-13zguq48#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-heavy-duty-non-slip-motorcycle-pho-13zguq48#product",
+      "name": "Garvee 90x45x7.6cm Black Heavy Duty Rubber Threshold Ramp 1135kg Capacity Non Slip Three Channel Wire Cover for Motorcycles Cars and Wheelchairs",
+      "url": "https://garvee.co.uk/products/garvee-heavy-duty-non-slip-motorcycle-pho-13zguq48",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-heavy-duty-non-slip-motorcycle-pho-13zguq48#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* 图片样式 - 极致缩紧下间距 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* 板块间距极致缩紧 */ .garvee-product-section { margin-bottom: 20px; } /* 图片标题样式 */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* 标题样式 */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* 特性列表布局 */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; flex-direction: column; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; font-size: 0.95em; } /* Key Details 列表样式：极致收紧 */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 4px; line-height: 1.4; } /* 规格表格样式 */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 手机端优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Effortlessly bridge kerbs, door thresholds, and driveways with this highly durable rubber loading ramp, designed for ultimate daily accessibility. Heavy-Duty Rubber Threshold Ramp for Reliable Access Effortlessly bridge kerbs, door thresholds, steps, and driveway edges with this robust rubber loading ramp. Meticulously engineered for motorcycles, wheelchairs, mobility scooters, and heavy vehicles, it serves as an ideal access solution for both residential and commercial environments. Crafted from high-density recycled rubber, this industrial-grade ramp guarantees exceptional stability and long-lasting performance in any British climate, making it the perfect choice for year-round outdoor use. Exceptional Safety and Durability High Load Capacity Supports an impressive load of up to 1134.0 kg (2500.0 lbs), providing rock-solid stability for cars, SUVs, and heavy mechanical equipment. Triple Cable Protection Features three integrated hollow channels underneath to safely route wires and hoses, effectively eliminating hazardous tripping risks. Anti-Slip Traction Designed with a deep-treaded surface and honeycomb structural base to deliver superior grip for tyres and footwear, even during heavy rain. Features deep-treaded anti-slip surfaces and integrated cable channels to ensure maximum safety and hazard-free cable management. Tool-Free Installation and Smart Drainage Deploying your new access ramp is remarkably quick and straightforward, requiring absolutely no tools or complex drilling thanks to its intelligent one-piece modular design. The lightweight, portable construction means it can be positioned in seconds and easily stored away when not required. Furthermore, the built-in hollow channels act as a highly efficient drainage system, ensuring that surface water flows away rapidly to keep the ramp dry, safe, and completely skid-free during adverse weather conditions. Highly versatile and easily deployed across driveways, loading bays, and public spaces to instantly improve accessibility for everyone. Key Details Expertly manufactured from high-density recycled rubber, this industrial-grade ramp is inherently weatherproof and strongly resists cracking, deformation, and corrosion to guarantee years of reliable service in any outdoor environment. Capable of safely supporting immense weights of up to 1134.0 kg (2500.0 lbs), the heavy-duty structure provides a highly stable and secure transition for wheelchairs, mobility scooters, and even large domestic vehicles. The intelligent underside design incorporates three spacious cable management channels, allowing you to neatly organise and protect vital wires or hoses whilst completely removing dangerous tripping hazards from your garage or workshop floor. Optimised for kerbs and steps featuring a 7.6 cm rise, the precisely engineered dimensions ensure a completely seamless and jolt-free transition for both pedestrian traffic and wheeled vehicles across standard thresholds. Designed for ultimate user convenience, the modular one-piece construction allows for instant deployment without the need for professional installation, making it highly suitable for temporary events, care homes, and permanent driveway access. Specifications Type Heavy-Duty Rubber Threshold Ramp Material High-Density Recycled Rubber Weight Capacity 1134.0 kg (2500.0 lbs) Rise Height 7.6 cm Special Features Triple Cable Management, Anti-Slip Tread, Drainage Channels Ideal For Driveways, Kerbs, Doorways, Workshops, Public Spaces Upgrade Your Accessibility Today Upgrade your property's access with this all-weather, high-capacity rubber kerb ramp. It is the definitive solution where exceptional safety, robust durability, and everyday convenience perfectly align. Order yours today and ensure completely smooth, hazard-free transitions for years to come!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmplt3x_e7h.jpg?v=1779352366",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmprap2mno4.jpg?v=1779352366",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpraebi1d7.jpg?v=1779352366",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmptebomp0x.jpg?v=1779352366",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp14tvh2q6.jpg?v=1779352365",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpgxzltd9j.jpg?v=1779352365",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp1k24m9dp.jpg?v=1779352365"
+      ],
+      "sku": "PHO_13ZGUQ48",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-heavy-duty-non-slip-motorcycle-pho-13zguq48?variant=55694564786249",
+        "price": "52.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

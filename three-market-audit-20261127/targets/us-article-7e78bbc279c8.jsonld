@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/heat-pump-vs-mini-split-are-they-actually-different-1#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/heat-pump-vs-mini-split-are-they-actually-different-1",
+      "name": "Heat Pump vs. Mini Split: Are They Actually Different?",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/heat-pump-vs-mini-split-are-they-actually-different-1#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/heat-pump-vs-mini-split-are-they-actually-different-1#article",
+      "headline": "Heat Pump vs. Mini Split: Are They Actually Different?",
+      "url": "https://www.garvee.com/blogs/buying-guides/heat-pump-vs-mini-split-are-they-actually-different-1",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/heat-pump-vs-mini-split-are-they-actually-different-1#webpage"
+      },
+      "datePublished": "2026-11-17T02:43:40Z",
+      "dateModified": "2026-11-25T05:21:26Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/mini_split_air_conditioner.jpg?v=1794883501"
+    }
+  ]
+}

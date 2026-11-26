@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-garveelife-pool-vacuum-powerful-suction-pho-134ol06z/reviews#webpage",
+      "url": "https://www.garvee.com/products/garvee-garveelife-pool-vacuum-powerful-suction-pho-134ol06z/reviews",
+      "name": "GARVEE - Quality Tools & Home Essentials",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      }
+    }
+  ]
+}

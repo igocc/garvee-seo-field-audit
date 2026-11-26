@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-dining-set-36x167x372-metal-black-kitchen-phk_368v6wbh#webpage",
+      "url": "https://garvee.co.uk/products/garvee-dining-set-36x167x372-metal-black-kitchen-phk_368v6wbh",
+      "name": "Garvee Dining Set with Metal Wine Rack Kitchen Bar Table and Chairs Furniture Unit 99x54x20 cm Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-dining-set-36x167x372-metal-black-kitchen-phk_368v6wbh#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-dining-set-36x167x372-metal-black-kitchen-phk_368v6wbh#product",
+      "name": "Garvee Dining Set with Metal Wine Rack Kitchen Bar Table and Chairs Furniture Unit 99x54x20 cm Black",
+      "url": "https://garvee.co.uk/products/garvee-dining-set-36x167x372-metal-black-kitchen-phk_368v6wbh",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-dining-set-36x167x372-metal-black-kitchen-phk_368v6wbh#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 5px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 5px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 5px; background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; font-size: 16px; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Enhance your kitchen dining efficiency with a professional bar table dining set featuring a sleek black finish and an integrated metal wine rack housing layout. Professional Space-Saving Dining Solution for Modern Kitchens, Studios and Bar Zones Optimise your household dining configuration and space organisation with the GARVEE Kitchen Dining Set. Specifically designed for professional property staging, contemporary domestic breakfast bars, commercial studio apartments, and hospitality entertainment lounges, this robust table and stool furniture unit provides a clean and versatile dining housing solution. Enclosed within space-efficient **99cm x 54cm x 20cm** parameters for seamless tracking and placement, its reinforced wood-metal construction and professional black finish ensure a sleek professional look while providing a stable, maintenance-free structural tool. Industrial Grade Quality & Smart Functional Storage Integrated Wine Rack Organisation Features an advanced built-in steel wire hanger layout that allows you to keep your stemware and wine bottles professional and organised directly beneath the countertop. Reinforced Steel Structural Frame Expertly crafted with heavy-duty metal support bars and thickened panels that ensure absolute structural integrity and professional-grade weight stability during intensive daily operation. Tuck-Away Nesting Tool Equipped with low-profile stools engineered to slide completely beneath the table profile to keep your floor footprint professional, providing a vital tool for space optimization and property maintenance. The high-strength steel chassis frame and professional black finish provide a professional and organised solution for modern property maintenance. Reliable Performance for Domestic and Commercial Lounge Staging This heavy-duty kitchen bar set is more than just a simple dining table; it is a vital tool for professional layout engineering and efficient space maintenance. Unlike standard flimsy flat-pack furniture sets that wobble and warp under moisture, the reinforced steel alloy legs and water-resistant scratch-proof laminate are engineered for long-term daily intensive use. Its sophisticated monochromatic black tone ensures it fits perfectly next to your modern kitchen island or studio apartment partitions, providing a professional aesthetic while performing a vital role in your layout organisation. Achieve ultimate organisation and modern minimalism with a high-strength space-saving kitchen dining set designed for modern domestic and professional environments. Details Features a high-quality reinforced solid wood and steel chassis with a professional matte black finish, providing a durable and scratch-resistant housing solution for modern kitchen organisation. Specifically engineered with an integrated high-capacity metal wine rack layout and space-saving under-table stool storage to ensure an organised solution for beverage tracking and efficient layout management. Constructed with professional-grade thickened panels and a robust structural iron frame to ensure exceptional structural integrity and professional-grade stability against heavy dining loads. Equipped with user-friendly floor-protective non-slip footpads and a maintenance-free wipeable surface, providing a stable tool for effortless cleaning handling and professional-grade property maintenance. Compact 99cm x 54cm x 20cm structural parameters serve as a vital tool for space-efficient under-counter or narrow corner alignment, performing a vital role in your kitchen maintenance and professional interior design. Specifications Brand GARVEE Type Compact Kitchen Dining Set / Bar Table with Stools Material Heavy-Duty E1 Solid Wood Composite & Powder-Coated Carbon Steel Frame Storage Profile Dimensions 99 cm x 54 cm x 20 cm Colour Professional Textured Black Utility Configuration Built-in Wire Wine Holder & Glass Stemware Rack Tool Layout Application Home Kitchen, Studio Apartment Breakfast Bar, Dining Room Corner, Cafe Bistro Staging, Office Breakroom",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71U48R8MPfL.jpg?v=1776322782",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71p22Y2FlXL.jpg?v=1776322782",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81GRp3gB3cL.jpg?v=1776322782",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71cCpHgGGRL.jpg?v=1776322782",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81P3sZMha2L.jpg?v=1776322783",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71n4ePrtziL.jpg?v=1776322782",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71Z5n6Cbr2L.jpg?v=1776322784",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/61rZ275B6gL.jpg?v=1776322783"
+      ],
+      "sku": "PHK_368V6WBH",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-dining-set-36x167x372-metal-black-kitchen-phk_368v6wbh?variant=55632813686857",
+        "price": "101.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

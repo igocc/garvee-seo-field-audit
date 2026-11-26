@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/blogs/buying-guides/is-a-cordless-snow-blower-worth-it-for-canadian-homeowners#webpage",
+      "url": "https://www.garvee.ca/blogs/buying-guides/is-a-cordless-snow-blower-worth-it-for-canadian-homeowners",
+      "name": "Is a Cordless Snow Blower Worth It for Canadian Homeowners? Costs, Benefits & Buying Tips",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/blogs/buying-guides/is-a-cordless-snow-blower-worth-it-for-canadian-homeowners#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.ca/blogs/buying-guides/is-a-cordless-snow-blower-worth-it-for-canadian-homeowners#article",
+      "headline": "Is a Cordless Snow Blower Worth It for Canadian Homeowners? Costs, Benefits & Buying Tips",
+      "url": "https://www.garvee.ca/blogs/buying-guides/is-a-cordless-snow-blower-worth-it-for-canadian-homeowners",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/blogs/buying-guides/is-a-cordless-snow-blower-worth-it-for-canadian-homeowners#webpage"
+      },
+      "datePublished": "2026-05-27T06:03:26Z",
+      "dateModified": "2026-05-27T06:03:29Z",
+      "image": "https://cdn.shopify.com/s/files/1/0966/1825/0528/articles/Is_a_Cordless_Snow_Blower_Worth_It_for_Canadian_Homeowners_5af8c8b3-8ac6-4218-bd1f-6acdeb835fbb.jpg?v=1779861809"
+    }
+  ]
+}

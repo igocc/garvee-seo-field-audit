@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-spacious-metal-bird-cage-with-open-play-top-pps-339gedfj#webpage",
+      "url": "https://www.garvee.com/products/garvee-spacious-metal-bird-cage-with-open-play-top-pps-339gedfj",
+      "name": "Garvee Spacious Metal Bird Cage with Open Play Top – Large Parrot Cage on Rolling Stand – Easy-Clean Slide-Out Tray – Ideal for Budgies, Parakeets, Cockatiels, Finches – Black, 45.5x45.5x100.5cm",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-spacious-metal-bird-cage-with-open-play-top-pps-339gedfj#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-spacious-metal-bird-cage-with-open-play-top-pps-339gedfj#product",
+      "name": "Garvee Spacious Metal Bird Cage with Open Play Top – Large Parrot Cage on Rolling Stand – Easy-Clean Slide-Out Tray – Ideal for Budgies, Parakeets, Cockatiels, Finches – Black, 45.5x45.5x100.5cm",
+      "url": "https://www.garvee.com/products/garvee-spacious-metal-bird-cage-with-open-play-top-pps-339gedfj",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-spacious-metal-bird-cage-with-open-play-top-pps-339gedfj#webpage"
+      },
+      "description": "40 Inch Large Bird Cage with Rolling Stand – Spacious, Durable & Safe for Parakeets, Cockatiels, Lovebirds, Budgies, and More High-quality Construction: Crafted from Sturdy steel wire with a powder-coated, oxidation-resistant finish, this bird cage ensures long-lasting durability and safety for your feathered companions. Flexible Open-Top Design: The cage features an innovative open-top with a secure wooden perch, allowing your birds to perch outside the cage and enjoy natural sunlight, promoting healthy behavior and bonding. Effortless Mobility: Equipped with a detachable rolling stand and four 360° swivel, lockable wheels, you can easily move the cage indoors or outdoors. The stand includes a convenient storage shelf for seeds, cleaning tools, and toys. Easy Maintenance: A slide-out, water-resistant tray and a metal grate keep your birds separated from waste, ensuring a clean and hygienic environment. All parts are easy to assemble with included hardware, illustrated instructions, and an assembly video. Thoughtful Details: Designed for pet parents, the cage includes two sturdy handles for easy lifting, front doors with secure entrances, and side feeding doors for quick refilling of seed and water. Secure locks prevent escapes and keep your birds safe. Spacious & Versatile: The extra-large 101cm (40 inch) interior offers ample space for multiple birds, perches, and toys, making it ideal for parakeets, cockatiels, lovebirds, budgies, conures, and other small birds. Give your birds a stylish, secure, and comfortable home. This bird cage combines functionality, durability, and effortless mobility—perfect for bird lovers who want the best for their pets. Appropriate for both indoor and outdoor use, it seamlessly fits into any home or aviary setup.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpqm3qcy1v.jpg?v=1776421037",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp2pk0lyw2.jpg?v=1776421038",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpiw6mez7p.jpg?v=1776751914",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp_71w_cvi.jpg?v=1776751914",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp4i4jg_f4.jpg?v=1776751914",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmptlm4po7e.jpg?v=1776751914",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpsm30a1r9.jpg?v=1776751914",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpzoh3w6ip.jpg?v=1776751914"
+      ],
+      "sku": "PPS_339GEDFJ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-spacious-metal-bird-cage-with-open-play-top-pps-339gedfj?variant=52299518345529",
+        "price": "79.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

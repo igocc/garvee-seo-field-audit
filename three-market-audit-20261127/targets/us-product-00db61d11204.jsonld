@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-ride-on-car-licensed-maserati-ptg-334a8f7a#webpage",
+      "url": "https://www.garvee.com/products/garvee-ride-on-car-licensed-maserati-ptg-334a8f7a",
+      "name": "Garvee Ride - P Series: 12V Battery Powered Motorized Car for Kids with Remote Control, Spring Suspension, Double Doors, Bright Lights, 4 Wheel Electric Vehicle, Pink",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-ride-on-car-licensed-maserati-ptg-334a8f7a#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-ride-on-car-licensed-maserati-ptg-334a8f7a#product",
+      "name": "Garvee Ride - P Series: 12V Battery Powered Motorized Car for Kids with Remote Control, Spring Suspension, Double Doors, Bright Lights, 4 Wheel Electric Vehicle, Pink",
+      "url": "https://www.garvee.com/products/garvee-ride-on-car-licensed-maserati-ptg-334a8f7a",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-ride-on-car-licensed-maserati-ptg-334a8f7a#webpage"
+      },
+      "description": "Cool Licensed Maserati Design - Modeling the realistic GranCabrio appearance, GARVEE kids riding on car looks exactly like a real vehicle and appeal to the little kids age 3+ years old. Under the design of vivid color and sleek outlook, kids will surly get interested in the car with unparalleled happy time. Two Control Modes - The children can control the electric car by themselves. If your kid is smaller or in an emergency while driving, you can control the car by remote control to avoid accidents. This electric vehicle is also equipped with a seatbelt and door locks to ensure your child's driving safety. Realistic Driving Experience - The ride maserati car for kids restores the appearance of a real car, equipped with 12V high-quality UL-certified motor power unit that provides stable current output on various terrains, as well as free control of high and low speeds (2-4.5Km/h). Durable & Stable Construction - Made of premium PP and iron, our ride on car features this sturdy and stable construction to hold one kid weight up to 77 lbs and longer serving time. 4 suspension tires further enhance the total load-carrying capacity while ensuring a smooth and stable driving experience. A Gift For Kids - GARVEE kids ride on car is a perfect gift for children' birthdays, Christmas. Give your child a cool car, can play with friends and be more happy and active. It has some colors to choose, suitable for girls/boys aged 3-8 years old.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/exec-6aa55b97-e658-4c0d-9a5f-9c024e8600d9.png?v=1794475222",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17454144173004725.jpg?v=1765414920",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17454144204383108.jpg?v=1765414920",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17454144189175570.jpg?v=1765414920",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17454144126911982.jpg?v=1765414920",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17454144155634695.jpg?v=1765414920",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17454144141535451.jpg?v=1765414920",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17454144099554675.jpg?v=1758619211"
+      ],
+      "sku": "PTG_334A8F7A",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-ride-on-car-licensed-maserati-ptg-334a8f7a?variant=50723303194937",
+        "price": "189.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

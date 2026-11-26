@@ -1,0 +1,14 @@
+{
+  "status": "conditional_draft",
+  "url": "https://garvee.co.uk/collections/kitchen-islands-carts",
+  "pending": [
+    "候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。",
+    "不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。",
+    "退货、运费、评论、库存与促销条件未获充分证据时不补造。",
+    "列表成员、排序与分页作用域需按当前页面状态绑定；未把导航、推荐区或整库商品冒充主列表。"
+  ],
+  "source_sha256": "7667db4e9d5db9455e81861a2dd4fd423925fe313509ba6c2d509fbe0d587a9c",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

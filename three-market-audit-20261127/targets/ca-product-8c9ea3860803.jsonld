@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-white-queen-pu-leather-upholstered-pho-11ata87n#webpage",
+      "url": "https://www.garvee.ca/products/garvee-white-queen-pu-leather-upholstered-pho-11ata87n",
+      "name": "Garvee White Queen PU Leather Upholstered Bed Frame with 4 Storage Drawers, Adjustable Headboard, Sturdy Wooden Slats, No Box Spring Required, Easy Assembly",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-white-queen-pu-leather-upholstered-pho-11ata87n#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-white-queen-pu-leather-upholstered-pho-11ata87n#product",
+      "name": "Garvee White Queen PU Leather Upholstered Bed Frame with 4 Storage Drawers, Adjustable Headboard, Sturdy Wooden Slats, No Box Spring Required, Easy Assembly",
+      "url": "https://www.garvee.ca/products/garvee-white-queen-pu-leather-upholstered-pho-11ata87n",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-white-queen-pu-leather-upholstered-pho-11ata87n#webpage"
+      },
+      "description": "Sturdy Support for Deep Sleep: Rest easy on a queen bed frame supported by 12 robust wooden slats, designed to hold up to 800 pounds. With EVA sponge strips to minimize noise, you can finally say goodbye to those pesky creaks and enjoy uninterrupted slumber. Reliable and Comfortable PU Leather: The headboard and footboard of the bed frame are made of stain and scratch-resistant PU leather with soft foam cushion. Quality anti-scratch PU leather keeps your bed protected, providing a soothing surface for restful sleep.In addition, the simple and elegant vertical pattern design adds unique charm to your bedroom, creating a unique and attractive atmosphere. Height-Adjustable Headboard: Tailor your comfort with a headboard that adjusts to your preferred height, fitting 6-12 inch mattresses like a glove. The steady footboard keeps everything in place, ensuring sweet dreams without any midnight mattress movements. Clever Storage Solution: Ditch the clutter with four spacious drawers that provide more storage than a standard chest! Equipped with smooth-rolling wheels, these drawers make organizing your essentials a walk in the park, plus the perforated bottom keeps smaller items neat. Easy Assembly and Friendly Support: Setting up your new bed frame is as easy as pie—everything you need is included with clear instructions for a hassle-free assembly. Need help? Our friendly customer service team is just a message away, ready to assist you within 24 hours. Specifications Size Queen Special Feature No Box Spring Needed Color White Finish Type Oil Rubbed Included Components Installation Manual Brand Garvee Assembly Required Yes UPC 198723464695 Item Weight 104 pounds .aplus_module STANDARD_PRODUCT_ATTRIBUTES h3{ margin-bottom: 10px; } .responsive-table { border-collapse: collapse; width: 100%; margin-bottom: 20px; } .responsive-table td { border: 1px solid #ddd; padding: 8px; text-align: left; } .responsive-table tr:nth-child(odd) { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) { background-color: #E6E6E6; } .responsive-table tr:hover { background-color: #DDDDDD; } @media screen and (max-width: 800px) { .responsive-table td { box-sizing: border-box; width: 100%; text-align: left; padding: 10px; } .responsive-table tr:nth-child(odd) td { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) td { background-color: #E6E6E6; } .responsive-table tr:hover td { background-color: #DDDDDD; } } .aplus_module{ margin-bottom:24px; } .aplus_module img{ width:100%; } .aplus_module h1,h2,h3,h4,h5,h6{ margin:0 !important; } .count_imgs_wrap{ display:flex; } .count_imgs_wrap>div{ flex: 1; margin-right: 30px; } .count_imgs_wrap>div:last-child { margin-right: 0; } @media screen and (max-width:800px){ .count_imgs_wrap{ flex-direction: column; } .count_imgs_wrap>div{ margin-right: 0; } .count_imgs{ display:flex; justify-content: center; } .count_imgs>img{ width:auto; max-width:100%; } } .img_floatleft{ display:flex; justify-content:space-between; } .leftwrap{ flex:3; display:flex; } .lefttext{ margin:0 30px; } .lefttext>ul{ padding:0; } .lefttext>ul>li{ padding-bottom:18px; } .rightwrap{ flex:1; } .rightwrap_inner{ border-left:1px solid #dddddd; padding-left:30px; } .rightwrap_inner>ul{ background-color: white; padding:18px 32px; border-radius: 8px; } @media screen and (max-width:800px){ .img_floatleft{ flex-direction: column; } .leftwrap{ flex-direction: column; flex: initial; } .leftimage{ display:flex; justify-content: center; } .leftimage>img{ max-width:100%; width:auto; } .lefttext{ margin:0; } .lefttext>ul{ padding-left:32px; } .rightwrap{ flex: initial; } .rightwrap_inner{ border-left:0; padding-left:0; } .rightwrap_inner>ul{ padding-right:0; } }",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81uz1jMU4RL.jpg?v=1758253992",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71p1Me6JRjL.jpg?v=1758253992",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81RJ9aZ5VxL.jpg?v=1758253992",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/91KK0KKUn8L.jpg?v=1758253992",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/810ZmvxywwL.jpg?v=1758253992",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81OFRwsbqbL.jpg?v=1758253992",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81drn41UEtL.jpg?v=1758253992",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/810t7-7DM1L.jpg?v=1758253992",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81CCInxlrrL.jpg?v=1758253992"
+      ],
+      "sku": "PHO_11ATA87N",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-white-queen-pu-leather-upholstered-pho-11ata87n?variant=50715401519392",
+        "price": "350.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/how-tos/how-to-organize-a-small-metal-shed-without-blocking-the-door#webpage",
+      "url": "https://www.garvee.com/blogs/how-tos/how-to-organize-a-small-metal-shed-without-blocking-the-door",
+      "name": "How to Organize a Small Metal Shed Without Blocking the Door",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/how-tos/how-to-organize-a-small-metal-shed-without-blocking-the-door#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/how-tos/how-to-organize-a-small-metal-shed-without-blocking-the-door#article",
+      "headline": "How to Organize a Small Metal Shed Without Blocking the Door",
+      "url": "https://www.garvee.com/blogs/how-tos/how-to-organize-a-small-metal-shed-without-blocking-the-door",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/how-tos/how-to-organize-a-small-metal-shed-without-blocking-the-door#webpage"
+      },
+      "datePublished": "2026-11-18T06:25:43Z",
+      "dateModified": "2026-11-25T05:21:26Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/metal_shed.jpg?v=1794983144"
+    }
+  ]
+}

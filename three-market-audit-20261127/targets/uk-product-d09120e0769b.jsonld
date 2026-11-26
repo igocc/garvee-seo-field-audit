@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-lawn-leveling-rake-30x10-steel-garden-golf-farm-ppg_337weye6#webpage",
+      "url": "https://garvee.co.uk/products/garvee-lawn-leveling-rake-30x10-steel-garden-golf-farm-ppg_337weye6",
+      "name": "Garvee Lawn Leveling Rake 76 x 25 cm Steel Garden Soil Leveler Tool for Golf Turf and Backyard Grass Green",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-lawn-leveling-rake-30x10-steel-garden-golf-farm-ppg_337weye6#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-lawn-leveling-rake-30x10-steel-garden-golf-farm-ppg_337weye6#product",
+      "name": "Garvee Lawn Leveling Rake 76 x 25 cm Steel Garden Soil Leveler Tool for Golf Turf and Backyard Grass Green",
+      "url": "https://garvee.co.uk/products/garvee-lawn-leveling-rake-30x10-steel-garden-golf-farm-ppg_337weye6",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-lawn-leveling-rake-30x10-steel-garden-golf-farm-ppg_337weye6#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Achieve a professional-standard lawn with our heavy-duty 76 x 25 cm soil leveling rake. Professional 76 x 25 cm Steel Lawn Leveling Rake Say goodbye to uneven grass and unsightly dips with the GARVEE Lawn Leveling Rake. Engineered for both professional groundskeepers and home garden enthusiasts, this tool is designed to distribute top-dressing materials like sand, soil, and compost with absolute precision. Whether you are prepping a world-class golf green or restoring your family backyard, this heavy-duty leveler ensures a perfectly flat surface for healthier, more beautiful turf growth. Built for Durability & Ease of Use Wide Leveling Plate The 76 x 25 cm base covers more ground in less time, making it easy to fill in low spots and create a uniform surface across large lawns. 180-Degree Swivel Joint Features a flexible swivel neck that allows the rake head to stay flat on the ground at various angles, providing smooth and effortless operation. Industrial Steel Strength Constructed from thickened steel with a rust-proof powder finish, this rake is built to withstand the rigours of outdoor farm and garden work. The ergonomic long handle and flexible joint allow you to level large areas with minimal back strain. Master Your Garden Maintenance A beautiful lawn starts with a level foundation. This professional-grade soil leveler makes it easy to maintain premium turf without the need for heavy machinery. The ergonomic long handle provides excellent leverage and reduces the need for constant bending, protecting your back during long sessions. Perfect for spreading new topsoil, leveling out pet damage, or preparing a smooth bed before laying new sod or sowing seeds. Tough, powder-coated finish ensures your tool remains rust-free and reliable throughout the gardening seasons. Key Details 76 x 25 cm plate fills in dips and low spots with sand or soil effortlessly. Thickened steel with a professional powder coating for ultimate rust resistance. Extended length allows for comfortable use and covers large areas quickly. 180-degree rotation enables easy maneuvering around trees and landscaping. Essential for golf courses, sports pitches, farm prep, and home garden restoration. Specifications Brand GARVEE Plate Dimensions 76 x 25 cm (30 x 10 in) Material High-Strength Powder-Coated Steel Joint Type 180-Degree Multi-Angle Swivel Colour Green Application Sand, Soil, Compost, Top-Dressing Upgrade Your Turf Today Don't settle for a bumpy lawn. The GARVEE Lawn Leveling Rake gives you the professional control needed for a championship-quality finish. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81b5Nj8sZuL_9eae1473-c9c8-4e3e-beaa-e2e234958b00.jpg?v=1764566222",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/619-RLQfDZL_60ec0c42-fe70-4fb1-8eff-0e7b73bdf60b.jpg?v=1764566222",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71xdqty46HL_d97bca97-8ee1-4aed-a1d4-46dd6756af72.jpg?v=1764566222",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/811oAfaxd_L.jpg?v=1764566222",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71adL-CCYEL_9107b7aa-ac21-4b93-8726-9a114e36cfac.jpg?v=1764566223",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/714k3bexJOL_7d94ba58-36d3-403b-a950-b0f813c29ff9.jpg?v=1764566222",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/51cKE4ylxQL_bed33842-6618-4736-8c0e-908b3a21031e.jpg?v=1764566222"
+      ],
+      "sku": "PPG_337WEYE6",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-lawn-leveling-rake-30x10-steel-garden-golf-farm-ppg_337weye6?variant=54932941602889",
+        "price": "25.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

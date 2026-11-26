@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/14000btu-white-portable-air-conditioner-pho_10i2j5vv#webpage",
+      "url": "https://www.garvee.com/products/14000btu-white-portable-air-conditioner-pho_10i2j5vv",
+      "name": "Garvee Portable Air Conditioner with Cooling and Dehumidification Function,14000 BTU Portable AC Suitable for 700 Sq.Ft Air Cooler with a Remote Control Function Easy Movement",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/14000btu-white-portable-air-conditioner-pho_10i2j5vv#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/14000btu-white-portable-air-conditioner-pho_10i2j5vv#product",
+      "name": "Garvee Portable Air Conditioner with Cooling and Dehumidification Function,14000 BTU Portable AC Suitable for 700 Sq.Ft Air Cooler with a Remote Control Function Easy Movement",
+      "url": "https://www.garvee.com/products/14000btu-white-portable-air-conditioner-pho_10i2j5vv",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/14000btu-white-portable-air-conditioner-pho_10i2j5vv#webpage"
+      },
+      "description": "Multifunctional Modes: Designed to provide cooling, dehumidification, and air circulation to improve indoor comfort. Convenient Control: Usually equipped with a digital LED display on the unit and a remote control for easy adjustment of settings, such as temperature, timer, and fan speed. Performance: Cooling capacity varies by model (commonly ranging from 10,000 to 14,000 BTU) and is designed to cover specific square footage areas. Portability: Features wheels or a compact, lightweight design to allow for easy movement between rooms, often including a window installation kit for the exhaust hose. Additional Features: Often includes a 24-hour timer, sleep mode for quieter operation at night, and an auto-swing function to ensure even air distribution. Specifications Brand GARVEE Model Portable Air Conditioner Cooling Capacity ‎14000 BTU Special Feature ‎Portable, Remote control Voltage ‎115 Volts ~ Noise Level ‎53 dB Floor Area 750 Square Feet Product Dimensions ‎13.1 x 17.2 x 27.7 inches Item Weight 63.8 pounds .aplus_module STANDARD_PRODUCT_ATTRIBUTES h3{ margin-bottom: 10px; } .responsive-table { border-collapse: collapse; width: 100%; margin-bottom: 20px; } .responsive-table td { border: 1px solid #ddd; padding: 8px; text-align: left; } .responsive-table tr:nth-child(odd) { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) { background-color: #E6E6E6; } .responsive-table tr:hover { background-color: #DDDDDD; } @media screen and (max-width: 800px) { .responsive-table td { box-sizing: border-box; width: 100%; text-align: left; padding: 10px; } .responsive-table tr:nth-child(odd) td { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) td { background-color: #E6E6E6; } .responsive-table tr:hover td { background-color: #DDDDDD; } } .aplus_module{ margin-bottom:24px; } .aplus_module img{ width:100%; } .aplus_module h1,h2,h3,h4,h5,h6{ margin:0 !important; } .count_imgs_wrap{ display:flex; } .count_imgs_wrap>div{ flex: 1; margin-right: 30px; } .count_imgs_wrap>div:last-child { margin-right: 0; } @media screen and (max-width:800px){ .count_imgs_wrap{ flex-direction: column; } .count_imgs_wrap>div{ margin-right: 0; } .count_imgs{ display:flex; justify-content: center; } .count_imgs>img{ width:auto; max-width:100%; } } .img_floatleft{ display:flex; justify-content:space-between; } .leftwrap{ flex:3; display:flex; } .lefttext{ margin:0 30px; } .lefttext>ul{ padding:0; } .lefttext>ul>li{ padding-bottom:18px; } .rightwrap{ flex:1; } .rightwrap_inner{ border-left:1px solid #dddddd; padding-left:30px; } .rightwrap_inner>ul{ background-color: white; padding:18px 32px; border-radius: 8px; } @media screen and (max-width:800px){ .img_floatleft{ flex-direction: column; } .leftwrap{ flex-direction: column; flex: initial; } .leftimage{ display:flex; justify-content: center; } .leftimage>img{ max-width:100%; width:auto; } .lefttext{ margin:0; } .lefttext>ul{ padding-left:32px; } .rightwrap{ flex: initial; } .rightwrap_inner{ border-left:0; padding-left:0; } .rightwrap_inner>ul{ padding-right:0; } }",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1746691259261.png?v=1774251186",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/4565.jpg?v=1779346167",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/813LHs4k8XL._AC_SX679_746683b5-7b87-47d6-b928-afdd1a79f6d1.jpg?v=1774866678",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71mKdXJU3pL._AC_SX679_2d742490-5514-4f79-b242-7985c673e1ba.jpg?v=1775012127",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81uBLdleB8L._AC_SX679_cedc954e-59bc-42e3-912e-fcc02e43edfb.jpg?v=1775012127",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81f_bdZ_LIL._AC_SX679_1a1dc72d-12e7-4b56-b510-85b1a3baa7a4.jpg?v=1775012127",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71KZVJd0y7L._AC_SX679_4618b057-1df2-4d7e-a2d1-faecc8e77ff4.jpg?v=1775012127",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71M1Axs0w3L._AC_SX679_f29c4d4d-ca1f-4923-be68-6dcad0684c7f.jpg?v=1775012127"
+      ],
+      "sku": "PHO_10I2J5VV",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/14000btu-white-portable-air-conditioner-pho_10i2j5vv?variant=49447428686137",
+        "price": "369.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

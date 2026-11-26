@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-2-cu-ft-double-glass-pho-12wn5d0q#webpage",
+      "url": "https://www.garvee.ca/products/garvee-2-cu-ft-double-glass-pho-12wn5d0q",
+      "name": "Garvee 2 Cu.FT Double Glass Door Fridge, LED, Adjustable Shelves",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-2-cu-ft-double-glass-pho-12wn5d0q#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-2-cu-ft-double-glass-pho-12wn5d0q#product",
+      "name": "Garvee 2 Cu.FT Double Glass Door Fridge, LED, Adjustable Shelves",
+      "url": "https://www.garvee.ca/products/garvee-2-cu-ft-double-glass-pho-12wn5d0q",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-2-cu-ft-double-glass-pho-12wn5d0q#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-section { margin-bottom: 40px; } .garvee-product-image { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } } Experience modern cooling convenience with the Garvee Double Glass Door Fridge Garvee 2 Cu.FT Double Glass Door Fridge: Perfect Cooling Solution Elevate your storage capabilities with our sleek and efficient double glass door refrigerator. Designed for convenience and performance, it's the ideal solution for your cooling needs. Why Choose Garvee? Efficient Cooling System Advanced temperature control system maintaining optimal cooling between 32-53.6°F for perfect preservation. Thoughtful Design Double glass doors for easy access and LED lighting to illuminate your stored items perfectly. Quality Assured ETL & DOE certified, ensuring reliable performance and energy efficiency for long-term use. Smart design meets superior functionality Features That Matter Combining 2 Cu.FT storage capacity with adjustable shelves and modern LED lighting, this fridge offers versatility and convenience in a compact design. Key Features 2 Cu.FT storage capacity in a space-saving design Temperature range of 32-53.6°F for optimal cooling Convenient double glass door access Energy-efficient LED lighting Adjustable shelves for flexible storage ETL & DOE certified for safety and efficiency Compact size perfect for any space Specifications Brand Garvee Capacity 2 Cubic Feet Number of Doors 2 Temperature Range 32-53.6°F Item Weight 70.5 pounds Certification ETL & DOE Certified Package Includes 1 x Double Glass Door Refrigerator",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71gH5oaih6L.jpg?v=1790754178",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71JjflCjy1L.jpg?v=1790754178",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71ljOX2fEeL.jpg?v=1790754178",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71m5TN0SrbL.jpg?v=1790754178",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71u5kSgTldL.jpg?v=1790754178",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81lj5t7BXHL.jpg?v=1790754178",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71Dqzir4dlL.jpg?v=1790754178"
+      ],
+      "sku": "PHO_12WN5D0Q",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-2-cu-ft-double-glass-pho-12wn5d0q?variant=67600450519328",
+        "price": "872.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

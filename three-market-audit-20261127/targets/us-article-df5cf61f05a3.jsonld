@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories#webpage",
+      "url": "https://www.garvee.com/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories",
+      "name": "GARVEE Launches 2026 Black Friday Sale With Up to 60% Off Across Six Shopping Categories",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories#article",
+      "headline": "GARVEE Launches 2026 Black Friday Sale With Up to 60% Off Across Six Shopping Categories",
+      "url": "https://www.garvee.com/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories#webpage"
+      },
+      "datePublished": "2026-11-20T10:00:00Z",
+      "dateModified": "2026-11-25T09:48:18Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/b53823a645287de94c1ec19cab1bf6e9.webp?v=1795600098"
+    }
+  ]
+}

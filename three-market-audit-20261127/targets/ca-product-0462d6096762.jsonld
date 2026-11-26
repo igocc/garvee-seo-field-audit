@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-43-to-60-4000-lbs-pau-0hkxmtwy#webpage",
+      "url": "https://www.garvee.ca/products/garvee-43-to-60-4000-lbs-pau-0hkxmtwy",
+      "name": "Garvee 43\" 2000lbs Fork lift attachments, Clamp on Pallet Forks, Heavy Duty Quick Attach Bucket Fork for Tractor Bucket Loader Skid Steer with Adjustable Stabilizer Bar (13\"-23\")",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-43-to-60-4000-lbs-pau-0hkxmtwy#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-43-to-60-4000-lbs-pau-0hkxmtwy#product",
+      "name": "Garvee 43\" 2000lbs Fork lift attachments, Clamp on Pallet Forks, Heavy Duty Quick Attach Bucket Fork for Tractor Bucket Loader Skid Steer with Adjustable Stabilizer Bar (13\"-23\")",
+      "url": "https://www.garvee.ca/products/garvee-43-to-60-4000-lbs-pau-0hkxmtwy",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-43-to-60-4000-lbs-pau-0hkxmtwy#webpage"
+      },
+      "description": "Specifications .responsive-table { border-collapse: collapse; width: 100%; margin-bottom: 20px; } .responsive-table td { border: 1px solid #ddd; padding: 8px; text-align: left; } .responsive-table tr:nth-child(odd) { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) { background-color: #E6E6E6; } .responsive-table tr:hover { background-color: #DDDDDD; } @media screen and (max-width: 600px) { .responsive-table, .responsive-table td { display: block; } .responsive-table td { box-sizing: border-box; width: 100%; text-align: left; padding: 10px; overflow: hidden; text-overflow: ellipsis; white-space: normal; } .responsive-table tr { display: flex; flex-wrap: wrap; } .responsive-table tr td:first-child { width: 40%; } .responsive-table tr td:last-child { width: 60%; } } Brand GARVEE Size ‎‎‎‎‎‎‎‎43 Inch Maximum Weight Capacity ‎‎‎‎‎‎‎2000 lbs Crossbar adjustment size 13-23\" Color ‎Black Material ‎Iron Power Source ‎Manual Product Dimensions ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎44.49 x 13.19 x 3.94 inches Item Weight ‎‎‎‎‎‎‎‎‎‎‎‎‎58.9 pounds Included Components ‎‎‎‎‎‎‎‎‎‎‎‎‎‎‎Clamp on pallet forks",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/1500_lbs_43_in-01_067bd606-e8f9-45a9-b25d-2b51e8e1635d.jpg?v=1758254109",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/1500_lbs_43_in-05_248d7467-7edf-4098-bb37-9ec7f95197a9.jpg?v=1758254109",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/1500_lbs_43_in-02_1c7d8ce5-7c8a-41bf-bc04-6e2d43c9561c.jpg?v=1758254109",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/1500_lbs_43_in-03_0ac2aedc-3d35-43f1-a17b-de7f6789a941.jpg?v=1758254110",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/1500_lbs_43_in-06_bfe4fe20-1f36-4886-8491-fe7c9d187893.jpg?v=1758254109",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/1500_lbs_43_in-07_ad8c24c5-7e7d-4fef-bcb3-ae911c24be85.jpg?v=1758254109",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/1500_lbs_43_in-04_2fcc46b2-035d-4559-ae95-9df13d33e57e.jpg?v=1758254109"
+      ],
+      "sku": "PAU_0HKXWOWR",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-43-to-60-4000-lbs-pau-0hkxmtwy?variant=50715415150880",
+        "price": "207.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

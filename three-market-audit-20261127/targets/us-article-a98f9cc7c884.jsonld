@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/how-tos/canopy-weights-how-to-secure-a-pop-up-canopy#webpage",
+      "url": "https://www.garvee.com/blogs/how-tos/canopy-weights-how-to-secure-a-pop-up-canopy",
+      "name": "Canopy Weights: How to Secure a Pop-Up Canopy",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/how-tos/canopy-weights-how-to-secure-a-pop-up-canopy#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/how-tos/canopy-weights-how-to-secure-a-pop-up-canopy#article",
+      "headline": "Canopy Weights: How to Secure a Pop-Up Canopy",
+      "url": "https://www.garvee.com/blogs/how-tos/canopy-weights-how-to-secure-a-pop-up-canopy",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/how-tos/canopy-weights-how-to-secure-a-pop-up-canopy#webpage"
+      },
+      "datePublished": "2026-10-30T09:30:39Z",
+      "dateModified": "2026-11-05T04:01:46Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/pop_up_canopy.jpg?v=1793352640"
+    }
+  ]
+}

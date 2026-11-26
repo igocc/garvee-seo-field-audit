@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/cheap-home-improvement-ideas-boost-your-homes-value-on-a-budget#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/cheap-home-improvement-ideas-boost-your-homes-value-on-a-budget",
+      "name": "Cheap Home Improvement Ideas Boost Your Home's Value on a Budget",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/cheap-home-improvement-ideas-boost-your-homes-value-on-a-budget#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/cheap-home-improvement-ideas-boost-your-homes-value-on-a-budget#article",
+      "headline": "Cheap Home Improvement Ideas Boost Your Home's Value on a Budget",
+      "url": "https://www.garvee.com/blogs/buying-guides/cheap-home-improvement-ideas-boost-your-homes-value-on-a-budget",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/cheap-home-improvement-ideas-boost-your-homes-value-on-a-budget#webpage"
+      },
+      "datePublished": "2024-10-29T07:23:56Z",
+      "dateModified": "2026-11-05T03:57:22Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/100_520x500_501e207d-a456-491d-a26d-bf5c2a56e0c6.jpg?v=1741253736"
+    }
+  ]
+}

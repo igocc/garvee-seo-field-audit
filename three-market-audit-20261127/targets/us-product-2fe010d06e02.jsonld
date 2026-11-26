@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-automotive-engine-creeper-400-lbs-pae-33saxfgg#webpage",
+      "url": "https://www.garvee.com/products/garvee-automotive-engine-creeper-400-lbs-pae-33saxfgg",
+      "name": "Garvee Automotive Creeper - Adjustable Height (49\"-76\"), 400 lbs Heavy-Duty Foldable Garage Creeper with 6 Swivel Casters, Padded Deck, and Tool Pouch for Mechanics and Lifted Automotive Repair, Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-automotive-engine-creeper-400-lbs-pae-33saxfgg#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-automotive-engine-creeper-400-lbs-pae-33saxfgg#product",
+      "name": "Garvee Automotive Creeper - Adjustable Height (49\"-76\"), 400 lbs Heavy-Duty Foldable Garage Creeper with 6 Swivel Casters, Padded Deck, and Tool Pouch for Mechanics and Lifted Automotive Repair, Black",
+      "url": "https://www.garvee.com/products/garvee-automotive-engine-creeper-400-lbs-pae-33saxfgg",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-automotive-engine-creeper-400-lbs-pae-33saxfgg#webpage"
+      },
+      "description": ".garvee-section h1, .garvee-section h2, .garvee-section h3 { color: #2c3e50; margin-top: 0; } .garvee-section .product-title { text-align: center; font-size: 32px; margin-bottom: 18px; color: #e74c3c; } .garvee-section .feature-row { display: flex; margin-bottom: 16px; align-items: center; flex-wrap: wrap; } .garvee-section .feature-row:nth-child(even) { flex-direction: row-reverse; } .garvee-section .feature-image { flex: 1; min-width: 220px; padding: 5px; } .garvee-section .feature-content { flex: 1; min-width: 220px; padding: 5px 12px; } .garvee-section .feature-image img { width: 100%; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.07); } .garvee-section .image-caption { font-style: italic; color: #666; margin: 6px 0; text-align: center; font-size: 16px; font-weight: 500; } .garvee-section .features { background-color: #f9f9f9; padding: 16px; border-radius: 8px; margin-bottom: 18px; box-shadow: 0 2px 4px rgba(0,0,0,0.07); } .garvee-section .features h2 { color: #e74c3c; margin-bottom: 12px; } .garvee-section .features ul { padding-left: 20px; } .garvee-section .features li { margin-bottom: 8px; position: relative; } .garvee-section .features li:before { content: \"馃崷\"; position: absolute; left: -22px; } .garvee-section .cta-button { display: block; background-color: #e74c3c; color: white; padding: 11px 20px; text-decoration: none; font-size: 18px; font-weight: bold; border-radius: 5px; transition: background-color 0.3s; text-align: center; margin: 22px auto; max-width: 220px; } .garvee-section .cta-button:hover { background-color: #c0392b; } .garvee-section .specifications { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-size: 15px; } .garvee-section .specifications td { border: 1px solid #ddd; padding: 7px; text-align: left; } .garvee-section .specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-section .feature-row, .garvee-section .feature-row:nth-child(even) { flex-direction: column; } .garvee-section .feature-image, .garvee-section .feature-content { width: 100%; min-width: 0; padding: 5px 0; } } Enhanced Comfort & Convenient Tool Storage Features a thick, cushioned platform and an attached tool pouch, providing superior comfort and easy access to repair essentials during long maintenance tasks. Adjustable Height & Multi-Angle Design Offers flexible height adjustment (49–76 inches) and three angle positions, enabling comfortable, strain-free work on lifted trucks, Jeeps, pickups, and engine bays. Heavy-Duty Stability & Durable Construction Built from 3mm thick steel with a stable H-shaped base and reinforced bolts, supporting up to 400 lbs with minimal wobble and a rust-resistant black finish for lasting durability. Smooth & Secure Mobility Equipped with five swivel casters, including two lockable brakes, allowing effortless movement and stable positioning for safe, precise work under vehicles. Specifications Brand Garvee Item Type Name Engine Creeper Color Black Height Adjustment Range 49\" – 76\" Load Capacity 400lbs Angle Settings 3 adjustable positions Item Weight 72.8 pounds",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpdvef6l9l.jpg?v=1785224620",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpn5hsh3a7.jpg?v=1785224621",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpe1pclazr.jpg?v=1785224621",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp0ib_0dwb.jpg?v=1785224620",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp8mlwktiz.jpg?v=1785224621",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpmkcuk536.jpg?v=1785224622",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpkj1c1ctf.jpg?v=1785224622",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmppann5a_f.jpg?v=1785224620"
+      ],
+      "sku": "PAE_33SAXFGG",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-automotive-engine-creeper-400-lbs-pae-33saxfgg?variant=54271466012985",
+        "price": "169.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

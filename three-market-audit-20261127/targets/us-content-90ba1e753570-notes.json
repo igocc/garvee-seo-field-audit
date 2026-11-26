@@ -1,0 +1,13 @@
+{
+  "status": "conditional_draft",
+  "url": "https://www.garvee.com/pages/affiliate",
+  "pending": [
+    "候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。",
+    "不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。",
+    "退货、运费、评论、库存与促销条件未获充分证据时不补造。"
+  ],
+  "source_sha256": "373d03604a0ef2011a9b1b703b46b70d836c405cb67b1c702216984b0bcccf39",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

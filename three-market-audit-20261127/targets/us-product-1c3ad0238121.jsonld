@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-garveelife-pool-vacuum-powerful-suction-pho-134ol06z#webpage",
+      "url": "https://www.garvee.com/products/garvee-garveelife-pool-vacuum-powerful-suction-pho-134ol06z",
+      "name": "Garvee Cordless Pool Vacuum, 18.5 GPM Suction, 60 Min Runtime, Handheld Rechargeable Pool Cleaner with Telescopic Pole, Quick Charge for Above & Inground Pools, Spas & Hot Tubs",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-garveelife-pool-vacuum-powerful-suction-pho-134ol06z#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-garveelife-pool-vacuum-powerful-suction-pho-134ol06z#product",
+      "name": "Garvee Cordless Pool Vacuum, 18.5 GPM Suction, 60 Min Runtime, Handheld Rechargeable Pool Cleaner with Telescopic Pole, Quick Charge for Above & Inground Pools, Spas & Hot Tubs",
+      "url": "https://www.garvee.com/products/garvee-garveelife-pool-vacuum-powerful-suction-pho-134ol06z",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-garveelife-pool-vacuum-powerful-suction-pho-134ol06z#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-description .product-section { margin-bottom: 40px; } .garvee-product-description .product-image-container { width: 100%; max-width: 100%; margin: 0 auto 20px; display: block; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.1); } .garvee-product-description .product-image { width: 100%; height: auto; display: block; object-fit: cover; } .garvee-product-description .image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; } .garvee-product-description h1 { color: #1f2d3d; margin-top: 20px; } .garvee-product-description h2 { color: #2c3e50; background-color: #e6f7ff; padding: 10px; margin-top: 30px; border-radius: 4px; } .garvee-product-description .feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-product-description .feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-product-description .feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-product-description .specifications { border-collapse: collapse; width: 100%; } .garvee-product-description .specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-product-description .specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-product-description .feature-item { flex-basis: 100%; } } Cordless pool cleaning made simple for pools, spas, and hot tubs GARVEE Cordless Pool Vacuum: Powerful Handheld Pool Cleaning Keep your pool cleaner with less effort. The GARVEE Cordless Pool Vacuum features strong 18.5 GPM suction, a rechargeable battery, and a lightweight handheld design for removing leaves, sand, and debris from above-ground pools, in-ground pools, spas, and hot tubs. Why Choose GARVEE? Easy Debris Disposal The removable 1.3L debris box helps collect leaves, dirt, and fine debris while making emptying and rinsing quick after each cleaning session. Flexible 180° Brush Head The rotating vacuum brush moves easily around pool corners, steps, edges, and tight areas, helping you clean more thoroughly with less effort. Simple Push-Button Use Designed with one-button operation, this handheld pool vacuum is easy to start, stop, and control during everyday pool maintenance. Strong suction for leaves, sand, and everyday pool debris 18.5 GPM Suction for Everyday Pool Cleaning Powered by a 40W motor, this cordless pool cleaner delivers up to 18.5 GPM suction to help remove common pool debris quickly. It is ideal for routine cleaning after windy days, pool parties, or regular outdoor use. Adjustable reach for above-ground and in-ground pools Extended Reach with Cordless Convenience The adjustable 36\"–95\" telescopic pole helps you clean wider or deeper areas without bending or stretching. With up to 60 minutes of runtime, it offers the freedom to clean without dragging cords around the pool area. Technical Specifications Suction Power 18.5 GPM with 40W Motor Runtime Up to 60 Minutes Battery 2000mAh Rechargeable Battery Debris Capacity 1.3L Removable Debris Box Pole Length 36\"–95\" Adjustable Telescopic Pole Use For Above-Ground Pools, In-Ground Pools, Spas & Hot Tubs Make Pool Maintenance Easier From quick touch-ups to routine debris removal, the GARVEE Cordless Pool Vacuum helps keep your pool, spa, or hot tub cleaner with less hassle.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/PTH_33CC6T7G-1.webp?v=1775706730",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17738262014284782.jpg?v=1775706730",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17738262014207254.jpg?v=1775706730",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17738262014249519.jpg?v=1775706730",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17738262014341696.jpg?v=1775706730",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17738262014393336.jpg?v=1775706730",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17738262013885406.jpg?v=1775706730"
+      ],
+      "sku": "PTH_33CC6T7G",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-garveelife-pool-vacuum-powerful-suction-pho-134ol06z?variant=53369838666041",
+        "price": "112.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

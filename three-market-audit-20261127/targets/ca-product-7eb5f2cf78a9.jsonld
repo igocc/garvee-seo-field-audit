@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-440-lbs-load-capacity-miter-pho-0ypep6dd#webpage",
+      "url": "https://www.garvee.ca/products/garvee-440-lbs-load-capacity-miter-pho-0ypep6dd",
+      "name": "Garvee 440Lbs Portable Miter Saw Stand, Folding Universal Saw Stand, 76-4/5'' Adjustable Stainless Steel Table, Compatible with Most Table Saws",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-440-lbs-load-capacity-miter-pho-0ypep6dd#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-440-lbs-load-capacity-miter-pho-0ypep6dd#product",
+      "name": "Garvee 440Lbs Portable Miter Saw Stand, Folding Universal Saw Stand, 76-4/5'' Adjustable Stainless Steel Table, Compatible with Most Table Saws",
+      "url": "https://www.garvee.ca/products/garvee-440-lbs-load-capacity-miter-pho-0ypep6dd",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-440-lbs-load-capacity-miter-pho-0ypep6dd#webpage"
+      },
+      "description": ".garvee-detail-page{ font-family:Arial,Helvetica,sans-serif; color:#17324d; max-width:1200px; margin:auto; line-height:1.65; } /* 所有内容板块 */ .g-section{ background:#eef8ff; padding:35px; margin:30px 0; border-radius:18px; border:1px solid #d9ecff; } /* 标题 */ .g-title{ font-size:24px; font-weight:700; color:#064b8d; margin-bottom:25px; padding-bottom:14px; position:relative; } .g-title:after{ content:\"\"; width:100%; height:2px; background:#3b9cff; position:absolute; left:0; bottom:0; } /* 首屏 */ .hero{ text-align:center; } .hero h1{ font-size:28px; color:#003f7d; } .hero p{ font-size:16px; color:#58748d; } .auto-image{ width:100%; height:auto; display:block; object-fit:contain; border-radius:14px; margin-top:25px; } /* Key Features */ .feature-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:25px; } .feature-card{ background:#ffffff; border-radius:16px; padding:22px; border:1px solid #dceeff; } .feature-card img{ width:100%; height:auto; display:block; object-fit:contain; border-radius:12px; margin-top:20px; transition:transform .35s ease, box-shadow .35s ease; } /* 仅保留 Why Choose GARVEE 图片浮动效果 */ .feature-card img:hover{ transform:translateY(-5px); box-shadow:0 10px 20px rgba(0,91,170,.12); } .feature-title{ text-align:center; color:#064b8d; font-size:17px; font-weight:700; } .feature-desc{ margin-top:12px; color:#526b82; } .feature-desc strong{ color:#003f7d; } /* 最大卖点 */ .main-selling{ background:#eef8ff; padding:40px; border-radius:18px; border:1px solid #d9ecff; margin:30px 0; } .main-selling h2{ text-align:center; color:#003f7d; font-size:26px; } .main-selling img{ width:100%; height:auto; display:block; object-fit:contain; border-radius:14px; margin-top:25px; } .main-selling p{ text-align:center; margin-top:20px; color:#526b82; } /* Specs 无浮动 */ .spec-section{ background:#eef8ff; padding:35px; margin:30px 0; border-radius:18px; border:1px solid #d9ecff; } .spec-table{ width:100%; background:#ffffff; border-collapse:collapse; border-radius:12px; overflow:hidden; } .spec-table td{ padding:14px 16px; border-bottom:1px solid #dcecff; } .spec-table td:first-child{ width:35%; font-weight:bold; color:#064b8d; } /* FAQ */ .faq-item{ background:#ffffff; border-radius:12px; border:1px solid #dceeff; margin-bottom:15px; overflow:hidden; } .faq-question{ padding:18px 20px; cursor:pointer; font-weight:bold; color:#064b8d; position:relative; } .faq-question:after{ content:\"+\"; position:absolute; right:20px; font-size:22px; } .faq-answer{ max-height:0; overflow:hidden; padding:0 20px; color:#526b82; transition:.35s ease; } .faq-item:hover .faq-answer{ max-height:150px; padding:0 20px 18px; } .faq-item:hover .faq-question:after{ content:\"−\"; } @media(max-width:768px){ .feature-grid{ grid-template-columns:1fr; } .g-section, .main-selling, .spec-section{ padding:22px 16px; } .g-title{ font-size:21px; } .hero h1{ font-size:24px; } } GARVEE 440 LBS Portable Miter Saw Stand A stable and portable workstation designed for woodworking projects with reliable support, easy setup, and improved cutting efficiency. Why Choose Garvee ? 440 lbs Heavy Duty Capacity Supports up to 440 lbs load capacity, providing a stable platform for professional and DIY cutting projects. 76.8 inch Adjustable Extension Extended support arms provide larger working space for handling longer boards and materials. Foldable Portable Design The folding structure enables easy transportation and compact storage between different work locations. Universal Miter Saw Mounting Designed for most miter saw applications with convenient mounting support. Built For Stable & Efficient Cutting Built For Stable &Efficient Cutting The GARVEE Miter Saw Stand combines high load capacity, extended support length, and portable design to create a reliable workstation for garages, workshops, and job sites. Specifications Brand GARVEE Product Type Portable Miter Saw Stand Load Capacity 440 lbs Maximum Extension Length 76.8 inch Mounting Bracket 16 inch Table Height 31.9 inch Item Weight 31.53 pounds Color Black Product Dimension 70.08 × 35.24 × 23.23 Inch Compatibility Most Miter Saws Frequently Asked Questions What is the maximum load capacity? The stand supports up to 440 lbs total load capacity. Will this stand fit different miter saw brands? The mounting system is designed for most miter saw applications. Please confirm your saw size before installation. Can it be stored easily? Yes. The folding structure helps save storage space after use. Can it support longer materials? Yes. The adjustable extension system provides additional support for longer workpieces.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/Dingtalk_20240620170458.jpg?v=1758256144",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71MnmgeHHqL._AC_SL1500.jpg?v=1758256144",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/719ilGFXWnL._AC_SL1500.jpg?v=1770111249",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/711OFIt6nHL._AC_SL1500.jpg?v=1770111249",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61-A9CPBG_L._AC_SL1500.jpg?v=1770111249",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61h5GSejMUL._AC_SL1500.jpg?v=1770111249",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61WxvYButkL._AC_SL1500.jpg?v=1770111249"
+      ],
+      "sku": "PHO_0YPEP6DD",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-440-lbs-load-capacity-miter-pho-0ypep6dd?variant=50715660583200",
+        "price": "139.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

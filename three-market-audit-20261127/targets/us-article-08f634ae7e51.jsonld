@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities#webpage",
+      "url": "https://www.garvee.com/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities",
+      "name": "GARVEE Brings Smarter Self-Service Shopping to Workplaces, Gyms, and Residential Communities",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities#article",
+      "headline": "GARVEE Brings Smarter Self-Service Shopping to Workplaces, Gyms, and Residential Communities",
+      "url": "https://www.garvee.com/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities#webpage"
+      },
+      "datePublished": "2026-11-05T03:00:00Z",
+      "dateModified": "2026-11-25T05:21:19Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/1_7af20366-6dd1-42fc-a420-cd07eeebe91c.jpg?v=1794387891"
+    }
+  ]
+}

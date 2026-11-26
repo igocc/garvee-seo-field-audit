@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/family-camping-tent-buying-guide#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/family-camping-tent-buying-guide",
+      "name": "Family Camping Tent Buying Guide: Size, Comfort & Weather",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/family-camping-tent-buying-guide#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/family-camping-tent-buying-guide#article",
+      "headline": "Family Camping Tent Buying Guide: Size, Comfort & Weather",
+      "url": "https://www.garvee.com/blogs/buying-guides/family-camping-tent-buying-guide",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/family-camping-tent-buying-guide#webpage"
+      },
+      "datePublished": "2026-07-28T08:26:03Z",
+      "dateModified": "2026-11-05T04:00:47Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-28T144710.610_b9f7c683-ced2-4ded-81fd-69297455b6a8.jpg?v=1788420178"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-metal-mobile-file-cabinet-with-pep-3398mua7#webpage",
+      "url": "https://www.garvee.ca/products/garvee-metal-mobile-file-cabinet-with-pep-3398mua7",
+      "name": "Garvee Metal Mobile File Cabinet with Lock, 2 Drawer Vertical Rolling Filing Cabinet, Under Desk File Storage Cabinet for Home Office Study Room, White",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-metal-mobile-file-cabinet-with-pep-3398mua7#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-metal-mobile-file-cabinet-with-pep-3398mua7#product",
+      "name": "Garvee Metal Mobile File Cabinet with Lock, 2 Drawer Vertical Rolling Filing Cabinet, Under Desk File Storage Cabinet for Home Office Study Room, White",
+      "url": "https://www.garvee.ca/products/garvee-metal-mobile-file-cabinet-with-pep-3398mua7",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-metal-mobile-file-cabinet-with-pep-3398mua7#webpage"
+      },
+      "description": "Designed to tuck neatly under your desk, it gives you two full locking drawers' worth of storage without crowding your space.The smooth-rolling casters let you glide it right where you need it — next to your desk for daily access, or tucked into a closet when the workday ends. And since it arrives fully assembled, there's zero setup stress. Just unbox, roll, and fill with your hanging files — letter, legal, or A4 all fit perfectly. Whether you're carving out a corner office in the living room or upgrading your dedicated workspace, this file cabinet brings security, style, and simplicity to your everyday routine.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpgw16zt8o.jpg?v=1795142270",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpjcazcunv.jpg?v=1795142271",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp3g_vw6xc.jpg?v=1795142271",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp70oi7316.jpg?v=1795142271",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpajjas2xf.jpg?v=1795142271",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpjw0phcdt.jpg?v=1795142271",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp8cuz93mv.jpg?v=1795142271"
+      ],
+      "sku": "PEP_3398MUA7",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-metal-mobile-file-cabinet-with-pep-3398mua7?variant=68388743414048",
+        "price": "255.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

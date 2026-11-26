@@ -1,0 +1,15 @@
+{
+  "status": "conditional_draft",
+  "url": "https://www.garvee.com/policies/privacy-policy",
+  "pending": [
+    "候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。",
+    "不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。",
+    "退货、运费、评论、库存与促销条件未获充分证据时不补造。",
+    "未完成该页面后台实体绑定；目前仅有已捕获页面信息。",
+    "同店铺相同政策类型的参考；后台托管URL与公开路由不同，尚未证明二者当前发布内容完全相同。"
+  ],
+  "source_sha256": "fa5d78706d0fa0bb51ddd5499f0e9f700010ace8adee0206da9f5cb7d6219644",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

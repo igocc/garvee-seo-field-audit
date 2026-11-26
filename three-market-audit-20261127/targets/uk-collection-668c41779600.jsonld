@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://garvee.co.uk/collections/dogs#webpage",
+      "url": "https://garvee.co.uk/collections/dogs",
+      "name": "Dogs",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      }
+    }
+  ]
+}

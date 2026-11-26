@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-beverage-refrigerator-24in-weatherproof-stainlesssteel-outdoor-pho_10our48v#webpage",
+      "url": "https://www.garvee.ca/products/garvee-beverage-refrigerator-24in-weatherproof-stainlesssteel-outdoor-pho_10our48v",
+      "name": "Garvee Beverage Refrigerator 24 in Weather Proof Stainless Steel Outdoor Kitchen Patio Cooler 180 Cans Built-in Freestanding",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-beverage-refrigerator-24in-weatherproof-stainlesssteel-outdoor-pho_10our48v#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-beverage-refrigerator-24in-weatherproof-stainlesssteel-outdoor-pho_10our48v#product",
+      "name": "Garvee Beverage Refrigerator 24 in Weather Proof Stainless Steel Outdoor Kitchen Patio Cooler 180 Cans Built-in Freestanding",
+      "url": "https://www.garvee.ca/products/garvee-beverage-refrigerator-24in-weatherproof-stainlesssteel-outdoor-pho_10our48v",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-beverage-refrigerator-24in-weatherproof-stainlesssteel-outdoor-pho_10our48v#webpage"
+      },
+      "description": "【Precise Temperature Control】The refrigeration temperature can be accurately set through the LED digital display touch panel. The temperature adjustment range is 32~50°F, allowing you to drink drinks at any temperature. 【Quick Cooling and Efficient Insulation】Our Drink Fridge is equipped with a powerful compressor, which can also provide efficient and stable cooling in outdoor exposure environments. The outer layer of the beverage cabinet is made of sun-proof stainless steel doors + the inner layer is designed with multi-layer insulation materials for efficient insulation and energy saving. 【Air-Cooled and Frost-Free】Garvee Beverage Refrigerators adopt an advanced air-cooling circulation system with built-in fans to keep the cold air circulating and keep the upper and lower temperatures in the cabinet balanced. The temperature is constant and there is no frost. 【Waterproof and Sunproof】Garvee Outdoor Beverage Fridge is equipped with high-quality 304 stainless steel doors, which are rust-proof and corrosion-resistant, and are not afraid of rain erosion and sun exposure. Fast cooling, stable temperature and heat insulation, suitable for indoor and outdoor use. 【Adjustable Shelves + Door Lock】This Drink Refrigerator has 3 removable shelves inside, you can adjust the height of each layer to store different sizes of drinks/wine, and the thoughtful door lock design prevents children from opening the door",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61PXRKiOxhL.jpg?v=1773627003",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71hx9FF1nVL.jpg?v=1773627003",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/logo.png?v=1793352639",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/logo__2.png?v=1793352637",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/logo__3.png?v=1793352639",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/logo__1.png?v=1793352642",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71xvTrJyqrL.jpg?v=1773627003"
+      ],
+      "sku": "PHO_10OUR48V",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-beverage-refrigerator-24in-weatherproof-stainlesssteel-outdoor-pho_10our48v?variant=51347657359648",
+        "price": "963.76",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

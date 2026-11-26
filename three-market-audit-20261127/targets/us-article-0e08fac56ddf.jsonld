@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/everything-you-should-know-about-wine-cooler#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/everything-you-should-know-about-wine-cooler",
+      "name": "Everything You Should Know About Wine Cooler",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/everything-you-should-know-about-wine-cooler#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/everything-you-should-know-about-wine-cooler#article",
+      "headline": "Everything You Should Know About Wine Cooler",
+      "url": "https://www.garvee.com/blogs/buying-guides/everything-you-should-know-about-wine-cooler",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/everything-you-should-know-about-wine-cooler#webpage"
+      },
+      "datePublished": "2024-08-08T03:20:57Z",
+      "dateModified": "2026-11-05T03:20:46Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Everything_You_Should_Know_About_Wine_Cooler_cover.png?v=1723087258"
+    }
+  ]
+}

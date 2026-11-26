@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/automotive/heating-up-the-road-with-garvee#webpage",
+      "url": "https://www.garvee.com/blogs/automotive/heating-up-the-road-with-garvee",
+      "name": "Heating Up the Road with GARVEE",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/automotive/heating-up-the-road-with-garvee#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/automotive/heating-up-the-road-with-garvee#article",
+      "headline": "Heating Up the Road with GARVEE",
+      "url": "https://www.garvee.com/blogs/automotive/heating-up-the-road-with-garvee",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/automotive/heating-up-the-road-with-garvee#webpage"
+      },
+      "datePublished": "2023-12-07T09:54:26Z",
+      "dateModified": "2026-11-05T03:20:18Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Automotive-11-639833.jpg?v=1712984876"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/garvee-ride-on-cars-for-kids-the-ultimate-buying-guide#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/garvee-ride-on-cars-for-kids-the-ultimate-buying-guide",
+      "name": "GARVEE Ride On Cars for Kids – The Ultimate Buying Guide",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/garvee-ride-on-cars-for-kids-the-ultimate-buying-guide#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/garvee-ride-on-cars-for-kids-the-ultimate-buying-guide#article",
+      "headline": "GARVEE Ride On Cars for Kids – The Ultimate Buying Guide",
+      "url": "https://www.garvee.com/blogs/buying-guides/garvee-ride-on-cars-for-kids-the-ultimate-buying-guide",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/garvee-ride-on-cars-for-kids-the-ultimate-buying-guide#webpage"
+      },
+      "datePublished": "2024-09-06T09:44:40Z",
+      "dateModified": "2026-11-05T03:57:18Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/75_520x500_58ea1f37-5427-4888-8774-f24832892c88.jpg?v=1743229509"
+    }
+  ]
+}

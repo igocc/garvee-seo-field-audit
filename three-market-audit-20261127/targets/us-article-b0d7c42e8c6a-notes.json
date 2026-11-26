@@ -1,0 +1,14 @@
+{
+  "status": "conditional_draft",
+  "url": "https://www.garvee.com/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026",
+  "pending": [
+    "候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。",
+    "不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。",
+    "退货、运费、评论、库存与促销条件未获充分证据时不补造。",
+    "作者身份与当前公开署名先对齐；不把后台编辑者直接作为作者发布。"
+  ],
+  "source_sha256": "b2f0fce10ce3e1d056c8229b9bc1d067b8b43576f71d5a69bffbf57fc62ffdc7",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

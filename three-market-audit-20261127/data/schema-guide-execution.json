@@ -1,0 +1,336 @@
+{
+  "source_document_sha256": "ab43ad1d13e2f4ef84f38069d049f0c3013758d9fbe112c377db35f704c87a1e",
+  "scope": "22条已研究的Schema指南规则，非全部SEO/GEO规则或已冻结逐页适用分母。执行注释仅描述已取得的部分证据。",
+  "rules": [
+    {
+      "rule_id": "SC-01",
+      "tier": "项目流程",
+      "condition": "建立规则发现与发布链时",
+      "assertion": "按市场记录平台功能出处；维护独立词表指南目录和原文版本。无消费端正式证据时不设硬性资格条件。",
+      "exception": "官方项目目录、反馈、许可和统计无逐页字段要求。",
+      "source_url": "https://schema.org/docs/documents.html",
+      "original": {
+        "locator": "HTML L114 / Schema information",
+        "excerpt": "Schema information",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "官方规则来源与版本已登记；逐页的平台资格尚未闭合。"
+    },
+    {
+      "rule_id": "SC-02",
+      "tier": "Schema.org 指南",
+      "condition": "锁定词表及新词审计时",
+      "assertion": "使用版本发布数据校验，页面允许官方非版本 URI。待定词记录状态、消费端支持和更新触发条件。",
+      "exception": "待定本身不等于无效或必填；历史状态按采集版本复验。",
+      "source_url": "https://schema.org/docs/howwework.html",
+      "original": {
+        "locator": "HTML L162 / Versioning and change control",
+        "excerpt": "For general use, publishers and consumers are encouraged to use the latest release and to use simple non-versioned schema.org URLs such as 'https://schema.org/Place' in structured data applications. However there are settings in which more precise versioning is important. Schema.org also provides da",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "本地词表固定为Schema.org 30.1；不把待定状态自动判为无效。"
+    },
+    {
+      "rule_id": "SC-03",
+      "tier": "Schema.org 指南",
+      "condition": "解析 schema.org IRI 和上下文时",
+      "assertion": "语义校验映射 http/https；生产代码统一输出 https 作为收敛建议。",
+      "exception": "外部 URI 不能套用 Schema.org 别名规则。",
+      "source_url": "https://schema.org/docs/developers.html",
+      "original": {
+        "locator": "HTML L107 / Machine Readable Term Definitions #conneg",
+        "excerpt": "As noted in the FAQ, the Schema.org URI is sometimes written with 'http', and sometimes with 'https'. Consuming applications are encouraged to accept both representations, and we now generate downloads in both \"flavours\" as a convenience. In editorial work \"on disk\" we use the 'https' form. However ",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "核验Schema.org的http/https上下文与词条别名；外部上下文未泛化。"
+    },
+    {
+      "rule_id": "SC-04",
+      "tier": "Schema.org 指南",
+      "condition": "有结构化事实时",
+      "assertion": "将每项业务事实绑定页面受众、可见证据和时间，图片表达的评分可用机器数据辅助。",
+      "exception": "用户可展开区块、隐含信息、单位等按真实可及性复核；详细消费端规定另查。",
+      "source_url": "https://schema.org/docs/gs.html",
+      "original": {
+        "locator": "HTML L249 / 2b. Expected types, text, and URLs #schemaorg_expected",
+        "excerpt": "More is better, except for hidden text. In general, the more content you mark up, the better. However, as a general rule, you should mark up only the content that is visible to people who visit the web page and not content in hidden div's or other hidden page elements.",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "普通HTML与浏览器层分开保存；没有逐项证明所有结构化事实的可见性与受众。"
+    },
+    {
+      "rule_id": "SC-05",
+      "tier": "Schema.org 指南",
+      "condition": "属性值域包含实体时",
+      "assertion": "优先提供结构化实体和精确类型；文本或 URL 降级记录为语义或特性兼容性风险。",
+      "exception": "项目字段或消费端若明确规定对象，按该合同或功能判定。",
+      "source_url": "https://schema.org/docs/gs.html",
+      "original": {
+        "locator": "HTML L251 / 2b. Expected types, text, and URLs #schemaorg_expected",
+        "excerpt": "Expected types vs text. When browsing the schema.org types, you will notice that many properties have \"expected types\". This means that the value of the property can itself be an embedded item (see section 1d: embedded items). But this is not a requirement—it's fine to include just regular text or a",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "保留原始值和词表信息；不把推荐值域当成封闭硬约束，仍需消费方验证。"
+    },
+    {
+      "rule_id": "SC-06",
+      "tier": "Schema.org 指南",
+      "condition": "输入库存、成色或政策枚举时",
+      "assertion": "解析后核对枚举成员属于对应词类，区分市场业务库存状态。",
+      "exception": "测试紧凑 IRI、可映射上下文和外部枚举；禁止仅凭 URL 外观否定规范词。",
+      "source_url": "https://schema.org/docs/gs.html",
+      "original": {
+        "locator": "HTML L331 / Enumerations #advanced_enum_enum",
+        "excerpt": "And here is the same item, but using link and href to unambiguously specify the availability as one of the permitted values:",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "已确认CustomerReturnFees非法；库存与合法费用枚举是否符合真实业务仍待核验。"
+    },
+    {
+      "rule_id": "SC-07",
+      "tier": "Schema.org 指南",
+      "condition": "日期、时间和时长进入机器字段时",
+      "assertion": "核对 ISO 日期、日期时间和时长，按必要精度核对市场时区，并和可见时间对账。",
+      "exception": "Date 只有日期时无需附时区。币种和价格另按 Offer 或指定平台字段约束。",
+      "source_url": "https://schema.org/docs/gs.html",
+      "original": {
+        "locator": "HTML L312 / 3a. Dates, times, and durations: use the time tag with datetime #advanced_dates",
+        "excerpt": "The date, time, and duration standards are specified by the ISO 8601 date/time standard.",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "文章日期与后台时间按时间点比较；页面日期显示含义、全部时长和时区未逐项完成。"
+    },
+    {
+      "rule_id": "SC-08",
+      "tier": "Schema.org 指南",
+      "condition": "判断属性归属和值域时",
+      "assertion": "实际词表计算多父级继承；核实每个属性适用的任一 domain 和 range。意外的组合记录可解释性问题。",
+      "exception": "独立的 Book 与 Product 可以共同描述同一书。按明确的平台功能保留更严格检查。",
+      "source_url": "https://schema.org/docs/datamodel.html",
+      "original": {
+        "locator": "HTML L101 / Data model",
+        "excerpt": "We have a set of types, arranged in a multiple inheritance hierarchy where each type may be a sub-class of multiple types.",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "类型继承与属性domain记录在字段账本；没有用domain/range不匹配一律判错。"
+    },
+    {
+      "rule_id": "SC-09",
+      "tier": "Schema.org 指南",
+      "condition": "项目或语义要求数据保序时",
+      "assertion": "普通重复值和普通 JSON-LD 数组默认无序。检查显式列表以及消费者对表示法的支持。",
+      "exception": "理解数据模型所列 RDF Lists/Containers 及解析器可选支持；Google 面包屑独立检查 ListItem.position。",
+      "source_url": "https://schema.org/docs/datamodel.html",
+      "original": {
+        "locator": "HTML L153 / Multiple Values and Collections #multiple-values",
+        "excerpt": "RDF Lists (rdf:List): An ordered list of elements, represented using rdf:first and rdf:rest. In JSON-LD, this is easily expressed using the @list keyword.",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "数组元素及position原值保留；实际主列表、排序和跨页连续性尚未全判。"
+    },
+    {
+      "rule_id": "SC-10",
+      "tier": "Schema.org 指南",
+      "condition": "页面主题与商品、机构或内容需对齐时",
+      "assertion": "单一清晰主实体可用 mainEntity 或 mainEntityOfPage。复核 about 范围，sameAs 身份等价，url 是否为适当权威实体页。",
+      "exception": "多主题集合可保留多项 about；无清晰主项时不要求全局 mainEntity。JSON-LD @id 的碰撞和跨块复用按展开结果。",
+      "source_url": "https://schema.org/docs/datamodel.html",
+      "original": {
+        "locator": "HTML L346 / mainEntity(OfPage) property #mainEntityBackground",
+        "excerpt": "about is similar to mainEntity, with two key differences. First, about can refer to multiple entities/topics, while mainEntity should be used for only the primary one. Second, some pages have a primary entity that itself describes some other entity. For example, one web page may display a news artic",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "逐页保存实体和关系，并给条件目标稿；组织同一性、sameAs和跨块引用尚需复核。"
+    },
+    {
+      "rule_id": "SC-11",
+      "tier": "Schema.org 指南",
+      "condition": "文档提供产品或公司标识时",
+      "assertion": "优先选择真实、稳定且语义匹配的专用字段，按授权后台或公共披露对账；无合适专用 URI 时考虑 identifier/PropertyValue。",
+      "exception": "SKU、GTIN 可指产品组或销售单元，须核对业务作用域；不因字段缺失推断主体无该标识。",
+      "source_url": "https://schema.org/docs/datamodel.html",
+      "original": {
+        "locator": "HTML L352 / \"identifier\" property #identifierBg",
+        "excerpt": "The identifier property and its sub-properties are primarily useful in cases where the content is expressed as a textual string. Increasingly there are canonical URL/URI representations for each of these. All schema.org syntaxes already have built-in representation for URIs and URLs, e.g. in Microda",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "商品Offer已按SKU绑定；组织标识、GTIN及其他标识语义未全部核验。"
+    },
+    {
+      "rule_id": "SC-12",
+      "tier": "Schema.org 指南",
+      "condition": "核对未知字段或词名时",
+      "assertion": "通过精确展开 IRI 查词表，记录大小写错误和历史词。区分字段未知、声明为假、实际 0、业务必填缺失。",
+      "exception": "合法历史名称不靠命名正则拒绝，有意义的 0 或 false 可保留。",
+      "source_url": "https://schema.org/docs/styleguide.html",
+      "original": {
+        "locator": "HTML L223 / Additional notes",
+        "excerpt": "Schema.org uses open world philosophy: the omission of a claim should not be taken to imply negation: if a property isn't mentioned, this doesn't mean that it is false. Rather, it means that we don't know whether it's true or false.",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "逐标量值查词表，保留0/false/空值；缺失字段未自动判业务不存在。"
+    },
+    {
+      "rule_id": "SC-13",
+      "tier": "Schema.org 指南",
+      "condition": "使用领域、外部或历史词时",
+      "assertion": "按 current/all 字典与分区识别 pending、退休和替代关系；检测旧域斜杠派生和自造 schema.org 名称。",
+      "exception": "合法外部词另走外部词典与平台支持。词表替代优先作为迁移告警，当前语义或项目要求单独定级。",
+      "source_url": "https://schema.org/docs/extension.html",
+      "original": {
+        "locator": "HTML L106 / Schema.org extensions",
+        "excerpt": "Terms from these hosted extensions are now considered fully part of schema.org, although they remain tagged with a label corresponding to the extension it originated from. Over a period of time, as usage of these terms gets intermingled with other terms, these labels may be dropped or simplified.",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "核对已用词与锁定词表；外部词的业务意义及消费方支持仍需专门证据。"
+    },
+    {
+      "rule_id": "SC-14",
+      "tier": "Schema.org 指南",
+      "condition": "已声明 potentialAction/目标时",
+      "assertion": "识别相应 Action 状态、target/EntryPoint、模板变量和输入约束；用实际市场路由进行无交易可读验证。",
+      "exception": "允许简单 target URL；缺少 SearchAction 无 Google 搜索框资格惩罚，涉及购买或写入的动作离线核对；线上 200 之外还比对实际查询结果。",
+      "source_url": "https://schema.org/docs/actions.html",
+      "original": {
+        "locator": "HTML L536 / Part 4: Input and Output constraints #part-4",
+        "excerpt": "URI Templates Finally, we also allow URI templating (using RFC6570) for inlining the resulting value of -input properties into action URLs. The allowed references in the templates for substitution are dotted schema paths to the filled-in properties (relative to the Action object).",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "三站搜索输入chair并观察结果链接；并未据此证明所有Action、模板变量或搜索相关性。"
+    },
+    {
+      "rule_id": "SC-15",
+      "tier": "Schema.org 指南",
+      "condition": "样本包含车、车配件或汽修工具时",
+      "assertion": "以实际实体选择 Vehicle 系子类或普通 Product。确认适配关系、规格和 Offer 信息各归对应实体。",
+      "exception": "整车库存、类型或保修若无当前商品证据则未取证，不固化国别电气推断。",
+      "source_url": "https://schema.org/docs/automotive.html",
+      "original": {
+        "locator": "HTML L463 / The Vehicle type and its subtypes #vehicle_type_subtypes",
+        "excerpt": "The Vehicle type and its subtypes",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "保留商品原型与后台规格；汽车适配关系和全部领域类型未逐项判定。"
+    },
+    {
+      "rule_id": "SC-16",
+      "tier": "Schema.org 指南",
+      "condition": "出现 Dataset、住宿、金融、医学或应急词汇时",
+      "assertion": "用各领域指南检查实体和内容性质；对未触发域的样本留适用性及原因。",
+      "exception": "确有公开打包数据、住宿要约、金融产品或医学场景时重开相应断言。",
+      "source_url": "https://schema.org/docs/data-and-datasets.html",
+      "original": {
+        "locator": "HTML L106 / Data and Datasets overview",
+        "excerpt": "When describing collections of packaged data, for example as published in scientific, scholarly or governmental \"open data\" repositories, the Dataset type can be used, alongside DataCatalog to indicate the overall collection, and DataDownload for specific representations of a dataset. These \"dataset",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "未声称所有领域规则不适用；具体触发条件仍需逐项业务判定。"
+    },
+    {
+      "rule_id": "SC-17",
+      "tier": "Schema.org 指南",
+      "condition": "新闻与一般文章类型选择时",
+      "assertion": "从正文用途判 NewsArticle、BlogPosting 或 Article；词表历史标签用锁定版本回查。",
+      "exception": "品牌可发布符合定义的新闻或背景材料，发行者身份本身不能判定类型。",
+      "source_url": "https://schema.org/docs/news.html",
+      "original": {
+        "locator": "HTML L107 / Describing News content with Schema.org",
+        "excerpt": "Schema.org defines NewsArticle as \"A NewsArticle is an article whose content reports news, or provides background context and supporting materials for understanding the news.\"",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "文章标题与日期已对账；Article/BlogPosting/NewsArticle选择仍需结合文章用途。"
+    },
+    {
+      "rule_id": "SC-18",
+      "tier": "工具边界",
+      "condition": "执行通用验证和业务对账时",
+      "assertion": "解析已采集的各层标记；显式锁定上下文与词表，按实体及作用域比多块和多语法冲突；另记消费者资格和实际真值。",
+      "exception": "区分同页多市场、多个 Offer、单位价格和不同变体；在线验证器结论受外部上下文、动态内容和平台功能限制。",
+      "source_url": "https://schema.org/docs/validator.html",
+      "original": {
+        "locator": "HTML L113 / Limitations",
+        "excerpt": "The tool is focused on Schema.org. In the case of JSON-LD, this means that it will not fetch or interpret other @context URLs.",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "20份原始HTML有官方校验回执，随后405停止；本地扫描不等于外部校验全部通过。"
+    },
+    {
+      "rule_id": "SC-19",
+      "tier": "Schema.org 词库与平台条件",
+      "condition": "出现问答实体时",
+      "assertion": "按实际内容和页面中心实体区分问答、常见问题或普通问题辅助区块，并核对现行消费指南。",
+      "exception": "Google FAQ 功能撤回独立记录；社区必须允许多回答的要求仅在具有明确证据的平台功能下使用。",
+      "source_url": "https://schema.org/version/30.1/schemaorg-current-https.jsonld",
+      "original": {
+        "locator": "@graph[@id=schema:QAPage].rdfs:comment",
+        "excerpt": "A QAPage is a WebPage focussed on a specific Question and its Answer(s), e.g. in a question answering site or documenting Frequently Asked Questions (FAQs).",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "问答原值留存；页面中心实体、用户可访问性和平台支持未完整判定。"
+    },
+    {
+      "rule_id": "SC-20",
+      "tier": "实验文档边界",
+      "condition": "网页 Schema 之外评估商品 Feed 时",
+      "assertion": "仅按目标平台生产 Feed 现行规则核对。将 Schema.org 1.0a 作为实验背景，记录适用范围与独立词表。",
+      "exception": "若未来另立实验目标，另设验收和优先级。",
+      "source_url": "https://schema.org/docs/feeds.html",
+      "original": {
+        "locator": "HTML L87 / Schema.org Feeds Specification 1.0a",
+        "excerpt": "Status of this document: Defines the basic approach. Experimental implementation welcomed, please do not assume stability of all aspects.",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "未采集或提交商品Feed；不把实验Feed文档当作本轮网页必填合同。"
+    },
+    {
+      "rule_id": "SC-21",
+      "tier": "Schema.org 词库与平台条件",
+      "condition": "商品、变体及市场要约被标记时",
+      "assertion": "按 Product、ProductGroup、Offer 和价格规范分别定位实物、变体轴、可购买主体、可售状态和当前市场价格；逐 SKU 与业务真值对账。",
+      "exception": "Offer 汇总与可购买 SKU 级实体按平台功能判定；不能把跨市场同一商品的不同 Offer 当成错误重复。",
+      "source_url": "https://schema.org/version/30.1/schemaorg-current-https.jsonld",
+      "original": {
+        "locator": "@graph[@id=schema:ProductGroup].rdfs:comment",
+        "excerpt": "A ProductGroup represents a group of [[Product]]s that vary only in certain well-described ways, such as by [[size]], [[color]], [[material]] etc.\n\nWhile a ProductGroup itself is not directly offered for sale, the various varying products that it represents can be. The ProductGroup serves as a proto",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "150个商品/153个相关变体已取数；价格数值与公开促销、库存、销售机制分开判定。"
+    },
+    {
+      "rule_id": "SC-22",
+      "tier": "Schema.org 词库与平台条件",
+      "condition": "组织、商品要约或政策标记上线时",
+      "assertion": "核对合法实体、政策适用国家以及选定的组织级或要约级作用域。关联出运、退货和适用例外的实际原句。",
+      "exception": "不同国家、渠道、商品或促销政策可合法不同；缺少业务证据记未取证。",
+      "source_url": "https://schema.org/version/30.1/schemaorg-current-https.jsonld",
+      "original": {
+        "locator": "@graph[@id=schema:MerchantReturnPolicy].rdfs:comment",
+        "excerpt": "A MerchantReturnPolicy provides information about product return policies associated with an [[Organization]], [[Product]], or [[Offer]].",
+        "exact_match": true
+      },
+      "execution_status": "partial_or_not_verified",
+      "execution_note": "已发现非法费用枚举和组织名称差异；政策的原因、市场及例外条件尚未全部绑定。"
+    }
+  ]
+}

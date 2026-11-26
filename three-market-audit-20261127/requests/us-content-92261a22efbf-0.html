@@ -1,0 +1,813 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>DIY Projects &amp; Tutorials | GARVEE · US | GARVEE 抽样审计</title><link rel="stylesheet" href="../report.css"><script defer src="../filters.js"></script></head><body><a class="skip" href="#main">跳到正文</a><header><nav aria-label="审计报告"><a href="../index.html">三站报告</a><a href="../states.html">参数与请求</a><a href="../footer.html">首页页脚</a><a href="../method.html">方法与边界</a><a href="../rules.html">规则与验证</a></nav></header><main id="main"><h1>DIY Projects &amp; Tutorials | GARVEE · US</h1><p class="eyebrow">US / 内容页</p><div class="request-summary"><a href="https://www.garvee.com/pages/diy-ideas">https://www.garvee.com/pages/diy-ideas</a><p>HTTP 200 · 文档响应 492154 字节 · 2026-11-26T18:02:21.403037+00:00</p><p class="source-id">原始文档 SHA-256：d26dea6693015d2246826c64edad9c8cf5544633c099b99d1b76435a1865901c</p></div><details class="section" open><summary>取证层与校验状态</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="该请求的证据层"><table><caption>该请求的证据层</caption><thead><tr><th scope="col">层级</th><th scope="col">已取得的证据</th></tr></thead><tbody><tr><th scope="row">E0 HTTP / 完整初始字节</th><td>已归档并核对哈希</td></tr><tr><th scope="row">E1 普通 HTML</th><td>已解析，排除脚本、模板、标题等元数据后的正文单列</td></tr><tr><th scope="row">E2 JSON-LD / 其他内嵌数据</th><td>1 个原生JSON-LD块；其他内嵌脚本有位置摘要，未一律视为可见正文</td></tr><tr><th scope="row">E3 禁用脚本 DOM</th><td>已归档 · 2026-11-26T21:19:36.809Z · load</td></tr><tr><th scope="row">E4 启用脚本 DOM</th><td>已归档 · 2026-11-26T21:19:53.003Z · load_timeout</td></tr><tr><th scope="row">E5 交互后状态</th><td>未有该精确URL状态的独立回执</td></tr></tbody></table></div><p>DOMContentLoaded 快照不保证全部异步模块已经稳定；交互与平台展示另核。</p><p>Schema.org 官方：本请求尚无成功校验回执；批次在 HTTP 405 后停止。</p></div></details><details class="section"><summary>浏览器快照逐次记录（同URL的交互不合并）</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="快照与交互证据"><table><caption>快照与交互证据</caption><thead><tr><th scope="col">层级 / 时间</th><th scope="col">观察条件或交互</th><th scope="col">DOM哈希</th></tr></thead><tbody><tr><th scope="row">E3<br>2026-11-26T21:19:36.809Z</th><td>load</td><td><pre>fc782493e1fd821465a0b712fd94b569daebb78bd3c8e2759bc2d566f4feb167</pre></td></tr><tr><th scope="row">E4<br>2026-11-26T21:19:53.003Z</th><td>load_timeout</td><td><pre>9b029eca3bbfd289813fa35bf1f41fc3ec0d40c6daace38ff9a437a2199e927e</pre></td></tr></tbody></table></div></div></details><details class="section"><summary>HTML与Open Graph的限定范围判定</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="每条结论须连同范围阅读"><table><caption>每条结论须连同范围阅读</caption><thead><tr><th scope="col">规则 / 状态</th><th scope="col">当前值与节点</th><th scope="col">判定范围与依据</th></tr></thead><tbody><tr><th scope="row">og.core.og:title<p>正确</p></th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[9]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.core.og:type<p>正确</p></th><td><pre>[
+  {
+    &quot;value&quot;: &quot;website&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[14]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.core.og:image<p>错误</p></th><td><pre>[]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.core.og:url<p>正确</p></th><td><pre>[
+  {
+    &quot;value&quot;: &quot;https://www.garvee.com&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[11]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.locale.format<p>错误</p></th><td><pre>{
+  &quot;property&quot;: &quot;og:locale&quot;,
+  &quot;value&quot;: &quot;en&quot;,
+  &quot;xpath&quot;: &quot;/html/head/meta[13]&quot;,
+  &quot;line&quot;: 1
+}</pre></td><td>显式声明的locale使用language_TERRITORY格式；en不满足此格式。缺省该可选字段不会因此判错。此规则不套用于html.lang或hreflang。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">canonical.url_form<p>正确</p></th><td><pre>{
+  &quot;rel&quot;: &quot;canonical&quot;,
+  &quot;href&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+  &quot;hreflang&quot;: null,
+  &quot;as&quot;: null,
+  &quot;xpath&quot;: &quot;/html/head/link[23]&quot;,
+  &quot;line&quot;: 1
+}</pre></td><td>这里只验证绝对HTTP(S)地址且不含片段；相对地址需要文档base解析。别名、参数策略和目标内容尚须单独核验。<p><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls">原始规范</a></p></td></tr></tbody></table></div></div></details><details class="section"><summary>禁用与启用脚本的DOM对照</summary><div class="section-body"><p>初始HTML与序列化DOM的有限结构对照；不包含全部iframe与Shadow DOM内部。不证明可见性、稳定水合、索引、卡片数量或因果。不同时间响应、A/B及已有cookie可能影响内容。</p><pre>{
+  &quot;market&quot;: &quot;US&quot;,
+  &quot;sample_id&quot;: &quot;us-content-92261a22efbf&quot;,
+  &quot;url&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+  &quot;page_type&quot;: &quot;content&quot;,
+  &quot;initial_http&quot;: {
+    &quot;at&quot;: &quot;2026-11-26T18:02:21.403037+00:00&quot;,
+    &quot;sha256&quot;: &quot;d26dea6693015d2246826c64edad9c8cf5544633c099b99d1b76435a1865901c&quot;,
+    &quot;requested_url&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+    &quot;final_url&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+    &quot;ready&quot;: null,
+    &quot;lifecycle&quot;: &quot;complete_initial_HTTP_bytes&quot;,
+    &quot;viewport&quot;: null,
+    &quot;main_elements&quot;: 2,
+    &quot;title&quot;: [
+      &quot;DIY Projects &amp; Tutorials | GARVEE&quot;
+    ],
+    &quot;h1&quot;: [
+      &quot;DIY Projects &amp; Ideas&quot;
+    ],
+    &quot;canonical&quot;: [
+      &quot;https://www.garvee.com/pages/diy-ideas&quot;
+    ],
+    &quot;main_or_document_product_hrefs&quot;: [],
+    &quot;images&quot;: 36,
+    &quot;images_with_nonempty_src_or_srcset&quot;: 36,
+    &quot;images_with_detected_deferred_attributes&quot;: 0,
+    &quot;images_with_detected_script_only_source&quot;: 0,
+    &quot;image_scope&quot;: &quot;仅核对非空属性和列明的常见延迟属性；src可能仍为占位图，不证明图片加载、可见或已提供真实主图。&quot;,
+    &quot;schema_type_instances&quot;: {
+      &quot;CollectionPage&quot;: 1
+    },
+    &quot;invalid_jsonld_blocks&quot;: 0,
+    &quot;invalid_type_values&quot;: 0,
+    &quot;iframe_count&quot;: 0,
+    &quot;extraction_scope&quot;: &quot;有main时取第一个main的链接和图片，否则取全文件；排除template，E4另排除noscript。E1/E3中noscript仍可能参与计数。&quot;
+  },
+  &quot;layers&quot;: {
+    &quot;E3&quot;: {
+      &quot;at&quot;: &quot;2026-11-26T21:19:36.809Z&quot;,
+      &quot;sha256&quot;: &quot;fc782493e1fd821465a0b712fd94b569daebb78bd3c8e2759bc2d566f4feb167&quot;,
+      &quot;requested_url&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+      &quot;final_url&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+      &quot;ready&quot;: &quot;complete&quot;,
+      &quot;lifecycle&quot;: &quot;load&quot;,
+      &quot;viewport&quot;: {
+        &quot;width&quot;: 1900,
+        &quot;height&quot;: 845,
+        &quot;dpr&quot;: 1
+      },
+      &quot;main_elements&quot;: 2,
+      &quot;title&quot;: [
+        &quot;DIY Projects &amp; Tutorials | GARVEE&quot;
+      ],
+      &quot;h1&quot;: [
+        &quot;DIY Projects &amp; Ideas&quot;
+      ],
+      &quot;canonical&quot;: [
+        &quot;https://www.garvee.com/pages/diy-ideas&quot;
+      ],
+      &quot;main_or_document_product_hrefs&quot;: [],
+      &quot;images&quot;: 36,
+      &quot;images_with_nonempty_src_or_srcset&quot;: 36,
+      &quot;images_with_detected_deferred_attributes&quot;: 0,
+      &quot;images_with_detected_script_only_source&quot;: 0,
+      &quot;image_scope&quot;: &quot;仅核对非空属性和列明的常见延迟属性；src可能仍为占位图，不证明图片加载、可见或已提供真实主图。&quot;,
+      &quot;schema_type_instances&quot;: {
+        &quot;CollectionPage&quot;: 1
+      },
+      &quot;invalid_jsonld_blocks&quot;: 0,
+      &quot;invalid_type_values&quot;: 0,
+      &quot;iframe_count&quot;: 0,
+      &quot;extraction_scope&quot;: &quot;有main时取第一个main的链接和图片，否则取全文件；排除template，E4另排除noscript。E1/E3中noscript仍可能参与计数。&quot;
+    },
+    &quot;E4&quot;: {
+      &quot;at&quot;: &quot;2026-11-26T21:19:53.003Z&quot;,
+      &quot;sha256&quot;: &quot;9b029eca3bbfd289813fa35bf1f41fc3ec0d40c6daace38ff9a437a2199e927e&quot;,
+      &quot;requested_url&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+      &quot;final_url&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+      &quot;ready&quot;: &quot;interactive&quot;,
+      &quot;lifecycle&quot;: &quot;load_timeout&quot;,
+      &quot;viewport&quot;: {
+        &quot;width&quot;: 1900,
+        &quot;height&quot;: 845,
+        &quot;dpr&quot;: 1
+      },
+      &quot;main_elements&quot;: 2,
+      &quot;title&quot;: [
+        &quot;DIY Projects &amp; Tutorials | GARVEE&quot;
+      ],
+      &quot;h1&quot;: [
+        &quot;DIY Projects &amp; Ideas&quot;
+      ],
+      &quot;canonical&quot;: [
+        &quot;https://www.garvee.com/pages/diy-ideas&quot;
+      ],
+      &quot;main_or_document_product_hrefs&quot;: [],
+      &quot;images&quot;: 36,
+      &quot;images_with_nonempty_src_or_srcset&quot;: 36,
+      &quot;images_with_detected_deferred_attributes&quot;: 0,
+      &quot;images_with_detected_script_only_source&quot;: 0,
+      &quot;image_scope&quot;: &quot;仅核对非空属性和列明的常见延迟属性；src可能仍为占位图，不证明图片加载、可见或已提供真实主图。&quot;,
+      &quot;schema_type_instances&quot;: {
+        &quot;CollectionPage&quot;: 1
+      },
+      &quot;invalid_jsonld_blocks&quot;: 0,
+      &quot;invalid_type_values&quot;: 0,
+      &quot;iframe_count&quot;: 2,
+      &quot;extraction_scope&quot;: &quot;有main时取第一个main的链接和图片，否则取全文件；排除template，E4另排除noscript。E1/E3中noscript仍可能参与计数。&quot;
+    }
+  },
+  &quot;comparison_status&quot;: &quot;paired&quot;,
+  &quot;difference&quot;: {
+    &quot;added_product_hrefs&quot;: [],
+    &quot;removed_product_hrefs&quot;: [],
+    &quot;title_changed&quot;: false,
+    &quot;h1_changed&quot;: false,
+    &quot;schema_type_counts_changed&quot;: false,
+    &quot;canonical_changed&quot;: false
+  },
+  &quot;verdict&quot;: &quot;人工复核&quot;,
+  &quot;scope&quot;: &quot;初始HTML与序列化DOM的有限结构对照；不包含全部iframe与Shadow DOM内部。不证明可见性、稳定水合、索引、卡片数量或因果。不同时间响应、A/B及已有cookie可能影响内容。&quot;,
+  &quot;same_final_document_url&quot;: true,
+  &quot;difference_scope&quot;: &quot;相同最终URL的有限结构对照&quot;
+}</pre></div></details><details class="section"><summary>Head、标题与元数据</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="元数据原值与定位"><table><caption>元数据原值与定位</caption><thead><tr><th scope="col">字段</th><th scope="col">原值 / 节点</th></tr></thead><tbody><tr><th scope="row">title</th><td><pre>[
+  &quot;DIY Projects &amp; Tutorials | GARVEE&quot;
+]</pre></td></tr><tr><th scope="row">html.lang</th><td><pre>en</pre></td></tr><tr><th scope="row">canonical</th><td><pre>[
+  {
+    &quot;rel&quot;: &quot;canonical&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+    &quot;hreflang&quot;: null,
+    &quot;as&quot;: null,
+    &quot;xpath&quot;: &quot;/html/head/link[23]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">H1</th><td><pre>[
+  {
+    &quot;level&quot;: &quot;h1&quot;,
+    &quot;text&quot;: &quot;DIY Projects &amp; Ideas&quot;,
+    &quot;xpath&quot;: &quot;/html/body/div/main/main/section[1]/div[2]/div/div/h1&quot;,
+    &quot;line&quot;: 625
+  }
+]</pre></td></tr><tr><th scope="row">charset</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;utf-8&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[1]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">viewport</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[2]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">applovin-domain-verification</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;c89bdb0b-b01d-4867-8847-a4daa2b30ccd&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[3]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">garvee-build-id</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;4f08aef669e6f26e5df72a8c142c767f9cd09873&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[4]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">theme-color</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;#F3F4F6&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[5]&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;value&quot;: &quot;#F3F4F6&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[6]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">description</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;Discover guides and creative suggestions tailored for tools and home projects at GARVEE.&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[7]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">robots</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;index,follow&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[8]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:title</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[9]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:description</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[10]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:url</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;https://www.garvee.com&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[11]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:site_name</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[12]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:locale</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;en&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[13]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:type</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;website&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[14]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">twitter:card</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;summary&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[15]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">twitter:title</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[16]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">twitter:description</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[17]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">next-size-adjust</th><td><pre>[
+  {
+    &quot;value&quot;: null,
+    &quot;xpath&quot;: &quot;/html/head/meta[18]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr></tbody></table></div></div></details><details class="section"><summary>正文、链接与媒体</summary><div class="section-body"><p>普通 HTML 正文文本 4542 字符；商品链接 0 个（全页去重，含导航等模块，不能当成主列表卡片数）。</p><div class="table " role="region" tabindex="0" aria-label="标题层级"><table><caption>标题层级</caption><thead><tr><th scope="col">标签</th><th scope="col">文本</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row">h1</th><td>DIY Projects &amp; Ideas</td><td><pre>/html/body/div/main/main/section[1]/div[2]/div/div/h1</pre></td></tr><tr><th scope="row">h2</th><td>Buying Guides</td><td><pre>/html/body/div/main/main/section[2]/div/h2</pre></td></tr><tr><th scope="row">h3</th><td>Fence Post Repair: Should You Reinforce or Replace?</td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[1]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Can Two People Ride a Paddle Board?</td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[2]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Power Tower Vs. Dip Bars: Which Fits Your Training?</td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[3]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Propane vs. electric melting furnaces: Which should you buy?</td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[4]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Heat Pump vs. Mini Split: Are They Actually Different?</td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[5]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Single, Dual, or Triple? Choosing a Kitchen Trash Can</td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[6]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>24V Ride-On UTV vs. ATV-Style Ride-On: Which Fits?</td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[7]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>How to Choose an All-in-One Espresso Machine for Your Home</td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[8]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>How to Choose the Right Stainless Steel Garden Hose Length</td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[9]/article/div/a/h3</pre></td></tr><tr><th scope="row">h2</th><td>How Tos</td><td><pre>/html/body/div/main/main/section[3]/div/h2</pre></td></tr><tr><th scope="row">h3</th><td>Commercial Kitchen Workstation Setup: Zones, Flow &amp; Cleaning</td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[1]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>How to Organize a Small Metal Shed Without Blocking the Door</td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[2]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Rollator Transport Chair Combo: Is It Right for You?</td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[3]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>What Can You Cook on a Commercial Electric Griddle?</td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[4]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>How to Add Prep Space to a Small Kitchen Without Remodeling</td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[5]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>How to Install Landscape Edging: Curves and Paths</td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[6]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>How To Set Up A Metal Power Tool Organizer</td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[7]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Canopy Weights: How to Secure a Pop-Up Canopy</td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[8]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Roll-Away Nesting Box Troubleshooting: Eggs Not Rolling</td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[9]/article/div/a/h3</pre></td></tr><tr><th scope="row">h2</th><td>Trending Now</td><td><pre>/html/body/div/main/main/section[4]/div/h2</pre></td></tr><tr><th scope="row">h3</th><td>Laundry Room Storage Ideas for a Functional Utility Space</td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[1]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Smart Storage Solutions for Small Spaces: How to Create a More Organized Home</td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[2]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>How To Keep A Small Patio Cool In Summer: 10 Shade, Airflow, And Cooling Ideas</td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[3]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Complete Summer Camping Guide: How To Stay Comfortable In Hot And Changing Weather</td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[4]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Camp Kitchen Table Ideas: How To Organize A Portable Outdoor Cooking Station</td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[5]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Complete Camping Setup Guide: Build A Comfortable, Organized, And Efficient Campsite</td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[6]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>15 Refreshing Beverage Dispenser Recipes For Summer Parties And Backyard Gatherings</td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[7]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Beverage Dispenser Ideas And Setup Tips For Events, Backyard Parties, And Buffet Restaurants</td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[8]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>How Much Profit Can A Slushy Machine Generate for Your Business？</td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[9]/article/div/a/h3</pre></td></tr><tr><th scope="row">h2</th><td>News</td><td><pre>/html/body/div/main/main/section[5]/div/h2</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Launches 2026 Black Friday Sale With Up to 60% Off Across Six Shopping Categories</td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[1]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE: Better Solutions, Better Investment for Everyday Life</td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[2]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Showcases Furniture Solutions to Help Make Every Space Count</td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[3]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026</td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[4]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Brings Smarter Self-Service Shopping to Workplaces, Gyms, and Residential Communities</td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[5]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Brings Style and Everyday Comfort Together with Its Area Rug Collection</td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[6]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Inspires Young Builders Through Interactive Ride-On Excavator Adventures</td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[7]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>More Than a Ride: GARVEE Brings Families Together Through Shared Adventures</td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[8]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Make Room for What You Love: Practical Upgrades for an Interest-Filled Home</td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[9]/article/div/a/h3</pre></td></tr><tr><th scope="row">h3</th><td>Follow us on social media</td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/h3</pre></td></tr><tr><th scope="row">h3</th><td>Garvee Info</td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/h3</pre></td></tr><tr><th scope="row">h3</th><td>Customer Service</td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/h3</pre></td></tr><tr><th scope="row">h3</th><td>Partner &amp; Program</td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/h3</pre></td></tr><tr><th scope="row">h3</th><td>Subscribe Now</td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[1]/h3</pre></td></tr><tr><th scope="row">h3</th><td>Awards</td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[3]/h3</pre></td></tr></tbody></table></div><div class="table " role="region" tabindex="0" aria-label="图片与媒体的原生属性"><table><caption>图片与媒体的原生属性</caption><thead><tr><th scope="col">元素</th><th scope="col">原值</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/pc-top-bg1_b8521f68-44cc-42cc-aab5-fda4979322ec.jpg?v=1795148767&amp;width=3840&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;BLACK FRIDAY EARLY ACCESS IS LIVE!Nov 9 – Nov 26&quot;
+}</pre></td><td><pre>/html/body/div/div[1]/div/div[2]/div/div/div[1]/div/a/img[1]</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/M-720.jpg?v=1795146575&amp;width=3840&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;BLACK FRIDAY EARLY ACCESS IS LIVE!Nov 9 – Nov 26&quot;
+}</pre></td><td><pre>/html/body/div/div[1]/div/div[2]/div/div/div[1]/div/a/img[2]</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/pc-top-bg1_b8521f68-44cc-42cc-aab5-fda4979322ec.jpg?v=1795148767&amp;width=3840&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;BLACK FRIDAY EARLY ACCESS IS LIVE!Nov 9 – Nov 26&quot;
+}</pre></td><td><pre>/html/body/div/div[1]/div/div[2]/div/div/div[3]/div/a/img[1]</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/M-720.jpg?v=1795146575&amp;width=3840&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;BLACK FRIDAY EARLY ACCESS IS LIVE!Nov 9 – Nov 26&quot;
+}</pre></td><td><pre>/html/body/div/div[1]/div/div[2]/div/div/div[3]/div/a/img[2]</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+  &quot;alt&quot;: &quot;United States&quot;,
+  &quot;loading&quot;: &quot;eager&quot;
+}</pre></td><td><pre>/html/body/div/div[1]/div/div[3]/div[1]/button/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+  &quot;alt&quot;: &quot;GARVEE&quot;
+}</pre></td><td><pre>/html/body/div/header/div[1]/div[1]/div/div[1]/a/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+  &quot;alt&quot;: &quot;GARVEE&quot;
+}</pre></td><td><pre>/html/body/div/header/div[2]/div[1]/div[2]/a/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+  &quot;alt&quot;: &quot;GARVEE&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[1]/div/a/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[1]/div[2]/div/a[1]/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[1]/div[2]/div/a[2]/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[2]/div[2]/div/a[1]/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[2]/div[2]/div/a[2]/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[3]/div[2]/div/a[1]/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[3]/div[2]/div/a[2]/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+  &quot;alt&quot;: &quot;United States&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/div[4]/div[4]/div[1]/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/fence_post_repair.jpg?v=1794985237&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/fence_post_repair.jpg?v=1794985237&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/fence_post_repair.jpg?v=1794985237&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Black GARVEE fence post repair stake fastened to a weathered wooden post beside a backyard picket fence.&quot;,
+  &quot;loading&quot;: &quot;eager&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[1]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/paddle_board.jpg?v=1794984950&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/paddle_board.jpg?v=1794984950&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/paddle_board.jpg?v=1794984950&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Mint GARVEE inflatable paddle board floating beside a lake dock with a paddle and two life jackets ready for an outing.&quot;,
+  &quot;loading&quot;: &quot;eager&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[2]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/power_tower_vs_dip_bar.jpg?v=1794983764&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/power_tower_vs_dip_bar.jpg?v=1794983764&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/power_tower_vs_dip_bar.jpg?v=1794983764&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;GARVEE power tower set up on a rubber floor in a bright home gym with clear space around the frame.&quot;,
+  &quot;loading&quot;: &quot;eager&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[3]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/melting_furnace.jpg?v=1794884610&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/melting_furnace.jpg?v=1794884610&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/melting_furnace.jpg?v=1794884610&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Orange electric metal melting furnace on a stone slab at an outdoor workbench.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[4]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/mini_split_air_conditioner.jpg?v=1794883501&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/mini_split_air_conditioner.jpg?v=1794883501&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/mini_split_air_conditioner.jpg?v=1794883501&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;A wall-mounted mini split above an armchair beside a bright living-room window&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[5]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/kitchen_trash_can.jpg?v=1794808128&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/kitchen_trash_can.jpg?v=1794808128&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/kitchen_trash_can.jpg?v=1794808128&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;A stainless steel recycling trash can with two compartments beside a wood island in a sunlit kitchen.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[6]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/24v_ride_on_utv.jpg?v=1794808158&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/24v_ride_on_utv.jpg?v=1794808158&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/24v_ride_on_utv.jpg?v=1794808158&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Blue GARVEE 24V ride-on UTV parked on a level patio beside a fenced backyard lawn.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[7]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/all_in_one_espresso_machine.jpg?v=1794808200&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/all_in_one_espresso_machine.jpg?v=1794808200&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/all_in_one_espresso_machine.jpg?v=1794808200&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;A GARVEE all-in-one espresso machine brewing espresso into a glass cup on a home kitchen counter.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[8]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/stainless_steel_garden_hose.jpg?v=1794808445&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/stainless_steel_garden_hose.jpg?v=1794808445&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/stainless_steel_garden_hose.jpg?v=1794808445&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;GARVEE stainless steel garden hose runs from an outdoor faucet around a raised flower bed, with its green spray nozzle on the patio.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[9]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Commercial_Kitchen_Workstation_Setup.png?v=1794988808&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Commercial_Kitchen_Workstation_Setup.png?v=1794988808&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Commercial_Kitchen_Workstation_Setup.png?v=1794988808&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[1]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/metal_shed.jpg?v=1794983144&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/metal_shed.jpg?v=1794983144&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/metal_shed.jpg?v=1794983144&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Gray GARVEE metal outdoor storage shed with an open door, organized bins, and a clear entrance in a backyard.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[2]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/rolling_walker.jpg?v=1794900522&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/rolling_walker.jpg?v=1794900522&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/rolling_walker.jpg?v=1794900522&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Blue GARVEE rollator transport chair combo beside a cafe table on a smooth, level patio.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[3]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/commercial_electric_griddle.jpg?v=1794900020&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/commercial_electric_griddle.jpg?v=1794900020&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/commercial_electric_griddle.jpg?v=1794900020&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;GARVEE commercial electric griddle cooking burger patties, onions, and buns in a food truck kitchen.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[4]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/How_to_Add_Prep_Space_to_a_Small_Kitchen_Without_Remodeling.png?v=1794887208&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/How_to_Add_Prep_Space_to_a_Small_Kitchen_Without_Remodeling.png?v=1794887208&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/How_to_Add_Prep_Space_to_a_Small_Kitchen_Without_Remodeling.png?v=1794887208&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;How to Add Prep Space to a Small Kitchen Without Remodeling&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[5]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/landscape_edging.jpg?v=1794471858&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/landscape_edging.jpg?v=1794471858&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/landscape_edging.jpg?v=1794471858&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Black metal landscape edging installed between a lawn and a flower bed with pale pink and white flowers.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[6]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/tool_organizer.jpg?v=1793846460&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/tool_organizer.jpg?v=1793846460&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/tool_organizer.jpg?v=1793846460&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;wall mounted metal power tool organizer&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[7]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/pop_up_canopy.jpg?v=1793352640&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/pop_up_canopy.jpg?v=1793352640&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/pop_up_canopy.jpg?v=1793352640&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Pop-up screened canopy gazebo on lawn near lake&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[8]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/nesting_box.jpg?v=1792398064&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/nesting_box.jpg?v=1792398064&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/nesting_box.jpg?v=1792398064&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;GARVEE six-compartment roll-away nesting box beside a backyard chicken coop.&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[9]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Laundry_Room_Storage_Ideas.png?v=1792661182&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Laundry_Room_Storage_Ideas.png?v=1792661182&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Laundry_Room_Storage_Ideas.png?v=1792661182&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Laundry Room Storage Ideas&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[1]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Smart_Storage_Solutions_for_Small_Spaces.png?v=1790071874&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Smart_Storage_Solutions_for_Small_Spaces.png?v=1790071874&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Smart_Storage_Solutions_for_Small_Spaces.png?v=1790071874&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[2]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-14T133349.293_f25d7a9c-78ec-4578-a114-eeeed0d6fa33.jpg?v=1788428628&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-14T133349.293_f25d7a9c-78ec-4578-a114-eeeed0d6fa33.jpg?v=1788428628&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-14T133349.293_f25d7a9c-78ec-4578-a114-eeeed0d6fa33.jpg?v=1788428628&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;How To Keep A Small Patio Cool In Summer&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[3]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-13T150135.501_3d4828a3-8ad1-4b3e-8bf7-06b0cc7a4895.jpg?v=1788428173&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-13T150135.501_3d4828a3-8ad1-4b3e-8bf7-06b0cc7a4895.jpg?v=1788428173&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-13T150135.501_3d4828a3-8ad1-4b3e-8bf7-06b0cc7a4895.jpg?v=1788428173&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Summer Camping Guide&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[4]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-04T144019.268_4152f57c-1beb-4103-8173-e668f3db111a.jpg?v=1788421021&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-04T144019.268_4152f57c-1beb-4103-8173-e668f3db111a.jpg?v=1788421021&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-04T144019.268_4152f57c-1beb-4103-8173-e668f3db111a.jpg?v=1788421021&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Camp Kitchen Table Ideas&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[5]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-03T154538.977_d149d54c-1d52-4231-b48b-86e623ec951d.jpg?v=1788416893&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-03T154538.977_d149d54c-1d52-4231-b48b-86e623ec951d.jpg?v=1788416893&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-03T154538.977_d149d54c-1d52-4231-b48b-86e623ec951d.jpg?v=1788416893&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Complete Camping Setup Guide&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[6]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-20T135833.156_f0441734-ddac-4c49-80b9-6a5b3795282f.jpg?v=1788401659&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-20T135833.156_f0441734-ddac-4c49-80b9-6a5b3795282f.jpg?v=1788401659&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-20T135833.156_f0441734-ddac-4c49-80b9-6a5b3795282f.jpg?v=1788401659&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;15 Refreshing Beverage Dispenser Recipes&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[7]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-15T144629.235_2559e0e2-4f16-4ead-a673-baadd195ebbb.jpg?v=1788400694&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-15T144629.235_2559e0e2-4f16-4ead-a673-baadd195ebbb.jpg?v=1788400694&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-15T144629.235_2559e0e2-4f16-4ead-a673-baadd195ebbb.jpg?v=1788400694&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Beverage Dispenser Ideas And Setup Tips&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[8]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-08T140113.424_81919a44-c095-4a3a-9578-fd529f902dc7.jpg?v=1788346454&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-08T140113.424_81919a44-c095-4a3a-9578-fd529f902dc7.jpg?v=1788346454&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-08T140113.424_81919a44-c095-4a3a-9578-fd529f902dc7.jpg?v=1788346454&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+  &quot;alt&quot;: &quot;Slushy Machine&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[9]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/b53823a645287de94c1ec19cab1bf6e9.webp?v=1795600098&amp;width=1199&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/b53823a645287de94c1ec19cab1bf6e9.webp?v=1795600098&amp;width=1199&amp;quality=85 1199w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/b53823a645287de94c1ec19cab1bf6e9.webp?v=1795600098&amp;width=2398&amp;quality=85 2398w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[1]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/A04C8ED8-26EB-469B-BE3D-FE6841F1D53E.png?v=1794390006&amp;width=1670&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/A04C8ED8-26EB-469B-BE3D-FE6841F1D53E.png?v=1794390006&amp;width=1670&amp;format=webp&amp;quality=85 1670w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/A04C8ED8-26EB-469B-BE3D-FE6841F1D53E.png?v=1794390006&amp;width=3340&amp;format=webp&amp;quality=85 3340w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[2]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/lQLPKdXpQyZGr33NAqjNAqiwdt344kD70RkKs2A4O1cqAw_680_680.png?v=1794450944&amp;width=680&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/lQLPKdXpQyZGr33NAqjNAqiwdt344kD70RkKs2A4O1cqAw_680_680.png?v=1794450944&amp;width=680&amp;format=webp&amp;quality=85 680w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/lQLPKdXpQyZGr33NAqjNAqiwdt344kD70RkKs2A4O1cqAw_680_680.png?v=1794450944&amp;width=1360&amp;format=webp&amp;quality=85 1360w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[3]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/2_428103a7-49d4-4933-a9e1-5af09d9750d1.png?v=1794387417&amp;width=1050&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/2_428103a7-49d4-4933-a9e1-5af09d9750d1.png?v=1794387417&amp;width=1050&amp;format=webp&amp;quality=85 1050w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/2_428103a7-49d4-4933-a9e1-5af09d9750d1.png?v=1794387417&amp;width=2100&amp;format=webp&amp;quality=85 2100w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[4]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/1_7af20366-6dd1-42fc-a420-cd07eeebe91c.jpg?v=1794387891&amp;width=1920&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/1_7af20366-6dd1-42fc-a420-cd07eeebe91c.jpg?v=1794387891&amp;width=1920&amp;format=webp&amp;quality=85 1920w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/1_7af20366-6dd1-42fc-a420-cd07eeebe91c.jpg?v=1794387891&amp;width=3840&amp;format=webp&amp;quality=85 3840w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[5]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/A51F06D1-5F34-47C4-9633-ED30E6CF2911.png?v=1794447288&amp;width=1122&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/A51F06D1-5F34-47C4-9633-ED30E6CF2911.png?v=1794447288&amp;width=1122&amp;format=webp&amp;quality=85 1122w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/A51F06D1-5F34-47C4-9633-ED30E6CF2911.png?v=1794447288&amp;width=2244&amp;format=webp&amp;quality=85 2244w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[6]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Screenshot_2026-11-10_at_15.37.17.png?v=1794386689&amp;width=2506&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Screenshot_2026-11-10_at_15.37.17.png?v=1794386689&amp;width=2506&amp;format=webp&amp;quality=85 2506w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Screenshot_2026-11-10_at_15.37.17.png?v=1794386689&amp;width=5012&amp;format=webp&amp;quality=85 5012w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[7]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Screenshot_2026-11-10_at_15.37.01.png?v=1794384848&amp;width=2506&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Screenshot_2026-11-10_at_15.37.01.png?v=1794384848&amp;width=2506&amp;format=webp&amp;quality=85 2506w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Screenshot_2026-11-10_at_15.37.01.png?v=1794384848&amp;width=5012&amp;format=webp&amp;quality=85 5012w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[8]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/79D15B38-0FDA-4882-B152-56FB9D6CF835.png?v=1793164416&amp;width=1672&amp;format=webp&amp;quality=85&quot;,
+  &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/79D15B38-0FDA-4882-B152-56FB9D6CF835.png?v=1793164416&amp;width=1672&amp;format=webp&amp;quality=85 1672w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/79D15B38-0FDA-4882-B152-56FB9D6CF835.png?v=1793164416&amp;width=3344&amp;format=webp&amp;quality=85 3344w&quot;,
+  &quot;alt&quot;: &quot;Image&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;
+}</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[9]/article/a/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/logo2.svg?format=webp&amp;v=1784801010&amp;width=360&quot;,
+  &quot;srcset&quot;: &quot;//cdn.shopify.com/s/files/1/0724/6698/9369/files/logo2.svg?format=webp&amp;v=1784801010&amp;width=165 165w,//cdn.shopify.com/s/files/1/0724/6698/9369/files/logo2.svg?format=webp&amp;v=1784801010&amp;width=350 350w&quot;,
+  &quot;alt&quot;: &quot;&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;,
+  &quot;width&quot;: &quot;330&quot;,
+  &quot;height&quot;: &quot;65&quot;
+}</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[3]/div/div[2]/div/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/logo2.svg?format=webp&amp;v=1784801010&amp;width=360&quot;,
+  &quot;srcset&quot;: &quot;//cdn.shopify.com/s/files/1/0724/6698/9369/files/logo2.svg?format=webp&amp;v=1784801010&amp;width=165 165w,//cdn.shopify.com/s/files/1/0724/6698/9369/files/logo2.svg?format=webp&amp;v=1784801010&amp;width=350 350w&quot;,
+  &quot;alt&quot;: &quot;&quot;,
+  &quot;loading&quot;: &quot;lazy&quot;,
+  &quot;width&quot;: &quot;330&quot;,
+  &quot;height&quot;: &quot;65&quot;
+}</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[3]/div[2]/div/img</pre></td></tr></tbody></table></div><p>src / srcset 与 loading="lazy" 可属于原生加载；只有 data-src 等属性时，不能据此认定已有原生图片源。图片实际可达性、视觉内容与可访问名称还需各自证据。</p></div></details><details class="section"><summary>全页链接、正文节点与其他内嵌脚本</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="链接实例与来源节点"><table><caption>链接实例与来源节点</caption><thead><tr><th scope="col">文本 / 辅助名称</th><th scope="col">原始href</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row"><br>Pinterest</th><td><pre>https://www.pinterest.com/garvee_official/</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[1]</pre></td></tr><tr><th scope="row"><br>Facebook</th><td><pre>https://www.facebook.com/garveeglobal</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[2]</pre></td></tr><tr><th scope="row"><br>Instagram</th><td><pre>https://www.instagram.com/garvee_official/</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[3]</pre></td></tr><tr><th scope="row"><br>Youtube</th><td><pre>https://www.youtube.com/channel/UCvt0kZI7qgY2leAZrwI9DKA</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[4]</pre></td></tr><tr><th scope="row"><br>Tiktok</th><td><pre>https://www.tiktok.com/@garvee_official</pre></td><td><pre>/html/body/div/div[1]/div/div[1]/div/a[5]</pre></td></tr><tr><th scope="row"><br>BLACK FRIDAY EARLY ACCESS IS LIVE!Nov 9 – Nov 26</th><td><pre>/pages/activity-black-friday</pre></td><td><pre>/html/body/div/div[1]/div/div[2]/div/div/div[1]/div/a</pre></td></tr><tr><th scope="row">Join Free<br>—</th><td><pre>#login</pre></td><td><pre>/html/body/div/div[1]/div/div[2]/div/div/div[2]/a</pre></td></tr><tr><th scope="row"><br>BLACK FRIDAY EARLY ACCESS IS LIVE!Nov 9 – Nov 26</th><td><pre>/pages/activity-black-friday</pre></td><td><pre>/html/body/div/div[1]/div/div[2]/div/div/div[3]/div/a</pre></td></tr><tr><th scope="row"><br>Garvee Home</th><td><pre>/</pre></td><td><pre>/html/body/div/header/div[1]/div[1]/div/div[1]/a</pre></td></tr><tr><th scope="row">Black Friday🔥<br>—</th><td><pre>https://www.garvee.com/pages/activity-black-friday</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[1]/a</pre></td></tr><tr><th scope="row">New Arrivals<br>—</th><td><pre>/collections/new-arrivals</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[2]/a</pre></td></tr><tr><th scope="row">Best Sellers<br>—</th><td><pre>/collections/best-sellers</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[3]/a</pre></td></tr><tr><th scope="row">Clearance<br>—</th><td><pre>/pages/activity-clearance-sale</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[4]/a</pre></td></tr><tr><th scope="row">DIY Projects &amp; Ideas<br>—</th><td><pre>/pages/diy-ideas</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[5]/a</pre></td></tr><tr><th scope="row">News Room<br>—</th><td><pre>/pages/news-room</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[6]/a</pre></td></tr><tr><th scope="row">About Us<br>—</th><td><pre>/pages/about-garvee</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[7]/a</pre></td></tr><tr><th scope="row">Rewards &amp; Points<br>—</th><td><pre>/pages/mygarvees-rewards</pre></td><td><pre>/html/body/div/header/div[1]/div[2]/div/nav/div[8]/a</pre></td></tr><tr><th scope="row"><br>Garvee Home</th><td><pre>/</pre></td><td><pre>/html/body/div/header/div[2]/div[1]/div[2]/a</pre></td></tr><tr><th scope="row"><br>Garvee Home</th><td><pre>/</pre></td><td><pre>/html/body/div/div[4]/div[1]/div/a</pre></td></tr><tr><th scope="row">Black Friday🔥<br>—</th><td><pre>https://www.garvee.com/pages/activity-black-friday</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[1]</pre></td></tr><tr><th scope="row">New Arrivals<br>—</th><td><pre>/collections/new-arrivals</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[2]</pre></td></tr><tr><th scope="row">Best Sellers<br>—</th><td><pre>/collections/best-sellers</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[3]</pre></td></tr><tr><th scope="row">Clearance<br>—</th><td><pre>/pages/activity-clearance-sale</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[4]</pre></td></tr><tr><th scope="row">DIY Projects &amp; Ideas<br>—</th><td><pre>/pages/diy-ideas</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[1]/span/span/a</pre></td></tr><tr><th scope="row">Everything You Need to Know About Rug Sizes and Placement<br>—</th><td><pre>/blogs/buying-guides/everything-you-need-to-know-about-rug-sizes-and-placement</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[1]/div[2]/div/a[1]</pre></td></tr><tr><th scope="row">Find the Right One for Your Business Needs<br>—</th><td><pre>/blogs/buying-guides/utility-cart-buying-guide-finding-the-correct-one-for-your-business-needs</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[1]/div[2]/div/a[2]</pre></td></tr><tr><th scope="row">Power Tools Vs. Hand Tools: What You Need to Know<br>—</th><td><pre>/blogs/buying-guides/power-tools-vs-hand-tools-what-you-need-to-know</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[2]/div[2]/div/a[1]</pre></td></tr><tr><th scope="row">Everything You Should Know About Wine Cooler<br>—</th><td><pre>/blogs/buying-guides/everything-you-should-know-about-wine-cooler</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[2]/div[2]/div/a[2]</pre></td></tr><tr><th scope="row">Difference Between a Dresser and a Chest of Drawers<br>—</th><td><pre>/blogs/buying-guides/what-is-the-difference-between-a-dresser-and-a-chest-of-drawers-a-comprehensive-comparison</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[3]/div[2]/div/a[1]</pre></td></tr><tr><th scope="row">Cheap Home Improvement Ideas Boost Your Home&#x27;s Value<br>—</th><td><pre>/blogs/buying-guides/cheap-home-improvement-ideas-boost-your-homes-value-on-a-budget</pre></td><td><pre>/html/body/div/div[4]/div[3]/div[2]/div[2]/div/div/div[3]/div[2]/div/a[2]</pre></td></tr><tr><th scope="row">News Room<br>—</th><td><pre>/pages/news-room</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[5]</pre></td></tr><tr><th scope="row">About Us<br>—</th><td><pre>/pages/about-garvee</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[6]</pre></td></tr><tr><th scope="row">Rewards &amp; Points<br>—</th><td><pre>/pages/mygarvees-rewards</pre></td><td><pre>/html/body/div/div[4]/div[3]/a[7]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/fence-post-repair-should-you-reinforce-or-replace</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[1]/article/a</pre></td></tr><tr><th scope="row">Fence Post Repair: Should You Reinforce or Replace?<br>—</th><td><pre>/blogs/buying-guides/fence-post-repair-should-you-reinforce-or-replace</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[1]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/can-two-people-ride-a-paddle-board</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[2]/article/a</pre></td></tr><tr><th scope="row">Can Two People Ride a Paddle Board?<br>—</th><td><pre>/blogs/buying-guides/can-two-people-ride-a-paddle-board</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[2]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/power-tower-vs-dip-bars-which-fits-your-training</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[3]/article/a</pre></td></tr><tr><th scope="row">Power Tower Vs. Dip Bars: Which Fits Your Training?<br>—</th><td><pre>/blogs/buying-guides/power-tower-vs-dip-bars-which-fits-your-training</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[3]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/propane-vs-electric-melting-furnaces-which-should-you-buy</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[4]/article/a</pre></td></tr><tr><th scope="row">Propane vs. electric melting furnaces: Which should you buy?<br>—</th><td><pre>/blogs/buying-guides/propane-vs-electric-melting-furnaces-which-should-you-buy</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[4]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/heat-pump-vs-mini-split-are-they-actually-different-1</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[5]/article/a</pre></td></tr><tr><th scope="row">Heat Pump vs. Mini Split: Are They Actually Different?<br>—</th><td><pre>/blogs/buying-guides/heat-pump-vs-mini-split-are-they-actually-different-1</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[5]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/single-dual-or-triple-choosing-a-kitchen-trash-can</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[6]/article/a</pre></td></tr><tr><th scope="row">Single, Dual, or Triple? Choosing a Kitchen Trash Can<br>—</th><td><pre>/blogs/buying-guides/single-dual-or-triple-choosing-a-kitchen-trash-can</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[6]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/24v-ride-on-utv-vs-atv-style-ride-on-which-fits</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[7]/article/a</pre></td></tr><tr><th scope="row">24V Ride-On UTV vs. ATV-Style Ride-On: Which Fits?<br>—</th><td><pre>/blogs/buying-guides/24v-ride-on-utv-vs-atv-style-ride-on-which-fits</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[7]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/how-to-choose-an-all-in-one-espresso-machine-for-your-home</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[8]/article/a</pre></td></tr><tr><th scope="row">How to Choose an All-in-One Espresso Machine for Your Home<br>—</th><td><pre>/blogs/buying-guides/how-to-choose-an-all-in-one-espresso-machine-for-your-home</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[8]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/buying-guides/how-to-choose-the-right-stainless-steel-garden-hose-length</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[9]/article/a</pre></td></tr><tr><th scope="row">How to Choose the Right Stainless Steel Garden Hose Length<br>—</th><td><pre>/blogs/buying-guides/how-to-choose-the-right-stainless-steel-garden-hose-length</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[1]/div[9]/article/div/a</pre></td></tr><tr><th scope="row">VIEW ALL<br>—</th><td><pre>/blogs/buying-guides</pre></td><td><pre>/html/body/div/main/main/section[2]/div/div[2]/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/commercial-kitchen-workstation-setup</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[1]/article/a</pre></td></tr><tr><th scope="row">Commercial Kitchen Workstation Setup: Zones, Flow &amp; Cleaning<br>—</th><td><pre>/blogs/how-tos/commercial-kitchen-workstation-setup</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[1]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/how-to-organize-a-small-metal-shed-without-blocking-the-door</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[2]/article/a</pre></td></tr><tr><th scope="row">How to Organize a Small Metal Shed Without Blocking the Door<br>—</th><td><pre>/blogs/how-tos/how-to-organize-a-small-metal-shed-without-blocking-the-door</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[2]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/rollator-transport-chair-combo-is-it-right-for-you</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[3]/article/a</pre></td></tr><tr><th scope="row">Rollator Transport Chair Combo: Is It Right for You?<br>—</th><td><pre>/blogs/how-tos/rollator-transport-chair-combo-is-it-right-for-you</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[3]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/what-can-you-cook-on-a-commercial-electric-griddle</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[4]/article/a</pre></td></tr><tr><th scope="row">What Can You Cook on a Commercial Electric Griddle?<br>—</th><td><pre>/blogs/how-tos/what-can-you-cook-on-a-commercial-electric-griddle</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[4]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/add-prep-space-small-kitchen-without-remodeling</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[5]/article/a</pre></td></tr><tr><th scope="row">How to Add Prep Space to a Small Kitchen Without Remodeling<br>—</th><td><pre>/blogs/how-tos/add-prep-space-small-kitchen-without-remodeling</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[5]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/how-to-install-landscape-edging-curves-and-paths</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[6]/article/a</pre></td></tr><tr><th scope="row">How to Install Landscape Edging: Curves and Paths<br>—</th><td><pre>/blogs/how-tos/how-to-install-landscape-edging-curves-and-paths</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[6]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/how-to-set-up-a-metal-power-tool-organizer</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[7]/article/a</pre></td></tr><tr><th scope="row">How To Set Up A Metal Power Tool Organizer<br>—</th><td><pre>/blogs/how-tos/how-to-set-up-a-metal-power-tool-organizer</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[7]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/canopy-weights-how-to-secure-a-pop-up-canopy</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[8]/article/a</pre></td></tr><tr><th scope="row">Canopy Weights: How to Secure a Pop-Up Canopy<br>—</th><td><pre>/blogs/how-tos/canopy-weights-how-to-secure-a-pop-up-canopy</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[8]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/how-tos/roll-away-nesting-box-troubleshooting-eggs-not-rolling</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[9]/article/a</pre></td></tr><tr><th scope="row">Roll-Away Nesting Box Troubleshooting: Eggs Not Rolling<br>—</th><td><pre>/blogs/how-tos/roll-away-nesting-box-troubleshooting-eggs-not-rolling</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[1]/div[9]/article/div/a</pre></td></tr><tr><th scope="row">VIEW ALL<br>—</th><td><pre>/blogs/how-tos</pre></td><td><pre>/html/body/div/main/main/section[3]/div/div[2]/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/laundry-room-storage-ideas</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[1]/article/a</pre></td></tr><tr><th scope="row">Laundry Room Storage Ideas for a Functional Utility Space<br>—</th><td><pre>/blogs/trending-now/laundry-room-storage-ideas</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[1]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/smart-storage-solutions-for-small-spaces</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[2]/article/a</pre></td></tr><tr><th scope="row">Smart Storage Solutions for Small Spaces: How to Create a More Organized Home<br>—</th><td><pre>/blogs/trending-now/smart-storage-solutions-for-small-spaces</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[2]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/how-to-keep-a-small-patio-cool-in-summer</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[3]/article/a</pre></td></tr><tr><th scope="row">How To Keep A Small Patio Cool In Summer: 10 Shade, Airflow, And Cooling Ideas<br>—</th><td><pre>/blogs/trending-now/how-to-keep-a-small-patio-cool-in-summer</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[3]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/complete-summer-camping-guide</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[4]/article/a</pre></td></tr><tr><th scope="row">Complete Summer Camping Guide: How To Stay Comfortable In Hot And Changing Weather<br>—</th><td><pre>/blogs/trending-now/complete-summer-camping-guide</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[4]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/camp-kitchen-table-ideas</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[5]/article/a</pre></td></tr><tr><th scope="row">Camp Kitchen Table Ideas: How To Organize A Portable Outdoor Cooking Station<br>—</th><td><pre>/blogs/trending-now/camp-kitchen-table-ideas</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[5]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/complete-camping-setup-guide</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[6]/article/a</pre></td></tr><tr><th scope="row">Complete Camping Setup Guide: Build A Comfortable, Organized, And Efficient Campsite<br>—</th><td><pre>/blogs/trending-now/complete-camping-setup-guide</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[6]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/15-refreshing-beverage-dispenser-recipes</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[7]/article/a</pre></td></tr><tr><th scope="row">15 Refreshing Beverage Dispenser Recipes For Summer Parties And Backyard Gatherings<br>—</th><td><pre>/blogs/trending-now/15-refreshing-beverage-dispenser-recipes</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[7]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/beverage-dispenser-ideas-and-setup-tips</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[8]/article/a</pre></td></tr><tr><th scope="row">Beverage Dispenser Ideas And Setup Tips For Events, Backyard Parties, And Buffet Restaurants<br>—</th><td><pre>/blogs/trending-now/beverage-dispenser-ideas-and-setup-tips</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[8]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/trending-now/how-much-profit-can-a-slushy-machine-generate-for-your-business</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[9]/article/a</pre></td></tr><tr><th scope="row">How Much Profit Can A Slushy Machine Generate for Your Business？<br>—</th><td><pre>/blogs/trending-now/how-much-profit-can-a-slushy-machine-generate-for-your-business</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[1]/div[9]/article/div/a</pre></td></tr><tr><th scope="row">VIEW ALL<br>—</th><td><pre>/blogs/trending-now</pre></td><td><pre>/html/body/div/main/main/section[4]/div/div[2]/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[1]/article/a</pre></td></tr><tr><th scope="row">GARVEE Launches 2026 Black Friday Sale With Up to 60% Off Across Six Shopping Categories<br>—</th><td><pre>/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[1]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/news/garvee-better-solutions-better-investment-for-everyday-life</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[2]/article/a</pre></td></tr><tr><th scope="row">GARVEE: Better Solutions, Better Investment for Everyday Life<br>—</th><td><pre>/blogs/news/garvee-better-solutions-better-investment-for-everyday-life</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[2]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/news/garvee-showcases-furniture-solutions-to-help-make-every-space-count</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[3]/article/a</pre></td></tr><tr><th scope="row">GARVEE Showcases Furniture Solutions to Help Make Every Space Count<br>—</th><td><pre>/blogs/news/garvee-showcases-furniture-solutions-to-help-make-every-space-count</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[3]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[4]/article/a</pre></td></tr><tr><th scope="row">GARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026<br>—</th><td><pre>/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[4]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[5]/article/a</pre></td></tr><tr><th scope="row">GARVEE Brings Smarter Self-Service Shopping to Workplaces, Gyms, and Residential Communities<br>—</th><td><pre>/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[5]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/news/garvee-brings-style-and-everyday-comfort-together-with-its-area-rug-collection</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[6]/article/a</pre></td></tr><tr><th scope="row">GARVEE Brings Style and Everyday Comfort Together with Its Area Rug Collection<br>—</th><td><pre>/blogs/news/garvee-brings-style-and-everyday-comfort-together-with-its-area-rug-collection</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[6]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/news/garvee-inspires-young-builders-through-interactive-ride-on-excavator-adventures</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[7]/article/a</pre></td></tr><tr><th scope="row">GARVEE Inspires Young Builders Through Interactive Ride-On Excavator Adventures<br>—</th><td><pre>/blogs/news/garvee-inspires-young-builders-through-interactive-ride-on-excavator-adventures</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[7]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>/blogs/news/more-than-a-ride-garvee-brings-families-together-through-shared-adventures</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[8]/article/a</pre></td></tr><tr><th scope="row">More Than a Ride: GARVEE Brings Families Together Through Shared Adventures<br>—</th><td><pre>/blogs/news/more-than-a-ride-garvee-brings-families-together-through-shared-adventures</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[8]/article/div/a</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://www.garvee.com/blogs/news/make-room-for-what-you-love-practical-upgrades-for-an-interest-filled-home</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[9]/article/a</pre></td></tr><tr><th scope="row">Make Room for What You Love: Practical Upgrades for an Interest-Filled Home<br>—</th><td><pre>https://www.garvee.com/blogs/news/make-room-for-what-you-love-practical-upgrades-for-an-interest-filled-home</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[1]/div[9]/article/div/a</pre></td></tr><tr><th scope="row">VIEW ALL<br>—</th><td><pre>/blogs/news</pre></td><td><pre>/html/body/div/main/main/section[5]/div/div[2]/a</pre></td></tr><tr><th scope="row">Facebook<br>—</th><td><pre>https://www.facebook.com/garveeglobal</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[1]</pre></td></tr><tr><th scope="row">Instagram<br>—</th><td><pre>https://www.instagram.com/garvee_official/</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[2]</pre></td></tr><tr><th scope="row">X<br>—</th><td><pre>https://twitter.com/garveestore</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[3]</pre></td></tr><tr><th scope="row">Pinterest<br>—</th><td><pre>https://www.pinterest.com/garvee_official/</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[4]</pre></td></tr><tr><th scope="row">YouTube<br>—</th><td><pre>https://www.youtube.com/channel/UCvt0kZI7qgY2leAZrwI9DKA</pre></td><td><pre>/html/body/div/main/main/section[6]/div/div/div[2]/div/a[5]</pre></td></tr><tr><th scope="row">About Garvee<br>—</th><td><pre>/pages/about-garvee</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[1]/a</pre></td></tr><tr><th scope="row">Special Outlets<br>—</th><td><pre>/collections/clearance-sale?filter.v.availability=1</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[2]/a</pre></td></tr><tr><th scope="row">DIY Projects &amp; Ideas<br>—</th><td><pre>/pages/diy-ideas</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[3]/a</pre></td></tr><tr><th scope="row">Terms Of Service<br>—</th><td><pre>/policies/terms-of-service</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[4]/a</pre></td></tr><tr><th scope="row">Privacy Policy<br>—</th><td><pre>/policies/privacy-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[5]/a</pre></td></tr><tr><th scope="row">Accessibility<br>—</th><td><pre>/pages/accessibility-statement </pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[6]/a</pre></td></tr><tr><th scope="row">Track Your Order<br>—</th><td><pre>/pages/track-your-order</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[1]/a</pre></td></tr><tr><th scope="row">Payments Policy<br>—</th><td><pre>/pages/payments-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[2]/a</pre></td></tr><tr><th scope="row">Shipping Policy<br>—</th><td><pre>/policies/shipping-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[3]/a</pre></td></tr><tr><th scope="row">Warranty Policy<br>—</th><td><pre>/pages/warranty-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[4]/a</pre></td></tr><tr><th scope="row">Refund &amp; Return Policy<br>—</th><td><pre>/policies/refund-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[5]/a</pre></td></tr><tr><th scope="row">Worry-Free Purchase<br>—</th><td><pre>/pages/carebox-package-protection</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[6]/a</pre></td></tr><tr><th scope="row">Contact Us<br>—</th><td><pre>/pages/contact</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[7]/a</pre></td></tr><tr><th scope="row">Affiliate Program<br>—</th><td><pre>/pages/affiliate</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[1]/a</pre></td></tr><tr><th scope="row">Influencer Program<br>—</th><td><pre>/pages/influencer-program</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[2]/a</pre></td></tr><tr><th scope="row">Share and Win<br>—</th><td><pre>/pages/share-and-win</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[3]/a</pre></td></tr><tr><th scope="row">Garvee Rewards<br>—</th><td><pre>/pages/mygarvees-rewards</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[4]/a</pre></td></tr><tr><th scope="row">Protection Plans<br>—</th><td><pre>/pages/extended-service-protection</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[5]/a</pre></td></tr><tr><th scope="row">Help Center<br>—</th><td><pre>https://support.garvee.com/</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[6]/a</pre></td></tr><tr><th scope="row">Garvee Business<br>—</th><td><pre>/pages/business</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[7]/a</pre></td></tr><tr><th scope="row">Become a Garvee Dealer<br>—</th><td><pre>/pages/Become-a-Garvee-Dealer</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[8]/a</pre></td></tr><tr><th scope="row"><br>Pinterest</th><td><pre>https://www.pinterest.com/garvee_official/</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[1]</pre></td></tr><tr><th scope="row"><br>Facebook</th><td><pre>https://www.facebook.com/garveeglobal</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[2]</pre></td></tr><tr><th scope="row"><br>Instagram</th><td><pre>https://www.instagram.com/garvee_official/</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[3]</pre></td></tr><tr><th scope="row"><br>Youtube</th><td><pre>https://www.youtube.com/channel/UCvt0kZI7qgY2leAZrwI9DKA</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[4]</pre></td></tr><tr><th scope="row"><br>TikTok</th><td><pre>https://www.tiktok.com/@garvee_official</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/div/a[5]</pre></td></tr><tr><th scope="row"><br>Google Customer Reviews</th><td><pre>https://www.google.com/storepages?q=garvee.com&amp;c=US&amp;v=19</pre></td><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[2]/div/a</pre></td></tr><tr><th scope="row">About Garvee<br>—</th><td><pre>/pages/about-garvee</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[1]/a</pre></td></tr><tr><th scope="row">Special Outlets<br>—</th><td><pre>/collections/clearance-sale?filter.v.availability=1</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[2]/a</pre></td></tr><tr><th scope="row">DIY Projects &amp; Ideas<br>—</th><td><pre>/pages/diy-ideas</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[3]/a</pre></td></tr><tr><th scope="row">Terms Of Service<br>—</th><td><pre>/policies/terms-of-service</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[4]/a</pre></td></tr><tr><th scope="row">Privacy Policy<br>—</th><td><pre>/policies/privacy-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[5]/a</pre></td></tr><tr><th scope="row">Accessibility<br>—</th><td><pre>/pages/accessibility-statement </pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[6]/a</pre></td></tr><tr><th scope="row">Track Your Order<br>—</th><td><pre>/pages/track-your-order</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[1]/a</pre></td></tr><tr><th scope="row">Payments Policy<br>—</th><td><pre>/pages/payments-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[2]/a</pre></td></tr><tr><th scope="row">Shipping Policy<br>—</th><td><pre>/policies/shipping-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[3]/a</pre></td></tr><tr><th scope="row">Warranty Policy<br>—</th><td><pre>/pages/warranty-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[4]/a</pre></td></tr><tr><th scope="row">Refund &amp; Return Policy<br>—</th><td><pre>/policies/refund-policy</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[5]/a</pre></td></tr><tr><th scope="row">Worry-Free Purchase<br>—</th><td><pre>/pages/carebox-package-protection</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[6]/a</pre></td></tr><tr><th scope="row">Contact Us<br>—</th><td><pre>/pages/contact</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[7]/a</pre></td></tr><tr><th scope="row">Affiliate Program<br>—</th><td><pre>/pages/affiliate</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[1]/a</pre></td></tr><tr><th scope="row">Influencer Program<br>—</th><td><pre>/pages/influencer-program</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[2]/a</pre></td></tr><tr><th scope="row">Share and Win<br>—</th><td><pre>/pages/share-and-win</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[3]/a</pre></td></tr><tr><th scope="row">Garvee Rewards<br>—</th><td><pre>/pages/mygarvees-rewards</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[4]/a</pre></td></tr><tr><th scope="row">Protection Plans<br>—</th><td><pre>/pages/extended-service-protection</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[5]/a</pre></td></tr><tr><th scope="row">Help Center<br>—</th><td><pre>https://support.garvee.com/</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[6]/a</pre></td></tr><tr><th scope="row">Garvee Business<br>—</th><td><pre>/pages/business</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[7]/a</pre></td></tr><tr><th scope="row">Become a Garvee Dealer<br>—</th><td><pre>/pages/Become-a-Garvee-Dealer</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[8]/a</pre></td></tr><tr><th scope="row"><br>Pinterest</th><td><pre>https://www.pinterest.com/garvee_official/</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[1]</pre></td></tr><tr><th scope="row"><br>Facebook</th><td><pre>https://www.facebook.com/garveeglobal</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[2]</pre></td></tr><tr><th scope="row"><br>Instagram</th><td><pre>https://www.instagram.com/garvee_official/</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[3]</pre></td></tr><tr><th scope="row"><br>Youtube</th><td><pre>https://www.youtube.com/channel/UCvt0kZI7qgY2leAZrwI9DKA</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[4]</pre></td></tr><tr><th scope="row"><br>TikTok</th><td><pre>https://www.tiktok.com/@garvee_official</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[2]/div/a[5]</pre></td></tr><tr><th scope="row"><br>Google Customer Reviews</th><td><pre>https://www.google.com/storepages?q=garvee.com&amp;c=US&amp;v=19</pre></td><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[3]/div/a</pre></td></tr></tbody></table></div><div class="table " role="region" tabindex="0" aria-label="段落、列表项与表格文字"><table><caption>段落、列表项与表格文字</caption><thead><tr><th scope="col">文字</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row"><pre>Get 10% OFF First Buy + Points on Every Order</pre></th><td><pre>/html/body/div/div[1]/div/div[2]/div/div/div[2]/p</pre></td></tr><tr><th scope="row"><pre>Discover a plethora of guides and creative suggestions tailored for MRO products at Garvee.</pre></th><td><pre>/html/body/div/main/main/section[1]/div[2]/div/div/p</pre></td></tr><tr><th scope="row"><pre>We are here to answer all of your queries</pre></th><td><pre>/html/body/div/main/main/section[6]/div/div/div[1]/p</pre></td></tr><tr><th scope="row"><pre>About Garvee</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Special Outlets</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>DIY Projects &amp; Ideas</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Terms Of Service</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Privacy Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[5]</pre></td></tr><tr><th scope="row"><pre>Accessibility</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[1]/div/ul/li[6]</pre></td></tr><tr><th scope="row"><pre>Track Your Order</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Payments Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>Shipping Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Warranty Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Refund &amp; Return Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[5]</pre></td></tr><tr><th scope="row"><pre>Worry-Free Purchase</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[6]</pre></td></tr><tr><th scope="row"><pre>Contact Us</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[2]/div/ul/li[7]</pre></td></tr><tr><th scope="row"><pre>Affiliate Program</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Influencer Program</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>Share and Win</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Garvee Rewards</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Protection Plans</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[5]</pre></td></tr><tr><th scope="row"><pre>Help Center</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[6]</pre></td></tr><tr><th scope="row"><pre>Garvee Business</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[7]</pre></td></tr><tr><th scope="row"><pre>Become a Garvee Dealer</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/details[3]/div/ul/li[8]</pre></td></tr><tr><th scope="row"><pre>Join the Club &amp; Get $10+5% Off</pre></th><td><pre>/html/body/div/div[5]/footer/div[1]/div/div[1]/div/details/div/div/p</pre></td></tr><tr><th scope="row"><pre>About Garvee</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Special Outlets</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>DIY Projects &amp; Ideas</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Terms Of Service</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Privacy Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[5]</pre></td></tr><tr><th scope="row"><pre>Accessibility</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[1]/ul/li[6]</pre></td></tr><tr><th scope="row"><pre>Track Your Order</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Payments Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>Shipping Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Warranty Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Refund &amp; Return Policy</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[5]</pre></td></tr><tr><th scope="row"><pre>Worry-Free Purchase</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[6]</pre></td></tr><tr><th scope="row"><pre>Contact Us</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[2]/ul/li[7]</pre></td></tr><tr><th scope="row"><pre>Affiliate Program</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[1]</pre></td></tr><tr><th scope="row"><pre>Influencer Program</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[2]</pre></td></tr><tr><th scope="row"><pre>Share and Win</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[3]</pre></td></tr><tr><th scope="row"><pre>Garvee Rewards</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[4]</pre></td></tr><tr><th scope="row"><pre>Protection Plans</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[5]</pre></td></tr><tr><th scope="row"><pre>Help Center</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[6]</pre></td></tr><tr><th scope="row"><pre>Garvee Business</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[7]</pre></td></tr><tr><th scope="row"><pre>Become a Garvee Dealer</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[1]/div[3]/ul/li[8]</pre></td></tr><tr><th scope="row"><pre>Join the Club &amp; Get $10+5% Off</pre></th><td><pre>/html/body/div/div[5]/footer/div[2]/div[1]/div[2]/div[1]/p</pre></td></tr></tbody></table></div><details class="section"><summary>完整普通HTML正文文本（仅字面提取，不判可见性）</summary><div class="section-body"><pre>Get 10% OFF First Buy + Points on Every OrderJoin FreeUnited States ( USD$ ) / EnglishUSCustomer ServiceSearchCartCategoriesBlack Friday🔥New ArrivalsBest SellersClearanceDIY Projects &amp; IdeasNews RoomAbout UsRewards &amp; PointsCartFree Us Shipping30 Day No-Hassle Returns12-Month WarrantyFree Us ShippingWelcomeSign-in Reward:10% OFFBlack Friday🔥New ArrivalsBest SellersClearanceDIY Projects &amp; IdeasTrending NowEverything You Need to Know About Rug Sizes and PlacementFind the Right One for Your Business NeedsBuying GuidesPower Tools Vs. Hand Tools: What You Need to KnowEverything You Should Know About Wine CoolerHow TosDifference Between a Dresser and a Chest of DrawersCheap Home Improvement Ideas Boost Your Home&#x27;s ValueNews RoomAbout UsRewards &amp; PointsUnited States ( USD$ ) / EnglishSelect Your Country/RegionUnited Kingdom( GBP£ )EnglishUnited States( USD$ )EnglishCanada( CAD$ )EnglishDeutschland( EUR€ )DeutschEspaña( EUR€ )EspañolFrance( EUR€ )FrançaisItalia( EUR€ )ItalianoDIY Projects &amp; IdeasDiscover a plethora of guides and creative suggestions tailored for MRO products at Garvee.Buying GuidesFence Post Repair: Should You Reinforce or Replace?Can Two People Ride a Paddle Board?Power Tower Vs. Dip Bars: Which Fits Your Training?Propane vs. electric melting furnaces: Which should you buy?Heat Pump vs. Mini Split: Are They Actually Different?Single, Dual, or Triple? Choosing a Kitchen Trash Can24V Ride-On UTV vs. ATV-Style Ride-On: Which Fits?How to Choose an All-in-One Espresso Machine for Your HomeHow to Choose the Right Stainless Steel Garden Hose LengthVIEW ALLHow TosCommercial Kitchen Workstation Setup: Zones, Flow &amp; CleaningHow to Organize a Small Metal Shed Without Blocking the DoorRollator Transport Chair Combo: Is It Right for You?What Can You Cook on a Commercial Electric Griddle?How to Add Prep Space to a Small Kitchen Without RemodelingHow to Install Landscape Edging: Curves and PathsHow To Set Up A Metal Power Tool OrganizerCanopy Weights: How to Secure a Pop-Up CanopyRoll-Away Nesting Box Troubleshooting: Eggs Not RollingVIEW ALLTrending NowLaundry Room Storage Ideas for a Functional Utility SpaceSmart Storage Solutions for Small Spaces: How to Create a More Organized HomeHow To Keep A Small Patio Cool In Summer: 10 Shade, Airflow, And Cooling IdeasComplete Summer Camping Guide: How To Stay Comfortable In Hot And Changing WeatherCamp Kitchen Table Ideas: How To Organize A Portable Outdoor Cooking StationComplete Camping Setup Guide: Build A Comfortable, Organized, And Efficient Campsite15 Refreshing Beverage Dispenser Recipes For Summer Parties And Backyard GatheringsBeverage Dispenser Ideas And Setup Tips For Events, Backyard Parties, And Buffet RestaurantsHow Much Profit Can A Slushy Machine Generate for Your Business？VIEW ALLNewsGARVEE Launches 2026 Black Friday Sale With Up to 60% Off Across Six Shopping CategoriesGARVEE: Better Solutions, Better Investment for Everyday LifeGARVEE Showcases Furniture Solutions to Help Make Every Space CountGARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026GARVEE Brings Smarter Self-Service Shopping to Workplaces, Gyms, and Residential CommunitiesGARVEE Brings Style and Everyday Comfort Together with Its Area Rug CollectionGARVEE Inspires Young Builders Through Interactive Ride-On Excavator AdventuresMore Than a Ride: GARVEE Brings Families Together Through Shared AdventuresMake Room for What You Love: Practical Upgrades for an Interest-Filled HomeVIEW ALLWe are here to answer all of your queriesName*Email*Note*SubscribeFollow us on social mediaFacebookInstagramXPinterestYouTubeGarvee InfoAbout GarveeSpecial OutletsDIY Projects &amp; IdeasTerms Of ServicePrivacy PolicyAccessibilityCustomer ServiceTrack Your OrderPayments PolicyShipping PolicyWarranty PolicyRefund &amp; Return PolicyWorry-Free PurchaseContact UsPartner &amp; ProgramAffiliate ProgramInfluencer ProgramShare and WinGarvee RewardsProtection PlansHelp CenterGarvee BusinessBecome a Garvee DealerSubscribe NowSubscribeJoin the Club &amp; Get $10+5% Off© 2026 GARVEE All rights reserved.Garvee InfoAbout GarveeSpecial OutletsDIY Projects &amp; IdeasTerms Of ServicePrivacy PolicyAccessibilityCustomer ServiceTrack Your OrderPayments PolicyShipping PolicyWarranty PolicyRefund &amp; Return PolicyWorry-Free PurchaseContact UsPartner &amp; ProgramAffiliate ProgramInfluencer ProgramShare and WinGarvee RewardsProtection PlansHelp CenterGarvee BusinessBecome a Garvee DealerSubscribe NowSubscribeJoin the Club &amp; Get $10+5% OffAwards© 2026 GARVEE All rights reserved.</pre></div></details><div class="table " role="region" tabindex="0" aria-label="其他内嵌脚本清单"><table><caption>其他内嵌脚本清单</caption><thead><tr><th scope="col">type / id</th><th scope="col">字节与哈希</th><th scope="col">水合 / Flight 标记</th></tr></thead><tbody><tr><th scope="row">None / garvee-early-error-catcher</th><td><pre>{
+  &quot;bytes&quot;: 2034,
+  &quot;sha256&quot;: &quot;0e2c1c411ac29a168b6e2632457a378e5ee1d7a63b30205e11ea18b3394fc707&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / garvee-storage-quota-guard</th><td><pre>{
+  &quot;bytes&quot;: 5553,
+  &quot;sha256&quot;: &quot;69023027a423ffe8d9216af01cbee82c177ff48c9c19dde9ee567c8a32862bdc&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / gtm-user-id-init</th><td><pre>{
+  &quot;bytes&quot;: 195,
+  &quot;sha256&quot;: &quot;972815bc0838ea7d43c71792a7235681773697cdb946d18450959fb637971b6c&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / riskified-beacon-boot</th><td><pre>{
+  &quot;bytes&quot;: 910,
+  &quot;sha256&quot;: &quot;145d3e07ca7ce858cde659c2f4c86ca3cf69c1c9c8d871fac4d3e62a7b2d9826&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / virtual-referrer-interceptor</th><td><pre>{
+  &quot;bytes&quot;: 860,
+  &quot;sha256&quot;: &quot;e5a01c1b05486a5dbc618c7cbd96da84e6945e520673bf01c562c60b9100fd79&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / trailing-dot-fix</th><td><pre>{
+  &quot;bytes&quot;: 508,
+  &quot;sha256&quot;: &quot;27f035ee41ee5b3876de22eb2e49a58db609cdcb9574f4f48c9f89687ba7f24a&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / dom-translation-protection</th><td><pre>{
+  &quot;bytes&quot;: 1103,
+  &quot;sha256&quot;: &quot;bf480659683e6ba2b016164da7fe200df09fbcacb72daee06411e9c38226c6dc&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / garvee-html-bust</th><td><pre>{
+  &quot;bytes&quot;: 1627,
+  &quot;sha256&quot;: &quot;b54a231009fd53e4b7ce2407d51808ff3eaf3c30b35a7c525ebe0879e93c0ea0&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / server-action-skew-protection</th><td><pre>{
+  &quot;bytes&quot;: 8189,
+  &quot;sha256&quot;: &quot;f0defa79e5dc1b683e94cee1c3e981f0c8e48620838561d99834c13617c19cfb&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / convbox-init</th><td><pre>{
+  &quot;bytes&quot;: 2701,
+  &quot;sha256&quot;: &quot;8403cdee7c74d4aa2178f7d3c7d2fd93ac27a985a670f3f349ca35c6848c9ff4&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / klaviyo-init</th><td><pre>{
+  &quot;bytes&quot;: 2532,
+  &quot;sha256&quot;: &quot;0ed0629ee7eb08d8064a344908a21bd81790d1255997765a91c42a27dabc37b9&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 145,
+  &quot;sha256&quot;: &quot;61ad136cf882fbd578bb604d71e517b9e87e818cf8bab6868d64756d94869b83&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 72,
+  &quot;sha256&quot;: &quot;43ef2d3ec8d5b620ec8c5fc2bfc14c3a9836620f75a0a14a0c025ab753cf6f68&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1136,
+  &quot;sha256&quot;: &quot;fd6e8b95e186032662ec60c00e57b57efce0edc97803ed85bbe57e4e3aeeeac1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1149,
+  &quot;sha256&quot;: &quot;c6b362e372ea57cd3265e4a4a10b926482764490332f9df207b554768aa16b9d&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 3301,
+  &quot;sha256&quot;: &quot;93ce89f9deaa4c57dccab638f1ffa7302f53621a4783413a6ac15f4fb96b26a9&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2196,
+  &quot;sha256&quot;: &quot;65d42943d76029d6026d908a0ade543a984b542e49c041b06502ae59ce524989&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 29,
+  &quot;sha256&quot;: &quot;a7d20eed197c9882b4d5a756618de5e6dccfd550da57ed889443237787a77f0a&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 5780,
+  &quot;sha256&quot;: &quot;17ffb6cedfb3f9ea923e820875aaefaa3ca5b1e45a57808fcce49bae71eaa140&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2235,
+  &quot;sha256&quot;: &quot;9203c0fde8200e5e6e92622a13b5347b7830475f060344838842f25aa2ada8a9&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 748,
+  &quot;sha256&quot;: &quot;1365efbf5966985f2cda5501bdc300d8bc5a1581b85c80db533e6109f857ba48&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 8735,
+  &quot;sha256&quot;: &quot;2ff15c0b9f31f1ad2dfa6cea16d65bf03c0f2f72bc0d22f6b785794bb8f190da&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 34,
+  &quot;sha256&quot;: &quot;f50a7afaf015ad48f3464a8b60d3d9d5eee2309c713787e9d56b4d0554fb0f29&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2780,
+  &quot;sha256&quot;: &quot;17b5de100ff800845df2eceec368fdd17975eb68b069f12420334ed306b10761&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 34,
+  &quot;sha256&quot;: &quot;162d7c319915c7474fbc18d9102c5320334848b03ad28b8747608282df3a6c35&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2613,
+  &quot;sha256&quot;: &quot;950f40e3aef6b2ea5213716dd9cc2d614704feaedeb14d77acb44310eef7bd20&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 5277,
+  &quot;sha256&quot;: &quot;8274e591a233cba974c7eb0cfeb92d14fdcaac78214470de9836335bdeec875f&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2670,
+  &quot;sha256&quot;: &quot;7c63a18f48399aecf8010f18a8cf907cca8d4cd57a6786fcfe45b686116fec93&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 35,
+  &quot;sha256&quot;: &quot;45eb68adc31448cfc7e466840d3b6d8d213a662dee2f22818a5f0c11fac04203&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;860208a34b67ba17e15b1449493d746020becd7f3f6665582c74728207c27db1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2244,
+  &quot;sha256&quot;: &quot;b883772b409bc0b7afddfedebac256b91abc2fe79190010eb0c62597bd460f63&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;c805b40d120494c30e1202acfaaa90607d34c289592e28cb92ef705ce97259cd&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;9799ee31e7b719fd3533f4249b4d4110e41b5442d273539e9145469a493e2ea8&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2245,
+  &quot;sha256&quot;: &quot;ff0445762f82f7afa823648fc2c5af825d654ad71cbb8fb48740431685797dd3&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;ca1f307b43fce809ff701f6fbb4cc89a76444e8202c14d43c9ea0fe43c977328&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;f2b2f89d429787282802e43eea04b670891c23d01f1eb808ef0aef2b95ef460d&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;53fc833f1306fc1d7d749a27fc0901fcd00dc091df8a187ec5fd9bd4f9701db7&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;f8d8b9458ce83e233ce645f05700b95468b797d551e8164369eddbaea857cbf1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2256,
+  &quot;sha256&quot;: &quot;23b6be48b52712c67b74c6b4f549e04ac2810cc075b27f3761bddfb5af6f7fb1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1341,
+  &quot;sha256&quot;: &quot;2712c6dd29eb9b116ae1ad9204ad9c33a59aa6b3cc2c4cd83ff3bd477323e02d&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;d2fa298af4e56ec7c27279c25e7dc27a4581d6d0baf29b2cecbbd67f9f844c70&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;7399ce85ca772093c01f1b7cff8cde99118c3b1095b48837468b981963a12800&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2242,
+  &quot;sha256&quot;: &quot;5d0a09306340ebe55f8075532312136d8a4e193c24fe930888ef1210d29a7a19&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;84f43e518a80cbb8c2921401b8c43c47829780d1b1dc7b16758425eb0bc7ad3f&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2245,
+  &quot;sha256&quot;: &quot;dcba553e5741e4715d69559d53797395a2e23354cb0e452b7fb0606daefd5b36&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;4473e17a53f275dd133f12856782ad670fd329911413e1ceabaacb16c0ac49dc&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;4edbe730aae5e46f275619a1ab221adb3079bd47305d55d4c6235e4aa161959e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;c6406fe317dffe97f1b30c202cf2791e01378870026c1dc4de3f52c6807bd4b9&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2245,
+  &quot;sha256&quot;: &quot;021956c390fc49a9c4a1ab37fd60c8a90e375f41bb08366bcf303c94663a75af&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;10040838c1aec653a2b1463655d7b3c10585ec31ec3786544da0fd7405a7d9f4&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;4ba74af997d24b9f7f651aa7b760e7a8b859c1d88e389d637e512c230a99aaf0&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2245,
+  &quot;sha256&quot;: &quot;cf767867f873fd6ffd7dc49ce1f26598df166eeec4c41df4cabfb4176e635bd4&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;d472b28e6f0bd505b3461cbe58a9975db9347d9f9763aea8c9ae8172ec530384&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 834,
+  &quot;sha256&quot;: &quot;baa3dca56151e8e1b28a88604dedfc7be3d770258708ea85bf768732ecfeb330&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 25131,
+  &quot;sha256&quot;: &quot;2860f2e133dd8ed47647b6e7724f0bbc47511f97673e220fd008e9697cdb3f97&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;8da99a57fad364185ce3a83d057e7067d37d5ea7445e0f467e85cc45fbbdcbd7&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1026,
+  &quot;sha256&quot;: &quot;fd56b1b61694df5ce50411a7c751748a9d8ce7af31499d8bb90dbe3fd31a1e03&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;940a68eaac65b16f21992312e75216d488548223ff72d52a9c2c67581d0ff592&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;9dba4c97fe5b3f7648e80289dc6b577b01dae17721197f6dc8cd8555c1e3d5f9&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2236,
+  &quot;sha256&quot;: &quot;64a37d1deeafbe8c00ee4484464ee917f87add85175c9ab4e3b669e130ae2b39&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;a81bb0174a71460ec152331a4c522cd20813a31a7ffb3bc0be8300f12e29bdf6&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;41e68827d7f0c666b76c080c837849058c7bf7c8e8cd33bd5130f5df81ed6255&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;6a1b97a78a7f58c9f577a8efd2e751c265f3c97c9d0e22f12e5fbf6b9982e2fa&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;7afc8e49f7b3677fb0f88683cd76dd673861d6769b5de682f59ecd8dc63f01c1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;a2a03ebdbbda600fea08aa7901a64ffa7e547a62487db4d40e5a41078d159cae&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;4a79e89ab2b37068244762318f1aaabfd1e571abeb98d44bc570bcc0434d9a43&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2371,
+  &quot;sha256&quot;: &quot;af99a6e48e5962d31c716194629b8dde4b64f8c371421d04be1d7b8fd23b251a&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2350,
+  &quot;sha256&quot;: &quot;c9defa205cb028e111b65a16c6a79b2427e0c14af354e0cd801e2d20c9d80042&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2418,
+  &quot;sha256&quot;: &quot;bf786841e76c0f8d7a26167bdfcd5981ab00f2610b34abf05ccbf63fc00b6b4e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2452,
+  &quot;sha256&quot;: &quot;6d4cbcda4f5a4da43b3b8dd8bbb4ca57e1c2d071648821c4361b24cb8c2a28fd&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2430,
+  &quot;sha256&quot;: &quot;b73ebe4783c4ddf65af55c7722e232f70c2185e46067427e6aedfb1d49b94238&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2397,
+  &quot;sha256&quot;: &quot;2d397e1c7f3721529569ee25f8c31b55d27184cb5d6d0c9023953214182d3e71&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2372,
+  &quot;sha256&quot;: &quot;cd237d02e9597242890359c357f2bc1646bb225a4355dd2617048310f3a86373&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2394,
+  &quot;sha256&quot;: &quot;4aa9fbaa6477137a6c718631f5d2972940620e4dd041d8a49148c7cee711dbd0&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2391,
+  &quot;sha256&quot;: &quot;5d4b838f60ab3db9d327494ce6c6e73135fde977c93ec1777cb1b95c464d1433&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2402,
+  &quot;sha256&quot;: &quot;b22a36962fa4c0da1e9e35e85eee49a3f90e63b2b8703500676f4c6c81647d76&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2396,
+  &quot;sha256&quot;: &quot;3ec0a4a860df24d571abf981da711b9b88c2befbb10eec796fc5fbb394d84ccc&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2391,
+  &quot;sha256&quot;: &quot;bcadc58ce8fdc1cd217d67bddc51e3b7944c61b98e84223be2a2ad212e9f7861&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2411,
+  &quot;sha256&quot;: &quot;2da6695e75ce323b2d309b14d14fed4d883e399fa82fe7f35162766ca97917b5&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2385,
+  &quot;sha256&quot;: &quot;0650680feca34b118d743fa78a20a892a884d30e442d608508e3193a111017e5&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2368,
+  &quot;sha256&quot;: &quot;38364081e14b5ae30819d7092d1d4a5d9582e46c78c3125eb31a80254936e2e6&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2387,
+  &quot;sha256&quot;: &quot;2d40209f3904de994eec7b7298ff258dc1a6157c7f355911ef2ce17826426ba8&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2349,
+  &quot;sha256&quot;: &quot;85a9687be8e42f7f67b6cf1eb4c23ecea64a24e1cd7b4e13f3630415e70acb68&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1995,
+  &quot;sha256&quot;: &quot;5730ed64aef4a90f26bd5781df86efcd77da97f519c154776b0a4898420bc5c0&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 57839,
+  &quot;sha256&quot;: &quot;f525c96df378be41f2931408dbcc6ddcf8b3c953f3fa14df2a618c981970f0c7&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2238,
+  &quot;sha256&quot;: &quot;5dd871c5406c562a9da617a04109c86942cbdf996c113f8c28a11aaec8dfd3ec&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 385,
+  &quot;sha256&quot;: &quot;8bb0b60259f4aeba1ac4fe21a13577025682c086c64cb396241e7e955d8ae213&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 64537,
+  &quot;sha256&quot;: &quot;4deb53197d38877d358e8f82f715432ecf4b2d45c94e224e8212849349f11e56&quot;
+}</pre></td><td>True</td></tr></tbody></table></div></div></details><details class="section"><summary>后台业务字段对账</summary><div class="section-body"><p>绑定依据：sampled exact entity handle and market store</p><div class="table " role="region" tabindex="0" aria-label="后台参考与本请求的绑定对账"><table><caption>后台参考与本请求的绑定对账</caption><thead><tr><th scope="col">字段 / 后台路径</th><th scope="col">后台参考值</th><th scope="col">源码对应值 / 指针</th><th scope="col">结论范围</th></tr></thead><tbody><tr><th scope="row">Page.name<pre>sampled content.title</pre></th><td><pre>DIY Projects and Tutorials by Garvee</pre></td><td><pre>[]</pre></td><td>人工复核<br>字段数值与已绑定后台快照的一致性<p>网页名称可能含品牌等附加文本；不同不自动判错。</p></td></tr><tr><th scope="row">body.title_literal<pre>content.title</pre></th><td><pre>DIY Projects and Tutorials by Garvee</pre></td><td><pre>{
+  &quot;matched_in_ordinary_html&quot;: false
+}</pre></td><td>人工复核<br>普通HTML文本中存在该字面值；不代表位置、可见性或主标题通过<p>文本可能属于其他模块，需结合源节点、E3/E4及页面角色。</p></td></tr></tbody></table></div></div></details><details class="section"><summary>原生 JSON-LD 与逐字段记录</summary><div class="section-body"><p>Script 1 · 字节区间 [36170, 36423) · <a href="../native/us-content-92261a22efbf-0-1.jsonld">下载该原生块（保留原始字节）</a></p><p class="source-id">SHA-256 1d35295b4758ab1483c6ee27dc2036a214e8652af4d452b3d908d157d0e3d2b9</p><div class="table " role="region" tabindex="0" aria-label="逐字段观察，不是全部适用规则分母"><table><caption>逐字段观察，不是全部适用规则分母</caption><thead><tr><th scope="col">位置</th><th scope="col">属性 / 所属类型</th><th scope="col">原值</th><th scope="col">词表核验</th><th scope="col">本次结论及范围</th></tr></thead><tbody><tr><th scope="row"><pre>script 1 /@context</pre></th><td>@context<br>CollectionPage</td><td><pre>https://schema.org</pre></td><td>词表已识别</td><td>正确：标准Schema.org上下文标识；不代表整个对象通过。</td></tr><tr><th scope="row"><pre>script 1 /@type</pre></th><td>@type<br>CollectionPage</td><td><pre>CollectionPage</pre></td><td>类型已识别</td><td>人工复核（业务 / 页面角色等未全部闭合）</td></tr><tr><th scope="row"><pre>script 1 /name</pre></th><td>name<br>CollectionPage</td><td><pre>DIY Projects &amp; Tutorials | GARVEE</pre></td><td>词表已识别<br><a href="https://schema.org/name">官方定义 / 指南</a></td><td>人工复核（业务 / 页面角色等未全部闭合）</td></tr><tr><th scope="row"><pre>script 1 /description</pre></th><td>description<br>CollectionPage</td><td><pre>Discover guides and creative suggestions tailored for tools and home projects at GARVEE.</pre></td><td>词表已识别<br><a href="https://schema.org/description">官方定义 / 指南</a></td><td>人工复核（业务 / 页面角色等未全部闭合）</td></tr><tr><th scope="row"><pre>script 1 /url</pre></th><td>url<br>CollectionPage</td><td><pre>https://www.garvee.com/pages/diy-ideas</pre></td><td>词表已识别<br><a href="https://schema.org/url">官方定义 / 指南</a></td><td>人工复核（业务 / 页面角色等未全部闭合）</td></tr></tbody></table></div><p>词表识别、JSON语法正确、业务正确、Google功能资格及实际展示分别处理。未列出“不存在的字段”，不能用已观察字段数计算整体正确率。</p></div></details><details class="section"><summary>目标 Schema 候选与待补证据</summary><div class="section-body"><p><a href="../targets/us-content-92261a22efbf.jsonld">下载本页目标 Schema 候选</a> · <a href="../targets/us-content-92261a22efbf-notes.json">下载候选说明</a></p><ul><li>候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。</li><li>不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。</li><li>退货、运费、评论、库存与促销条件未获充分证据时不补造。</li></ul><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;WebSite&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/&quot;,
+      &quot;name&quot;: &quot;GARVEE&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;WebPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/diy-ideas#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/pages/diy-ideas&quot;,
+      &quot;name&quot;: &quot;DIY Projects and Tutorials by Garvee&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      }
+    }
+  ]
+}</pre></div></details></main><footer class="report-footer">GARVEE US · UK · CA / 本轮新取证 / 结论只适用于标注样本和状态</footer></body></html>

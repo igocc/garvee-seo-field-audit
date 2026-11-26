@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-72-inch-pine-straw-needle-pho-34u4dnva#webpage",
+      "url": "https://www.garvee.ca/products/garvee-72-inch-pine-straw-needle-pho-34u4dnva",
+      "name": "Garvee 72 Inch Pine Straw Needle Rake, 3 Point Landscape Rake, Powder Coated Steel Spring Tow Behind Rake, Tractor Rake Attachments for Leaves Straw Grass Attach to Cat 0 Cat 1, Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-72-inch-pine-straw-needle-pho-34u4dnva#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-72-inch-pine-straw-needle-pho-34u4dnva#product",
+      "name": "Garvee 72 Inch Pine Straw Needle Rake, 3 Point Landscape Rake, Powder Coated Steel Spring Tow Behind Rake, Tractor Rake Attachments for Leaves Straw Grass Attach to Cat 0 Cat 1, Black",
+      "url": "https://www.garvee.ca/products/garvee-72-inch-pine-straw-needle-pho-34u4dnva",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-72-inch-pine-straw-needle-pho-34u4dnva#webpage"
+      },
+      "description": "- Sturdy Construction: Crafted from high-strength carbon steel with a corrosion-resistant coating, this drag-behind landscape rake is designed for durability, ensuring reliable performance for all your landscaping tasks - Efficient Debris Collection: Featuring twenty-eight robust coil spring steel tines, this pine straw rake quickly collects pine needles, straw, leaves, and other debris, making your yard cleanup process quick and effortless - Maximize Your Efficiency: With an impressive 72-inch working width, this tow behind rake covers larger areas quickly; it gathers up to 1 cubic yard of pine straw in less than a minute, saving you both time and effort - Multi-Purpose Functionality: Ideal for various tasks, this tractor rake effectively handles leaves, straw, dirt, and rocks, helping you maintain a tidy lawn and prepare soil for planting throughout the year - Versatile Tractor Compatibility: Designed for Category 0 and 1 tractors, this 3-point hitch rake easily connects to multiple models, providing dependable performance and adaptability for all your landscaping needs Specifications Head Material Metal Size 72 Inches Color Black Item Weight 85.98 pounds .aplus_module STANDARD_PRODUCT_ATTRIBUTES h3{ margin-bottom: 10px; } .responsive-table { border-collapse: collapse; width: 100%; margin-bottom: 20px; } .responsive-table td { border: 1px solid #ddd; padding: 8px; text-align: left; } .responsive-table tr:nth-child(odd) { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) { background-color: #E6E6E6; } .responsive-table tr:hover { background-color: #DDDDDD; } @media screen and (max-width: 800px) { .responsive-table td { box-sizing: border-box; width: 100%; text-align: left; padding: 10px; } .responsive-table tr:nth-child(odd) td { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) td { background-color: #E6E6E6; } .responsive-table tr:hover td { background-color: #DDDDDD; } } .aplus_module{ margin-bottom:24px; } .aplus_module img{ width:100%; } .aplus_module h1,h2,h3,h4,h5,h6{ margin:0 !important; } .count_imgs_wrap{ display:flex; } .count_imgs_wrap>div{ flex: 1; margin-right: 30px; } .count_imgs_wrap>div:last-child { margin-right: 0; } @media screen and (max-width:800px){ .count_imgs_wrap{ flex-direction: column; } .count_imgs_wrap>div{ margin-right: 0; } .count_imgs{ display:flex; justify-content: center; } .count_imgs>img{ width:auto; max-width:100%; } } .img_floatleft{ display:flex; justify-content:space-between; } .leftwrap{ flex:3; display:flex; } .lefttext{ margin:0 30px; } .lefttext>ul{ padding:0; } .lefttext>ul>li{ padding-bottom:18px; } .rightwrap{ flex:1; } .rightwrap_inner{ border-left:1px solid #dddddd; padding-left:30px; } .rightwrap_inner>ul{ background-color: white; padding:18px 32px; border-radius: 8px; } @media screen and (max-width:800px){ .img_floatleft{ flex-direction: column; } .leftwrap{ flex-direction: column; flex: initial; } .leftimage{ display:flex; justify-content: center; } .leftimage>img{ max-width:100%; width:auto; } .lefttext{ margin:0; } .lefttext>ul{ padding-left:32px; } .rightwrap{ flex: initial; } .rightwrap_inner{ border-left:0; padding-left:0; } .rightwrap_inner>ul{ padding-right:0; } }",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71njeUANWmL.jpg?v=1758254256",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/91_lzN45G7L.jpg?v=1758254256",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81MiurvUUqL.jpg?v=1758254256",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71mZZAtg_-L.jpg?v=1758254256",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/91HaAuUTQ0L.jpg?v=1758254256",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81X0nKZOB6L.jpg?v=1758254257",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71oTCmFQEcL.jpg?v=1758254256"
+      ],
+      "sku": "PHO_34U4DNVA",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-72-inch-pine-straw-needle-pho-34u4dnva?variant=50715431567648",
+        "price": "390.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

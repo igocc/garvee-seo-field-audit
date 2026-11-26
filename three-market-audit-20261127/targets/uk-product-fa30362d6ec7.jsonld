@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-heavy-duty-utility-beach-wagon-all-terrain-foldable-sand-ppg_33g93ctn#webpage",
+      "url": "https://garvee.co.uk/products/garvee-heavy-duty-utility-beach-wagon-all-terrain-foldable-sand-ppg_33g93ctn",
+      "name": "Garvee 460 lbs Folding Camping Wagon Heavy Duty All Terrain Utility Trolley Foldable Garden Cart with Big Wheels Shopping Beach Trolley Hand Truck Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-heavy-duty-utility-beach-wagon-all-terrain-foldable-sand-ppg_33g93ctn#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-heavy-duty-utility-beach-wagon-all-terrain-foldable-sand-ppg_33g93ctn#product",
+      "name": "Garvee 460 lbs Folding Camping Wagon Heavy Duty All Terrain Utility Trolley Foldable Garden Cart with Big Wheels Shopping Beach Trolley Hand Truck Black",
+      "url": "https://garvee.co.uk/products/garvee-heavy-duty-utility-beach-wagon-all-terrain-foldable-sand-ppg_33g93ctn",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-heavy-duty-utility-beach-wagon-all-terrain-foldable-sand-ppg_33g93ctn#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 10px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 25px; color: #666; display: block; font-size: 0.95em; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Upgrade your outdoor hauling efficiency beautifully with our premium all-terrain folding camping wagon trolley featuring extra-wide tread wheels. Heavy-Duty Foldable All-Terrain Utility Camping Wagon and Sand Beach Trolley Banish the exhausting logistical chore of multiple heavy trips to haul camping tents, beach umbrellas, fishing gear, or garden logs with the GARVEE Heavy-Duty Foldable Outdoor Trolley. Masterfully engineered to marry a high-volume cargo hold with a rugged all-terrain wheel matrix, this premium utility cart completely simplifies off-road transit. Forged from a reinforced structural steel skeleton wrapped in dual-layer water-resistant fabric, it acts as an unshakeable mobile storage base across wet turf, sand dunes, and family park trails alike. Deep-Tread Off-Road Traction & High-Tensile Carbon Steel Framework Extra-Wide All-Terrain Wheels Features thickened industrial wheels sculpted with a tactical deep-groove pattern, preventing sliding or digging on loose coastal shingle and muddy forest lanes. Reinforced Carbon Steel Spine Constructed entirely from premium, powder-coated structural steel pipes that absorb intense vibrational jolts and transport heavy camping luggage easily. 600D Tear-Proof Oxford Fabric The thick removable fabric liner deflects mechanical tool punctures, mud splatters, and unexpected rain showers, delivering smooth, long-term outdoor protection. The flexible telescopic handle column tilts smoothly up to 180 degrees to maximize pulling leverage and reduce wrist strain on steep hills. Fluid Dual-Axis Ergonomic Steering Coupled with 1-Second Compact Folding This professional-grade domestic utility transport tool is sculpted explicitly around the demanding realities of active outdoor lifestyles. The steering system integrates an advanced flexible connection joint that keeps the pulling angle completely natural while turning corners on sharp garden slopes. When your weekend holiday wraps up, a single lift of the internal center strap folds the entire carbon frame down flat, converting the wide carrier trolley into a highly streamlined package that slides easily into small car boots or garage gaps. Compresses completely flat into a space-saving bundle in seconds, ensuring stress-free storage and effortless holiday transit. Key Details Classic matte black framework accented with deep charcoal details coordinates organically with your premium outdoor camp gear. Built-in deep storage pockets on the exterior facade hold water bottles, flasks, or mobile devices securely within quick arm's reach. The rugged fabric container utilizes heavy-duty corner fastener buckles, letting you strip it away quickly for direct hose down washing. Upgraded internal mechanical wheel hubs radically decrease rolling resistance, making towing a breeze even on soft turf. Arrives 100% pre-built inside the shipping container—simply pull open the scissor lock frame and immediately load your gear. Specifications Brand GARVEE Product Classification Heavy-Duty Foldable All-Terrain Utility Camping Wagon / Beach Trolley Hand Cart Frame Architecture System Pre-Assembled Quick Collapsible Carbon Steel Skeleton with X-Brace Support Cargo Hold Liner Profile Double-Layer Heavy-Duty 600D Weatherproof Oxford Technical Fabric Wheel System Configuration Deep-Tread Widened All-Terrain Utility Polyurethane Wheels with Dual Bearings Steering Mechanism 180° Free-Tilt Angle Adjustable Telescopic Handlebar System Applicable Layouts Beach Coastal Outings, Camping Base Camps, Backyard Gardening, Outdoor Fishing, Festivals Reclaim Total Hauling Freedom and Save Your Back Today Stop exhausting your physical energy lifting multiple heavy backpacks through wet mud, or buying cheap thin plastic carts with narrow wheels that break open on rocky paths. Upgrade your outdoor expedition lifestyle with an elite, heavy-set all-terrain rolling wagon built for immense weight capacity and effortless structural control across any terrain. The GARVEE Off-Road Utility Trolley delivers the structural steel frame mass, massive 600D fabric volume, and sleek look your adventures deserve. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/718QVWZpAyL.jpg?v=1764567145",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81S0NLAsQCL.jpg?v=1764567145",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71MlZomSl8L.jpg?v=1764567145",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/819Tkzhn_UL.jpg?v=1764567145",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81H0R3yQx3L.jpg?v=1764567145",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81xH0HPIAkL.jpg?v=1764567145",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71ULdx8voYL.jpg?v=1764567145"
+      ],
+      "sku": "PPG_33G93CTN",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-heavy-duty-utility-beach-wagon-all-terrain-foldable-sand-ppg_33g93ctn?variant=54932964999241",
+        "price": "91.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

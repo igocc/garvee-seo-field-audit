@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/thanksgiving-table-decor-ideas-and-tips#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/thanksgiving-table-decor-ideas-and-tips",
+      "name": "Thanksgiving Table Decor Ideas And Tips",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/thanksgiving-table-decor-ideas-and-tips#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/thanksgiving-table-decor-ideas-and-tips#article",
+      "headline": "Thanksgiving Table Decor Ideas And Tips",
+      "url": "https://www.garvee.com/blogs/buying-guides/thanksgiving-table-decor-ideas-and-tips",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/thanksgiving-table-decor-ideas-and-tips#webpage"
+      },
+      "datePublished": "2024-12-19T10:41:09Z",
+      "dateModified": "2026-11-05T03:22:49Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/88_520x500_520x500_520x500_2870e937-8f22-474e-b0db-bddee53a48c0.jpg?v=1742441738"
+    }
+  ]
+}

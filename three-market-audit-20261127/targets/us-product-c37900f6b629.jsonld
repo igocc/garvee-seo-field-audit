@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-3-2-gal-manual-fruit-pho-12lvwf7s#webpage",
+      "url": "https://www.garvee.com/products/garvee-3-2-gal-manual-fruit-pho-12lvwf7s",
+      "name": "Garvee 3.2 Gal Manual Fruit Wine Press, Wood Steel Fruit and Wine Press With T-Handle, Stable Triangular Structure, Wine Making Press for Outdoor, Kitchen, Manual Assembly Required",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-3-2-gal-manual-fruit-pho-12lvwf7s#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-3-2-gal-manual-fruit-pho-12lvwf7s#product",
+      "name": "Garvee 3.2 Gal Manual Fruit Wine Press, Wood Steel Fruit and Wine Press With T-Handle, Stable Triangular Structure, Wine Making Press for Outdoor, Kitchen, Manual Assembly Required",
+      "url": "https://www.garvee.com/products/garvee-3-2-gal-manual-fruit-pho-12lvwf7s",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-3-2-gal-manual-fruit-pho-12lvwf7s#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-section { margin-bottom: 40px; } .garvee-product-image { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } } Experience premium wine making with the GARVEE Manual Fruit Wine Press GARVEE Manual Fruit Wine Press: Professional Wine Making Made Easy Transform your fruit into delicious wine with our professional-grade manual wine press. Built for efficiency and durability, it's the perfect tool for both beginners and experienced wine makers. Why Choose GARVEE? User-friendly Design Equipped with an ergonomic T-handle for effortless operation and maximum juice extraction efficiency. Solid Construction Built with premium wood and steel materials, ensuring stability and longevity for years of wine making. Versatile Use Perfect for pressing various fruits and making wine, suitable for both outdoor and kitchen use. Superior design for maximum efficiency and ease of use Features That Impress The 3.2-gallon capacity combined with the thickened pressure plate ensures maximum yield from your fruits. The stable triangular structure provides reliable support during operation. Key Features Efficient solid wood construction for durability User-friendly T-handle for comfortable operation Thickened plate for higher juice yield Wide mouth for easy fruit loading Versatile design for various settings Easy to clean and maintain Manual assembly with clear instructions Specifications Brand GARVEE Material Wood and Steel Capacity 3.2 Gallons Operation Type Manual Item Weight 23.2 pounds Assembly Required Usage Indoor/Outdoor Package Includes 1 x Fruit Wine Press, Assembly Hardware",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61peLOESkaL.jpg?v=1720088458",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/432.jpg?v=1759124095",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81FdwNY6lCL.jpg?v=1759124095",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71RVwKBfw9L.jpg?v=1759124095",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81xOxFMMB-L.jpg?v=1759124095",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71YDDtCAdVL.jpg?v=1759124095",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71JhJ69v21L.jpg?v=1759124095"
+      ],
+      "sku": "PHO_12LVWF7S",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-3-2-gal-manual-fruit-pho-12lvwf7s?variant=49547240210745",
+        "price": "101.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

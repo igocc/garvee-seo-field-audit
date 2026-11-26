@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-stainless-steel-3x4gallon-softclose-kitchen-phk_35h8o8yr#webpage",
+      "url": "https://garvee.co.uk/products/garvee-stainless-steel-3x4gallon-softclose-kitchen-phk_35h8o8yr",
+      "name": "Garvee 3-in-1 Stainless Steel Recycling Trash Can, 3 x 4 Gallon, Kitchen, Silver, Space-Saving",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-stainless-steel-3x4gallon-softclose-kitchen-phk_35h8o8yr#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-stainless-steel-3x4gallon-softclose-kitchen-phk_35h8o8yr#product",
+      "name": "Garvee 3-in-1 Stainless Steel Recycling Trash Can, 3 x 4 Gallon, Kitchen, Silver, Space-Saving",
+      "url": "https://garvee.co.uk/products/garvee-stainless-steel-3x4gallon-softclose-kitchen-phk_35h8o8yr",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-stainless-steel-3x4gallon-softclose-kitchen-phk_35h8o8yr#webpage"
+      },
+      "description": "【3-in-1 Large Capacity Waste Sorting】 Streamline your household recycling with this 3-compartment trash can. Each bin holds 4 gallons (15L), providing a total capacity of 12 gallons (45L) – enough space to separate trash, recyclables, and compost in one unit. The compact footprint measures 26.97\"L x 16.93\"W x 19.88\"H (68.5 x 43 x 50.5 cm) and weighs 19.4 lb, fitting neatly in kitchens, pantries, or laundry rooms without taking up excess floor space. 【Hands-Free Step Pedal & Soft-Close Lid】 Equipped with a sturdy stainless steel pedal, this recycling bin allows touch-free opening—ideal when your hands are full during cooking or cleaning. The soft-close lid mechanism prevents loud banging and slamming, ensuring quiet operation and a peaceful home environment. The lid closes gently and securely, keeping odors contained. 【Removable Inner Buckets for Easy Cleaning】 Each compartment features a removable inner bucket with built-in handles, making it simple to lift out and empty trash or recyclables. Whether you're dealing with spills or performing deep cleaning, these buckets can be taken out and rinsed effortlessly, maintaining hygiene and convenience. 【Durable Stainless Steel & Fingerprint-Resistant Finish】 Crafted from heavy-duty stainless steel with a brushed silver finish, this garbage can resists fingerprints, smudges, and daily wear. The sleek design complements modern kitchens while the sturdy construction ensures long-lasting performance, even with heavy daily use. 【Space-Saving Organization & Eco-Friendly Choice】 Consolidate multiple waste bins into one streamlined unit to declutter your home. The thoughtful three-way design encourages recycling and responsible waste management, helping you live more sustainably without sacrificing style or functionality. Perfect for families seeking an efficient, all-in-one waste solution.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17670668073103493.jpg?v=1776322627",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17670668072929774.jpg?v=1776322628",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17670668073063344.jpg?v=1776322627",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17670668072952109.jpg?v=1776322627",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17670668073025576.jpg?v=1776322627",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17670668072843823.jpg?v=1776322630"
+      ],
+      "sku": "PHK_35H8O8YR",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-stainless-steel-3x4gallon-softclose-kitchen-phk_35h8o8yr?variant=55632811819081",
+        "price": "92.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

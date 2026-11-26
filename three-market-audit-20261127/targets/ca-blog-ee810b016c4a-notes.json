@@ -1,0 +1,14 @@
+{
+  "status": "conditional_draft",
+  "url": "https://www.garvee.ca/blogs/buying-guides",
+  "pending": [
+    "候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。",
+    "不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。",
+    "退货、运费、评论、库存与促销条件未获充分证据时不补造。",
+    "列表成员、排序与分页作用域需按当前页面状态绑定；未把导航、推荐区或整库商品冒充主列表。"
+  ],
+  "source_sha256": "3fa36b0c8ce1a781329e41058f28017111db5fc7e3885d56c253d054ed329eec",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

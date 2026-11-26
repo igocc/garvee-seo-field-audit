@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkw4id4#webpage",
+      "url": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkw4id4",
+      "name": "Garvee 6.5ft x 330ft Heavy Duty Weed Barrier Fabric, 3.2oz Durable Landscape Fabric, Tear-Resistant Ground Cover for Garden, Landscaping & Construction Use",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkw4id4#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkw4id4#product",
+      "name": "Garvee 6.5ft x 330ft Heavy Duty Weed Barrier Fabric, 3.2oz Durable Landscape Fabric, Tear-Resistant Ground Cover for Garden, Landscaping & Construction Use",
+      "url": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkw4id4",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkw4id4#webpage"
+      },
+      "description": ".garvee-a { max-width: 1200px; margin: 0 auto; text-align: center; font-family: Arial, sans-serif; color: #333; } .garvee-a img { width: 100%; border-radius: 10px; margin: 20px 0; } .garvee-title { font-size: 26px; font-weight: bold; margin: 20px 0 10px; } .garvee-desc { font-size: 15px; color: #555; margin-bottom: 20px; } .garvee-steps p { margin: 6px 0; font-size: 14px; } .garvee-grid { display: flex; gap: 30px; margin: 40px 0; } .garvee-item { flex: 1; } .garvee-item img { width: 100%; max-width: 260px; } .garvee-item h3 { font-size: 18px; margin: 10px 0; } .garvee-item p { font-size: 14px; color: #555; } .spec-table { width: 100%; border-collapse: collapse; margin-top: 20px; } .spec-table td { padding: 12px; border-bottom: 1px solid #eee; font-size: 14px; } .spec-table td:first-child { font-weight: bold; width: 40%; } @media (max-width: 768px) { .garvee-grid { flex-direction: column; } } Heavy Duty Weed Barrier Fabric Durable, breathable, and designed for long-lasting weed control while protecting soil health. 1. Clear weeds and level the ground 2. Lay fabric and cut openings for plants 3. Secure with garden staples 4. Cover with mulch, bark, or stones Large Coverage 6ft x 300ft roll covers up to 1,800 sq. ft. Ideal for large garden and landscaping areas Durable Material 3.2oz high-density polypropylene Tear-resistant and built for outdoor use Breathable Design Allows water and air flow Maintains soil moisture without pooling Product Details Brand GARVEE Material Polypropylene Fabric (3.2oz) Size 6 ft x 300 ft Coverage Area Up to 1,800 sq. ft. Weight 37 lbs",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81pHyGaotNL.jpg?v=1718889784",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61_xQV3gSRL.jpg?v=1718889784",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81m_Qf0H7SL_465c9f29-901d-4c15-b527-28ab077e6e3a.jpg?v=1718889784",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81_vAIONCVL.jpg?v=1718889784",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81OwSUiYjvL_3a682a38-bfa2-47e0-b9ce-66f57e41b936.jpg?v=1718889784",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81XxZKBkwoL.jpg?v=1718889784",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81fwCcQIedL.jpg?v=1718889784"
+      ],
+      "sku": "PHO_0XKW4ID4",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-gardening-mat-pho-0xkw4id4?variant=49451080778041",
+        "price": "101.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

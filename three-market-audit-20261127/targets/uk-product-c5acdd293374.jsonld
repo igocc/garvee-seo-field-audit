@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x4x2ft-galvanized-outdoor-pho_15fzt5fq#webpage",
+      "url": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x4x2ft-galvanized-outdoor-pho_15fzt5fq",
+      "name": "Garvee 2-Pack 244*122*61 cm Galvanised Metal Raised Garden Beds Large Deep Planter Boxes for Allotments, Vegetables & Flowers Beige",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x4x2ft-galvanized-outdoor-pho_15fzt5fq#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x4x2ft-galvanized-outdoor-pho_15fzt5fq#product",
+      "name": "Garvee 2-Pack 244*122*61 cm Galvanised Metal Raised Garden Beds Large Deep Planter Boxes for Allotments, Vegetables & Flowers Beige",
+      "url": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x4x2ft-galvanized-outdoor-pho_15fzt5fq",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x4x2ft-galvanized-outdoor-pho_15fzt5fq#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* Image Styles - Margins significantly reduced for tighter spacing */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Spacing Tightened */ .garvee-product-section { margin-bottom: 20px; } /* Image Caption Styles */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* Heading Styles */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* Feature List Flexbox */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; } /* Key Details List Styling - Tightened Spacing */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 6px; line-height: 1.5; } /* Table Styles */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Maximise your harvest with this extra-deep, highly durable galvanised metal planter set. Professional Growing Space for Your Garden The GARVEE 2-Pack of 243.8 x 121.9 x 61 cm (8 x 4 x 2 ft) Raised Garden Beds is the ultimate solution for gardeners who want to grow serious volumes of organic produce. At 61 cm (2 feet) deep, these beds provide exceptional soil depth, making them perfect for root vegetables that struggle in shallow containers. The modular footprint allows you to create a beautiful, organised row of crops along a fence or garden path, turning any unused space into a highly productive mini-farm. Engineered for Durability & Plant Health Extra Soil Depth The 61 cm (2-foot) height is ideal for deep-rooting plants like carrots and potatoes, providing superior drainage and root insulation. Heavy-Duty Steel Constructed from thickened galvanised metal panels that resist rust, rot, and high soil pressure for years of year-round gardening. Comfortable Gardening The raised height means significantly less bending and kneeling, making it much easier on your back and knees during planting and harvest seasons. Easily compartmentalise your crops and practice effective crop rotation in these spacious planters. The Perfect Allotment Companion Managing soil quality is the key to a bountiful harvest. With an intelligent open-bottom design, these beds prevent waterlogging while allowing beneficial organisms to enrich your compost from below. The 243.8 cm (8-foot) length provides ample space to practice crop rotation or interplanting, allowing you to grow tomatoes at one end and salad greens at the other. Finished in an attractive beige coating, they are highly durable fixtures that will easily withstand the British winter. Features internal supports and rolled safety edges to ensure long-lasting stability and safe daily use. Key Details Arrives as a convenient 2-pack of premium galvanised planters, allowing you to instantly double your growing space and cultivate a wider variety of organic produce. The exceptional 61 cm (2-foot) depth allows for incredibly healthy root development and significantly better moisture retention for high-yield vegetable gardening. The highly practical 243.8 cm (8-foot) by 121.9 cm (4-foot) footprint creates a professional-grade growing area perfectly sized for multiple varieties of herbs, flowers, or vegetables. Manufactured from premium corrugated galvanised steel finished in an attractive beige coating to ensure the planters completely survive the harsh outdoor elements. Intelligently designed with an open-bottom structure to promote excellent soil aeration and prevent waterlogging, arriving complete with all necessary tools for a rapid assembly. Specifications Brand GARVEE Product Type 2-Pack Raised Garden Beds Dimensions (L x W x H) 243.8 x 121.9 x 61 cm (8 x 4 x 2 ft) Material Thickened Galvanised Steel Base Design Open Bottom (Bottomless) Colour Beige Included Accessories Assembly Tools Ideal Application Potatoes, Carrots, Tomatoes, Flowers Elevate Your Gardening Game Today Invest in a garden bed system that works as hard as you do. The GARVEE 2-Pack Galvanised Raised Garden Bed is the perfect choice for creating a clean, high-yield, and permanent growing space. Whether you are an allotment veteran or a backyard beginner, these beds are built to help you grow your best harvest yet. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71N_ugpZAVL.jpg?v=1770623612",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81DrHbdvTdL_285d7ae0-1c23-48b0-bf69-df2a45571a68.jpg?v=1770623612",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71nhUmLcJYL_d13d4d56-dec4-43d9-ade6-3a44318b2ac6.jpg?v=1770623613",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81ZiwbTPIcL_2a35e542-b456-4685-b5d2-b5b5d88a7fea.jpg?v=1770623612",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/61pNMts2SHL_6450e7ed-eec7-4d5a-aeea-d37538769eac.jpg?v=1770623613",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71fI6JSP-vL_073fc08d-be50-44e3-9053-b0b59f5f71db.jpg?v=1770623613",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/6152HE-xaDL_810186c0-2b77-4da2-b386-48a7f0010815.jpg?v=1770623613",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/615qKBDqTwL_8d8e1b47-f1b2-456a-9a69-16653e819de3.jpg?v=1770623613"
+      ],
+      "sku": "PHO_15FZT5FQ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-raised-garden-beds-8x4x2ft-galvanized-outdoor-pho_15fzt5fq?variant=55484606447689",
+        "price": "171.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

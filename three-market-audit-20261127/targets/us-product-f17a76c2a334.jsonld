@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-heavy-duty-dog-crate-with-sliding-barn-door-black-pps-335vcozq#webpage",
+      "url": "https://www.garvee.com/products/garvee-heavy-duty-dog-crate-with-sliding-barn-door-black-pps-335vcozq",
+      "name": "Garvee Heavy Duty Wooden Dog Crate Furniture with Sliding Barn Door and 2 Storage Drawers, Indoor Dog Kennel End Table with Hook, Farmhouse Style Dog Crates for Medium/Large Dogs, Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-heavy-duty-dog-crate-with-sliding-barn-door-black-pps-335vcozq#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-heavy-duty-dog-crate-with-sliding-barn-door-black-pps-335vcozq#product",
+      "name": "Garvee Heavy Duty Wooden Dog Crate Furniture with Sliding Barn Door and 2 Storage Drawers, Indoor Dog Kennel End Table with Hook, Farmhouse Style Dog Crates for Medium/Large Dogs, Black",
+      "url": "https://www.garvee.com/products/garvee-heavy-duty-dog-crate-with-sliding-barn-door-black-pps-335vcozq",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-heavy-duty-dog-crate-with-sliding-barn-door-black-pps-335vcozq#webpage"
+      },
+      "description": "Transform your home with our high-quality Dog Crate Furniture—a stylish, space-saving solution for pet owners who value both function and design. Expertly crafted from sturdy wood and reinforced with thickened, chew-resistant metal bars, this multifunctional dog crate doubles as a modern end table, coffee table, or TV stand, blending seamlessly with your décor while providing a secure, cozy refuge for your medium or small dog. Space-Saving Sliding Barn Door: The smooth-gliding barn door eliminates bulky swinging doors, saving valuable floor space and making your pet’s den easily accessible while preventing tripping hazards in busy walkways. Furniture-Grade Construction: Durable sturdy wood frame and reinforced metal bars ensure long-lasting use and enhanced security, with a raised base to protect your floors from scratches. Smart Storage Solutions: Two spacious upper drawers keep leashes, toys, treats, and grooming supplies organized and out of sight, while convenient side hooks offer quick access to poop bags or leads—keeping all basics tidy and at hand. Pet-Safe & Escape-Proof: Anti-rust metal framing and secure fastener system withstand chewing and prevent escapes, ensuring your furry friend stays safe and comfortable at all times. Versatile & Modern: Perfect for medium to large breeds and compatible with XL dog beds, this kennel furniture eliminates the need for unsightly metal cages, elevating your living room with a modern farmhouse touch. Choose a crate that enhances your home and offers your dog a private, inviting space—easy to assemble and clean, with clear instructions included. Upgrade your pet’s comfort and your home’s style with our multi-purpose dog house, crate, and furniture accessory. Furniture‑Style Dog Crate – Sliding Barn Doors, 150 lb Top, Storage Drawers Elegant end table meets secure pet haven – perfect for living rooms and bedrooms. Versatile Furniture‑Style Design – Wide decorative tabletop supports 150 lbs – perfect for lamps, plants, and home decor. Turns your pet's den into a stylish centerpiece for living room or bedroom. Space‑Saving Sliding Barn Doors – Innovative sliding door mechanism glides smoothly – no obstructed walkways. Unlike swinging doors that take up extra space, barn door design is perfect for tight spaces and modern room layouts. Organization with Large Drawers – 2 smooth‑gliding integrated drawers store leashes, grooming tools, toys, and treats. Keeps pet essentials organized and within easy reach – no more messy piles. Heavy‑Duty Construction & Secure Latches – High‑quality thickened steel bars + premium MDF. Chew‑resistant metal frame prevents damage from energetic chewers. Reinforced secure latches provide peace of mind – a stable, ventilated for medium to large dogs. Easy Assembly & Easy Maintenance – Clear, step‑by‑step instructions for quick, stress‑free setup. Durable surfaces wipe clean with a damp cloth – daily maintenance is a breeze. Specifications: Top Load Capacity: 150 lbs Storage: 2 Smooth‑Gliding Drawers Material: Thickened Steel Bars + Premium MDF (Chew‑Resistant Frame) Door Type: Sliding Barn Doors (Space‑Saving) Latches: Reinforced Secure Latches Assembly: Step‑by‑Step Instructions Included Cleaning: Wipe with Damp Cloth Use: Living Room, Bedroom, End Table, TV Stand, Coffee Table Perfect For Medium to Large Dogs | End Table | Coffee Table | TV Stand | Pet Supply Storage Hints: Wipe surfaces regularly with a damp cloth. Check door latches periodically for secure closure. Anchor to wall if needed for added stability.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpgye55xlf.jpg?v=1778494028",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmptzesogu2.jpg?v=1778494027",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/710hhJrGKtL._AC_SL1500.jpg?v=1778554350",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp6jb4usij.jpg?v=1778494028",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp0zfpe6v.jpg?v=1778494027",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpgw_jhw3h.jpg?v=1778494027",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/819YjihccbL._AC_SL1500.jpg?v=1778554350",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpl8ze2bbt.jpg?v=1778494026"
+      ],
+      "sku": "PPS_335VCOZQ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-heavy-duty-dog-crate-with-sliding-barn-door-black-pps-335vcozq?variant=53285652955449",
+        "price": "199.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

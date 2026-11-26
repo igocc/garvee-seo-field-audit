@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-round-snowflake-christmas-area-rug-phk-3cwbxbzf#webpage",
+      "url": "https://garvee.co.uk/products/garvee-round-snowflake-christmas-area-rug-phk-3cwbxbzf",
+      "name": "Garvee Round Snowflake Christmas Area Rug Faux Wool Machine Washable Non-Slip Low Pile Indoor Holiday Decor 90x90 cm",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-round-snowflake-christmas-area-rug-phk-3cwbxbzf#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-round-snowflake-christmas-area-rug-phk-3cwbxbzf#product",
+      "name": "Garvee Round Snowflake Christmas Area Rug Faux Wool Machine Washable Non-Slip Low Pile Indoor Holiday Decor 90x90 cm",
+      "url": "https://garvee.co.uk/products/garvee-round-snowflake-christmas-area-rug-phk-3cwbxbzf",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-round-snowflake-christmas-area-rug-phk-3cwbxbzf#webpage"
+      },
+      "description": "🎄 Festive Holiday Design: This Christmas rug showcases a delightful and intricately designed Christmas tree motif, rendered in traditional holiday colors. The charming pattern brings a warm and festive atmosphere to any space, making it an ideal addition to your living room, bedroom, or kitchen during the holiday season. Whether placed under your coffee table or near the fireplace, this rug effortlessly enhances your holiday décor and creates a joyful ambiance for family and guests. ☃️ Soft & Durable Material: Carefully crafted from high-quality faux wool fiber, this decorative indoor rug combines softness and resilience, offering a plush yet durable surface underfoot. The premium material ensures a cozy feel, perfect for chilly winter mornings, while maintaining its shape and color even with regular use. It is also non-shedding and resistant to wear, making it a reliable choice for decorating nurseries, bedrooms, or any high-traffic area in your home. 🎅 Easy to Clean & Washable: Designed with convenience in mind, this Christmas-themed rug is fully machine washable, making it easy to maintain its fresh and vibrant appearance throughout the season. The lightweight and foldable design allow for hassle-free storage when not in use while the surface is simple to spot clean. This makes it especially ideal for busy households with children or pets, ensuring that your holiday decor stays looking its best without requiring excessive maintenance. 🎁 Safe Non-Slip Backing: Safety is a key feature of this indoor christmas carpet, thanks to its non-slip backing that keeps the rug firmly in place on any floor surface. This feature is particularly beneficial in high-traffic areas such as kitchens, hallways, or living rooms where people frequently walk or gather. The secure grip prevents slips and trips, offering peace of mind for families with young children or elderly members, while still maintaining a stylish appearance. ✨️Low Pile for Everyday Convenience: Featuring a low pile construction, this xmas rug is designed for practicality without compromising on style. Its short, tightly woven fibers make it easy to slide furniture over the surface and prevent dust, dirt and pet hair from getting trapped. This makes it an excellent choice for everyday use in any room of the house, from living areas to entryways. Combining functionality with festive charm, this Christmas rug is both a beautiful and practical addition Specifications Indoor Outdoor Usage Indoor Is Stain Resistant Yes Size 90 x 90 cm Item Dimensions L x W 90L x 90W centimetres Product Care Instructions Machine Wash Colour Red Green Pattern Snowflake Brand Name Garvee UPC 881679089578",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_97095a18b760bf95.jpg?v=1793944335",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_f8918351addab57d.jpg?v=1793944335",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_7256770b90db4a47.jpg?v=1793944336",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_c5aee5de6d448df3.jpg?v=1793944336",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_597dc769f21a3f22.jpg?v=1793944335",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_32b0b32becc4942e.jpg?v=1793944336",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_65ddedee840d421f.jpg?v=1793944335",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_04f1583c7f916b5e.jpg?v=1793944338",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_42207f76c5c9152e.jpg?v=1793944335"
+      ],
+      "sku": "PHK_3CWBXBZF",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-round-snowflake-christmas-area-rug-phk-3cwbxbzf?variant=67851850711113",
+        "price": "18.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

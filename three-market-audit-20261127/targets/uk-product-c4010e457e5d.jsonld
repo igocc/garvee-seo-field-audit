@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-electric-wall-heater-1000w-convection-phk-3ct8bhtw#webpage",
+      "url": "https://garvee.co.uk/products/garvee-electric-wall-heater-1000w-convection-phk-3ct8bhtw",
+      "name": "GARVEE 1000W Convector Heater Wall Mounted Slim Electric Panel Radiator with Digital Display Open Window Detection UK Plug for Bedroom Home Office White",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-electric-wall-heater-1000w-convection-phk-3ct8bhtw#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-electric-wall-heater-1000w-convection-phk-3ct8bhtw#product",
+      "name": "GARVEE 1000W Convector Heater Wall Mounted Slim Electric Panel Radiator with Digital Display Open Window Detection UK Plug for Bedroom Home Office White",
+      "url": "https://garvee.co.uk/products/garvee-electric-wall-heater-1000w-convection-phk-3ct8bhtw",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-electric-wall-heater-1000w-convection-phk-3ct8bhtw#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* 图片样式 - 极致缩紧下间距 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* 板块间距极致缩紧 */ .garvee-product-section { margin-bottom: 20px; } /* 图片标题样式 */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* 标题样式 */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* 特性列表布局 */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; flex-direction: column; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; font-size: 0.95em; } /* Key Details 列表样式：极致收紧 */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 4px; line-height: 1.4; } /* 规格表格样式 */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 手机端优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Bring fast, silent whole-room warmth to bedrooms, home offices, and hallways with this slim 1000W wall-mounted or freestanding convector heater. GARVEE 1000W Slim Convector Heater & Wall-Mounted Electric Panel Radiator (White, UK Plug) Keep your favourite rooms comfortably warm all winter without wasting floor space or electricity. The GARVEE 1000W Convector Heater pairs an extended 54 cm heating panel with natural convection airflow to circulate even, floor-to-ceiling warmth with zero cold spots. Fitted with a standard UK plug, intuitive digital LED controls, a 5°C–35°C thermostat, weekly programmes (P1/P2), and smart Open Window Detection, this slimline white electric radiator mounts neatly onto your wall or stands securely on its detachable feet. 1000W Convection Heat Extended 54 cm heating element draws in cool floor air and circulates gentle, consistent whole-room warmth without noisy fans. Smart Digital Modes Digital display with Free Mode (5°C–35°C), preset P1 & customisable P2 weekly timers, 24-hour timer, and Anti-Frost protection. Open Window Detection Automatically pauses heating (\"FO\") if room temperature drops by 2°C or more within 2 minutes, resuming after 10 minutes to save power. Intuitive digital display and push-button controls let you tailor daily heating routines to your exact schedule. Dual-Mount Flexibility & Energy-Saving Intelligence Designed to suit any room layout, this slimline panel heater can be fixed cleanly to the wall to free up valuable floor area, or fitted with the included detachable feet for portable floor-standing use under desks and beside beds. Its built-in Open Window Detection prevents energy waste by shutting off automatically when a sudden draught is sensed, while Anti-Frost mode safeguards spare rooms and hallways during freezing winter weather. Lightweight 5 kg slimline chassis with UK plug installs quickly on walls or stands neatly on floor feet. Key Details 1000W convection radiator with an extended 54 cm heating panel circulates even, fanless warmth from floor to ceiling. Dual-mount design includes wall-mounting hardware and detachable floor feet for effortless placement in any room. Smart digital LED display offers Free Mode (5°C–35°C), preset P1 and custom P2 weekly schedules, 24-hour timer, and Anti-Frost mode. Open Window Detection pauses heating (\"FO\") upon a ≥2°C drop in 2 minutes and resumes after 10 minutes or a manual press. Supplied with a UK plug in a sleek, lightweight 5 kg white finish ideal for bedrooms, home offices, living rooms, and hallways. Specifications Brand GARVEE Product Type 1000W Slim Convector Heater / Wall-Mounted & Freestanding Electric Panel Radiator Power Output & Element 1000W with 54 cm Extended Convection Heating Panel Temperature Range 5°C – 35°C Adjustable Digital Thermostat + Anti-Frost Mode Operating Modes Free Mode, Preset Weekly Program (P1), Custom Weekly Program (P2), 24-Hour Timer, Anti-Frost Eco Functions Open Window Detection (\"FO\" Auto Shut-Off & 10-Min Auto-Resume) Mounting Options Dual-Mount: Wall-Mounted or Floor-Standing (Detachable Feet Included) Colour & Plug Type Sleek White / Standard UK Plug Item Weight 5 kg Ideal Rooms Bedrooms, Home Offices, Living Rooms, Hallways, Study Rooms & Guest Rooms Enjoy Smart, Silent Whole-Room Warmth Today Upgrade your home heating with clean, clutter-free convection comfort that fits your schedule and saves energy automatically. The GARVEE 1000W Slim Convector Heater delivers flexible wall-or-floor installation, programmable weekly control, and whisper-quiet warmth in one sleek UK-ready unit. Order yours today and stay cosy all winter long!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_6a4f883e7db553c0.jpg?v=1794993785",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_39b39aff52f64a9a.jpg?v=1794993790",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_f5af07bf88886258.jpg?v=1794993785",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_e19f60665460c50e.jpg?v=1794993787",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_07346bc3d91e265d.jpg?v=1794993785",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_6375408bd2465036.jpg?v=1794993786",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_3b62f3c5dc4dfe07.jpg?v=1794993787",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_962aca2337790f5d.jpg?v=1794993785",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_a986ccc0f80810de.jpg?v=1794993787"
+      ],
+      "sku": "PHK_3CT8BHTW",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-electric-wall-heater-1000w-convection-phk-3ct8bhtw?variant=67920311025737",
+        "price": "52.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

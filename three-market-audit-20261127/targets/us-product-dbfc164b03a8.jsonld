@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-soft-roof-rack-pads-heavy-duty-car-roof-racks-pss_33cmkuye#webpage",
+      "url": "https://www.garvee.com/products/garvee-soft-roof-rack-pads-heavy-duty-car-roof-racks-pss_33cmkuye",
+      "name": "Garvee Soft Roof Rack Pads with Tie Down Straps for Surfboard Kayak Canoe Universal Car Roof Racks System Heavy Duty Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-soft-roof-rack-pads-heavy-duty-car-roof-racks-pss_33cmkuye#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-soft-roof-rack-pads-heavy-duty-car-roof-racks-pss_33cmkuye#product",
+      "name": "Garvee Soft Roof Rack Pads with Tie Down Straps for Surfboard Kayak Canoe Universal Car Roof Racks System Heavy Duty Black",
+      "url": "https://www.garvee.com/products/garvee-soft-roof-rack-pads-heavy-duty-car-roof-racks-pss_33cmkuye",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-soft-roof-rack-pads-heavy-duty-car-roof-racks-pss_33cmkuye#webpage"
+      },
+      "description": ".garvee-section h1, .garvee-section h2, .garvee-section h3 { color: #2c3e50; margin-top: 0; } .garvee-section .product-title { text-align: center; font-size: 32px; margin-bottom: 18px; color: #e74c3c; } .garvee-section .feature-row { display: flex; margin-bottom: 16px; align-items: center; flex-wrap: wrap; } .garvee-section .feature-row:nth-child(even) { flex-direction: row-reverse; } .garvee-section .feature-image { flex: 1; min-width: 220px; padding: 5px; } .garvee-section .feature-content { flex: 1; min-width: 220px; padding: 5px 12px; } .garvee-section .feature-image img { width: 100%; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.07); } .garvee-section .image-caption { font-style: italic; color: #666; margin: 6px 0; text-align: center; font-size: 16px; font-weight: 500; } .garvee-section .features { background-color: #f9f9f9; padding: 16px; border-radius: 8px; margin-bottom: 18px; box-shadow: 0 2px 4px rgba(0,0,0,0.07); } .garvee-section .features h2 { color: #e74c3c; margin-bottom: 12px; } .garvee-section .features ul { padding-left: 20px; } .garvee-section .features li { margin-bottom: 8px; position: relative; } .garvee-section .features li:before { content: \"馃崷\"; position: absolute; left: -22px; } .garvee-section .cta-button { display: block; background-color: #e74c3c; color: white; padding: 11px 20px; text-decoration: none; font-size: 18px; font-weight: bold; border-radius: 5px; transition: background-color 0.3s; text-align: center; margin: 22px auto; max-width: 220px; } .garvee-section .cta-button:hover { background-color: #c0392b; } .garvee-section .specifications { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-size: 15px; } .garvee-section .specifications td { border: 1px solid #ddd; padding: 7px; text-align: left; } .garvee-section .specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-section .feature-row, .garvee-section .feature-row:nth-child(even) { flex-direction: column; } .garvee-section .feature-image, .garvee-section .feature-content { width: 100%; min-width: 0; padding: 5px 0; } } Universal Compatibility for All Vehicles Soft roof racks fit almost any vehicle—sedans, SUVs, hatchbacks—with or without side rails or gutters. Designed to carry kayaks, surfboards, SUPs, or canoes with a max load of 80kg, perfect for trips to lakes, beaches, or rivers. Secure & Adjustable Tie-Down Straps Includes 2 adjustable 15ft tie-down straps with padded cam locks for a tight, secure grip, plus 2 bow & stern 15ft ropes to fasten long loads front and back. Supports 1-3 shortboards or 1-2 longboards/kayaks depending on size, ensuring stable, worry-free transport. Noise & Vibration Reduction with Protective Padding Built-in non-slip mats protect your car roof from scratches and hold pads securely to reduce wind noise. Premium EVA foam padding cushions gear and minimizes vibration. Pro tip: twist straps slightly to further reduce noise. Adjustable Height & Versatile Use Made from tough, weather-resistant materials for long-term protection. If parts are missing or damaged, or if you’re unsatisfied, customer support is ready to assist with prompt resolution. Specifications Brand Garvee Item Type Name Soft Roof Rack Pad Vehicle Service Type Universal Load Capacity 80kg Mounting Type Easy Snap Item Weight 5.7 Pounds",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61pqCu2ZpWL.jpg?v=1766559368",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71pU4giX-jL.jpg?v=1774668794",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71EKx8RPnzL.jpg?v=1774668794",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71P6Sr8i9bL.jpg?v=1774668794",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81kpP1DXTtL.jpg?v=1774668794",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81t4AcGRjoL.jpg?v=1774668794",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71CKUCNNrQL.jpg?v=1774668794"
+      ],
+      "sku": "PSS_33CMKUYE",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-soft-roof-rack-pads-heavy-duty-car-roof-racks-pss_33cmkuye?variant=51475370148153",
+        "price": "59.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

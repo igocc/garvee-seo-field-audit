@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/hitch-cargo-basket-suv-fit-and-clearance-guide#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/hitch-cargo-basket-suv-fit-and-clearance-guide",
+      "name": "Hitch Cargo Basket SUV Fit and Clearance Guide",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/hitch-cargo-basket-suv-fit-and-clearance-guide#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/hitch-cargo-basket-suv-fit-and-clearance-guide#article",
+      "headline": "Hitch Cargo Basket SUV Fit and Clearance Guide",
+      "url": "https://www.garvee.com/blogs/buying-guides/hitch-cargo-basket-suv-fit-and-clearance-guide",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/hitch-cargo-basket-suv-fit-and-clearance-guide#webpage"
+      },
+      "datePublished": "2026-11-12T08:05:09Z",
+      "dateModified": "2026-11-25T05:21:19Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/hitch_cargo_basket.jpg?v=1794470710"
+    }
+  ]
+}

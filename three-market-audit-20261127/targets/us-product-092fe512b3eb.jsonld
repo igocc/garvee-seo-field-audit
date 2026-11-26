@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-deep-brood-bee-hive-kit-ppg-33bjndld-1#webpage",
+      "url": "https://www.garvee.com/products/garvee-deep-brood-bee-hive-kit-ppg-33bjndld-1",
+      "name": "Garvee Deep Brood Bee Hive Kit Langstroth 10-Frame, Warp-Resistant Fir Wood, Beeswax-Coated, Pre-Drilled Holes, Tool-Free Assembly, Beekeeping Starter",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-deep-brood-bee-hive-kit-ppg-33bjndld-1#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-deep-brood-bee-hive-kit-ppg-33bjndld-1#product",
+      "name": "Garvee Deep Brood Bee Hive Kit Langstroth 10-Frame, Warp-Resistant Fir Wood, Beeswax-Coated, Pre-Drilled Holes, Tool-Free Assembly, Beekeeping Starter",
+      "url": "https://www.garvee.com/products/garvee-deep-brood-bee-hive-kit-ppg-33bjndld-1",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-deep-brood-bee-hive-kit-ppg-33bjndld-1#webpage"
+      },
+      "description": "Specifications Brand Garvee Item Weight 15.54 pounds Package Dimensions 20.47 x 10.63 x 7.48 inches",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_544cf7e6ae4bd21f_b8a43eb1-a190-45da-81e8-dcdbe4aa5db8.jpg?v=1753693004",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_6509d1e0868bdda9_d4ae5fde-cea5-45e2-9f3b-95f511633b14.jpg?v=1753694365",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_9d77e4a2297c5ddf_4fd0dab1-955b-493c-823d-4ba8c434afd5.jpg?v=1753694365",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_3fcc8ee949d263dd_91b4919a-fba3-4881-b135-d9fa7ae53153.jpg?v=1753694365",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_71b288b4c38c7690_d1d392ae-117b-4a4d-b924-1509d681e428.jpg?v=1753694365",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_9387e2a0b2edbb74_16841720-cce6-4717-8765-b5ab5bacd1a9.jpg?v=1753694365",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_ac994777a475764a_c60038e5-99ef-4d93-97ad-d457d9c33f09.jpg?v=1753694365",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_ef6270b82bfeb65d_9723eec8-8ecd-49d8-8028-b43dae3e9632.jpg?v=1753694365"
+      ],
+      "sku": "PPG_33BJNDLD",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-deep-brood-bee-hive-kit-ppg-33bjndld-1?variant=51025850532153",
+        "price": "58.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

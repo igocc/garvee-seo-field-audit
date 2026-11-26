@@ -1,0 +1,24 @@
+{
+  "status": "conditional_draft",
+  "url": "https://garvee.co.uk/pages/contact-us",
+  "pending": [
+    "候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。",
+    "不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。",
+    "退货、运费、评论、库存与促销条件未获充分证据时不补造。"
+  ],
+  "source_sha256": "517fba14807c84569c036db553f6e232329aba3a32ffd895e447d2bc60889653",
+  "external_validation": {
+    "sample_id": "uk-support-386c22f67273",
+    "market": "UK",
+    "page_type": "support",
+    "url": "https://garvee.co.uk/pages/contact-us",
+    "target_sha256": "90ebde46cd359ee27ccf7ec551414f78618399dfa949f2a47222077296b6349a",
+    "input_sha256": "78a2c442344f730e1e8f4010e0772240a86b6720fe9a6ef33f7ded8c9dda940d",
+    "state": "not_attempted_after_service_error",
+    "validator": "https://validator.schema.org/",
+    "mode": "official UI / code snippet",
+    "at": null,
+    "message": "首份目标稿未取得有效结果后停止。",
+    "scope": "不是候选Schema语义错误的判定，也不是校验通过；未重放原HTML的405请求。"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.garvee.ca/collections/refrigeration-ice-equipment#webpage",
+      "url": "https://www.garvee.ca/collections/refrigeration-ice-equipment",
+      "name": "Refrigeration & Ice Equipment",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      }
+    }
+  ]
+}

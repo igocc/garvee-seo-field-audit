@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-mini-licensed-12v-electric-ride-ptg-339j3tup#webpage",
+      "url": "https://garvee.co.uk/products/garvee-mini-licensed-12v-electric-ride-ptg-339j3tup",
+      "name": "GARVEE Officially Licensed MINI 12V Kids' Electric Ride-On Car – Battery Powered Motorised Vehicle with 2.4G Parental Remote Control, Spring Suspension, Music & LED Headlights, Red",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-mini-licensed-12v-electric-ride-ptg-339j3tup#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-mini-licensed-12v-electric-ride-ptg-339j3tup#product",
+      "name": "GARVEE Officially Licensed MINI 12V Kids' Electric Ride-On Car – Battery Powered Motorised Vehicle with 2.4G Parental Remote Control, Spring Suspension, Music & LED Headlights, Red",
+      "url": "https://garvee.co.uk/products/garvee-mini-licensed-12v-electric-ride-ptg-339j3tup",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-mini-licensed-12v-electric-ride-ptg-339j3tup#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 5px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 5px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 5px; background-color: #f9f9f9; padding: 5px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Enhance your child's playtime with a professional 12V licensed electric ride-on car in vibrant red. Professional 12V Licensed Electric Ride-On Car for Modern Play Optimise your outdoor recreation with the GARVEE Mini Licensed Electric Ride-On. Specifically designed for children's entertainment and safety, this robust unit provides a clean and versatile play solution. Measuring approximately 39.17 x 20.08 x 10.24 inches in its package form, its reinforced construction and contemporary red finish ensure a professional look while providing a stable, maintenance-free driving experience. Industrial Quality & Reliable Safety Features Dual Control System Features a 2.4G remote control layout that allows parents to keep the preparation work professional and organised for maximum safety. Spring Suspension Expertly crafted with a sophisticated suspension system that ensures structural integrity and professional-grade stability on varied textures. Multimedia Experience Equipped with a built-in music player and LED lights to keep your child's play professional and organised with immersive sensory feedback. The reinforced interior and realistic dashboard provide a professional and organised solution for modern property play. Reliable Performance for Modern Facility This 12V electric vehicle is more than just a toy; it is a vital home tool for professional property management and child development. Unlike lightweight units, the reinforced motor and frame are built for long-term daily intensive use in gardens and driveways. Its sleek Red finish ensures it fits perfectly in your garage or yard, providing a professional aesthetic while performing a vital role in your safety and comfort. Achieve ultimate stability and entertainment with a high-strength ride-on car designed for modern environments. Details Authentic licensed mini design with a vibrant red finish provides a professional and stylish solution for your child's outdoor play. Powered by a high-performance 12V rechargeable battery to ensure industrial-grade power and structural integrity for hours of fun. Features a dual-control system including a manual steering wheel and a 2.4G remote control for professional-grade safety management. Equipped with premium wear-resistant wheels and a sophisticated spring suspension system to provide a stable and organised ride on varied terrain. Built-in music player and bright LED headlights ensure an immersive experience that performs a vital role in your child's sensory productivity. Specifications Brand GARVEE Type 12V Licensed Electric Ride-On Car Package Dimensions 39.17 x 20.08 x 10.24 Inches Battery Type 12V High-Performance Rechargeable Colour Red Features Remote Control, LED Lights, Music Player, Spring Suspension",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpcyfz7v57.jpg?v=1776754446",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp6c_hlzap.jpg?v=1776754446",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp23x8elou.jpg?v=1776754446",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp_qyhzqtw.jpg?v=1776754447",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp92ospft5.jpg?v=1776754448",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp0bohlbt0.jpg?v=1776754448",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp2eiyirtz.jpg?v=1776754446",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpkrno3s73.jpg?v=1776754447"
+      ],
+      "sku": "PTG_339J3TUP",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-mini-licensed-12v-electric-ride-ptg-339j3tup?variant=55645701603401",
+        "price": "134.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-stainless-steel-pressure-washer-surface-ppg-336jvqq3#webpage",
+      "url": "https://www.garvee.com/products/garvee-stainless-steel-pressure-washer-surface-ppg-336jvqq3",
+      "name": "Garvee 24\" Pressure Washer Surface Cleaner, 4600 PSI Stainless Steel Attachment with Dual Handles, 2 Rotating Nozzles and 4 Swivel Wheels for Driveways and Patios",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-stainless-steel-pressure-washer-surface-ppg-336jvqq3#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-stainless-steel-pressure-washer-surface-ppg-336jvqq3#product",
+      "name": "Garvee 24\" Pressure Washer Surface Cleaner, 4600 PSI Stainless Steel Attachment with Dual Handles, 2 Rotating Nozzles and 4 Swivel Wheels for Driveways and Patios",
+      "url": "https://www.garvee.com/products/garvee-stainless-steel-pressure-washer-surface-ppg-336jvqq3",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-stainless-steel-pressure-washer-surface-ppg-336jvqq3#webpage"
+      },
+      "description": ".garvee-cleaner-aplus { width: 100%; max-width: 970px; margin: 0 auto 24px; font-family: Arial, Helvetica, sans-serif; color: #333; line-height: 1.55; } .garvee-cleaner-aplus * { box-sizing: border-box; } .garvee-cleaner-hero { margin-bottom: 18px; padding: 24px 20px; text-align: center; background: #f3f7fa; border-radius: 8px; } .garvee-cleaner-hero h2 { margin: 0 0 8px !important; color: #074174; font-size: 25px; line-height: 1.3; } .garvee-cleaner-hero p { max-width: 760px; margin: 0 auto; font-size: 15px; } .garvee-cleaner-features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 22px; } .garvee-cleaner-feature { padding: 17px 18px; background: #f7f8f9; border-radius: 8px; } .garvee-cleaner-feature h3 { margin: 0 0 6px !important; color: #074174; font-size: 16px; line-height: 1.35; } .garvee-cleaner-feature p { margin: 0; font-size: 14px; } .garvee-cleaner-module { margin-bottom: 20px; overflow: hidden; background: #f7f8f9; border-radius: 8px; } .garvee-cleaner-module img { display: block; width: 100%; height: auto; } .garvee-cleaner-copy { padding: 15px 18px 17px; text-align: center; } .garvee-cleaner-copy h3 { margin: 0 0 6px !important; color: #074174; font-size: 20px; line-height: 1.35; } .garvee-cleaner-copy p { max-width: 780px; margin: 0 auto; font-size: 14px; } .garvee-cleaner-install { margin-bottom: 22px; } .garvee-cleaner-install h3 { margin: 0 0 6px !important; color: #074174; text-align: center; font-size: 22px; } .garvee-cleaner-install > p { max-width: 760px; margin: 0 auto 14px; text-align: center; font-size: 14px; } .garvee-cleaner-install img { display: block; width: 100%; height: auto; margin-bottom: 10px; border-radius: 8px; } .garvee-cleaner-notice { margin-bottom: 22px; padding: 14px 16px; border-left: 4px solid #074174; background: #eef4f8; font-size: 13px; } .garvee-cleaner-specs-title { margin: 0 0 12px !important; color: #074174; font-size: 22px; } .garvee-cleaner-specs { width: 100%; border-collapse: collapse; font-size: 14px; } .garvee-cleaner-specs td { padding: 10px 14px; border-bottom: 1px solid #e3e6e8; text-align: left; vertical-align: top; } .garvee-cleaner-specs tr:nth-child(even) { background: #f5f7f8; } .garvee-cleaner-specs td:first-child { width: 38%; font-weight: 600; } .garvee-cleaner-specs td:last-child { color: #074174; font-weight: 700; } @media screen and (max-width: 700px) { .garvee-cleaner-aplus { padding: 0 12px; } .garvee-cleaner-hero { padding: 19px 14px; } .garvee-cleaner-hero h2 { font-size: 21px; } .garvee-cleaner-features { grid-template-columns: 1fr; gap: 9px; } .garvee-cleaner-feature { padding: 15px; } .garvee-cleaner-copy { padding: 13px; } .garvee-cleaner-copy h3, .garvee-cleaner-install h3, .garvee-cleaner-specs-title { font-size: 19px; } .garvee-cleaner-hero p, .garvee-cleaner-feature p, .garvee-cleaner-copy p, .garvee-cleaner-install > p { font-size: 13px; } .garvee-cleaner-specs td { padding: 9px 10px; font-size: 13px; } .garvee-cleaner-specs td:first-child { width: 43%; } } 24\" Stainless Steel Pressure Washer Surface Cleaner Clean large driveways, patios, sidewalks and other durable flat surfaces with a wide cleaning deck, dual rotating nozzles and four swivel wheels. 24-Inch Cleaning Path The wide deck covers more surface with each pass, helping reduce the time required to clean large outdoor areas. Dual Rotating Nozzles Two high-pressure nozzles rotate beneath the enclosed deck to provide consistent cleaning coverage across durable flat surfaces. Stainless Steel Housing The stainless steel deck helps resist corrosion and everyday wear, while the surrounding bristle skirt helps control splash and debris. 4 Swivel Wheels Four 360° casters and balanced dual handles support smooth movement and controlled operation across large, level cleaning areas. Designed for Large Outdoor Surfaces Suitable for concrete driveways, patios, sidewalks, brick walkways and other durable flat surfaces. Use reduced pressure and test an inconspicuous area before cleaning wood, painted or coated surfaces. Quick Assembly and Connection Assemble the handle, route the high-pressure hose and connect the unit to a compatible pressure washer before operation. Compatibility Notice: A compatible gas or electric pressure washer is required and is not included. Check your machine’s PSI, GPM and quick-connect fitting before ordering. This surface cleaner does not connect directly to a standard garden hose. Specifications Product Type Pressure Washer Surface Cleaner Cleaning Width 24 in. Maximum Pressure 4,600 PSI Housing Material Stainless Steel Rotating Nozzles 2 Wheels 4 × 360° Swivel Casters Connection Type Quick-Connect Fitting Pressure Washer Required, Not Included Recommended Surfaces Concrete, Brick, Stone, Driveways, Patios and Sidewalks Assembly Required Yes",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_695f75e9b03bd4ef.jpg?v=1756185267",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_85eb30c06d23af97.jpg?v=1762336738",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_d8d7a0620a76af03.jpg?v=1762336738",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_542b888d96a42c0c.jpg?v=1762336738",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_23fc37000e341a31.jpg?v=1762336738",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_10b64732e0f4c3be.jpg?v=1762336738",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_7fb50c3853b8b315.jpg?v=1762336738",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_0fd11ca544677d3f.jpg?v=1762336738"
+      ],
+      "sku": "PPG_336JVQQ3",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-stainless-steel-pressure-washer-surface-ppg-336jvqq3?variant=51111952154937",
+        "price": "230.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

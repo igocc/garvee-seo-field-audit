@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-boat-launching-wheel-12inch-inflatable-aluminum-pou_09udvgde#webpage",
+      "url": "https://www.garvee.ca/products/garvee-boat-launching-wheel-12inch-inflatable-aluminum-pou_09udvgde",
+      "name": "Garvee Boat Launching Wheels, 600LBS Capacity with 12-Inch Wheels, Heavy Duty Steel Transom Mount Dolly Set for Inflatable and Aluminum Watercraft, Marine Transport Kit with Mounting Hardware for Shore Launch and Easy Maneuvering",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-boat-launching-wheel-12inch-inflatable-aluminum-pou_09udvgde#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-boat-launching-wheel-12inch-inflatable-aluminum-pou_09udvgde#product",
+      "name": "Garvee Boat Launching Wheels, 600LBS Capacity with 12-Inch Wheels, Heavy Duty Steel Transom Mount Dolly Set for Inflatable and Aluminum Watercraft, Marine Transport Kit with Mounting Hardware for Shore Launch and Easy Maneuvering",
+      "url": "https://www.garvee.ca/products/garvee-boat-launching-wheel-12inch-inflatable-aluminum-pou_09udvgde",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-boat-launching-wheel-12inch-inflatable-aluminum-pou_09udvgde#webpage"
+      },
+      "description": "Heavy-duty boat launching wheel for easy maneuverability",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/611cW5wHRtL.jpg?v=1770618548",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71iB7BzAvGL.jpg?v=1770618548",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61UCgNdavFL.jpg?v=1770618548",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/619XdThmqKL.jpg?v=1770618548",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61Fwu9Rmw2L.jpg?v=1770618548",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61iTPqr0bwL.jpg?v=1770618548",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81A0alwa49L.jpg?v=1770618548"
+      ],
+      "sku": "POU_09UDVGDE",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-boat-launching-wheel-12inch-inflatable-aluminum-pou_09udvgde?variant=51220257997088",
+        "price": "120.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

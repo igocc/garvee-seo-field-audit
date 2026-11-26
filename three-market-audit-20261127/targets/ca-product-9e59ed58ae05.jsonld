@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-51qt-48l-dual-zone-portable-pae-33ty8mds#webpage",
+      "url": "https://www.garvee.ca/products/garvee-51qt-48l-dual-zone-portable-pae-33ty8mds",
+      "name": "Garvee 51QT (48L) Dual Zone Portable Car Refrigerator Freezer – -4°F~68°F, APP Control, USB Port, Large Handle & Wheels, Battery Ready – US Market Only, Custom Black + Dark Gray",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-51qt-48l-dual-zone-portable-pae-33ty8mds#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-51qt-48l-dual-zone-portable-pae-33ty8mds#product",
+      "name": "Garvee 51QT (48L) Dual Zone Portable Car Refrigerator Freezer – -4°F~68°F, APP Control, USB Port, Large Handle & Wheels, Battery Ready – US Market Only, Custom Black + Dark Gray",
+      "url": "https://www.garvee.ca/products/garvee-51qt-48l-dual-zone-portable-pae-33ty8mds",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-51qt-48l-dual-zone-portable-pae-33ty8mds#webpage"
+      },
+      "description": "/* GARVEE 全端响应引擎 - 48L(51QT) 双分区车载冰箱专属定制 */ :root { --garvee-blue: #0a1931; --accent-blue: #0076df; --light-bg: #f4f8fb; --card-bg: #ffffff; --text-main: #2d3748; --text-muted: #5a6a85; --border-light: #e2e8f0; } .garvee-fridge-optimized { max-width: 1100px; margin: 0 auto; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--text-main); line-height: 1.6; background-color: #ffffff; } /* Hero Section */ .hero-v7 { background: #f0f4f8; text-align: center; overflow: hidden; } .hero-v7 img { width: 100%; height: auto; display: block; } .hero-label { padding: 40px 20px; background: #f0f4f8; color: var(--garvee-blue); text-align: center; border-bottom: 5px solid var(--accent-blue); } .hero-label h1 { font-size: 28px; margin: 0 0 10px; text-transform: uppercase; color: var(--garvee-blue) !important; font-weight: 800; letter-spacing: 1px; } .hero-label p { font-size: 16px; color: var(--text-muted); max-width: 850px; margin: 0 auto; } /* Feature Grid */ .feature-grid-v7 { display: flex; flex-wrap: wrap; gap: 20px; padding: 40px 20px; background: var(--light-bg); } .feature-unit-v7 { flex: 1 1 300px; background: var(--card-bg); padding: 30px 20px; border-radius: 12px; text-align: center; border: 1px solid var(--border-light); box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02); } .feature-unit-v7 h3 { color: var(--garvee-blue); font-size: 19px; margin-bottom: 12px; font-weight: 700; } .feature-unit-v7 p { color: var(--text-muted); margin: 0; } /* Detail Rows */ .detail-row-v7 { display: flex; align-items: center; flex-wrap: wrap; padding: 50px 20px; gap: 40px; } .detail-row-v7.rev { flex-direction: row-reverse; } .media-box, .text-box { flex: 1 1 350px; } .media-box img { width: 100%; border-radius: 15px; box-shadow: 0 12px 30px rgba(0,0,0,0.06); display: block; } .text-box h2 { font-size: 26px; color: var(--garvee-blue); margin-bottom: 20px; border-left: 6px solid var(--accent-blue); padding-left: 15px; font-weight: 700; } /* Specifications Card */ .spec-card-dark { margin: 60px 20px 20px; padding: 50px 30px; background: var(--card-bg); border-radius: 15px; border: 1px solid var(--border-light); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); } .spec-card-dark h2 { color: var(--garvee-blue); text-align: center; margin-bottom: 30px; text-transform: uppercase; letter-spacing: 2px; font-weight: 800; } .spec-table-v7 { width: 100%; border-collapse: collapse; } .spec-table-v7 td { padding: 18px 10px; border-bottom: 1px solid var(--border-light); font-size: 15px; } .spec-table-v7 td:first-child { font-weight: 700; width: 45%; color: var(--garvee-blue) !important; font-size: 13px; text-transform: uppercase; } .spec-table-v7 td:last-child { text-align: right; font-weight: 700; } .spec-table-v7 tr:nth-child(even) { background-color: rgba(244, 248, 251, 0.5); } @media (max-width: 600px) { .hero-label h1 { font-size: 22px; } .detail-row-v7 { padding: 30px 15px; gap: 20px; } .text-box h2 { font-size: 20px; } } 51QT (48L) REAL DUAL ZONE CAR REFRIGERATOR Upgrade your outdoor experience with ultra-large capacity and independent dual-zone control. Perfectly designed for long-haul journeys, camping, and family RV trips. ❄️ Independent Dual Zone Two separate compartments with individual temperature control. Set them as Fridge/Freezer, Freezer/Fridge, or any combination you need. 📱 Smart APP Control Monitor real-time temperature and adjust settings (MAX/ECO, Battery Protection) via Android or iOS App from the comfort of your seat. 🚜 Rugged Portability Equipped with heavy-duty wheels and a retractable handle, making it easy to move even when fully loaded with 74 cans of soda. 🍦 Real Dual Zone, Dual Control & Dual Door No more cross-temperature interference. Each zone is independently adjustable from -4°F to 68°F. You can keep ice cream deep-frozen in one side while keeping fresh fruit chilled in the other. It supports 4 storage modes: Fridge/Freezer, Freezer/Fridge, Fridge/Fridge, or Freezer/Freezer for ultimate flexibility. 📊 Smart Digital Interaction The integrated LED touch panel provides more simple and convenient human-computer interaction. View real-time temperature and voltage at a glance. Features include MAX/ECO mode switching, H/M/L battery protection levels, and wireless remote control via the smartphone app. 🛡️ 3-Level Voltage Protection Your vehicle’s battery is safe with H/M/L level battery protection. The built-in memory chip stores your working state before power-off, enabling automatic recovery after the next power on. Constant voltage monitoring ensures travel safety wherever you go. 🔌 Power Anywhere, Anytime Truly versatile energy support: AC 100-240V for home use, DC 12/24V for cars and trucks. It is also compatible with portable generators and power stations. For off-grid adventures, an internal battery (sold separately) can be added for standalone operation. 💎 Premium Functional Craftsmanship Designed for the extreme outdoors. Features include a removable 2-way door for flexible access, an inner liner with a drainage outlet for easy cleaning, a built-in metal bottle opener, and an internal LED light. Additionally, Dual 5V 1.5A USB Ports are built-in to charge your mobile devices. 🌙 Silent Comfort At only 45dB, this refrigerator operates at a volume lower than a normal conversation. It won't disturb sleeping children or your peaceful rest during long drives. Experience high-performance cooling without the disruptive noise. Technical Specifications Internal Capacity 48 Liters / 51 Quarts (Holds 74 Cans / 37 Bottles) Temperature Range -4°F to 68°F (-20°C to 20°C) for both zones Operating Noise ≤ 45 dB (Whisper Quiet) External Dimensions 29\" L x 15.5\" W x 19.5\" H USB Ports Output 5V 1.5A x 2 Ports Power Input DC 12V/24V | AC 100V-240V Control Modes Dual Zone Independent Control (MAX / ECO) Smart Features APP Control (Android/iOS), LCD Touch Screen Battery Protection 3-Level H/M/L Voltage Monitor Portability Heavy-duty Wheels & Retractable Handle Additional Accessories Metal Bottle Opener, LED Light, Drain Hole",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpw5a3cs9o.jpg?v=1783672820",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpq1scl124.jpg?v=1783672820",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpsvsypyer.jpg?v=1783672820",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpzggdxeyl.jpg?v=1783672820",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp0kgqbsxa.jpg?v=1783672820",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpb8e8n1o8.jpg?v=1783672820",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp5l2h10n4.jpg?v=1783672820",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp2whyk7f.jpg?v=1783672820"
+      ],
+      "sku": "PAE_33TY8MDS",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-51qt-48l-dual-zone-portable-pae-33ty8mds?variant=51966055022880",
+        "price": "516.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

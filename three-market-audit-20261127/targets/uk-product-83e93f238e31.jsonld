@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-chainsaw-attachment-kit-for-angle-fqzin-twsb7wnc#webpage",
+      "url": "https://garvee.co.uk/products/garvee-chainsaw-attachment-kit-for-angle-fqzin-twsb7wnc",
+      "name": "Garvee 16 Inch Angle Grinder Chainsaw Attachment Kit Converter Bracket Set Aluminium Alloy Tool",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-chainsaw-attachment-kit-for-angle-fqzin-twsb7wnc#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-chainsaw-attachment-kit-for-angle-fqzin-twsb7wnc#product",
+      "name": "Garvee 16 Inch Angle Grinder Chainsaw Attachment Kit Converter Bracket Set Aluminium Alloy Tool",
+      "url": "https://garvee.co.uk/products/garvee-chainsaw-attachment-kit-for-angle-fqzin-twsb7wnc",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-chainsaw-attachment-kit-for-angle-fqzin-twsb7wnc#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 10px 20px; color: #333; line-height: 1.5; } /* Image Styles - Compact Margins */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Styles - Compact Margins */ .garvee-product-section { margin-bottom: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-product-section h2, .garvee-product-section p, .garvee-product-section span, .garvee-product-section ul, .garvee-product-section table { width: 100%; margin-bottom: 8px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 8px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 5px; margin-bottom: 10px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 10px; background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); box-sizing: border-box; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 10px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Instantly convert your angle grinder into a 16-inch electric chainsaw with an aluminium alloy bracket converter kit. GARVEE 16 Inch Angle Grinder Chainsaw Attachment Kit (Aluminium Alloy Converter, Adjustment-Free Design) Transform your standard angle grinder into a powerful electric timber saw with the GARVEE 16 Inch Angle Grinder Chainsaw Attachment Kit. Built with a high-strength aluminium alloy bracket and a wear-resistant alloy chain, this multi-functional converter set features an adjustment-free, quick-assembly design. Perfect for garden tree pruning, timber cutting, firewood logging, and woodworking projects around the home and workshop. 16 Inch Bar & Adjustment-Free Mechanism Focused 16 Inch Cutting Bar Generous guide bar length easily tackles medium-to-large logs, tree branches, and timber posts. Adjustment-Free Design Innovative tension system maintains optimal chain tightness automatically without requiring tedious manual adjustments. Durable Aluminium Alloy Bracket Lightweight yet heavy-duty metal casing minimizes operational vibration while delivering high stability and long service life. Ergonomic auxiliary handle ensures a comfortable grip and safe two-handed control during heavy logging. Versatile Timber Cutting Tool for Gardeners & DIY Enthusiasts Say goodbye to buying separate, expensive electric chainsaws. This universal converter attachment utilizes your angle grinder's motor power, allowing you to slice through thick branches and firewood quickly while enjoying maximum tool versatility. High-hardness chain links deliver clean, rapid wood cutting with minimal kickback. Details Tool-free tool-less design allows quick, hassle-free conversion of your standard angle grinder into a powerful 16-inch electric chainsaw. Premium aluminium alloy bracket housing provides high structural strength, reduced operating vibration, and long-lasting durability. Features an automatic tensioning mechanism that eliminates the need for manual chain adjustments during wood cutting tasks. High-hardness alloy steel chain delivers sharp, smooth, and rapid cutting performance through timber logs, thick branches, and firewood. Ergonomic non-slip handle design provides firm grip control and superior operational balance for forestry work and garden tree pruning. Product Specifications Brand GARVEE Type Angle Grinder Chainsaw Attachment Kit / Timber Saw Converter Set Guide Bar Length 16 Inches (Approx. 40 cm) Bracket Material Heavy-Duty Aluminium Alloy Chain Material High-Hardness Heat-Treated Alloy Steel Special Features Adjustment-Free Auto Tensioning, Quick Assembly, Non-Slip Auxiliary Handle Ideal For Wood Logging, Tree Pruning, Firewood Cutting, Garden Maintenance, DIY Woodworking Upgrade Your Power Tool Accessories Today Invest in a versatile, durable, and convenient chainsaw converter kit designed to expand your angle grinder's capabilities. The GARVEE 16 Inch Angle Grinder Chainsaw Attachment Kit is the ultimate power tool upgrade. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_7acd4b8cc209d4f6.jpg?v=1789634741",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpi6xsdgqe.jpg?v=1789634741",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmptumqvv4w.jpg?v=1789634741",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmppcb6b5ad.jpg?v=1789634741",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpg12ps7ju.jpg?v=1789634741",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpbd4ybp2k.jpg?v=1789634741",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpegcchr4i.jpg?v=1789634742",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_b75b2c1ef5b95aa2.jpg?v=1789634742",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_5bef6a60a81a3c9f.jpg?v=1789634741"
+      ],
+      "sku": "FQZIN_TWSB7WNC",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-chainsaw-attachment-kit-for-angle-fqzin-twsb7wnc?variant=56116484440137",
+        "price": "14.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-nesting-boxes-for-chickens-6-pho-15feghpj#webpage",
+      "url": "https://garvee.co.uk/products/garvee-nesting-boxes-for-chickens-6-pho-15feghpj",
+      "name": "Garvee 6-Compartment Galvanised Steel Nesting Box for Hens – Anti-Roosting Sloping Roof Poultry Nest – Easy Clean & Anti-Mite",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-nesting-boxes-for-chickens-6-pho-15feghpj#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-nesting-boxes-for-chickens-6-pho-15feghpj#product",
+      "name": "Garvee 6-Compartment Galvanised Steel Nesting Box for Hens – Anti-Roosting Sloping Roof Poultry Nest – Easy Clean & Anti-Mite",
+      "url": "https://garvee.co.uk/products/garvee-nesting-boxes-for-chickens-6-pho-15feghpj",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-nesting-boxes-for-chickens-6-pho-15feghpj#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* 图片样式：极致缩紧下间距 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* 板块间距缩紧 */ .garvee-product-section { margin-bottom: 20px; } /* 图片标题样式 */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* 特性列表 */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; flex-direction: column; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; font-size: 0.95em; } /* Key Details 列表样式：极致收紧 */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 4px; line-height: 1.4; } /* 规格表格 */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 手机端优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Six individual, private laying areas specifically designed to maximise small to medium flock efficiency and egg cleanliness. Optimise Egg Production and Hen Comfort The GARVEE 6-Hole Chicken Nesting Box system provides a clean, safe, and private environment essential for happy hens and high-quality eggs. Designed specifically for small to medium-sized flocks, this unit efficiently organises your laying area by offering six individual compartments across two tiers. The robust galvanised steel construction ensures these boxes will effortlessly withstand the elements and the rigours of daily use for many years in any British poultry environment. Built for Durability and Hygiene Anti-Roosting Sloped Roof The top surface is meticulously engineered with a steep slope to actively discourage hens from roosting, keeping the exterior clean and prioritising better sanitation. Hinged Perch Access Includes hinged perches that fold upwards to encourage hens to exit after laying, simplifying egg collection and preventing late-night roosting inside the units. Sanitary Galvanised Steel Manufactured from non-porous galvanised metal that is remarkably easy to disinfect, dramatically reducing the risk of parasites compared to traditional wood. The folding perches offer superior convenience for daily collection and provide better nightly hygiene control for the keeper. Designed for Small Flocks and Professional Use A cluttered coop leads to stressed birds. With six private nests, this system comfortably caters to a small to medium-sized flock, providing enough secluded spots to prevent fighting and stress during peak laying times. The individual compartments empower hens with the privacy they instinctively seek, leading to a higher yield of well-formed, clean eggs. The compact two-tier design makes excellent use of vertical space, allowing for a more organised and productive barn structure. Secure wall mounting ensures total stability and keeps the nesting areas elevated off the floor for a cleaner environment. Key Details Constructed from heavy-duty galvanised steel that provides exceptional long-term resistance against rust and corrosion, ensuring structural integrity in humid British poultry environments. Features an intelligently engineered sloping roof design that effectively prevents hens from roosting on top of the structure, maintaining superior exterior hygiene and cleanliness. Designed with six individual secluded compartments across two tiers to provide the privacy hens instinctively seek, leading to higher yields of well-formed and clean eggs. Equipped with highly practical hinged perches for each level that can be folded upwards to discourage nightly roosting inside the boxes and greatly simplify the daily egg collection process. Includes pre-drilled holes for secure wall mounting, allowing the unit to be elevated to the hen’s preferred height of 45.7 cm (18.0 in) off the floor for improved flock security. Specifications Brand GARVEE Product Type 6-Hole Chicken Nesting Box Capacity 6 Compartments (2 Tiers) Material Heavy-Duty Galvanised Steel Mounting Height 45.7 cm (18.0 in) off floor Roof Design Sloping (Anti-Roosting) Features Hinged Perches, Wall Mountable, Easy Clean Ideal For Poultry Coops, Barns, Small Commercial Farms Upgrade Your Poultry Setup Today Invest in a professional nesting solution that flawlessly combines supreme flock comfort with incredible daily maintenance efficiency. The GARVEE 6-Hole Nesting Box ensures cleaner eggs and happier, more productive hens. Order yours today and transform your daily egg collection routine!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81ZlZdkuN0L.jpg?v=1761731875",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81FYvGJKbpL.jpg?v=1761731875",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81W7ND0rh2L.jpg?v=1761731875",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71jmkNWFhKL.jpg?v=1761731875",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71_YeZ_no_L.jpg?v=1761731875",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71s5eCsHLZL.jpg?v=1761731875",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71BroQXz_WL.jpg?v=1761731875"
+      ],
+      "sku": "PHO_15FEGHPJ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-nesting-boxes-for-chickens-6-pho-15feghpj?variant=54800096362569",
+        "price": "81.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

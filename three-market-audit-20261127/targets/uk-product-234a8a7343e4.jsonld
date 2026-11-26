@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-bar-cabinet-69inch-5tier-gray-livingroom-phk_36astwb3#webpage",
+      "url": "https://garvee.co.uk/products/garvee-bar-cabinet-69inch-5tier-gray-livingroom-phk_36astwb3",
+      "name": "Garvee Grey Rustic Farmhouse 5 Tier Corner Home Bar Drinks Cabinet 175 cm Height with Wine Rack Glass Holder and Space Saving Storage Shelves for Living Room and Kitchen",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-bar-cabinet-69inch-5tier-gray-livingroom-phk_36astwb3#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-bar-cabinet-69inch-5tier-gray-livingroom-phk_36astwb3#product",
+      "name": "Garvee Grey Rustic Farmhouse 5 Tier Corner Home Bar Drinks Cabinet 175 cm Height with Wine Rack Glass Holder and Space Saving Storage Shelves for Living Room and Kitchen",
+      "url": "https://garvee.co.uk/products/garvee-bar-cabinet-69inch-5tier-gray-livingroom-phk_36astwb3",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-bar-cabinet-69inch-5tier-gray-livingroom-phk_36astwb3#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* 图片样式 - 极致缩紧下间距 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* 板块间距极致缩紧 (已减小) */ .garvee-product-section { margin-bottom: 15px; } /* 图片标题样式 */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 10px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* 标题样式 */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 10px; margin-bottom: 6px; } /* 特性列表布局 */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; flex-direction: column; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; font-size: 0.95em; } /* Key Details 列表样式：极致收紧 */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 10px; } .garvee-compact-list li { margin-bottom: 4px; line-height: 1.4; } /* 规格表格样式 */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 手机端优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Transform unused room corners into a stylish focal point with this elegant, space-saving bar cabinet designed for modern British homes. Premium 5-Tier Corner Bar Cabinet for Home Entertaining Elevate your home entertaining experience with the GARVEE 5-Tier Corner Bar Cabinet. Available at an impressive height of 175.3 cm (69.0 in), this robust unit is meticulously engineered to maximise your living space. Designed specifically to fit snugly into unused room corners, it provides an exceptional platform for hosting lively gatherings or enjoying a quiet evening at home. Constructed from premium grey medium-density fibreboard paired with a sturdy metal frame, this chic farmhouse-style cabinet perfectly balances rustic charm with highly practical storage for your favourite spirits, coffee essentials, and barware. Intelligent Storage and Durability Focused Ample Display Space Features four open shelving tiers integrated with dedicated glass holders, providing the perfect elegant display for your decanters and wine glasses. Customisable Cabinet An enclosed base unit featuring classic barn-style doors and adjustable internal shelves ensures your liquor bottles remain perfectly organised and dust-free. Robust Construction Built with a heavy-duty metal frame and a waterproof, scratch-resistant melamine finish to guarantee outstanding stability and long-lasting domestic performance. Built-in glass holders and spacious open shelving provide an elegant, easily accessible display for your finest barware and daily coffee essentials. Versatile Application and Farmhouse Charm Whether you require a sophisticated home bar, a dedicated coffee station, or a highly practical dining room sideboard, this tall cabinet seamlessly adapts to your specific domestic needs. The elegant grey finish, combined with vintage metal hardware and classic barn doors, effortlessly enhances your interior decor. Furthermore, the thoughtfully included anti-tip safety kit and fully adjustable base feet ensure the unit remains perfectly stable on slightly uneven flooring, providing total peace of mind in busy households. The intelligent corner-fitting design completely optimises your available floor area without compromising on essential storage capacity. Key Details Designed with a highly efficient 90-degree angular profile to fit perfectly into empty room corners completely optimising your available floor area whilst enhancing your interior decor. Features four tiers of spacious open shelving integrated with dedicated wine glass holders to elegantly display your favourite glassware coffee pots and decorative ornaments. Incorporates a generous enclosed base cabinet featuring charming farmhouse barn doors and fully adjustable internal shelves to easily accommodate liquor bottles of various heights and keep them free from dust. Constructed from premium high-pressure medium-density fibreboard wrapped in a completely waterproof and scratch-resistant melamine finish to ensure exceptional everyday durability against spills and wear. Supplied with a comprehensive anti-tip safety kit robust metal framework and adjustable levelling feet to guarantee absolute structural stability on slightly uneven carpets or hard floors. Specifications Brand GARVEE Type Corner Bar Cabinet / Wine Rack Material Premium MDF and Heavy-Duty Metal Overall Height 175.3 cm (69.0 in) Colour / Finish Grey / Farmhouse Style Storage Features 5 Tiers, Glass Holders, Enclosed Base Cabinet Ideal For Sitting Rooms, Dining Rooms, Home Bars, Kitchens Elevate Your Home Entertaining Today Invest in a beautifully crafted storage solution that brilliantly combines rustic aesthetic charm with highly intelligent modern functionality. The GARVEE 5-Tier Corner Bar Cabinet is the ultimate, space-saving choice for any dedicated host or home interior enthusiast. Order yours today and transform your living space into the perfect entertaining environment!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/616EKKYO1DL.jpg?v=1776322489",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81i8yf19HTL.jpg?v=1776322489",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71pwf2eVw_L.jpg?v=1776322489",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81QVnFMVlsL.jpg?v=1776322489",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71GQlz3X-JL.jpg?v=1776322489",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71z5y1xbBHL.jpg?v=1776322489",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71cT6VZrRBL.jpg?v=1776322489",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71vGp7Q_G_L.jpg?v=1776322489"
+      ],
+      "sku": "PHK_36ASTWB3",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-bar-cabinet-69inch-5tier-gray-livingroom-phk_36astwb3?variant=55632810573897",
+        "price": "72.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

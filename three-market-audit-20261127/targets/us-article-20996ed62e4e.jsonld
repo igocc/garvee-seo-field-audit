@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/power-tools-vs-hand-tools-what-you-need-to-know#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/power-tools-vs-hand-tools-what-you-need-to-know",
+      "name": "Power Tools Vs. Hand Tools: What You Need to Know",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/power-tools-vs-hand-tools-what-you-need-to-know#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/power-tools-vs-hand-tools-what-you-need-to-know#article",
+      "headline": "Power Tools Vs. Hand Tools: What You Need to Know",
+      "url": "https://www.garvee.com/blogs/buying-guides/power-tools-vs-hand-tools-what-you-need-to-know",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/power-tools-vs-hand-tools-what-you-need-to-know#webpage"
+      },
+      "datePublished": "2024-07-15T10:08:14Z",
+      "dateModified": "2026-11-05T03:57:07Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/24-036-Power_Tools_Vs_Hand_Tools-cover_520x500_520x500_520x500_cb4d56f6-9735-492b-99d5-cc001da44850.png?v=1743229789"
+    }
+  ]
+}

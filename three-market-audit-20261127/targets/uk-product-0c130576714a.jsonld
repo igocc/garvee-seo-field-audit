@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-automotive-creeper-125-x-175-cm-heavy-duty-mechanics-under-car-creeper-with-locking-wheels-and-padded-headrest-for-garage-workshop-red#webpage",
+      "url": "https://garvee.co.uk/products/garvee-automotive-creeper-125-x-175-cm-heavy-duty-mechanics-under-car-creeper-with-locking-wheels-and-padded-headrest-for-garage-workshop-red",
+      "name": "GARVEE Heavy Duty Topside Engine Creeper 181kg Capacity Foldable Height Adjustable 124-175cm Padded Deck Mechanics Creeper with Castors Garage,Red",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-automotive-creeper-125-x-175-cm-heavy-duty-mechanics-under-car-creeper-with-locking-wheels-and-padded-headrest-for-garage-workshop-red#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-automotive-creeper-125-x-175-cm-heavy-duty-mechanics-under-car-creeper-with-locking-wheels-and-padded-headrest-for-garage-workshop-red#product",
+      "name": "GARVEE Heavy Duty Topside Engine Creeper 181kg Capacity Foldable Height Adjustable 124-175cm Padded Deck Mechanics Creeper with Castors Garage,Red",
+      "url": "https://garvee.co.uk/products/garvee-automotive-creeper-125-x-175-cm-heavy-duty-mechanics-under-car-creeper-with-locking-wheels-and-padded-headrest-for-garage-workshop-red",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-automotive-creeper-125-x-175-cm-heavy-duty-mechanics-under-car-creeper-with-locking-wheels-and-padded-headrest-for-garage-workshop-red#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Professional 125 x 175 cm automotive creeper with padded surface for ultimate workshop comfort. Heavy Duty Mechanics Under Car Creeper with Locking Wheels Transform your vehicle maintenance experience with the GARVEE Professional Automotive Creeper. Designed for mechanics and car enthusiasts who demand both comfort and mobility, this high-performance creeper features a massive 125 x 175 cm (approx. 49 x 69 inch) frame. The fully padded surface and ergonomic headrest ensure you can work for hours without fatigue, while the reinforced steel construction and low-profile design provide easy access to the most difficult-to-reach areas under your vehicle. Built for Comfort & Professional Performance Superior Mobility Equipped with six 360-degree swivel castors that glide smoothly over concrete and garage floors, ensuring effortless positioning. Safety Locking Wheels Integrated brake system on the wheels allows you to lock the creeper in place, preventing unwanted movement during precision work. Ergonomic Padding Thick, oil-resistant foam padding across the entire board provides a comfortable workspace that is also easy to wipe clean after use. Reinforced steel frame and low-profile design for maximum clearance and long-term reliability. Key Details Features a fully cushioned surface and dedicated headrest to reduce back and neck strain during long tasks. Six heavy-duty swivel castors provide smooth 360-degree movement across any flat workshop surface. Safety wheels can be locked to keep the creeper stationary while you focus on high-torque maintenance. Built from reinforced high-strength steel to ensure it withstands the rigours of professional garage environments. Sleek design ensures you have enough room to manoeuvre comfortably under low-clearance vehicles and SUVs. Durable red finish and professional-grade construction, ideal for home garages and automotive repair shops. Specifications Brand GARVEE Dimensions 125 cm L × 175 cm W (Approx. 49.2\" x 68.9\") Material Reinforced Steel & Oil-Resistant Padded Foam Wheel Type 360° Swivel Castors with Locking Function Colour Red Ideal For Professional Workshops, Home Garages, Under-Car Maintenance Work Smarter and Faster Today Stop struggling on hard garage floors. The GARVEE Automotive Creeper provides the comfort and mobility every mechanic deserves. Professional quality for a more productive workshop. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17510318012551229.jpg?v=1762848397",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17510318012979480.jpg?v=1762848397",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17510318013916808.jpg?v=1774603560",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17510318014264144.jpg?v=1774603560",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17510318013551888.jpg?v=1774603560",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17510318014437672.jpg?v=1774603560",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17510318013219896.jpg?v=1774603560"
+      ],
+      "sku": "PAE_33AGRUGH",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-automotive-creeper-125-x-175-cm-heavy-duty-mechanics-under-car-creeper-with-locking-wheels-and-padded-headrest-for-garage-workshop-red?variant=54804298694729",
+        "price": "109.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

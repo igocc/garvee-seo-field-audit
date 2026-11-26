@@ -1,0 +1,86 @@
+[
+  {
+    "market": "US",
+    "subject": "礼品卡变体URL的预选状态",
+    "verdict": "人工复核",
+    "observation": "原生Offer的四个变体URL直接访问后均显示110面额；1120变体链接约12分钟后仍显示110，随后点击1120面额按钮才切换到1120。",
+    "next": "核对直达URL的变体解析与水合时序。当前快照仍为interactive，不声称已定位根因；Offer.url应在对应变体可预选后再用于上线配置。",
+    "urls": [
+      "https://www.garvee.com/products/garvee-gift-card?variant=67976688337209",
+      "https://www.garvee.com/products/garvee-gift-card"
+    ]
+  },
+  {
+    "market": "US",
+    "subject": "Newsroom的公开页面与后台发布状态",
+    "verdict": "人工复核",
+    "observation": "公开/pages/news-room返回HTTP200并含新闻内容；同句柄Shopify Page的isPublished为false。句柄相同尚不足以证明两者使用同一已发布内容版本。",
+    "next": "核对独立模板或内容源。该后台记录仅作为未发布参考，停止用其字段匹配判定公开页面正确；目标稿使用已捕获的公开页面信息。",
+    "urls": [
+      "https://www.garvee.com/pages/news-room"
+    ]
+  },
+  {
+    "market": "US",
+    "subject": "经营主体的 legalName",
+    "verdict": "人工复核",
+    "observation": "本轮首页 Organization.legalName 为 Garvee Inc.；联系页 Company Name 为 GARVEE INNOVATION INC.。",
+    "next": "明确当前 Organization 表示集团、品牌还是美国经营主体，并按同一实体统一公开声明；不能直接把名称差异当成工商登记结论。",
+    "urls": [
+      "https://www.garvee.com/",
+      "https://www.garvee.com/pages/contact"
+    ]
+  },
+  {
+    "market": "UK",
+    "subject": "英国经营主体的 legalName",
+    "verdict": "人工复核",
+    "observation": "本轮首页 Organization.legalName 为 Garvee Inc.；联系页 Company Legal Name 为 ASSAM INDUSTRIAL LTD，Trading as 为 Garvee。",
+    "next": "区分英国经营主体与集团/品牌节点，再确定 legalName、seller、publisher 及地址应绑定的实体。",
+    "urls": [
+      "https://garvee.co.uk/",
+      "https://garvee.co.uk/pages/contact-us"
+    ]
+  },
+  {
+    "market": "US",
+    "subject": "礼品卡主价、会员价与赠额文案",
+    "verdict": "人工复核",
+    "observation": "四个面额均已实际切换。页面主价、后台情境价及原生 Offer 价分别为 USD 110、225、340、1120；页面另列 Pay $100/$200/$300/$1,000 → Get $110/$225/$340/$1,120，并展示登录后的会员价。",
+    "next": "主价数值一致与赠额规则分开处理。核对赠额文案、会员条件及实际销售机制；本轮未访问购物车或结账，不推断实际扣款。",
+    "urls": [
+      "https://www.garvee.com/products/garvee-gift-card"
+    ]
+  },
+  {
+    "market": "UK",
+    "subject": "robots.txt 的 Sitemap 声明",
+    "verdict": "人工复核",
+    "observation": "原声明为 http://garvee.co.uksitemap.xml，其解析主机名是 garvee.co.uksitemap.xml；本轮本域 https://garvee.co.uk/sitemap.xml 返回 HTTP 200。",
+    "next": "核验并修正声明的主机与路径。没有把本次 DNS 的 NOERROR 当成外部主机确实提供有效 Sitemap 的证明，也未越过固定 HTTP 主机范围去读取该外部地址。",
+    "urls": [
+      "https://garvee.co.uk/robots.txt",
+      "https://garvee.co.uk/sitemap.xml"
+    ]
+  },
+  {
+    "market": "UK",
+    "subject": "首页普通HTML与脚本启用后的商品链接差异",
+    "verdict": "人工复核",
+    "observation": "成对快照中，禁用脚本时没有商品链接；启用脚本后DOM出现35个去重商品href值。另查完整初始响应及含脚本的E3快照，均未找到这些商品slug的字面值。",
+    "next": "按公开模块核验SSR要求，并补齐需要在首包提供的商品信息。计数是DOM链接值，不是可见卡片数；字面检索不是全部编码的解码证明，也不证明Google无法处理该页。",
+    "urls": [
+      "https://garvee.co.uk/"
+    ]
+  },
+  {
+    "market": "CA",
+    "subject": "首页普通HTML与脚本启用后的商品链接差异",
+    "verdict": "人工复核",
+    "observation": "成对快照中，禁用脚本时没有商品链接；启用脚本后DOM出现14个去重商品href值。另查完整初始响应及含脚本的E3快照，均未找到这些商品slug的字面值。",
+    "next": "按公开模块核验SSR要求，并补齐需要在首包提供的商品信息。计数是DOM链接值，不是可见卡片数；字面检索不是全部编码的解码证明，也不证明Google无法处理该页。",
+    "urls": [
+      "https://www.garvee.ca/"
+    ]
+  }
+]

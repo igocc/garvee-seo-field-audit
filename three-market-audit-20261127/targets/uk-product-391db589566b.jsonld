@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-1-4-skid-steer-attachment-pho-16lb6krh#webpage",
+      "url": "https://garvee.co.uk/products/garvee-1-4-skid-steer-attachment-pho-16lb6krh",
+      "name": "Garvee 1/4\" Skid Steer Attachment Plate Universal Quick Attach Mount Plate Compatible with Kubota, Skid Steers and Tractors",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-1-4-skid-steer-attachment-pho-16lb6krh#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-1-4-skid-steer-attachment-pho-16lb6krh#product",
+      "name": "Garvee 1/4\" Skid Steer Attachment Plate Universal Quick Attach Mount Plate Compatible with Kubota, Skid Steers and Tractors",
+      "url": "https://garvee.co.uk/products/garvee-1-4-skid-steer-attachment-pho-16lb6krh",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-1-4-skid-steer-attachment-pho-16lb6krh#webpage"
+      },
+      "description": "Strong and Stable: Fabricated from Grade 50 structural steel (no ASTM certification claimed) with professional load-bearing validation for heavy workloads.Three Thickness Options: 1/4\" (6.35 mm), 3/8\" (9.53 mm), 1/2\" (12.7 mm) plates.Easy Mounting: Welding/bolting compatible with plows, forks, grapples, or attachments. Designed for skid-steer loaders and tractors with quick-attach systems (no ISO/SAE compliance claimed).Functional Compatibility: Supports concrete crushers, stump buckets, muck buckets, and hay spear tractors.Multi-Tool Adaptability: Slide-out design enables quick swaps (e.g., pallet forks, snow plows) for farm, construction, or material-handling tasks. .aplus_module STANDARD_PRODUCT_ATTRIBUTES h3{ margin-bottom: 10px; } .responsive-table { border-collapse: collapse; width: 100%; margin-bottom: 20px; } .responsive-table td { border: 1px solid #ddd; padding: 8px; text-align: left; } .responsive-table tr:nth-child(odd) { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) { background-color: #E6E6E6; } .responsive-table tr:hover { background-color: #DDDDDD; } @media screen and (max-width: 800px) { .responsive-table td { box-sizing: border-box; width: 100%; text-align: left; padding: 10px; } .responsive-table tr:nth-child(odd) td { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) td { background-color: #E6E6E6; } .responsive-table tr:hover td { background-color: #DDDDDD; } } .aplus_module{ margin-bottom:24px; } .aplus_module img{ width:100%; } .aplus_module h1,h2,h3,h4,h5,h6{ margin:0 !important; } .count_imgs_wrap{ display:flex; } .count_imgs_wrap>div{ flex: 1; margin-right: 30px; } .count_imgs_wrap>div:last-child { margin-right: 0; } @media screen and (max-width:800px){ .count_imgs_wrap{ flex-direction: column; } .count_imgs_wrap>div{ margin-right: 0; } .count_imgs{ display:flex; justify-content: center; } .count_imgs>img{ width:auto; max-width:100%; } } .img_floatleft{ display:flex; justify-content:space-between; } .leftwrap{ flex:3; display:flex; } .lefttext{ margin:0 30px; } .lefttext>ul{ padding:0; } .lefttext>ul>li{ padding-bottom:18px; } .rightwrap{ flex:1; } .rightwrap_inner{ border-left:1px solid #dddddd; padding-left:30px; } .rightwrap_inner>ul{ background-color: white; padding:18px 32px; border-radius: 8px; } @media screen and (max-width:800px){ .img_floatleft{ flex-direction: column; } .leftwrap{ flex-direction: column; flex: initial; } .leftimage{ display:flex; justify-content: center; } .leftimage>img{ max-width:100%; width:auto; } .lefttext{ margin:0; } .lefttext>ul{ padding-left:32px; } .rightwrap{ flex: initial; } .rightwrap_inner{ border-left:0; padding-left:0; } .rightwrap_inner>ul{ padding-right:0; } } Specifications Part Number skid steer mount plate Item Weight 65 pounds Product Packaging Size 46.46 x 20.08 x 3.94 inches Style 1/4\" Power Source hand_powered Included Components Skid Steer Mount Plate Batteries Required? No",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/sx921743663132207.png?v=1761731919",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/sx751743663192543.png?v=1761731920",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/sx171743663209205.png?v=1761731919",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/sx311743663182416.png?v=1761731920",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/sx371743663172674.png?v=1761731921",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/sx641743663162708.png?v=1761731918",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/sx481743663150654.png?v=1761731921",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/sx921743662730525.png?v=1761731921",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/sx941743662719927.png?v=1761731919"
+      ],
+      "sku": "PHO_16LB6KRH",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-1-4-skid-steer-attachment-pho-16lb6krh?variant=54800098820169",
+        "price": "81.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

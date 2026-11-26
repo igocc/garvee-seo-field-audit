@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-outdoor-handrail-for-steps-black-pho-11j96il5#webpage",
+      "url": "https://garvee.co.uk/products/garvee-outdoor-handrail-for-steps-black-pho-11j96il5",
+      "name": "Garvee Outdoor Handrail for Steps, Black Aluminum & Iron Railing Kit for Indoor & Outdoor 5 Step Stair, Adjustable 0°-45° with Gloves",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-outdoor-handrail-for-steps-black-pho-11j96il5#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-outdoor-handrail-for-steps-black-pho-11j96il5#product",
+      "name": "Garvee Outdoor Handrail for Steps, Black Aluminum & Iron Railing Kit for Indoor & Outdoor 5 Step Stair, Adjustable 0°-45° with Gloves",
+      "url": "https://garvee.co.uk/products/garvee-outdoor-handrail-for-steps-black-pho-11j96il5",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-outdoor-handrail-for-steps-black-pho-11j96il5#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* Image Styles - Margins significantly reduced for tighter spacing */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Spacing Tightened */ .garvee-product-section { margin-bottom: 20px; } /* Image Caption Styles */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* Heading Styles */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* Feature List Flexbox */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; } /* Key Details List Styling - Tightened Spacing */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 6px; line-height: 1.5; } /* Table Styles */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Enhance the safety and accessibility of your property with this highly adaptable, five-step outdoor handrail in a sleek black finish. Premium Adjustable 5-Step Outdoor Handrail Improve the safety of your outdoor spaces with the GARVEE Adjustable Outdoor Handrail. Expertly designed to accommodate up to five steps, this highly versatile black railing provides essential support for family members and guests navigating uneven terrain. Constructed with a highly durable combination of lightweight aluminium and robust iron, it features a premium two-step protective coating that guarantees exceptional resistance against rust, corrosion, and unpredictable British weather, ensuring your pathways remain safe and stylish all year round. Unmatched Durability & Versatile Design Dual Coating Protection Features a highly advanced cataphoretic primer combined with a tough powder-coated finish to provide ultimate defence against rust and UV fading. Adjustable Angle The highly flexible design easily adjusts from 0 to 45 degrees, allowing it to flawlessly match the precise gradient of your existing garden steps. Hybrid Construction Combines a smooth, comfortable aluminium top rail with heavy-duty iron uprights to deliver the perfect balance of structural strength and user comfort. The highly intuitive pivot mechanism effortlessly adapts to the specific slope of your steps or flat pathways. Effortless Installation & Immediate Safety Securing your outdoor steps has never been more straightforward. This comprehensive DIY handrail kit arrives complete with all the necessary mounting hardware, tools, and a pair of protective work gloves, ensuring a remarkably quick and hassle-free setup. Whether you are installing it on a steep incline or alongside a completely flat entranceway, this sturdy railing instantly provides a critical grasp point, significantly reducing the risk of slips and falls during wet or icy conditions. Everything you need for a secure, professional-quality installation is conveniently included in the comprehensive kit. Key Details Manufactured using an advanced two-step process featuring a deep cataphoretic primer and a tough black powder-coated outer layer to provide exceptional resistance against rust and UV fading. Engineered with a highly innovative hybrid structure that combines a comfortable and lightweight aluminium top rail with incredibly strong iron uprights to guarantee outstanding long-term stability. Features a highly versatile pivoting mechanism that effortlessly adjusts from 0 to 45 degrees, allowing the handrail to perfectly accommodate standard five-step staircases or completely flat pathways. Arrives as a comprehensive DIY installation kit including all the essential heavy-duty mounting hardware, necessary hand tools, and a pair of protective work gloves for a fast and safe setup. Instantly provides a highly secure and dependable grasp point that significantly enhances safety for elderly relatives, children, and guests navigating slippery outdoor steps in adverse weather. Specifications Brand GARVEE Product Type Adjustable Outdoor Handrail Step Capacity Up to 5 Steps Material Aluminium Rail / Iron Frame Adjustability 0 to 45 Degrees Colour Black Included Accessories Mounting Hardware, Tools, Gloves Secure Your Outdoor Spaces Today Invest in an elegant safety solution that perfectly combines robust structural strength with outstanding adaptability. The GARVEE Adjustable Outdoor Handrail provides vital support exactly where you need it. Order yours today and navigate your steps with total confidence!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71KDYtgWwEL.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81_L1dip8bL_e579757e-0b12-4819-bee8-9751eee42e0c.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71qIcGRsBnL_68b8bead-6fec-478f-966a-545f07e17360.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81Cj2CE4HvL.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/718-pvK54QL.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71uZ2Y62lFL_4c40a2de-a36d-432f-a735-8051f6ee1a9a.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71T7UhZ4aTL.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81F6ha-LC8L_aac4d5ba-ee59-4699-bff2-7819f345fe5c.jpg?v=1773222495",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81P1d745lPL_dac1363a-d9ab-487e-b74f-76a8f2810356.jpg?v=1773222495"
+      ],
+      "sku": "PHO_11J96IL5",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-outdoor-handrail-for-steps-black-pho-11j96il5?variant=55546484326473",
+        "price": "72.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/pages/black-friday-sale-garvee-2026#webpage",
+      "url": "https://www.garvee.ca/pages/black-friday-sale-garvee-2026",
+      "name": "Black Friday Sale | Garvee 2026",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      }
+    }
+  ]
+}

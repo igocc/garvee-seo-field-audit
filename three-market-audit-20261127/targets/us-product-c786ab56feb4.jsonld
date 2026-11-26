@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/kids-electric-bike-pto-0ykg#webpage",
+      "url": "https://www.garvee.com/products/kids-electric-bike-pto-0ykg",
+      "name": "Garvee Ride - T Series: 36V Kids Electric Dirt Bike, 350W/15.5MPH Brushless Motor, LED, Comfortable Leather Seat, 175lbs Max Load Capacity- Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/kids-electric-bike-pto-0ykg#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/kids-electric-bike-pto-0ykg#product",
+      "name": "Garvee Ride - T Series: 36V Kids Electric Dirt Bike, 350W/15.5MPH Brushless Motor, LED, Comfortable Leather Seat, 175lbs Max Load Capacity- Black",
+      "url": "https://www.garvee.com/products/kids-electric-bike-pto-0ykg",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/kids-electric-bike-pto-0ykg#webpage"
+      },
+      "description": "Features: A comfortable riding experience. The dirt bike is equipped with a great shock absorption system, leather seats and pneumatic tires. The riding experience is great. After receiving it, adults can also try to ride and experience it. Front + Rear braking systems are safer and more secure. The highest speed is 15.5mph. The black model is equipped with a brushless motor, which is quieter , more powerful and more durable than ordinary motors. It is a very effective children's motorcycle product. The headlight design is more fashionable and practical, so that children will not be afraid of darkness. The light can be closed in daylight. Package Included:1 x Electric Motorcyle for kids1 x User Manual1 x Charger Specifications .responsive-table { border-collapse: collapse; width: 100%; margin-bottom: 20px; } .responsive-table td { border: 1px solid #ddd; padding: 8px; text-align: left; } .responsive-table tr:nth-child(odd) { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) { background-color: #E6E6E6; } .responsive-table tr:hover { background-color: #DDDDDD; } @media screen and (max-width: 600px) { .responsive-table td { box-sizing: border-box; display: block; width: 100%; text-align: left; padding: 10px; } .responsive-table tr:nth-child(odd) td { background-color: #F2F2F2; } .responsive-table tr:nth-child(even) td { background-color: #E6E6E6; } .responsive-table tr:hover td { background-color: #DDDDDD; } } Brand GARVEE Item model number garvee-motor-YC186-Black Manufacturer recommended age 14 - 20 years Color Black 36V 350W Brushless Item Weight 80 pounds",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61lvHjz-T2L_648deb33-00d2-4a31-80b3-ebc42def08e3.jpg?v=1734494719",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/8675.jpg?v=1761191810",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/127_9971f977-b860-4908-9d77-def21c568da4.jpg?v=1778484161",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/8786878.jpg?v=1761197587",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/126_52ec2c0d-4b9f-4370-a652-010484b574cb.jpg?v=1778484161",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/123_c5dd2f8d-f4dd-4681-a942-4058775ab4a1.jpg?v=1778484161",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/125_5fb6948e-46d9-43f6-9271-0a66f8c186bb.jpg?v=1778484161",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/124_22840a12-2ba2-4cf8-b4fc-aa771e921940.jpg?v=1778484160",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/128_566f6600-7d8e-4e31-b270-fff499898ce2.jpg?v=1778484161",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/129_44191c8c-ea66-4b32-a867-3fc1d5fcead5.jpg?v=1778484161"
+      ],
+      "sku": "PTO_0YKGAZZ2",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/kids-electric-bike-pto-0ykg?variant=49450954850617",
+        "price": "508.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

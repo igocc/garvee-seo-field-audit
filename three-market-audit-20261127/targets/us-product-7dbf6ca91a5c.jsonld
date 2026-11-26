@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh#webpage",
+      "url": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh",
+      "name": "GARVEE 42\" Clamp-On Debris Forks, 2500 lb 5-Tine Q235 Steel Attachment with Pull-Out Screws, Fits 42-48\" Buckets",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh#product",
+      "name": "GARVEE 42\" Clamp-On Debris Forks, 2500 lb 5-Tine Q235 Steel Attachment with Pull-Out Screws, Fits 42-48\" Buckets",
+      "url": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-description .product-section { margin-bottom: 40px; } .garvee-product-description .product-image-container { width: 100%; max-width: 100%; margin: 0 auto 20px; display: block; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.1); } .garvee-product-description .product-image { width: 100%; height: auto; display: block; object-fit: cover; } .garvee-product-description .image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; } .garvee-product-description h2 { color: #2c3e50; background-color: #e6f7ff; padding: 10px; margin-top: 30px; border-radius: 4px; } .garvee-product-description .feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-product-description .feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-product-description .feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-product-description .specifications { border-collapse: collapse; width: 100%; } .garvee-product-description .specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-product-description .specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-product-description .feature-item { flex-basis: 100%; } } Transform your bucket with GARVEE Clamp-on Debris Forks. GARVEE Clamp-on Debris Fork: Versatile Attachment Solution Enhance your equipment's performance with the GARVEE 42-inch 2,500 lbs Clamp-on Bucket Forks. These heavy-duty attachments are perfect for farms, factories, and warehouses, efficiently handling a wide variety of materials. Why Choose GARVEE Clamp-on Debris Forks? Premium Quality Features a high-density steel construction with a high-quality powder coating, ensuring durability, corrosion resistance, and anti-fading properties. Easy Installation A simple bolt-on installation process allows for quick mounting and removal, saving you valuable time on the job. Heavy Duty Hardware Robust components, including thicker screws and upgraded nuts, ensure secure and stable assembly during demanding tasks. Rugged design for efficient material handling. Versatile Application The GARVEE Clamp-on Debris Fork fits most lawn tractors, loaders, and mowers. Its versatile design makes it ideal for handling branches, logs, timber, lumber, firewood, and clearing debris and brush. Versatile use, infinite possibilities! Wide range of use, applicable to various industries and fields. Designed for Performance Equipped with 5 tines and a stabilizer bar, these forks are designed to keep materials safe and secure during transport. Their rugged construction allows for a load capacity of up to 2,500 lbs, making them suitable for multiple jobs across various industries. Specifications Brand GARVEE Part Number Clamp on Debris Fork for 48\" Bucket Size 42\" Color Black Material High-Density Steel Load Capacity 2,500 lbs Number of Tines 5 Tines Mounting Method Surface Mount Compatibility Most lawn tractors, loaders, and mowers Package Quantity 1 Dimensions 31 x 42 x 4.76 Inches Item Weight 81.3 lbs Included Components 2 x Nuts, 1 x Clamp-on Pallet Fork, 2 x Bolts Upgrade Your Equipment Today Don't let material handling slow you down. Upgrade to the GARVEE Clamp-on Debris Forks and experience an efficient, versatile, and powerful equipment attachment solution.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61pxoXOH1yL._AC_SL1500__1.jpg?v=1793236384",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/811w0OA_EJL._AC_SL1500.jpg?v=1793236347",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71XRuSSm1tL._AC_SL1500.jpg?v=1793236347",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91d3qiiyPFL._AC_SL1500.jpg?v=1793236347",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1693981602628.png?v=1767581359",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/615pygkH-tL._AC_SL1500__1.jpg?v=1793236347",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71rinGgw-8L._AC_SL1500.jpg?v=1793236347",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61pxoXOH1yL._AC_SL1500__1_21cf9833-83d6-41f9-a79a-1479cde38e0e.jpg?v=1793236619"
+      ],
+      "sku": "PAU_0HLGU4QH",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh?variant=49451059151161",
+        "price": "186.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

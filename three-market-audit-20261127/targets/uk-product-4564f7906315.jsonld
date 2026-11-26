@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-heavy-duty-2-drawer-mobile-pth-334f0c66#webpage",
+      "url": "https://garvee.co.uk/products/garvee-heavy-duty-2-drawer-mobile-pth-334f0c66",
+      "name": "Garvee Heavy Duty 2-Drawer Mobile Metal File Cabinet – Under Desk Secure Storage with Lock, Adjustable Shelves, Wheels, for Letter/Legal/A4 – Easy Assembly, Office Organizer – Japanese Regulations",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-heavy-duty-2-drawer-mobile-pth-334f0c66#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-heavy-duty-2-drawer-mobile-pth-334f0c66#product",
+      "name": "Garvee Heavy Duty 2-Drawer Mobile Metal File Cabinet – Under Desk Secure Storage with Lock, Adjustable Shelves, Wheels, for Letter/Legal/A4 – Easy Assembly, Office Organizer – Japanese Regulations",
+      "url": "https://garvee.co.uk/products/garvee-heavy-duty-2-drawer-mobile-pth-334f0c66",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-heavy-duty-2-drawer-mobile-pth-334f0c66#webpage"
+      },
+      "description": "2-Drawer Mobile File Cabinet – Secure, Durable, and Space-Saving Storage for Home or OfficeUpgrade your workspace with this mobile 2-drawer file cabinet, expertly engineered for efficient file organization, enhanced security, and modern office convenience. Crafted from robust 0.6mm cold-rolled steel and finished in sleek black, this compact cabinet seamlessly fits into any professional or home office setting. Space-Saving Design: Standing at 23.6\"H x 14.6\"W x 17.3\"D, the vertical profile slides easily under most desks, maximizing your floor space while keeping necessary documents within reach. Secure Locking System: Both drawers are interconnected and secured with a central lock and two keys, preventing unauthorized access and accidental tipping for reliable document protection. Effortless Mobility & Stability: Equipped with five swivel casters—two lockable and one center stability wheel—this file cabinet glides smoothly across floors and stays put when needed. Large Capacity & Versatility: Each drawer holds up to 300 sheets and accommodates Letter, Legal, and A4 files. Ideal for storing documents, office supplies, or personal items in busy offices, classrooms, or studios. Heavy-Duty Construction: The powder-coated steel body supports up to 330 lbs, resisting scratches, fire, and moisture for long-lasting durability in demanding environments. Modern Minimalist Style: The elegant black finish blends effortlessly with any décor, offering a clean and professional look for your workspace. Quick Assembly: Easily assemble using the included labeled parts and clear instructions—ready to use in just minutes. Specifications: Color: Black Material: Cold-Rolled Steel Dimensions: 23.6\"H x 14.6\"W x 17.3\"D Weight Capacity: 330 lbs Drawers: 2 Package Includes: 1 x File Cabinet, 2 x Keys, 1 x Assembly Kit, 1 x User ManualFor best stability and longevity, assemble on a flat surface and avoid prolonged direct sunlight exposure. Perfect for office or home use where security, mobility, and efficient storage are necessary.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpwp_as9w5.jpg?v=1784948429",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp5l3tqtnm.jpg?v=1784948428",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpfbmlpw_9.jpg?v=1784948428",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpj_hzdwgy.jpg?v=1784948429",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpnqgki264.jpg?v=1784948427",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmphcx6op01.jpg?v=1784948429"
+      ],
+      "sku": "PTH_334F0C66",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-heavy-duty-2-drawer-mobile-pth-334f0c66?variant=55845033934921",
+        "price": "95.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

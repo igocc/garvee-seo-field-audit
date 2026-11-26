@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-automotive-top-creeper-adjustable-height-pae-33ca9dwo#webpage",
+      "url": "https://www.garvee.com/products/garvee-automotive-top-creeper-adjustable-height-pae-33ca9dwo",
+      "name": "Garvee Automotive Top Creeper Adjustable Height 49.21-68.89\" 400 LBS Capacity 6 Swivel Casters Steel Frame Foldable Garage Use",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-automotive-top-creeper-adjustable-height-pae-33ca9dwo#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-automotive-top-creeper-adjustable-height-pae-33ca9dwo#product",
+      "name": "Garvee Automotive Top Creeper Adjustable Height 49.21-68.89\" 400 LBS Capacity 6 Swivel Casters Steel Frame Foldable Garage Use",
+      "url": "https://www.garvee.com/products/garvee-automotive-top-creeper-adjustable-height-pae-33ca9dwo",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-automotive-top-creeper-adjustable-height-pae-33ca9dwo#webpage"
+      },
+      "description": "h1, h2, h3 { color: #2c3e50; margin-top: 0; } .product-title { text-align: center; font-size: 32px; margin-bottom: 30px; color: #e74c3c; } .feature-row { display: flex; margin-bottom: 40px; align-items: center; flex-wrap: wrap; } .feature-row:nth-child(even) { flex-direction: row-reverse; } .feature-image { flex: 1; min-width: 300px; padding: 15px; } .feature-content { flex: 1; min-width: 300px; padding: 15px 25px; } .feature-image img { width: 100%; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); } .image-caption { font-style: italic; color: #666; margin: 10px 0; text-align: center; font-size: 18px; /* 增加了字体大小 */ font-weight: 500; /* 增加了字体粗细 */ } .features { background-color: #f9f9f9; padding: 30px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); } .features h2 { color: #e74c3c; margin-bottom: 20px; } .features ul { padding-left: 25px; } .features li { margin-bottom: 15px; position: relative; } .features li:before { content: \"🍦\"; position: absolute; left: -25px; } .cta-button { display: block; background-color: #e74c3c; color: white; padding: 15px 30px; text-decoration: none; font-size: 20px; font-weight: bold; border-radius: 5px; transition: background-color 0.3s; text-align: center; margin: 30px auto; max-width: 300px; } .cta-button:hover { background-color: #c0392b; } .specifications { width: 100%; border-collapse: collapse; margin-bottom: 30px; } .specifications td { border: 1px solid #ddd; padding: 12px; text-align: left; } .specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .feature-row, .feature-row:nth-child(even) { flex-direction: column; } .feature-image, .feature-content { width: 100%; } } Height: 49.21\"-68.89\", 3 Angles 9-Level Adjustable Height and Angle The top automotive creeper offers 9 adjustable height levels ranging from 49.21\" to 68.89\" and 3 angular positions. It ensures easy access to high engine compartments for trucks, SUVs, and pickups while reducing back strain. With this feature, you can comfortably perform maintenance tasks from different heights and angles, improving both convenience and efficiency. Reinforced 3mm Steel Frame Industrial 400 Pound Weight Capacity Built with a heavy-duty 3mm steel frame, this top side creeper supports up to 400 pounds without any swing. Its H-shaped base design and reinforced bolts ensure stability, while the anti-rust coating stands up to tough garage environments. This robust structure guarantees durability and safety during maintenance. 360° Swivel and Brake System 6 Wheels, 2 Lockable Wheels for Stability Equipped with 6 wheels, including 2 lockable swivel casters, this creeper ensures smooth movement and secure positioning. The brake system prevents unnecessary slippage during high-altitude tasks, which is especially important for truck maintenance. Its stability and maneuverability make it a reliable choice for professionals. 16.14\"x15.35\" Ethylene Pad 2-Inch Cushion and Tool Bag Included The 2-inch thick cushion with a 16.14\"x15.35\" widened pad provides excellent comfort, reducing pressure during extended maintenance. A built-in tool bag keeps wrenches and screws conveniently within reach, eliminating the need to crawl for tools. This thoughtful design enhances both comfort and efficiency. Specifications Brand Garvee Color Yellow Weight Capacity Up to 400 pounds Height Range 49.21-68.89 inches Tilt Options 3 different angles Cushion Thickness 2 inches (premium leather) Wheels 6 × 360° rotating (2 lockable) Item Weight 76.9 pounds",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_472a7fea5b1de59e_a576d153-33ad-48b5-89d7-405153d7905c.jpg?v=1755246586",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_5418aed55b3eaf13_5e34e219-ffbb-48d7-bd79-7e3d35a5e0f5.jpg?v=1755258612",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_eb143ea36b99244f_f2365632-f528-41ca-adb2-216955f32c8f.jpg?v=1755258612",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_1813772aacbaec0b_c7bbf001-552b-4f39-a3b4-28e4dd64262c.jpg?v=1755258612",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_73a63c1dc972f823_4f2073c8-a587-4b89-a79c-69a831aedbb4.jpg?v=1755258612",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_a288528f791372a1_4c3aeaa1-db9f-44d9-af4b-9c79112005c4.jpg?v=1755258612",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_579eebe6479db8fc_d3142b8a-2011-4fee-92ae-9147f510cf96.jpg?v=1755258612",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_b71cecb8f904a38a_7a51c10b-69ea-428a-8a3f-d97a158c3c78.jpg?v=1755258612"
+      ],
+      "sku": "PAE_33CA9DWO",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-automotive-top-creeper-adjustable-height-pae-33ca9dwo?variant=51083233755449",
+        "price": "197.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

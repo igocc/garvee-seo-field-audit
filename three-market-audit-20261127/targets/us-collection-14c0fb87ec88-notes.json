@@ -1,0 +1,14 @@
+{
+  "status": "conditional_draft",
+  "url": "https://www.garvee.com/collections/floor-jacks",
+  "pending": [
+    "候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。",
+    "不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。",
+    "退货、运费、评论、库存与促销条件未获充分证据时不补造。",
+    "列表成员、排序与分页作用域需按当前页面状态绑定；未把导航、推荐区或整库商品冒充主列表。"
+  ],
+  "source_sha256": "2ec7f612fc7daa219ef19c9a2728420c4e9ff3bf2bc741aca2be808eb4fe13cb",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

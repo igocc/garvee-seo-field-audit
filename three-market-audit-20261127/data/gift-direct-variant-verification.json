@@ -1,0 +1,58 @@
+{
+  "sample_id": "us-product-f455f7eae08c",
+  "observations": [
+    {
+      "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688238905",
+      "at": "2026-11-26T22:53:17.533Z",
+      "sha256": "07379f9e51620db4984c955a1dbf28a011c19bef68ab1c5638e956d2fbc29f12",
+      "ready": "interactive",
+      "lifecycle": "load_timeout",
+      "observed_denomination": "110.00"
+    },
+    {
+      "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688271673",
+      "at": "2026-11-26T22:53:35.739Z",
+      "sha256": "0382f310fb7b9eb4b78aec9d84aa2146124bcd6e646fa7ef3ab211b059584c5d",
+      "ready": "interactive",
+      "lifecycle": "load_timeout",
+      "observed_denomination": "110.00"
+    },
+    {
+      "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688304441",
+      "at": "2026-11-26T22:53:52.350Z",
+      "sha256": "58c13612bdccecd6ee9fa156c96126d242a29efa0704d49158b8ed21597fc44c",
+      "ready": "interactive",
+      "lifecycle": "load_timeout",
+      "observed_denomination": "110.00"
+    },
+    {
+      "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688337209",
+      "at": "2026-11-26T22:54:10.362Z",
+      "sha256": "0635a6b19b85cb1f1db7ba7be5b8546acc64bd45f530d1261b803cd503c56077",
+      "ready": "interactive",
+      "lifecycle": "load_timeout",
+      "observed_denomination": "110.00"
+    }
+  ],
+  "followup": [
+    {
+      "layer": "E4",
+      "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688337209",
+      "at": "2026-11-26T23:06:11.514Z",
+      "ready": "interactive",
+      "denomination": "denomination : 110.00",
+      "sha256": "0635a6b19b85cb1f1db7ba7be5b8546acc64bd45f530d1261b803cd503c56077"
+    },
+    {
+      "layer": "E5",
+      "url": "https://www.garvee.com/products/garvee-gift-card?variant=67976688337209",
+      "at": "2026-11-26T23:06:12.672Z",
+      "ready": "interactive",
+      "denomination": "denomination : $1120.00",
+      "sha256": "4263fbac99e08ca8cc4169a58d34bdbd931fe145f4456a917b329d0d11a4eabc"
+    }
+  ],
+  "verdict": "人工复核",
+  "scope": "原生Offer给出的4个变体URL直接访问时均显示110面额；1120链接在约12分钟后仍显示110，手动选择后变为1120。页面仍为interactive；不声称已定位参数解析或水合的根因。",
+  "target_pending": "Offer.url尚未通过对应变体预选核验。先修复直达状态或提供已验证地址，再把候选Schema用于上线。"
+}

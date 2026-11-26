@@ -1,0 +1,14 @@
+{
+  "status": "conditional_draft",
+  "url": "https://www.garvee.ca/products/garvee-patio-chairs-set-6-textilene-grey-outdoor-pho_16kmulfi",
+  "pending": [
+    "候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。",
+    "不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。",
+    "退货、运费、评论、库存与促销条件未获充分证据时不补造。",
+    "Offer价沿用当前原生Schema并标记公开价格条件待核；没有把Admin基价强行当成最终售价。"
+  ],
+  "source_sha256": "6a262ad40b97ed5cf5108cce933afc30b1e02c6be08ef39dc5d7b27350d8db8d",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

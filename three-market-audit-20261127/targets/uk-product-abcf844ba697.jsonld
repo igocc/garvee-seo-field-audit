@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-living-room-carpet-160x230-washable-foldable-polyester-black-bedroom-office-phk_3368x8c4#webpage",
+      "url": "https://garvee.co.uk/products/garvee-living-room-carpet-160x230-washable-foldable-polyester-black-bedroom-office-phk_3368x8c4",
+      "name": "Garvee Living Room Carpet 160x230cm Washable and Foldable Polyester Rug for Bedroom and Office Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-living-room-carpet-160x230-washable-foldable-polyester-black-bedroom-office-phk_3368x8c4#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-living-room-carpet-160x230-washable-foldable-polyester-black-bedroom-office-phk_3368x8c4#product",
+      "name": "Garvee Living Room Carpet 160x230cm Washable and Foldable Polyester Rug for Bedroom and Office Black",
+      "url": "https://garvee.co.uk/products/garvee-living-room-carpet-160x230-washable-foldable-polyester-black-bedroom-office-phk_3368x8c4",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-living-room-carpet-160x230-washable-foldable-polyester-black-bedroom-office-phk_3368x8c4#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 5px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 5px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 5px; background-color: #f9f9f9; padding: 5px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Enhance your living space with a professional 160x230cm washable black carpet featuring a foldable polyester design. Professional Area Rug for Modern Home and Office Management Optimise your living environment with the GARVEE Washable Carpet. Specifically designed for living rooms, bedrooms, and offices, this robust unit provides a clean and versatile flooring solution. Measuring approximately 16.14 x 12.20 x 5.91 inches in its compact package form, its reinforced polyester construction and contemporary black finish ensure a professional look while providing a stable, maintenance-free surface. Industrial Grade Quality & Space-Saving Design Foldable & Portable Features a customisable layout that allows you to keep your preparation work professional and organised for easy storage and cleaning. Anti-Slip Backing Expertly crafted with a reinforced safety backing that ensures structural integrity and professional-grade stability on various textures. Machine Washable Equipped with maintenance-free fabric to keep your environment professional and safe with minimal cleaning effort. The high-density polyester and non-slip bottom provide a professional and organised solution for modern property management. Reliable Performance for Modern Facility This area rug is more than just a floor covering; it is a vital tool for professional property management and interior styling. Unlike heavyweight traditional rugs, the reinforced polyester weave is built for long-term daily intensive use in high-traffic zones. Its sleek Black finish ensures it fits perfectly in your modern apartment or office, providing a professional aesthetic while performing a vital role in your safety and comfort. Achieve ultimate stability and style with a high-strength foldable carpet designed for modern environments. Details Features a high-quality polyester construction with a sophisticated black finish, providing a professional and stylish flooring solution for modern living areas. Specifically engineered with a foldable and lightweight design that allows for an organised solution for seasonal storage and easy transport. Constructed with a professional-grade anti-slip backing to ensure exceptional structural integrity and safety on various indoor floor textures. Equipped with a machine-washable surface, providing a maintenance-free and organised environment for busy households and home offices. Robust 160x230cm dimensions serve as a vital tool for space definition, performing a vital role in your home comfort and interior styling. Specifications Brand GARVEE Type Area Rug / Washable Carpet Unfolded Dimensions 160 x 230 cm Package Dimensions 16.14 x 12.20 x 5.91 Inches Material Premium Polyester Colour Black Features Machine Washable, Foldable, Anti-Slip, High-Traffic Resistant",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81htiBkw0jL_67f9893c-672f-4d5c-a688-93a763f20250.jpg?v=1776322921",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81N0pPCyevL_98f6ddd2-23fa-4294-9d64-7fbffd02bbed.jpg?v=1776322921",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81vCJSuw5wL.jpg?v=1776322921",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/8129HhpGH3L.jpg?v=1776322921",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/8179dU1dV9L_5ae02963-fc3c-4ae8-b522-bef47f0b0ee6.jpg?v=1776322921",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/91IxVWYqrvL_f7bb7fa0-7702-4a9f-8cf3-f1e6eb18d2c3.jpg?v=1776322922",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/91zD5yFDCNL_a68a11d0-4140-4e65-9a4e-df5bac47873f.jpg?v=1776322921",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/711En4RmSfL_53c43589-cb5a-417f-a7d2-fa3af72a5438.jpg?v=1776322922"
+      ],
+      "sku": "PHK_3368X8C4",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-living-room-carpet-160x230-washable-foldable-polyester-black-bedroom-office-phk_3368x8c4?variant=55632815194185",
+        "price": "38.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

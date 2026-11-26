@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-drag-harrow-4-ft-x-ppg-33x3fxuj#webpage",
+      "url": "https://www.garvee.ca/products/garvee-drag-harrow-4-ft-x-ppg-33x3fxuj",
+      "name": "Garvee Drag Harrow, 4 ft x 5 ft ATV Chain Harrow, Suitable for ATV UTV Tractor,Durable Harrow Rake for Landscape Leveling ,Soil Preparation, Seeding, Smoothing Landscapes, and Yard Gravel Driveway Maintenanc",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-drag-harrow-4-ft-x-ppg-33x3fxuj#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-drag-harrow-4-ft-x-ppg-33x3fxuj#product",
+      "name": "Garvee Drag Harrow, 4 ft x 5 ft ATV Chain Harrow, Suitable for ATV UTV Tractor,Durable Harrow Rake for Landscape Leveling ,Soil Preparation, Seeding, Smoothing Landscapes, and Yard Gravel Driveway Maintenanc",
+      "url": "https://www.garvee.ca/products/garvee-drag-harrow-4-ft-x-ppg-33x3fxuj",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-drag-harrow-4-ft-x-ppg-33x3fxuj#webpage"
+      },
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmptxjm9wa5.jpg?v=1790762180",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpu83akrtc.jpg?v=1790762181",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp_uirz2a2.jpg?v=1790762180",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpxsdmtj08.jpg?v=1790762181",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp5w1o5h62.jpg?v=1790762180",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpc4q4kptp.jpg?v=1790762181",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpp1xt4282.jpg?v=1790762181"
+      ],
+      "sku": "PPG_33X3FXUJ",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-drag-harrow-4-ft-x-ppg-33x3fxuj?variant=67602099437856",
+        "price": "112.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

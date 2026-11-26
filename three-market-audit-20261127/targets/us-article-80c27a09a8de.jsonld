@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/best-camping-tents#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/best-camping-tents",
+      "name": "Best Camping Tents For Different Camping Styles And Needs",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/best-camping-tents#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/best-camping-tents#article",
+      "headline": "Best Camping Tents For Different Camping Styles And Needs",
+      "url": "https://www.garvee.com/blogs/buying-guides/best-camping-tents",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/best-camping-tents#webpage"
+      },
+      "datePublished": "2026-08-12T08:30:41Z",
+      "dateModified": "2026-11-05T04:00:51Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-12T153834.705_e9f26fdd-c89c-40fd-a8ee-1381b3ba9f58.jpg?v=1788427607"
+    }
+  ]
+}

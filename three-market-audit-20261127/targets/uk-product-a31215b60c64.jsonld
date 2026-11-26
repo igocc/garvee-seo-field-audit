@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-36x24x65-inch-heavy-duty-stainless-pho-34gmksem#webpage",
+      "url": "https://garvee.co.uk/products/garvee-36x24x65-inch-heavy-duty-stainless-pho-34gmksem",
+      "name": "Garvee Heavy Duty Stainless Steel Shelving Unit Storage Rack Adjustable Feet Side Hooks 164 x 91 x 61 cm",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-36x24x65-inch-heavy-duty-stainless-pho-34gmksem#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-36x24x65-inch-heavy-duty-stainless-pho-34gmksem#product",
+      "name": "Garvee Heavy Duty Stainless Steel Shelving Unit Storage Rack Adjustable Feet Side Hooks 164 x 91 x 61 cm",
+      "url": "https://garvee.co.uk/products/garvee-36x24x65-inch-heavy-duty-stainless-pho-34gmksem",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-36x24x65-inch-heavy-duty-stainless-pho-34gmksem#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 10px 20px; color: #333; line-height: 1.5; } /* Image Styles - Compact Margins */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Styles - Compact Margins */ .garvee-product-section { margin-bottom: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-product-section h2, .garvee-product-section p, .garvee-product-section span, .garvee-product-section ul, .garvee-product-section table { width: 100%; margin-bottom: 8px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 8px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 5px; margin-bottom: 10px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 10px; background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); box-sizing: border-box; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 10px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Organize kitchen equipment, workshop tools, and pantry items with a heavy-duty stainless steel modular shelving unit with side hooks. GARVEE Heavy Duty Stainless Steel Modular Shelving Rack Unit with Side Hooks (Adjustable Feet, 164 x 91 x 61 cm) Maximize your indoor and commercial storage efficiency with the GARVEE Stainless Steel Modular Shelving Unit. Crafted from high-grade, rust-resistant stainless steel, this 164 x 91 x 61 cm storage rack is built for demanding environments. Equipped with convenient side utility hanging hooks and height-adjustable leveling feet, it offers a sturdy, hygienic, and highly adaptable organizing platform for commercial kitchens, pantries, workshops, and garages. Commercial Stainless Steel & Side Utility Hooks Focused Corrosion-Resistant Stainless Steel Premium heavy-gauge stainless steel construction resists rust, moisture, grease, and heavy daily wear in commercial settings. Integrated Side Utility Hooks Built-in side hooks provide easy-access hanging storage for kitchen towels, utensils, cords, or small hand tools. Adjustable Leveling Feet Threaded adjustable leveling feet allow precise height tuning to keep the entire shelf stable and wobble-free on uneven floors. Heavy-duty tier design holds stockpots, appliances, and heavy crates without sagging. Versatile Heavy-Duty Storage Organizer for Kitchens & Garages Say goodbye to cluttered counter spaces and unstable wire racks. The smooth stainless steel surface wipes clean effortlessly, making it ideal for maintaining high hygiene standards in catering environments, cold rooms, and home utility spaces. Proportional 164 x 91 x 61 cm footprint optimizes vertical room height while offering deep storage shelves. Details Manufactured from heavy-duty commercial-grade stainless steel with high corrosion and rust resistance, suitable for wet, humid, or dry storage environments. Includes convenient side utility hanging hooks for easy access to tools, towels, utensils, or equipment, maximizing vertical storage space. Features height-adjustable leveling screw feet to compensate for uneven ground surfaces and ensure total frame balance under heavy loads. Tiered adjustable shelves allow customized spacing between tiers to accommodate bulky kitchen equipment, storage boxes, or heavy tools. Generous expanded storage footprint measuring 164 x 91 x 61 cm (65 x 36 x 24 in), ideal for commercial kitchens, pantries, garages, and warehouses. Product Specifications Brand GARVEE Type Modular Heavy-Duty Stainless Steel Storage Shelving Rack Unit Material Commercial-Grade Heavy-Duty Stainless Steel Finish Polished Metallic Stainless Steel (Rust & Moisture Resistant) Overall Footprint (H x W x D) 164 x 91 x 61 cm (65 x 36 x 24 Inches) Leveling Feature Height-Adjustable Screw Leveling Feet Accessories Side Utility Hanging Hooks Included Ideal For Commercial Kitchens, Restaurants, Domestic Pantries, Garages, Warehouses, Cold Storage, Utility Rooms Upgrade Your Storage Capacity Today Invest in a strong, hygienic, and highly durable stainless steel shelving unit engineered to keep your workspace organized and efficient. The GARVEE Heavy Duty Stainless Steel Modular Shelving Rack Unit is the ultimate utility storage upgrade. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpag_vyo97.jpg?v=1784884462",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp73rrtw3d.jpg?v=1784884463",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpf_1stjjs.jpg?v=1784884462",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpiv_b4t8k.jpg?v=1784884465",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmppowpgpc8.jpg?v=1784884463"
+      ],
+      "sku": "PHO_34GMKSEM",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-36x24x65-inch-heavy-duty-stainless-pho-34gmksem?variant=55843177889865",
+        "price": "98.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

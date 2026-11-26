@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/miter-saw-vs-table-saw#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/miter-saw-vs-table-saw",
+      "name": "Miter Saw Vs. Table Saw: What’s The Difference?",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/miter-saw-vs-table-saw#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/miter-saw-vs-table-saw#article",
+      "headline": "Miter Saw Vs. Table Saw: What’s The Difference?",
+      "url": "https://www.garvee.com/blogs/buying-guides/miter-saw-vs-table-saw",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/miter-saw-vs-table-saw#webpage"
+      },
+      "datePublished": "2025-05-15T02:28:09Z",
+      "dateModified": "2026-11-05T03:58:30Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/002_627de505-938c-4413-876f-96b1c6188f8e.jpg?v=1780476291"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-3-in-1-kids-ride-ptg-33mwjpwt#webpage",
+      "url": "https://garvee.co.uk/products/garvee-3-in-1-kids-ride-ptg-33mwjpwt",
+      "name": "Garvee 3 in 1 Kids Ride On Car 12V Electric Construction Crane & Dinosaur Toy Vehicle Dual 35W Motors UK Plug Pink 93 x 67 x 48 cm",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-3-in-1-kids-ride-ptg-33mwjpwt#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-3-in-1-kids-ride-ptg-33mwjpwt#product",
+      "name": "Garvee 3 in 1 Kids Ride On Car 12V Electric Construction Crane & Dinosaur Toy Vehicle Dual 35W Motors UK Plug Pink 93 x 67 x 48 cm",
+      "url": "https://garvee.co.uk/products/garvee-3-in-1-kids-ride-ptg-33mwjpwt",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-3-in-1-kids-ride-ptg-33mwjpwt#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 10px 20px; color: #333; line-height: 1.5; } /* Image Styles - Compact Margins */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Styles - Compact Margins */ .garvee-product-section { margin-bottom: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-product-section h2, .garvee-product-section p, .garvee-product-section span, .garvee-product-section ul, .garvee-product-section table { width: 100%; margin-bottom: 8px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 8px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 5px; margin-bottom: 10px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 10px; background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); box-sizing: border-box; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 10px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Spark imaginative play with a versatile 93 x 67 x 48 cm 3-in-1 12V kids electric ride-on car, construction crane, and dinosaur cruiser in pink. GARVEE 3-in-1 Kids 12V Electric Ride-On Car (Car, Crane & Dinosaur Modes, Dual 35W Motors, 12V 4.5Ah Battery, UK Plug, Pink, 93 x 67 x 48 cm) Deliver triple the excitement and imaginative roleplay with the GARVEE 3-in-1 Kids Electric Ride-On Car. Generously proportioned at 93 x 67 x 48 cm, this clever convertible vehicle swaps front modules effortlessly between a stylish pink roadster, a functional construction crane arm, and a playful dinosaur cruiser. Driven by twin 35W motors and a 12V 4.5Ah rechargeable battery with a certified UK plug charger, it offers smooth acceleration, wide all-terrain wheels, and child-safe PP construction for hours of garden and driveway fun. 3-in-1 Convertible Play & Dual 35W Motor Power Focused 3-in-1 Interchangeable Design Quickly switch between three exciting play modes—sleek sports car, interactive crane lifter, or friendly dinosaur racer—to keep young imaginations engaged. Dual 35W Drive Motors Paired with a 12V 4.5Ah battery, twin 35W motors deliver steady traction over garden grass, patio slabs, and tarmac paths. Child-Safe PP Construction Moulded from durable, non-toxic PP plastic with smooth rounded contours, an ergonomic seat backrest, and a secure safety lap belt. Interactive steering wheel features cheerful horn sounds, built-in melodies, and bright LED lights for realistic driving fun. Essential Outdoor & Playroom Toy for Toddlers & Young Builders Say goodbye to single-function ride-on toys that children quickly outgrow. By combining vehicle cruising with hands-on crane lifting and playful dinosaur styling, this 3-in-1 electric car encourages motor coordination, creative storytelling, and active outdoor play all year round. Proportional 93 x 67 x 48 cm footprint navigates garden paths and wide indoor hallways smoothly while storing neatly in garages. Details Versatile 3-in-1 kids electric ride-on vehicle measuring 93 x 67 x 48 cm, featuring interchangeable front attachments that easily convert between a sleek sports car, a working construction crane, and a playful dinosaur cruiser. Powered by a rechargeable 12V 4.5Ah battery and dual 35W drive motors, delivering smooth, consistent torque across garden lawns, tarmac driveways, pavements, and indoor playroom floors. Supplied with a certified UK standard 3-pin fused charger plug for safe, convenient domestic recharging alongside intuitive forward/reverse controls and gentle start technology. Moulded from high-grade, child-safe, and impact-resistant PP (polypropylene) plastic in a charming pink finish with rounded edges, wide anti-slip tyres, and a supportive backrest seat. Equipped with an adjustable safety seat belt, interactive horn and musical sound effects, and bright LED headlights to keep young drivers entertained and secure during outdoor adventures. Product Specifications Brand GARVEE Type 3-in-1 Kids Electric Ride-On Car / Convertible Crane & Dinosaur Toy Vehicle Convertible Modes Sports Car Mode, Construction Crane Mode, Dinosaur Cruiser Mode Battery Specification 12V 4.5Ah Rechargeable Lead-Acid Battery Motor Configuration Dual 35W Electric Drive Motors (35W x 2) Charger Specification UK Standard 3-Pin Fused Plug Charger (220-240V ~ 50Hz) Body Material High-Impact Child-Safe Polypropylene (PP) + Steel Axle Frame Colour Pastel Racing Pink with Black & White Accents Overall Dimensions (L x W x H) 93 x 67 x 48 cm Safety & Entertainment Adjustable Seat Belt, Wide Anti-Tip Wheels, LED Headlights, Horn & Music Panel Ideal For Toddlers & Young Children, Garden Lawns, Driveways, Patios, Indoor Playrooms, Birthdays & Christmas Gifts Upgrade Your Child's Outdoor Adventures Today Invest in an exciting, durable, and versatile 3-in-1 12V electric ride-on vehicle designed to bring endless smiles and active imaginative play. The GARVEE 3-in-1 Kids Ride-On Car in Pink is the ultimate childhood gift upgrade. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp2m3w6yqa.jpg?v=1791968058",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17890085406813734.jpg?v=1791968058",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17890085406826128.jpg?v=1791968058",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/fe17890085406820426.jpg?v=1791968060",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpn15g4fzc.jpg?v=1791968058",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp6g5qz2pf.jpg?v=1791968059",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpzfqqgmm8.jpg?v=1791968058",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp8lxfx6vi.jpg?v=1791968058"
+      ],
+      "sku": "PTG_33MWYQSE",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-3-in-1-kids-ride-ptg-33mwjpwt?variant=67681904033865",
+        "price": "229.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

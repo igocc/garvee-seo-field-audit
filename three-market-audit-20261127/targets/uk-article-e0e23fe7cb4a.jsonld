@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/blogs/how-tos/camping-checklist-essential-gear-for-a-comfortable-outdoor-adventure#webpage",
+      "url": "https://garvee.co.uk/blogs/how-tos/camping-checklist-essential-gear-for-a-comfortable-outdoor-adventure",
+      "name": "Camping Checklist: Essential Gear For A Comfortable Outdoor Adventure",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/blogs/how-tos/camping-checklist-essential-gear-for-a-comfortable-outdoor-adventure#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://garvee.co.uk/blogs/how-tos/camping-checklist-essential-gear-for-a-comfortable-outdoor-adventure#article",
+      "headline": "Camping Checklist: Essential Gear For A Comfortable Outdoor Adventure",
+      "url": "https://garvee.co.uk/blogs/how-tos/camping-checklist-essential-gear-for-a-comfortable-outdoor-adventure",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/blogs/how-tos/camping-checklist-essential-gear-for-a-comfortable-outdoor-adventure#webpage"
+      },
+      "datePublished": "2026-09-18T08:55:09Z",
+      "dateModified": "2026-10-16T07:33:34Z",
+      "image": "https://cdn.shopify.com/s/files/1/0956/1125/6905/articles/SplIt_AC_-_2026-07-31T134940.400_7d80a419-f9f5-4bae-969b-ddfb9383ca47.jpg?v=1789721710"
+    }
+  ]
+}

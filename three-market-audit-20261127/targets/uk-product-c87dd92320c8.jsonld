@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-rear-bike-basket-foldable-metal-fqzsp-7kkgg9e3#webpage",
+      "url": "https://garvee.co.uk/products/garvee-rear-bike-basket-foldable-metal-fqzsp-7kkgg9e3",
+      "name": "Garvee Rear Bike Basket Foldable Metal Bicycle Cargo Rack Basket with Waterproof Liner Black 37 x 27 x 20 cm",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-rear-bike-basket-foldable-metal-fqzsp-7kkgg9e3#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-rear-bike-basket-foldable-metal-fqzsp-7kkgg9e3#product",
+      "name": "Garvee Rear Bike Basket Foldable Metal Bicycle Cargo Rack Basket with Waterproof Liner Black 37 x 27 x 20 cm",
+      "url": "https://garvee.co.uk/products/garvee-rear-bike-basket-foldable-metal-fqzsp-7kkgg9e3",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-rear-bike-basket-foldable-metal-fqzsp-7kkgg9e3#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 10px 20px; color: #333; line-height: 1.5; } /* Image Styles - Compact Margins */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Styles - Compact Margins */ .garvee-product-section { margin-bottom: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-product-section h2, .garvee-product-section p, .garvee-product-section span, .garvee-product-section ul, .garvee-product-section table { width: 100%; margin-bottom: 8px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 8px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 5px; margin-bottom: 10px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 10px; background-color: #f9f9f9; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); box-sizing: border-box; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 10px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Carry groceries and daily essentials easily with a 37 x 27 x 20 cm foldable metal bicycle rear basket equipped with a removable liner. GARVEE Foldable Metal Rear Bike Basket with Waterproof Liner (Heavy-Duty Iron Wire, Quick-Fold Design, Removable Tote Liner, Black, 37 x 27 x 20 cm) Upgrade your cycling storage for shopping trips, commutes, and leisurely rides with the GARVEE Foldable Metal Rear Bike Basket. Precision-dimensioned at 37 x 27 x 20 cm, this robust luggage carrier basket is crafted from thickened iron wire treated with a rustproof black coating. Featuring an integrated quick-folding mechanism and a removable water-resistant fabric liner bag with grab handles, it holds your groceries, parcels, and bags safely while keeping your bicycle streamlined when not in use. Foldable Mechanism & Removable Carry Liner Focused Quick Spring Folding Convenient spring-assisted folding frame collapses flat in seconds, reducing air resistance and preventing snagging when empty. Removable Liner Bag Includes a water-repellent fabric inner bag with tote straps that stops small items slipping through and lifts out for shopping. Rustproof Heavy-Duty Wire Thickened carbon steel wire construction withstands bumpy roads, road spray, and wet weather without deforming or rusting. Heavy-duty mounting fittings fasten the basket securely to the rear luggage carrier to prevent wobbling during rides. Essential Cargo Storage for Commuters, Shoppers & E-Bike Riders Say goodbye to overloaded backpacks causing sweaty backs and unbalanced shopping bags dangling dangerously from handlebars. Mounting your belongings over the rear wheel maintains a low, stable centre of gravity, delivering a smoother, safer cycling experience across city streets and countryside lanes. Proportional 37 x 27 x 20 cm size provides abundant storage volume while avoiding interference with bicycle pedalling. Details Large-capacity rear bicycle rack basket measuring 37 x 27 x 20 cm, engineered to carry groceries, commuter backpacks, shopping bags, and parcels securely on everyday journeys. Welded from reinforced heavy-duty iron wire with an electrostatic rust-resistant black powder coating to prevent corrosion, chipping, and weathering in wet conditions. Features a smart spring-assisted folding mechanism that collapses the basket flat against your rear bike rack when empty, reducing drag and saving parking space. Supplied with a removable, water-resistant Oxford fabric liner bag with sturdy carry handles, allowing you to lift goods directly out of the basket to use as a portable shopping tote. Universal bracket mounting kit attaches quickly and firmly to standard rear luggage pannier racks across mountain bikes, road cruisers, electric bikes, and commuting hybrids. Product Specifications Brand GARVEE Type Foldable Metal Rear Bike Basket / Bicycle Cargo Rack Carrier Basket Basket Material High-Tensile Welded Iron Steel Wire Liner Material Water-Resistant Oxford Polyester Fabric with Integrated Carry Straps Finish & Colour Weatherproof Electrostatic Powder Coating (Matte Black) Unfolded Dimensions (L x W x H) 37 x 27 x 20 cm (Size S) Folding Style Spring-Loaded Collapsible Side & Base Panel System Included Accessories Fabric Inner Liner Tote Bag + Rack Mounting Bracket & Screw Hardware Set Ideal For Commuter Bicycles, E-Bikes, Mountain Bikes, Hybrid Cruisers, Grocery Shopping, School Bags, Daily Errands Upgrade Your Everyday Cycling Storage Today Invest in a sturdy, foldable, and versatile rear bike basket with a matching tote liner designed to make carrying cargo effortless and secure. The GARVEE Foldable Metal Rear Bike Basket in Black is the ultimate cycling utility upgrade. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp6h20f39a.jpg?v=1792054016",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpf6wb51ab.jpg?v=1792054016",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpmg2lv67d.jpg?v=1792054019",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp8hbsfsou.jpg?v=1792054016",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_8e92c721ba2b74bc.jpg?v=1792054016",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_d39e20c1e360d4c9.jpg?v=1792054016",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/cimage_5236158642c37a45.jpg?v=1792054016",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmp57s5hl_r.jpg?v=1792054016"
+      ],
+      "sku": "FQZSP_7KKGG9E3",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-rear-bike-basket-foldable-metal-fqzsp-7kkgg9e3?variant=67686784368713",
+        "price": "23.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

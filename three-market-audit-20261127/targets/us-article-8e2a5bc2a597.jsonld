@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/power-hand-tools/discover-garvee-drain-cleaner-machines#webpage",
+      "url": "https://www.garvee.com/blogs/power-hand-tools/discover-garvee-drain-cleaner-machines",
+      "name": "Discover GARVEE Drain Cleaner Machines",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/power-hand-tools/discover-garvee-drain-cleaner-machines#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/power-hand-tools/discover-garvee-drain-cleaner-machines#article",
+      "headline": "Discover GARVEE Drain Cleaner Machines",
+      "url": "https://www.garvee.com/blogs/power-hand-tools/discover-garvee-drain-cleaner-machines",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/power-hand-tools/discover-garvee-drain-cleaner-machines#webpage"
+      },
+      "datePublished": "2023-09-19T10:08:47Z",
+      "dateModified": "2026-11-05T03:25:02Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/plumbing-219485.jpg?v=1712985022"
+    }
+  ]
+}

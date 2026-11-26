@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/a-complete-guide-to-different-types-of-rugs-for-your-home#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/a-complete-guide-to-different-types-of-rugs-for-your-home",
+      "name": "A Complete Guide to Different Types of Rugs for Your Home",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/a-complete-guide-to-different-types-of-rugs-for-your-home#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/a-complete-guide-to-different-types-of-rugs-for-your-home#article",
+      "headline": "A Complete Guide to Different Types of Rugs for Your Home",
+      "url": "https://www.garvee.com/blogs/buying-guides/a-complete-guide-to-different-types-of-rugs-for-your-home",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/a-complete-guide-to-different-types-of-rugs-for-your-home#webpage"
+      },
+      "datePublished": "2024-12-18T09:17:34Z",
+      "dateModified": "2026-11-05T03:58:04Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/8_9f4155bb-724b-4749-9317-df428e38efff.png?v=1750901955"
+    }
+  ]
+}

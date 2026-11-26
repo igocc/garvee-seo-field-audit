@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/automotive/garvee-master-your-towing-needs#webpage",
+      "url": "https://www.garvee.com/blogs/automotive/garvee-master-your-towing-needs",
+      "name": "GARVEE: Master Your Towing Needs",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/automotive/garvee-master-your-towing-needs#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/automotive/garvee-master-your-towing-needs#article",
+      "headline": "GARVEE: Master Your Towing Needs",
+      "url": "https://www.garvee.com/blogs/automotive/garvee-master-your-towing-needs",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/automotive/garvee-master-your-towing-needs#webpage"
+      },
+      "datePublished": "2023-12-09T02:16:29Z",
+      "dateModified": "2026-11-05T03:20:18Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/AUTOMOTIVE-2-256370.jpg?v=1712984878"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-lumber-storage-rack-heavy-duty-steel-wall-mount-garage-phk_35xgpusd#webpage",
+      "url": "https://www.garvee.ca/products/garvee-lumber-storage-rack-heavy-duty-steel-wall-mount-garage-phk_35xgpusd",
+      "name": "Garvee Lumber Storage Rack Set Of 2 Heavy Duty Steel Wall Mount Wood Organizer For Garage Shed Workshop Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-lumber-storage-rack-heavy-duty-steel-wall-mount-garage-phk_35xgpusd#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-lumber-storage-rack-heavy-duty-steel-wall-mount-garage-phk_35xgpusd#product",
+      "name": "Garvee Lumber Storage Rack Set Of 2 Heavy Duty Steel Wall Mount Wood Organizer For Garage Shed Workshop Black",
+      "url": "https://www.garvee.ca/products/garvee-lumber-storage-rack-heavy-duty-steel-wall-mount-garage-phk_35xgpusd",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-lumber-storage-rack-heavy-duty-steel-wall-mount-garage-phk_35xgpusd#webpage"
+      },
+      "description": "Heavy-Duty Steel Construction: Built for maximum strength, this set of 2 lumber racks features sturdy steel construction and scratch-resistant coating. Each tier can support up to 200 LBS, making it perfect for storing heavy lumbers, pipes, firewood, or sports equipment in your garage or outdoor workspace Ultimate Space Saver: Transform cluttered garages, sheds, or workshops by taking storage off the floor. This wall mount wood organizer effectively utilizes vertical wall space to keep your area neat and essentials within reach—ideal for woodworking projects or seasonal storage Versatile Storage Solutions: Designed for a variety of long and bulky items, these wall shelves hold more than just wood. Great for storing ladders, PVC pipes, metal rods, and even firewood—making it a must-have for home improvement enthusiasts or professional workshops Easy, Hassle-Free Installation: Get organized in minutes! Each garage storage rack includes all necessary hardware and clear, step-by-step instructions. The intuitive assembly means you can have your metal wood rack mounted and ready for use with minimal effort Reliable for Indoor & Outdoor Use: Engineered for both home and commercial spaces, these durable lumber storage racks stand up to daily use and harsh environments. Perfect as wall mount lumber racks for your garage, as firewood racks for the patio, or as wall shelves for your basement or tool room",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/51pg-uOpP3L.jpg?v=1765771261",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61vFmrXxfyL.jpg?v=1765771262",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61zTc9F9dyL.jpg?v=1765771261",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71DZHXMZiXL.jpg?v=1765771261",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/710-Yl5gnsL.jpg?v=1765771262",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/61-REKw_YPL.jpg?v=1765771262"
+      ],
+      "sku": "PHK_35XGPUSD",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-lumber-storage-rack-heavy-duty-steel-wall-mount-garage-phk_35xgpusd?variant=51039883034912",
+        "price": "65.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

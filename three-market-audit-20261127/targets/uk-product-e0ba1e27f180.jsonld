@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-60-inch-pine-straw-rake-pho-11a87hmt#webpage",
+      "url": "https://garvee.co.uk/products/garvee-60-inch-pine-straw-rake-pho-11a87hmt",
+      "name": "Garvee Pine Straw Rake 152 cm Tow Behind Pin Straw Rake Heavy Duty Dethatcher Rake Metal Tine Lawn Care Equipment for ATV UTV Riding Lawn Mower Tractor Orange",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-60-inch-pine-straw-rake-pho-11a87hmt#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-60-inch-pine-straw-rake-pho-11a87hmt#product",
+      "name": "Garvee Pine Straw Rake 152 cm Tow Behind Pin Straw Rake Heavy Duty Dethatcher Rake Metal Tine Lawn Care Equipment for ATV UTV Riding Lawn Mower Tractor Orange",
+      "url": "https://garvee.co.uk/products/garvee-60-inch-pine-straw-rake-pho-11a87hmt",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-60-inch-pine-straw-rake-pho-11a87hmt#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 10px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 25px; color: #666; display: block; font-size: 0.95em; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Introduce unmatched field efficiency and timeless land utility to your estate layout with our grand 152 cm wide tow-behind heavy-duty steel spring tine pine straw raking dethatcher. Garvee Pine Straw Rake 152 cm Tow Behind Pin Straw Rake Heavy Duty Dethatcher Rake Metal Tine Lawn Care Equipment for ATV UTV Riding Lawn Mower Tractor Banish back-breaking manual hand raking routines that drain your physical energy, flimsy lightweight detaching wires that snap under minor root friction, and clogged unbreathable lawns that rot away during autumn rain showers with the Garvee Professional Tow-Behind Pine Straw Rake. Masterfully engineered to balance an expansive 152 cm clearing width with advanced vehicle pull configuration flexibility, this heavy-duty lawn care equipment completely transforms your estate landscaping routines. Forged from high-density heavy-gauge steel framing panels integrated onto an unshakeable flexible spring-steel safety core, it delivers a mattress-firm clearing platform that wraps your soil beds in absolute grooming comfort. 100% Snap-Proof Flexible Spring Steel Tines & Advanced Universal Pin Hitch Connection 152 cm Acreage Clearance Features an optimized extra wide horizontal chassis layout boasting dense tine arrays, designed to gather massive paths of dry oak leaves pine straw and matted grass thatch beautifully without missing row gaps. Heavy Duty Steel Framing Constructed entirely from premium selected carbon steel bars that actively resist structural bending deflection, field rock collisions, and daily high frequency pulling tension pressure lines. Weighted Top Tray Deck Outfitted with a built-in metal platform channel that accommodates auxiliary heavy cinder blocks or sand bags, effortlessly multiplying downforce tracking for intensive deep soil dethatching schedules cleanly. The highly resilient non porous powder coated metallic surface permits fast garden water hose flushes and swift open air drying routines directly on the field for zero hassle equipment upkeep blocks. Enduring Weather-Resistant Protective Matrix Coupled with Fluid Farm Upkeep This professional-grade domestic farm attachment installation is sculpted around absolute land manager convenience and effortless tractor tool maintenance routines. The dust-resistant tight-seal lacquer coat allows you to quickly rinse away everyday damp soil mud tracking, rotting pine sap, or crushed wet vegetation before they build up on the chassis frame, remaining completely fresh for lifelong land maintenance standards. Its flexible geometric hitch connection design ensures that the entire implement bar can attach secure within seconds to your riding mower or ATV tow ball hook, fitting beautifully into contemporary UK rural estates, large holiday villas, and hobby farm paddocks. Finished with a dense, multi-layer lock bolted frame chassis brace and thick heavy duty spring coiled mounting bolts to prevent tooth shifting tracks and secure lifelong working shape precision. Key Details Features an expansive 152 cm sweeping width clearing layout engineered to process huge volumes of loose pine needles, dry leaves, thatch, and lawn debris in a single pass, perfectly maximizing acreage maintenance efficiency cleanly. Crafted entirely from premium heavy-duty structural steel framing bars coated with an intensive anti-corrosion powder finish, delivering unshakeable structural load support and preventing bending deflection during intense field tracking paths. Outfitted with multiple high-tensile heat-treated spring steel tines that actively flex and mimic organic ground contours, successfully lifting deeply embedded lawn thatch layers without destroying your underlying delicate grass roots mesh. Includes a universal heavy-gauge pin hitch attachment coupling mechanism, permitting rapid tool-free connection tracking to standard estate ATVs, utility UTVs, riding lawn mowers, and compact garden yard tractors beautifully. Designed with an advanced space-saving weight tray deck configuration on top of the chassis, comfortably allowing operators to add standard cinder blocks or sandbags to increase downward soil pressure for deep yard grooming alignment rows. Specifications Brand GARVEE Product Classification 152 cm Tow-Behind Pine Straw Rake / Heavy Duty Mechanical Lawn Dethatcher Yard Care Equipment Design Engineering Genre Universal Pin-Hitch Towable Architecture blended with Multi-Row Heat-Treated Curved Spring Tines & Top Load Weight Tray Material Chassis & Teeth 100% High-Strength Welded Reinforced Structural Steel Frame paired with Multi-Elasticity High-Tensile Coiled Spring Steel Tines Working Clearance Width Approximately 152 cm Coverage Path (Standard 60 Inch Professional Large Acreage Swath Array) Color Theme Finish Industrial Farmhouse Contemporary Executive Anti-Scratch Matte Orange Style Safety Controls Included Heavy Duty Safety Lock Pin, Anti-Break Coil Joint Deflection Guards Blocks Applicable Vehicles All-Terrain ATVs, Utility UTVs, Quad Bikes, Riding Lawn Mowers, Compact Garden Tractors, Small Agricultural Implements Reclaim Flawless Acreage Management and Claim Your Ultimate Tow-Behind Oasis Rake Today Stop compromising your seasonal land management speed, estate aesthetics, and towing safety on weak manual hand rakes or thin brittle wires that bend out of shape and leave dead thatch layers to ruin your paddock pasture. Upgrade your lawn care equipment architecture with an elite, tractor-tested 152 cm heavy steel tow-behind pine straw rake built for maximum soil grooming feedback and painless farm implement shed survival. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71_UYTKxXFL.jpg?v=1761732228",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/91ejyISaWsL.jpg?v=1761732228",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81Yhm3Mx1NL.jpg?v=1761732228",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81qennAmoIL.jpg?v=1761732228",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71OZN0i7i4L.jpg?v=1761732228",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/61-sgCZYzgL.jpg?v=1761732228"
+      ],
+      "sku": "PHO_11A87HMT",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-60-inch-pine-straw-rake-pho-11a87hmt?variant=54800119103561",
+        "price": "151.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

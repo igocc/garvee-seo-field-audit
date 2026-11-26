@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-24-inch-all-season-lawn-spreader-pho-358a33vm#webpage",
+      "url": "https://www.garvee.ca/products/garvee-24-inch-all-season-lawn-spreader-pho-358a33vm",
+      "name": "Garvee 24-Inch All-Season Lawn Spreader – Effortless Compost, Mulch & Soil Spreader with Smart-Dial Control for Homeowners & Landscapers – Heavy-Duty Galvanized Steel, Family-Friendly Design",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-24-inch-all-season-lawn-spreader-pho-358a33vm#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-24-inch-all-season-lawn-spreader-pho-358a33vm#product",
+      "name": "Garvee 24-Inch All-Season Lawn Spreader – Effortless Compost, Mulch & Soil Spreader with Smart-Dial Control for Homeowners & Landscapers – Heavy-Duty Galvanized Steel, Family-Friendly Design",
+      "url": "https://www.garvee.ca/products/garvee-24-inch-all-season-lawn-spreader-pho-358a33vm",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-24-inch-all-season-lawn-spreader-pho-358a33vm#webpage"
+      },
+      "description": "1.Multi-Purpose Application: This versatile 24-inch lawn spreader is ideal for a range of applications, including spreading compost, mulch, top soil, and peat moss, helping you nurture healthy soil and promote vibrant plant growth in your garden. 2.Sturdy and Reliable Design: Engineered for durability, this heavy-duty spreader features a solid metal mesh basket that withstands the elements and frequent use, ensuring you can spread your materials with confidence, season after season. 3.Effortless Operation: Designed with ease of use in mind, our ergonomic handle and lightweight frame allow you to navigate your lawn with minimal effort, making yard care accessible for everyone, regardless of physical strength or gardening experience. 4.Time-Saving Efficiency: With a wide 24-inch spreading width, this roller spreader allows you to cover large areas quickly, enabling you to complete your lawn maintenance tasks in a fraction of the time compared to smaller, traditional spreaders. 5.Essential Tool for Lawn Enthusiasts: Perfect for gardeners of all skill levels, this top dressing spreader is an essential addition to your gardening toolkit, ensuring your lawn and flower beds receive the nutrients they need to thrive beautifully throughout the seasons.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71YHXvPQ4eL.jpg?v=1758197614",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/A1PsQLa5CjL.jpg?v=1774862899",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81uLYl-0xYL.jpg?v=1774862899",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81uRWeL6aQL.jpg?v=1774862899",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/A1HFLHnGqZL.jpg?v=1774862899",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/918RAUA6nqL.jpg?v=1774862899",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/914Nv0EqIqL.jpg?v=1774862899"
+      ],
+      "sku": "PHO_358A33VM",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-24-inch-all-season-lawn-spreader-pho-358a33vm?variant=50713092849952",
+        "price": "119.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

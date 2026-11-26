@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/blogs/trending-now/15-practical-summer-garden-ideas-to-transform-your-outdoor-space#webpage",
+      "url": "https://garvee.co.uk/blogs/trending-now/15-practical-summer-garden-ideas-to-transform-your-outdoor-space",
+      "name": "15 Practical Summer Garden Ideas To Transform Your Outdoor Space",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/blogs/trending-now/15-practical-summer-garden-ideas-to-transform-your-outdoor-space#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://garvee.co.uk/blogs/trending-now/15-practical-summer-garden-ideas-to-transform-your-outdoor-space#article",
+      "headline": "15 Practical Summer Garden Ideas To Transform Your Outdoor Space",
+      "url": "https://garvee.co.uk/blogs/trending-now/15-practical-summer-garden-ideas-to-transform-your-outdoor-space",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/blogs/trending-now/15-practical-summer-garden-ideas-to-transform-your-outdoor-space#webpage"
+      },
+      "datePublished": "2026-09-18T08:51:25Z",
+      "dateModified": "2026-10-16T06:55:26Z",
+      "image": "https://cdn.shopify.com/s/files/1/0956/1125/6905/articles/SplIt_AC_-_2026-07-31T113345.400_de285966-f4c5-44e4-84ea-95b838a03ac3.jpg?v=1789721486"
+    }
+  ]
+}

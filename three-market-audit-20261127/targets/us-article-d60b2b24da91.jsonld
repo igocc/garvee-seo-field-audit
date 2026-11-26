@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/power-tower-vs-dip-bars-which-fits-your-training#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/power-tower-vs-dip-bars-which-fits-your-training",
+      "name": "Power Tower Vs. Dip Bars: Which Fits Your Training?",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/power-tower-vs-dip-bars-which-fits-your-training#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/power-tower-vs-dip-bars-which-fits-your-training#article",
+      "headline": "Power Tower Vs. Dip Bars: Which Fits Your Training?",
+      "url": "https://www.garvee.com/blogs/buying-guides/power-tower-vs-dip-bars-which-fits-your-training",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/power-tower-vs-dip-bars-which-fits-your-training#webpage"
+      },
+      "datePublished": "2026-11-18T06:36:03Z",
+      "dateModified": "2026-11-25T05:21:27Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/power_tower_vs_dip_bar.jpg?v=1794983764"
+    }
+  ]
+}

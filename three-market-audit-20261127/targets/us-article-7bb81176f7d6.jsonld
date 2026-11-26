@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/trending-now/beverage-dispenser-ideas-and-setup-tips#webpage",
+      "url": "https://www.garvee.com/blogs/trending-now/beverage-dispenser-ideas-and-setup-tips",
+      "name": "Beverage Dispenser Ideas And Setup Tips For Events, Backyard Parties, And Buffet Restaurants",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/trending-now/beverage-dispenser-ideas-and-setup-tips#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/trending-now/beverage-dispenser-ideas-and-setup-tips#article",
+      "headline": "Beverage Dispenser Ideas And Setup Tips For Events, Backyard Parties, And Buffet Restaurants",
+      "url": "https://www.garvee.com/blogs/trending-now/beverage-dispenser-ideas-and-setup-tips",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/trending-now/beverage-dispenser-ideas-and-setup-tips#webpage"
+      },
+      "datePublished": "2026-07-15T07:42:47Z",
+      "dateModified": "2026-11-05T04:00:47Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-15T144629.235_2559e0e2-4f16-4ead-a673-baadd195ebbb.jpg?v=1788400694"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-10-compartments-metal-chicken-nesting-pho-348sap6c#webpage",
+      "url": "https://garvee.co.uk/products/garvee-10-compartments-metal-chicken-nesting-pho-348sap6c",
+      "name": "GARVEE 10 Compartment Metal Chicken Nesting Box Roll Out Egg Laying System with Ventilation and Removable Trays for Hen Coops",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-10-compartments-metal-chicken-nesting-pho-348sap6c#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-10-compartments-metal-chicken-nesting-pho-348sap6c#product",
+      "name": "GARVEE 10 Compartment Metal Chicken Nesting Box Roll Out Egg Laying System with Ventilation and Removable Trays for Hen Coops",
+      "url": "https://garvee.co.uk/products/garvee-10-compartments-metal-chicken-nesting-pho-348sap6c",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-10-compartments-metal-chicken-nesting-pho-348sap6c#webpage"
+      },
+      "description": ".garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } A durable roll-out nesting system designed for clean, protected and efficient egg collection. Sturdy, Efficient 10 Compartment Nesting Box The GARVEE 10-compartment nesting box provides a robust, hygienic and highly efficient solution for larger flocks. With ventilation, roll-out trays and smooth, easy-clean surfaces, it supports better egg quality and healthier hens. Why Choose GARVEE? Heavy-Duty Metal Structure Galvanised steel ensures durability inside busy poultry environments. Ten Spacious Compartments Ideal for larger flocks, giving hens plenty of space to lay comfortably. Ventilated Nesting Section Airflow holes help maintain a fresh and drier environment. Ventilation improves freshness and reduces moisture in each compartment. Designed for Hen Comfort With increased airflow and secure laying spaces, hens enjoy a more comfortable environment, supporting healthier behaviour and consistent egg laying. Roll-out trays protect eggs and keep your coop cleaner. Cleaner and Easier Egg Collection The roll-out system gently moves freshly laid eggs into a safe tray, keeping them cleaner and reducing the chance of breakage. Details Crafted from galvanised metal, this nesting box is built to resist rust, pecking and everyday wear, ensuring long-term durability inside busy hen coops. With ten well-sized laying sections, it accommodates more hens comfortably, reducing crowding and promoting consistent egg production across the flock. Ventilation holes improve airflow within each compartment, helping prevent moisture build-up and maintaining a cleaner, more hygienic laying area. The roll-out design guides eggs into sheltered front trays, keeping them free from dirt and reducing the risk of cracking or contamination. Smooth rounded edges protect hens while detachable trays and components simplify cleaning, helping maintain a healthy coop environment with minimal effort. Specifications Brand GARVEE Compartments 10 Material Galvanised Metal Product Dimensions 144.5L*44.5W*18.0H cm Item Weight 22.7 kg Design Roll-Out with Ventilation Holes Cleaning Removable Trays, Smooth Edges Use Hen Coops, Poultry Houses, Backyard Flocks Helpful Tips Ensure the nesting box is level for optimal roll-out performance. Adding nesting pads can improve hen comfort and keep eggs even cleaner.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_1_dbb17570-5c0c-4022-8ab6-e11d8cc8fec3.jpg?v=1761732144",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_2_641eba84-b9ee-4062-b771-43ae7b55e9cc.jpg?v=1761732144",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_3_adaa8cee-e387-43bc-88f1-dd19a6dd3ade.jpg?v=1761732145",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_4_1a22cba1-c08d-4042-aa48-f9a1ce9aaba4.jpg?v=1761732144",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_5_9405f1e2-3a2d-4bbd-8bc7-ebb62b7576eb.jpg?v=1761732145",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_6_9233eebc-34a4-4ba7-8f58-605ac7fae1f3.jpg?v=1761732144",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/image_7_ff5ad460-ac1b-4a19-8470-d553165e5f9e.jpg?v=1761732144"
+      ],
+      "sku": "PHO_348SAP6C",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-10-compartments-metal-chicken-nesting-pho-348sap6c?variant=54800114122825",
+        "price": "88.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

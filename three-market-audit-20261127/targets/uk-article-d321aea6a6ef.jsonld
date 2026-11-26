@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/blogs/buying-guides/outdoor-furniture-buying-guide#webpage",
+      "url": "https://garvee.co.uk/blogs/buying-guides/outdoor-furniture-buying-guide",
+      "name": "Outdoor Furniture Buying Guide: Comfortable Patio Seating",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/blogs/buying-guides/outdoor-furniture-buying-guide#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://garvee.co.uk/blogs/buying-guides/outdoor-furniture-buying-guide#article",
+      "headline": "Outdoor Furniture Buying Guide: Comfortable Patio Seating",
+      "url": "https://garvee.co.uk/blogs/buying-guides/outdoor-furniture-buying-guide",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/blogs/buying-guides/outdoor-furniture-buying-guide#webpage"
+      },
+      "datePublished": "2026-09-18T08:59:41Z",
+      "dateModified": "2026-10-16T08:47:04Z",
+      "image": "https://cdn.shopify.com/s/files/1/0956/1125/6905/articles/SplIt_AC_-_2026-08-05T160843.188_c5c1570e-e9f1-404f-89da-f3adf9aeafe2.jpg?v=1789721982"
+    }
+  ]
+}

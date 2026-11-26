@@ -1,0 +1,76 @@
+{
+  "uk-collection-d4f3376b3c45": [
+    {
+      "request_id": "uk-collection-d4f3376b3c45-0",
+      "original_url": "https://garvee.co.uk/collections/agriculture-forestry-equipment",
+      "request_url": "https://garvee.co.uk/collections/agriculture-forestry-equipment",
+      "hop": 0,
+      "state": "complete",
+      "status": 301,
+      "location": "/api/internal/redirect-301?to=%2Fcollections%2Fagriculture-farming",
+      "started_at": "2026-11-26T18:03:44.975652+00:00",
+      "raw_html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_html_bytes": 0
+    },
+    {
+      "request_id": "uk-collection-d4f3376b3c45-1",
+      "original_url": "https://garvee.co.uk/collections/agriculture-forestry-equipment",
+      "request_url": "https://garvee.co.uk/api/internal/redirect-301?to=%2Fcollections%2Fagriculture-farming",
+      "hop": 1,
+      "state": "complete",
+      "status": 301,
+      "location": "/collections/agriculture-farming",
+      "started_at": "2026-11-26T18:03:48.251467+00:00",
+      "raw_html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_html_bytes": 0
+    },
+    {
+      "request_id": "uk-collection-d4f3376b3c45-2",
+      "original_url": "https://garvee.co.uk/collections/agriculture-forestry-equipment",
+      "request_url": "https://garvee.co.uk/collections/agriculture-farming",
+      "hop": 2,
+      "state": "complete",
+      "status": 200,
+      "started_at": "2026-11-26T18:03:50.660802+00:00",
+      "raw_html_sha256": "7115405e81cb0b99306a26a1f16bde530d062e261eac38f24fee73c98c99dcaf",
+      "raw_html_bytes": 1390848
+    }
+  ],
+  "us-collection-9081b75e395e": [
+    {
+      "request_id": "us-collection-9081b75e395e-0",
+      "original_url": "https://www.garvee.com/collections/bedroom-furniture",
+      "request_url": "https://www.garvee.com/collections/bedroom-furniture",
+      "hop": 0,
+      "state": "complete",
+      "status": 301,
+      "location": "/api/internal/redirect-301?to=https%3A%2F%2Fwww.garvee.com%2Fcollections%2Fbedroom",
+      "started_at": "2026-11-26T18:33:04.914246+00:00",
+      "raw_html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_html_bytes": 0
+    },
+    {
+      "request_id": "us-collection-9081b75e395e-1",
+      "original_url": "https://www.garvee.com/collections/bedroom-furniture",
+      "request_url": "https://www.garvee.com/api/internal/redirect-301?to=https%3A%2F%2Fwww.garvee.com%2Fcollections%2Fbedroom",
+      "hop": 1,
+      "state": "complete",
+      "status": 301,
+      "location": "https://www.garvee.com/collections/bedroom",
+      "started_at": "2026-11-26T18:33:08.127106+00:00",
+      "raw_html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_html_bytes": 0
+    },
+    {
+      "request_id": "us-collection-9081b75e395e-2",
+      "original_url": "https://www.garvee.com/collections/bedroom-furniture",
+      "request_url": "https://www.garvee.com/collections/bedroom",
+      "hop": 2,
+      "state": "complete",
+      "status": 200,
+      "started_at": "2026-11-26T18:33:10.833262+00:00",
+      "raw_html_sha256": "8b42fc6080400906b0ab71c1e0753239b9f9eaa71cf673871b74e914a7064ad7",
+      "raw_html_bytes": 2110246
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-oil-drain-pan-20-gallon-pau-3me3wged#webpage",
+      "url": "https://www.garvee.com/products/garvee-oil-drain-pan-20-gallon-pau-3me3wged",
+      "name": "Garvee 20 Gallon Oil Drain Pan, 110V Low Profile Electric Pump with 8.2ft Hose, Folding Handle Rolling Cart for Car SUV Truck Oil Change, Orange",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-oil-drain-pan-20-gallon-pau-3me3wged#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-oil-drain-pan-20-gallon-pau-3me3wged#product",
+      "name": "Garvee 20 Gallon Oil Drain Pan, 110V Low Profile Electric Pump with 8.2ft Hose, Folding Handle Rolling Cart for Car SUV Truck Oil Change, Orange",
+      "url": "https://www.garvee.com/products/garvee-oil-drain-pan-20-gallon-pau-3me3wged",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-oil-drain-pan-20-gallon-pau-3me3wged#webpage"
+      },
+      "description": ".garvee-section h1, .garvee-section h2, .garvee-section h3 { color: #2c3e50; margin-top: 0; } .garvee-section .product-title { text-align: center; font-size: 32px; margin-bottom: 18px; color: #e74c3c; } .garvee-section .feature-row { display: flex; margin-bottom: 16px; align-items: center; flex-wrap: wrap; } .garvee-section .feature-row:nth-child(even) { flex-direction: row-reverse; } .garvee-section .feature-image { flex: 1; min-width: 220px; padding: 5px; } .garvee-section .feature-content { flex: 1; min-width: 220px; padding: 5px 12px; } .garvee-section .feature-image img { width: 100%; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.07); } .garvee-section .image-caption { font-style: italic; color: #666; margin: 6px 0; text-align: center; font-size: 16px; font-weight: 500; } .garvee-section .features { background-color: #f9f9f9; padding: 16px; border-radius: 8px; margin-bottom: 18px; box-shadow: 0 2px 4px rgba(0,0,0,0.07); } .garvee-section .features h2 { color: #e74c3c; margin-bottom: 12px; } .garvee-section .features ul { padding-left: 20px; } .garvee-section .features li { margin-bottom: 8px; position: relative; } .garvee-section .features li:before { content: \"馃崷\"; position: absolute; left: -22px; } .garvee-section .cta-button { display: block; background-color: #e74c3c; color: white; padding: 11px 20px; text-decoration: none; font-size: 18px; font-weight: bold; border-radius: 5px; transition: background-color 0.3s; text-align: center; margin: 22px auto; max-width: 220px; } .garvee-section .cta-button:hover { background-color: #c0392b; } .garvee-section .specifications { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-size: 15px; } .garvee-section .specifications td { border: 1px solid #ddd; padding: 7px; text-align: left; } .garvee-section .specifications tr:nth-child(even) { background-color: #f2f2f2; } @media (max-width: 768px) { .garvee-section .feature-row, .garvee-section .feature-row:nth-child(even) { flex-direction: column; } .garvee-section .feature-image, .garvee-section .feature-content { width: 100%; min-width: 0; padding: 5px 0; } } 20 gal capacity for multiple vehicles 20 Gallon Large-Capacity Design The 20 gallon capacity collects oil from cars, trucks, and SUVs, minimizing emptying frequency and improving workflow efficiency. 6\" wheels & 3\" swivel casters Low-Profile Mobility with T-Handle The low-profile pan, 360° rotating casters, and collapsible T-handle allow smooth rolling, easy positioning, and controlled oil transfer. 110V pump with 8.2 ft hose Electric Pump Oil Drain System The 110V electric pump and 8.2 ft draining hose enable fast, clean oil evacuation using a lightweight polypropylene tank. Chemical-resistant smooth surface Durable & Multi-Fluid Performance Made from chemical-resistant materials, it handles oil, coolant, and transmission fluid while remaining easy to clean after use. Specifications Brand Garvee Item Type Name Electric Oil Drain Pan Color Orange Material Metal Capacity 20 Gallons Power Type Electric Hose Length 8.2FT Item Weight 36 pounds",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71TSDsOuAEL.jpg?v=1737359914",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81iItZ7q-xL.jpg?v=1773396253",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71WxaFKu6ZL.jpg?v=1773396253",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/818Lp-LSsyL.jpg?v=1773396253",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/719remxjTkL.jpg?v=1773396253",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81_zBOt0vlL.jpg?v=1773396253",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71Vxx2jpZgL.jpg?v=1773396253"
+      ],
+      "sku": "PAU_3ME3YCXM",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-oil-drain-pan-20-gallon-pau-3me3wged?variant=50370214134073",
+        "price": "159.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

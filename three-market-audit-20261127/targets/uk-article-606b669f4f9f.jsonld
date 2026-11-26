@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/blogs/how-tos/portable-air-conditioner-tips-cool-your-home-faster#webpage",
+      "url": "https://garvee.co.uk/blogs/how-tos/portable-air-conditioner-tips-cool-your-home-faster",
+      "name": "Portable Air Conditioner Tips: Cool Your Home Faster",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/blogs/how-tos/portable-air-conditioner-tips-cool-your-home-faster#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://garvee.co.uk/blogs/how-tos/portable-air-conditioner-tips-cool-your-home-faster#article",
+      "headline": "Portable Air Conditioner Tips: Cool Your Home Faster",
+      "url": "https://garvee.co.uk/blogs/how-tos/portable-air-conditioner-tips-cool-your-home-faster",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/blogs/how-tos/portable-air-conditioner-tips-cool-your-home-faster#webpage"
+      },
+      "datePublished": "2026-09-18T09:45:47Z",
+      "dateModified": "2026-10-16T07:53:16Z",
+      "image": "https://cdn.shopify.com/s/files/1/0956/1125/6905/articles/SplIt_AC_-_2026-08-04T162402.423_6eca1a66-91c6-4619-b54c-e8160faa8a9d.jpg?v=1789724748"
+    }
+  ]
+}

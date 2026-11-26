@@ -1,0 +1,299 @@
+[
+  {
+    "market": "US",
+    "page_type": "home",
+    "selected": 1,
+    "source_responses": 1,
+    "E3_exact_url_receipts": 1,
+    "E4_exact_url_receipts": 1,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "product",
+    "selected": 50,
+    "source_responses": 50,
+    "E3_exact_url_receipts": 50,
+    "E4_exact_url_receipts": 50,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "collection",
+    "selected": 50,
+    "source_responses": 50,
+    "E3_exact_url_receipts": 50,
+    "E4_exact_url_receipts": 50,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "blog",
+    "selected": 8,
+    "source_responses": 8,
+    "E3_exact_url_receipts": 8,
+    "E4_exact_url_receipts": 8,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "article",
+    "selected": 50,
+    "source_responses": 50,
+    "E3_exact_url_receipts": 50,
+    "E4_exact_url_receipts": 50,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "campaign",
+    "selected": 4,
+    "source_responses": 4,
+    "E3_exact_url_receipts": 4,
+    "E4_exact_url_receipts": 4,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "policy",
+    "selected": 7,
+    "source_responses": 7,
+    "E3_exact_url_receipts": 7,
+    "E4_exact_url_receipts": 7,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "support",
+    "selected": 4,
+    "source_responses": 4,
+    "E3_exact_url_receipts": 4,
+    "E4_exact_url_receipts": 4,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "content",
+    "selected": 9,
+    "source_responses": 9,
+    "E3_exact_url_receipts": 9,
+    "E4_exact_url_receipts": 9,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "search",
+    "selected": 1,
+    "source_responses": 1,
+    "E3_exact_url_receipts": 1,
+    "E4_exact_url_receipts": 1,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "US",
+    "page_type": "product_reviews",
+    "selected": 1,
+    "source_responses": 1,
+    "E3_exact_url_receipts": 1,
+    "E4_exact_url_receipts": 1,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "home",
+    "selected": 1,
+    "source_responses": 1,
+    "E3_exact_url_receipts": 1,
+    "E4_exact_url_receipts": 1,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "product",
+    "selected": 50,
+    "source_responses": 50,
+    "E3_exact_url_receipts": 50,
+    "E4_exact_url_receipts": 50,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "collection",
+    "selected": 49,
+    "source_responses": 49,
+    "E3_exact_url_receipts": 49,
+    "E4_exact_url_receipts": 49,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "blog",
+    "selected": 3,
+    "source_responses": 3,
+    "E3_exact_url_receipts": 3,
+    "E4_exact_url_receipts": 3,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "article",
+    "selected": 10,
+    "source_responses": 10,
+    "E3_exact_url_receipts": 10,
+    "E4_exact_url_receipts": 10,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "campaign",
+    "selected": 1,
+    "source_responses": 1,
+    "E3_exact_url_receipts": 1,
+    "E4_exact_url_receipts": 1,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "policy",
+    "selected": 7,
+    "source_responses": 7,
+    "E3_exact_url_receipts": 7,
+    "E4_exact_url_receipts": 7,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "support",
+    "selected": 2,
+    "source_responses": 2,
+    "E3_exact_url_receipts": 2,
+    "E4_exact_url_receipts": 2,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "content",
+    "selected": 2,
+    "source_responses": 2,
+    "E3_exact_url_receipts": 2,
+    "E4_exact_url_receipts": 2,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "search",
+    "selected": 1,
+    "source_responses": 1,
+    "E3_exact_url_receipts": 1,
+    "E4_exact_url_receipts": 1,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "UK",
+    "page_type": "product_reviews",
+    "selected": 0,
+    "source_responses": 0,
+    "E3_exact_url_receipts": 0,
+    "E4_exact_url_receipts": 0,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "home",
+    "selected": 1,
+    "source_responses": 1,
+    "E3_exact_url_receipts": 1,
+    "E4_exact_url_receipts": 1,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "product",
+    "selected": 50,
+    "source_responses": 50,
+    "E3_exact_url_receipts": 50,
+    "E4_exact_url_receipts": 50,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "collection",
+    "selected": 50,
+    "source_responses": 50,
+    "E3_exact_url_receipts": 50,
+    "E4_exact_url_receipts": 50,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "blog",
+    "selected": 3,
+    "source_responses": 3,
+    "E3_exact_url_receipts": 3,
+    "E4_exact_url_receipts": 3,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "article",
+    "selected": 4,
+    "source_responses": 4,
+    "E3_exact_url_receipts": 4,
+    "E4_exact_url_receipts": 4,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "campaign",
+    "selected": 1,
+    "source_responses": 1,
+    "E3_exact_url_receipts": 1,
+    "E4_exact_url_receipts": 1,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "policy",
+    "selected": 7,
+    "source_responses": 7,
+    "E3_exact_url_receipts": 7,
+    "E4_exact_url_receipts": 7,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "support",
+    "selected": 4,
+    "source_responses": 4,
+    "E3_exact_url_receipts": 4,
+    "E4_exact_url_receipts": 4,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "content",
+    "selected": 4,
+    "source_responses": 4,
+    "E3_exact_url_receipts": 4,
+    "E4_exact_url_receipts": 4,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "search",
+    "selected": 1,
+    "source_responses": 1,
+    "E3_exact_url_receipts": 1,
+    "E4_exact_url_receipts": 1,
+    "whole_site_total": "not_enumerated_by_user_request"
+  },
+  {
+    "market": "CA",
+    "page_type": "product_reviews",
+    "selected": 0,
+    "source_responses": 0,
+    "E3_exact_url_receipts": 0,
+    "E4_exact_url_receipts": 0,
+    "whole_site_total": "not_enumerated_by_user_request"
+  }
+]

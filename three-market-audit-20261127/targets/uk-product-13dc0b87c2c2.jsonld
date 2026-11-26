@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-concession-window-48-x-36-pau-0kkww1mw#webpage",
+      "url": "https://garvee.co.uk/products/garvee-concession-window-48-x-36-pau-0kkww1mw",
+      "name": "Garvee Concession Window, 48\" x 36\" Aluminum Alloy Food Truck Service Window, Concession Stand Serving Window Door with Double-Point Fork Lock, Concession Awning Door Up to 85 Degrees, Glass Not Included",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-concession-window-48-x-36-pau-0kkww1mw#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-concession-window-48-x-36-pau-0kkww1mw#product",
+      "name": "Garvee Concession Window, 48\" x 36\" Aluminum Alloy Food Truck Service Window, Concession Stand Serving Window Door with Double-Point Fork Lock, Concession Awning Door Up to 85 Degrees, Glass Not Included",
+      "url": "https://garvee.co.uk/products/garvee-concession-window-48-x-36-pau-0kkww1mw",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-concession-window-48-x-36-pau-0kkww1mw#webpage"
+      },
+      "description": "* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; } .product-header { text-align: center; margin-bottom: 30px; padding-bottom: 15px; border-bottom: 2px solid #e0e0e0; } .product-title { font-size: 32px; font-weight: 700; color: #2c3e50; margin-bottom: 10px; } .product-subtitle { font-size: 22px; font-weight: 600; color: #3498db; margin-bottom: 15px; } .product-description { font-size: 18px; line-height: 1.6; color: #555; max-width: 900px; margin: 0 auto 20px; } .main-image { width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); margin: 25px 0; transition: transform 0.3s ease; } .main-image:hover { transform: scale(1.01); } .image-row { display: flex; justify-content: space-between; gap: 20px; margin: 25px 0; } .half-image { width: calc(50% - 10px); height: auto; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease; } .half-image:hover { transform: scale(1.03); } .features-section { background-color: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 30px 0; } .section-title { font-size: 24px; font-weight: 600; color: #2c3e50; margin-bottom: 20px; border-left: 5px solid #3498db; padding-left: 15px; } .feature-list { list-style-type: none; } .feature-list li { margin-bottom: 20px; padding-left: 35px; position: relative; } .feature-list li:before { content: \"✓\"; position: absolute; left: 0; top: 0; color: #27ae60; font-weight: bold; font-size: 20px; } .feature-list li strong { color: #2c3e50; font-weight: 600; } .specs-section { background-color: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 30px 0; } .specs-table { width: 100%; border-collapse: collapse; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); } .specs-table tr:nth-child(odd) { background-color: #f4f9ff; } .specs-table tr:nth-child(even) { background-color: #e6f0fa; } .specs-table tr:hover { background-color: #d4e6f6; } .specs-table td { padding: 15px; border: 1px solid #c8d6e5; } .specs-table td:first-child { font-weight: 600; width: 30%; background-color: #e6f0fa; color: #2c3e50; } @media (max-width: 768px) { .product-title { font-size: 26px; } .product-subtitle { font-size: 18px; } .image-row { flex-direction: column; gap: 15px; } .half-image { width: 100%; } .features-section, .specs-section { padding: 20px; } } GARVEE Concession Window with Awning 48\" x 36\" Professional Food Truck Service Window Our concession stand window is made from corrosion-resistant aluminum alloy, ensuring lasting durability and robustness. Boasting two pneumatic rods for effortless operation, this window ensures smooth and convenient food service to your customers. Features Prime Quality Build: Crafted from premium aluminum alloy with a 0.05 inch / 1.2 mm thickness, 48inch x 36inch size. the Garvee concession window ensures lasting durability and sturdiness. The sleek design, enhanced by the baking varnish craft, exudes elegance. Effortless Operation: Featuring two pneumatic levers for easy lifting, this serving window is designed for convenience. The added awning provides protection against rain, sunlight, and unauthorized access with its tight closure at a secure 85-degree angle. Enhanced Security: The integrated handle and lock mechanism of the concession window with awning offer heightened protection against theft, bolstering security during transportation or parking. Weatherproof Design: Equipped with double waterproof strips, the Garvee concession window effectively seals out moisture, safeguarding your dining car on rainy days. Versatile Utility: Ideal for various food service settings, this high-quality concession sliding window provides quick, efficient access to customers in food trucks, concession stands, catering trucks, BBQ trailers, and mobile catering units. Specifications Brand GARVEE Size 48\" W x 36\" H (Glass Not Included) Color Silver Material Aluminum Operation Mode Manual Product Dimensions 38.58 x 38.58 x 4.72 inches Item Weight 36.07 Pounds",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1722068485197.jpg?v=1761731288",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1722068487707.jpg?v=1761731288",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1722068486813.jpg?v=1761731288",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1722068489367.jpg?v=1761731289",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1722068488540.jpg?v=1761731288",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1711531328251.jpg?v=1761731289",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1711531328253.jpg?v=1761731288",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1722068491035.jpg?v=1761731289",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1722068492365.jpg?v=1761731289",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/1722068490208.jpg?v=1761731288"
+      ],
+      "sku": "PAU_0KKWW1MW",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-concession-window-48-x-36-pau-0kkww1mw?variant=54800059433033",
+        "price": "223.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

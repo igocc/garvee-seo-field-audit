@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-professional-ultrasonic-cleaner-40khz-digital-pls-33jvu8lm#webpage",
+      "url": "https://www.garvee.ca/products/garvee-professional-ultrasonic-cleaner-40khz-digital-pls-33jvu8lm",
+      "name": "Garvee Professional Ultrasonic Cleaner - 40kHz Digital Cleaning Machine with Stainless Steel Tank, Heated, Timer, Basket - Heavy-Duty, Certified for Lab, Jewelry, Dental, Industrial Parts - 15L",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-professional-ultrasonic-cleaner-40khz-digital-pls-33jvu8lm#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-professional-ultrasonic-cleaner-40khz-digital-pls-33jvu8lm#product",
+      "name": "Garvee Professional Ultrasonic Cleaner - 40kHz Digital Cleaning Machine with Stainless Steel Tank, Heated, Timer, Basket - Heavy-Duty, Certified for Lab, Jewelry, Dental, Industrial Parts - 15L",
+      "url": "https://www.garvee.ca/products/garvee-professional-ultrasonic-cleaner-40khz-digital-pls-33jvu8lm",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-professional-ultrasonic-cleaner-40khz-digital-pls-33jvu8lm#webpage"
+      },
+      "description": "Efficient and Versatile Ultrasonic Cleaner for Laboratory and Professional Use Professional Cleaning Power: Featuring a 40kHz ultrasonic frequency, 180W ultrasonic power, and 200W heating power, this cleaner is scientifically engineered for powerful and thorough cleaning. Achieve deep, uniform cleaning results for a wide range of laboratory equipment, precision tools, jewelry, dentures, and industrial parts. High-quality Stainless Steel Construction: The robust tank and outer housing are crafted from corrosion-resistant stainless steel for enduring performance and easy maintenance. The removable stainless steel basket ensures items are organized and protected, preventing scratches during the cleaning process. Advanced Digital Controls: Easily set and monitor your cleaning cycle with an intuitive digital control panel and clear LED display. Fine-tune the timer and temperature for best results, whether you need gentle care for delicate items or intensive cleaning for sturdy parts. Flexible Cleaning Modes: Choose between degassing, standard, and gentle modes to suit various cleaning requirements. This versatility makes it ideal for laboratories, dental and medical practices, jewelry stores, workshops, and everyday professional settings. User-Friendly Design: The convenient handle and noise-reducing lid make operation safe and comfortable. Certified to meet FCC, CE, and RoHS standards, this ultrasonic cleaner guarantees reliable, professional-grade cleaning with every use. Upgrade your cleaning routine with a trusted ultrasonic cleaner designed to meet the demanding needs of laboratory and industrial environments. Achieve spotless results with efficiency and simplicity. Specifications Brand Garvee Capacity 15L Frequency 40kHz Ultrasonic Power 360W Heating Power 450W Time Settings 0-30Min Temp Settings 0-80℃/176℉ Certified FCC/CE/RoHS/UL Material 304SUS Item Weight ‎20.28 pounds",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmphxqtydk.jpg?v=1790783345",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmps2725aw4.jpg?v=1790783345",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpqmaqdezg.jpg?v=1790783345",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp0m1atj2j.jpg?v=1790783345",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpjmza2kkv_c1a0e366-6537-4aac-a651-7941b90a1fbc.jpg?v=1790783345",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpkl82qv9d.jpg?v=1790783345",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmpka10k2kg.jpg?v=1790783345",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/shopify_2Fai_images_2Ftmp4vj8s73r_1978102e-4eba-43ab-8108-d0f0b4e9d2f2.jpg?v=1790783345"
+      ],
+      "sku": "PLS_33JVU8LM",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-professional-ultrasonic-cleaner-40khz-digital-pls-33jvu8lm?variant=67610846855456",
+        "price": "247.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

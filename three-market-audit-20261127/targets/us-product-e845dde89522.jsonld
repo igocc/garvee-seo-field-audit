@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-nesting-boxes-for-chickens-6-pho-15fe0p1u#webpage",
+      "url": "https://www.garvee.com/products/garvee-nesting-boxes-for-chickens-6-pho-15fe0p1u",
+      "name": "Garvee 6 Compartment Chicken Nesting Boxes, Roll Away Egg Collection Nest Box with Perch and Lid, Green",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-nesting-boxes-for-chickens-6-pho-15fe0p1u#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-nesting-boxes-for-chickens-6-pho-15fe0p1u#product",
+      "name": "Garvee 6 Compartment Chicken Nesting Boxes, Roll Away Egg Collection Nest Box with Perch and Lid, Green",
+      "url": "https://www.garvee.com/products/garvee-nesting-boxes-for-chickens-6-pho-15fe0p1u",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-nesting-boxes-for-chickens-6-pho-15fe0p1u#webpage"
+      },
+      "description": ".garvee-aplus{ max-width:1100px; margin:0 auto; padding:18px; font-family:Arial,Helvetica,sans-serif; color:#1f2933; line-height:1.6; } .garvee-aplus *{box-sizing:border-box} .gv-section{margin-bottom:24px} .gv-image{ overflow:hidden; border:1px solid #d9e6ef; border-radius:18px; background:#f7fafc; } .gv-image img{ display:block; width:100%; height:auto; } .gv-hero{ padding:30px 22px; text-align:center; border:1px solid #d9e6ef; border-radius:18px; background:linear-gradient(135deg,#eef3f6 0%,#ffffff 100%); } .gv-kicker{ margin-bottom:8px; color:#2f5f7a; font-size:12px; font-weight:800; letter-spacing:.08em; } .gv-title{ margin-bottom:12px; color:#0f3d5c; font-size:30px; line-height:1.2; font-weight:800; } .gv-desc{ max-width:850px; margin:0 auto; color:#4b5563; font-size:15px; } .gv-stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; } .gv-stat{ padding:17px 12px; text-align:center; border:1px solid #d9e6ef; border-radius:14px; background:#f7fafc; } .gv-stat strong{ display:block; margin-bottom:6px; color:#0f3d5c; font-size:18px; } .gv-stat span{ color:#4b5563; font-size:13px; } .gv-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; } .gv-card{ padding:19px; border:1px solid #d9e6ef; border-radius:16px; background:#ffffff; } .gv-card-title{ margin-bottom:8px; color:#0f3d5c; font-size:18px; font-weight:800; } .gv-card-text{ color:#4b5563; font-size:14px; } .gv-rich{ display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:center; padding:18px; border:1px solid #d9e6ef; border-radius:18px; background:#eef3f6; } .gv-copy{ padding:20px; border:1px solid #d9e6ef; border-radius:16px; background:#ffffff; } .gv-copy-title{ margin-bottom:10px; color:#0f3d5c; font-size:21px; font-weight:800; } .gv-copy-text{ color:#4b5563; font-size:15px; } .gv-use{ padding:22px; border:1px solid #d9e6ef; border-radius:18px; background:#f7fafc; } .gv-use-title{ margin-bottom:10px; text-align:center; color:#0f3d5c; font-size:22px; font-weight:800; } .gv-use-text{ max-width:760px; margin:0 auto 16px; text-align:center; color:#4b5563; font-size:14px; } .gv-use-list{ display:grid; grid-template-columns:repeat(4,1fr); gap:10px; } .gv-use-item{ padding:12px 10px; text-align:center; border:1px solid #d9e6ef; border-radius:12px; background:#ffffff; color:#0f3d5c; font-size:14px; font-weight:700; } .gv-specs{ overflow:hidden; border:1px solid #d9e6ef; border-radius:16px; background:#ffffff; } .gv-spec-title{ padding:15px 16px; background:#eef3f6; color:#0f3d5c; font-size:22px; font-weight:800; border-bottom:1px solid #d9e6ef; } .gv-spec-row{ display:grid; grid-template-columns:42% 58%; border-bottom:1px solid #d9e6ef; } .gv-spec-row:last-child{border-bottom:none} .gv-spec-name{ padding:13px 15px; background:#eef3f6; color:#0f3d5c; font-size:15px; font-weight:800; overflow-wrap:anywhere; } .gv-spec-value{ padding:13px 15px; background:#ffffff; color:#1f2933; font-size:15px; font-weight:600; overflow-wrap:anywhere; } .gv-note{ padding:15px 17px; border-left:4px solid #0f3d5c; border-radius:10px; background:#eef3f6; color:#4b5563; font-size:14px; } @media(max-width:768px){ .garvee-aplus{padding:12px} .gv-title{font-size:24px} .gv-stats, .gv-grid, .gv-rich, .gv-use-list{ grid-template-columns:1fr; } .gv-spec-row{ grid-template-columns:42% 58%; } .gv-spec-name, .gv-spec-value{ padding:10px 8px; font-size:14px; line-height:1.35; overflow-wrap:anywhere; } } GARVEE CHICKEN NESTING BOX 6 Compartment Roll Away Nesting Box Give hens separate sheltered laying areas while making daily egg collection easier. Six compartments, roll away egg collection, removable trays, ventilation, a perch, and a protective collection lid create a practical nesting solution for backyard coops and poultry areas. 6 Nesting Compartments Roll Away Egg Collection Removable Plastic Trays 2 Ways Wall Mount or Free Standing Six Separate Laying Areas Six individual compartments provide hens with sheltered spaces for laying, helping organize multi-hen nesting areas inside the coop. Covered Egg Collection The sloped tray guides eggs toward the front collection area, where the lid helps keep them separated from the main nesting space until pickup. Easy Daily Maintenance Removable plastic trays and open drainage holes help make routine debris removal and washing easier. Roll Away Egg Collection The nesting surface uses a gentle slope that allows freshly laid eggs to roll toward the covered collection area. This keeps eggs away from the main laying space and makes routine collection more convenient. Galvanized Steel with Side Ventilation Galvanized steel top and side panels provide durable structural support, while side ventilation openings help maintain airflow around the nesting compartments. Removable Trays for Faster Cleaning Plastic nesting trays can be removed for washing, while openings along the bottom allow loose debris and moisture to pass through instead of collecting around the laying area. Perch Access and Protective Lid The integrated perch provides convenient access to the nesting compartments, while the front lid covers the roll away collection area for easier daily egg handling. Flexible Coop Installation Rear hanging holes support wall-mounted installation, while the unit can also be positioned as a freestanding nesting box where suitable. The supplied structure assembles with screws and nuts. Designed for Everyday Chicken Coop Use A practical nesting and egg-collection setup for backyard poultry keepers, homesteads, farms, and multi-hen chicken coops. Backyard Coop Chicken House Homestead Farm Multi-Hen Setup Egg Collection Wall Mount Free Standing Product Specifications Brand Garvee Product Type Chicken Nesting Box Compartments 6 Egg Collection Roll Away Collection with Lid Cover Material Galvanized Steel and Plastic Color Green Ventilation Side Ventilation Openings Tray Design Removable Plastic Trays Installation Wall Mount or Free Standing Assembly Required Package Size / Weight 37.2\" x 17.32\" x 9.25\" / 32.37 lb Installation Note: When wall mounting, select a suitable installation height and make sure the nesting box is securely fastened to a stable supporting surface before use.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cspace_28198851105_213179698910__1.jpg?v=1772791446",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81d4Y6M_tCL.jpg?v=1772791446",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/814SR-RHZYL.jpg?v=1772791446",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71jmkNWFhKL_4e51e326-ef9a-401f-9c88-b8bce9303cc8.jpg?v=1772791446",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71_YeZ_no_L_c6bc6b0b-c828-4d38-815a-ab869809ee81.jpg?v=1772791446",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/711rpgH5piL.jpg?v=1772791446",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/810RPbhLlqL.jpg?v=1772791446",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71FAyWGo9OL.jpg?v=1772791446"
+      ],
+      "sku": "PHO_15FE0P1U",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-nesting-boxes-for-chickens-6-pho-15fe0p1u?variant=50151126040889",
+        "price": "95.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

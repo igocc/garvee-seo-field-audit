@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-golf-hitting-mat-183-x-pss-33pthf9v#webpage",
+      "url": "https://garvee.co.uk/products/garvee-golf-hitting-mat-183-x-pss-33pthf9v",
+      "name": "Garvee 6 x 4 ft (183x122cm) Golf Hitting Mat, Heavy Duty Dual-Turf Practice Mat with Pre-Drilled Tee Sockets, Thick Anti-Slip Rubber Base Driving & Chipping Pad for Backyard",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-golf-hitting-mat-183-x-pss-33pthf9v#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-golf-hitting-mat-183-x-pss-33pthf9v#product",
+      "name": "Garvee 6 x 4 ft (183x122cm) Golf Hitting Mat, Heavy Duty Dual-Turf Practice Mat with Pre-Drilled Tee Sockets, Thick Anti-Slip Rubber Base Driving & Chipping Pad for Backyard",
+      "url": "https://garvee.co.uk/products/garvee-golf-hitting-mat-183-x-pss-33pthf9v",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-golf-hitting-mat-183-x-pss-33pthf9v#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Perfect your golf swing mechanics from home with our grand 152 x 122 cm dual-color heavy-duty training turf pad. 183 × 122 cm Large Heavy-Duty Dual-Texture Golf Hitting Mat Transform your backyard, garage alcove, or family lounge into an elite private driving range with the GARVEE Large 152 x 122 cm Golf Hitting Practice Mat. Masterfully engineered to balance premium realistic turf feedback with heavy industrial-grade shock absorption, this grand-scale training pad accommodates full-blooded driver swings and fine iron wedges alike. Forged from high-density polymer grass strands sitting on a robust anti-vibration base, it delivers authentic fairway sensation while fully protecting your clubs and home surfaces. Dual-Texture Realistic Turf & Heavy Wrist Safety Grand 183 × 122 cm Frame The extensive footprint lets you plant a wide, steady stance on the mat surface itself, maintaining an aligned level field for flawless center-of-gravity rotations. Thickened 45 mm Absorbing Base Constructed from premium high-elasticity structural rubber that dampens intense club club friction, neutralizing wrist shocks over extensive practicing hours. Dual-Color Fairway Grass Features ultra-dense faux grass layers meticulously woven to mimic regular green turf cut and rough variations, giving you excellent ball spin simulation. The high-friction weighted base grid locks onto carpets, lawns, or concrete to stop unwanted mat shifting. Zero-Sliding Foundation Tailored for Open and Enclosed Spaces This premium decorative sports accessory is built around standard professional golf simulator specifications. To save you from constantly pausing your routine to straighten out bundled fabrics, the mat integrates an ultra-heavy, high-friction bottom pattern. This allows the tracking mat to rest beautifully flat and locked on concrete garage zones, smooth living room carpets, or outdoor backyard mud beds, keeping you fully concentrated on achieving the perfect low-handicap follow-through stroke. Forged with weather-sealed UV-resistant polymers to ensure outstanding tear resistance and simple rolling storage. Key Details Authentic Club Interaction: Commercial-grade synthetic fibers avoid plastic shedding, shrugging off constant heavy iron scratches. Pre-Drilled Practice Hubs: Built-in baseline sockets allow you to slot in universal rubber golf tees smoothly within a second. All-Weather Environmental Armor: Highly UV-stabilised material resists sun cracking and damp morning rot across all seasons. Effortless Roll-Flat Storage: High-tensile backing material rolls up into a compact cylinder for fast closet storage and transport. Instant Out-of-the-Box Layout: Unfurls flat almost immediately without curled edge hazards, allowing for instant play. Specifications Brand GARVEE Product Classification Large Heavy-Duty Dual-Texture Golf Hitting & Driving Mat Active Target Dimensions 183 cm Width x 122 cm Depth (Overall Expansion Area) Base Cushion Thickness 45 mm (High-Density Shock-Absorbing Rubber Base Matrix) Turf Configuration Dual-Color Premium Synthetic Grass (Fairway / Rough Properties) Tee Integration System Pre-Formed Precision Plug Tee Holes Applicable Scenarios Backyard Lawns, Garage Floors, Simulator Cages, Indoor Lounges Colour Finish Vibrant Emerald & Olive Green / Industrial Black Trim Shave Strokes Off Your Golf Handicap Today Stop waiting for clear weekends or wasting money on repetitive driving range fees. Reclaim your practice independence with a heavy-duty, large-scale training turf that brings premium fairway tracking realism directly to your household. The GARVEE 183 x 122 cm Pro Hitting Pad delivers the wrist protection, grass density, and sleek look your game deserves. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpi9_57x90_eb0ddc1d-9d1b-4eec-8c7b-4623f5278609.jpg?v=1779162521",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpihpfn4ai.jpg?v=1779162522",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpacx2p0u.jpg?v=1779162522",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpgje_n9zr.jpg?v=1779162520",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpekyd1a4l.jpg?v=1779162522",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/shopify_2Fai_images_2Ftmpi5h79dre.jpg?v=1779162521"
+      ],
+      "sku": "PSS_33PTHF9V",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-golf-hitting-mat-183-x-pss-33pthf9v?variant=55691286544457",
+        "price": "104.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

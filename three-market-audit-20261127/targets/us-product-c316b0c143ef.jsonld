@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-drag-harrow-driveway-grader-heavy-pho-15ey4tnx#webpage",
+      "url": "https://www.garvee.com/products/garvee-drag-harrow-driveway-grader-heavy-pho-15ey4tnx",
+      "name": "Garvee 8FT Drag Harrow Driveway Grader, Heavy Duty Power Rake, Driveway Drag for Gravel W/ 6 FT Chain, Tow Behind Lawn Rake for ATV, UTV, Tractor, Mower, Land Leveler for Gravel, Sand, Soil, Hay",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-drag-harrow-driveway-grader-heavy-pho-15ey4tnx#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-drag-harrow-driveway-grader-heavy-pho-15ey4tnx#product",
+      "name": "Garvee 8FT Drag Harrow Driveway Grader, Heavy Duty Power Rake, Driveway Drag for Gravel W/ 6 FT Chain, Tow Behind Lawn Rake for ATV, UTV, Tractor, Mower, Land Leveler for Gravel, Sand, Soil, Hay",
+      "url": "https://www.garvee.com/products/garvee-drag-harrow-driveway-grader-heavy-pho-15ey4tnx",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-drag-harrow-driveway-grader-heavy-pho-15ey4tnx#webpage"
+      },
+      "description": ".product-container-custom { max-width: 1200px; margin: 0 auto; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; } .product-container-custom * { box-sizing: border-box; } .product-container-custom .product-image { width: 100%; margin: 30px 0; position: relative; } .product-container-custom .product-image img { width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease; display: block; } .product-container-custom .product-image img:hover { transform: scale(1.02); } .product-container-custom .product-title { text-align: center; margin: 40px 0; } .product-container-custom .product-title h1 { font-size: 32px; color: #2d3748; margin-bottom: 10px; line-height: 1.2; } .product-container-custom .product-title .subtitle { font-size: 18px; color: #4a5568; } .product-container-custom .trust-badges { display: flex; justify-content: center; gap: 30px; margin: 30px 0; padding: 20px; background: #f8f9fa; border-radius: 12px; } .product-container-custom .badge { display: flex; align-items: center; color: #4a5568; gap: 8px; } .product-container-custom .features-section { background: #f8f9fa; padding: 30px; margin: 40px 0; border-radius: 12px; } .product-container-custom .features-title { text-align: center; margin-bottom: 30px; color: #2d3748; font-size: 24px; font-weight: bold; } .product-container-custom .features-list { display: grid; gap: 20px; } .product-container-custom .feature-item { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .product-container-custom .feature-item strong { color: #2b6cb0; display: block; margin-bottom: 10px; font-size: 18px; } .product-container-custom .specs-table { width: 100%; border-collapse: collapse; margin: 30px 0; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); } .product-container-custom .specs-table td { padding: 15px; border: 1px solid #dee2e6; } .product-container-custom .specs-table td:first-child { font-weight: bold; width: 30%; background: #f8f9fa; } @media (max-width: 768px) { .product-container-custom { padding: 15px; } .product-container-custom .trust-badges { flex-direction: column; align-items: center; gap: 15px; } .product-container-custom .product-title h1 { font-size: 24px; } } Professional Drag Harrow Pull Behind Rake Heavy-Duty Lawn Leveler & Driveway Grader FREE SHIPPING 100% SATISFACTION GUARANTEE EASY RETURNS & EXCHANGES PROFESSIONAL QUALITY FEATURES PROFESSIONAL QUALITY FEATURES: Achieve a perfectly even lawn with this drag harrow pull behind rake. Excels at grading dirt, grass, gravel, and rocks for a flawless yard surface. Multi-Vehicle Compatibility: Attaches easily to ATVs, UTVs, trucks, mowers, or tractors with heavy-duty 6-foot chain. No special adaptors required for your equipment. Heavy-Duty Construction: Built with powder-coated, durable steel for maximum longevity and resistance to rust. Trusted by landscapers and lawn care professionals nationwide. Quick Assembly & Storage: Ready to use in minutes with pre-installed bolts and chains. Separates into two parts for compact storage in your garage or shed, taking up minimal space. Specifications Brand GARVEE Material Powder-coated steel Chain Length 6 feet Compatible Vehicles ATVs, UTVs, trucks, mowers, tractors Assembly Required Minimal (pre-installed bolts and chains) Storage Separates into two parts for compact storage Recommended For Lawn leveling, gravel driveways, fields Item Weight 53.4 pounds",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61bxz5z2WdL_e3d347de-ddc0-4b46-afef-21c02b5c134f.jpg?v=1743398356",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/811CeBA20SL_1bf75d8d-f2ac-4f5c-8f09-6331c5ee7183.jpg?v=1743398356",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91yx3AIbPUL.jpg?v=1743398356",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91gjGOVtuZL_c35dfca4-e7cc-43e7-b2e9-79f77dd2642a.jpg?v=1743398356",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91HMKiiVEwL.jpg?v=1743398356",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/715VRNc_9pL_4b0077a8-7bf2-4c27-b3f7-4da02509d2d9.jpg?v=1743398356",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/81QV_ua-8xL_85340557-9dcd-42b5-8d5d-0bf7e074d09d.jpg?v=1743398356"
+      ],
+      "sku": "PHO_15EY4TNX",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-drag-harrow-driveway-grader-heavy-pho-15ey4tnx?variant=50617916719417",
+        "price": "163.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

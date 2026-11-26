@@ -1,0 +1,14 @@
+{
+  "status": "conditional_draft",
+  "url": "https://www.garvee.ca/products/garvee-beverage-refrigerator-24in-weatherproof-stainlesssteel-outdoor-pho_10our48v",
+  "pending": [
+    "候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。",
+    "不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。",
+    "退货、运费、评论、库存与促销条件未获充分证据时不补造。",
+    "Offer价沿用当前原生Schema并标记公开价格条件待核；没有把Admin基价强行当成最终售价。"
+  ],
+  "source_sha256": "48f78543fa8ad459c98721d1e1991d0235a1e979d5a4e521fff60b3123c11672",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-chafing-dish-set-stainless-steel-buffet-pis_00p9dn0s#webpage",
+      "url": "https://www.garvee.com/products/garvee-chafing-dish-set-stainless-steel-buffet-pis_00p9dn0s",
+      "name": "Garvee 9QT(3×1/3Pan)Electric Chafing Dish Set with Temperature Control , Stainless Steel Buffet Servers and Warmers, for Catering",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-chafing-dish-set-stainless-steel-buffet-pis_00p9dn0s#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-chafing-dish-set-stainless-steel-buffet-pis_00p9dn0s#product",
+      "name": "Garvee 9QT(3×1/3Pan)Electric Chafing Dish Set with Temperature Control , Stainless Steel Buffet Servers and Warmers, for Catering",
+      "url": "https://www.garvee.com/products/garvee-chafing-dish-set-stainless-steel-buffet-pis_00p9dn0s",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-chafing-dish-set-stainless-steel-buffet-pis_00p9dn0s#webpage"
+      },
+      "description": "h2 { color: #2c3e50; border-bottom: 2px solid #ddd; padding-bottom: 5px; margin-top: 30px; } h3 { color: #34495e; margin-top: 20px; } img { max-width: 100%; /* Responsive images */ height: auto; display: block; /* Removes extra space below image */ margin: 10px 0; /* Adds some spacing around the images */ } p { margin-bottom: 15px; } table { width: 100%; border-collapse: collapse; margin-top: 20px; margin-bottom: 20px; } th, td { border: 1px solid #ddd; padding: 8px; text-align: left; } th { background-color: #f2f2f2; font-weight: bold; } ul.package-list { list-style-type: none; padding: 0; margin-top: 10px; } ul.package-list li { margin-bottom: 5px; } .item-name { font-weight: bold; } .item-qty { float: right; color: #777; } Professional-Grade Chafing Dish Set The Stainless Steel Chafing Dish Buffet Set is a versatile and convenient option suitable for a wide range of occasions, including weddings, parties, brunches, hotel breakfast areas, banquets, catered events, and self-service settings. Its adaptability makes it a valuable choice for various gatherings and events. Key Features Third-size trays Three Third-size trays allow you to serve a variety of dishes simultaneously, catering to diverse guest preferences and enhancing your buffet experience. Clear Roll Top Lid The transparent roll top lid keeps dust at bay while allowing you to monitor food freshness effortlessly without having to lift the cover. Temperature Control Rotary knob control makes the adjustment of temperature a breeze, ensuring your dishes remain perfectly warm throughout your event. Premium Material Reliable stainless steel construction promises long-lasting performance while delivering an elegant presentation for your special events. Versatile Use Ideal for parties, weddings, banquets and other gatherings where food needs to be kept at serving temperature for extended periods. Easy Maintenance Its easy-to-clean design makes it a hassle-free addition to your catering equipment, saving you time during cleanup. Product information Brand GARVEE Material food-grade stainless steel Temperature Range 86°F and 200°F Size 3 x 1/3 Pan Product Dimensions 23\"L x 14\"W x 14\"H Item Weight 12 Pounds Package Contents Food warmer pan×1 Third-size tray ×3 Clear roll lid×1 Power cord×1 Stainless Steel Food Clip×1 Manual×1 Important Note Before using the electric chafing dish, kindly ensure that the unit is properly connected to a power source.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1_bc335951-17b3-4450-8702-ce9fe50cdbef.jpg?v=1764138304",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/2_9f7bdaeb-c710-4fe1-9bf2-11bc92e69e44.jpg?v=1764138304",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/3_eeb73113-c9e7-477b-bf31-287f4fb4fe5d.jpg?v=1764138304",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/4_5424987b-88d0-46b0-bff8-ca06dba260e5.jpg?v=1764138304",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/5_5426fe28-8802-496b-a46f-3a79dc204b96.jpg?v=1764138304",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/6_22ec8246-63c3-4186-b025-8cde8d0d97cd.jpg?v=1764138304",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/10_c57bffd7-2852-4804-9dbe-ed9eab503e3e.jpg?v=1764138304"
+      ],
+      "sku": "PHK_36BX5ADX",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-chafing-dish-set-stainless-steel-buffet-pis_00p9dn0s?variant=51238376898873",
+        "price": "113.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

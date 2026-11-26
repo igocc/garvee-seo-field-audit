@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/automotive/a-comprehensive-guide-to-auto-parts-online#webpage",
+      "url": "https://www.garvee.com/blogs/automotive/a-comprehensive-guide-to-auto-parts-online",
+      "name": "A Comprehensive Guide to Auto Parts Online",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/automotive/a-comprehensive-guide-to-auto-parts-online#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/automotive/a-comprehensive-guide-to-auto-parts-online#article",
+      "headline": "A Comprehensive Guide to Auto Parts Online",
+      "url": "https://www.garvee.com/blogs/automotive/a-comprehensive-guide-to-auto-parts-online",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/automotive/a-comprehensive-guide-to-auto-parts-online#webpage"
+      },
+      "datePublished": "2023-03-23T07:02:44Z",
+      "dateModified": "2026-11-05T03:20:18Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/businessman-driving-a-car-royalty-707646.jpg?v=1712984895"
+    }
+  ]
+}

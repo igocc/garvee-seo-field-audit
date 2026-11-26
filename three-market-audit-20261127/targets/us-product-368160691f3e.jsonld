@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-multi-function-camping-blanket-ultralight-pss-33v6f7eh#webpage",
+      "url": "https://www.garvee.com/products/garvee-multi-function-camping-blanket-ultralight-pss-33v6f7eh",
+      "name": "Garvee Multi-Function Camping Blanket - Ultralight Convertible Sleeping Bag & Warm Blanket 79x55 Inch Waterproof for Outdoor Camping, Hiking & Travel",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-multi-function-camping-blanket-ultralight-pss-33v6f7eh#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-multi-function-camping-blanket-ultralight-pss-33v6f7eh#product",
+      "name": "Garvee Multi-Function Camping Blanket - Ultralight Convertible Sleeping Bag & Warm Blanket 79x55 Inch Waterproof for Outdoor Camping, Hiking & Travel",
+      "url": "https://www.garvee.com/products/garvee-multi-function-camping-blanket-ultralight-pss-33v6f7eh",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-multi-function-camping-blanket-ultralight-pss-33v6f7eh#webpage"
+      },
+      "description": "/* High-Performance Camping Engine */ :root { --garvee-blue: #0a1931; --accent-blue: #0077b6; --spec-text: #a0b0c0; /* Strictly enforced: Blue-gray text for dark backgrounds */ } .camp-pro-v11 { max-width: 1100px; margin: 0 auto; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #333; line-height: 1.6; background-color: #fff; } /* 1. Universal Module Styles */ .aplus-module-v2 { margin-bottom: 30px; border-radius: 12px; overflow: hidden; } .aplus-module-v2 img { width: 100%; height: auto; display: block; } /* 2. Hero Labeling Style */ .section-label { padding: 40px 20px; background: var(--garvee-blue); color: #fff; text-align: center; border-bottom: 5px solid var(--accent-blue); } .section-label h2 { font-size: 28px; margin: 0; text-transform: uppercase; color: #fff !important; font-weight: 800; letter-spacing: 2px; } .section-label p { font-size: 16px; color: var(--spec-text); max-width: 800px; margin: 10px auto 0; font-weight: 300; } /* 3. Feature Highlights Grid */ .feature-grid { display: flex; flex-wrap: wrap; gap: 20px; padding: 40px 0; } .feature-card { flex: 1 1 300px; background: #f8f9fa; padding: 30px; border-radius: 12px; text-align: center; border: 1px solid #eee; transition: 0.3s; } .feature-card:hover { transform: translateY(-5px); border-color: var(--accent-blue); } .feature-card h3 { color: var(--garvee-blue); font-size: 18px; margin-bottom: 10px; font-weight: 700; text-transform: uppercase; } /* 4. Specifications - STRICT COMPLIANCE: #a0b0c0 TEXT */ .spec-card-dark { margin: 60px 0 30px; padding: 60px 40px; background: #000000; border-radius: 20px; border: 2px solid #1c3d6e; } .spec-card-dark h3 { color: #fff; text-align: center; margin-bottom: 40px; text-transform: uppercase; letter-spacing: 3px; font-weight: 800; } .spec-table { width: 100%; border-collapse: collapse; } .spec-table td { padding: 20px 15px; border-bottom: 1px solid #222; font-size: 15px; color: #a0b0c0 !important; } .spec-table td:first-child { font-weight: 600; width: 45%; text-transform: uppercase; font-size: 13px; letter-spacing: 1px; } .spec-table td:last-child { text-align: right; font-weight: 400; } .spec-table tr:last-child td { border-bottom: none; } /* 5. Insight Box */ .insight-box { margin-bottom: 60px; padding: 30px; background: #f4f7f9; border-left: 5px solid var(--garvee-blue); border-radius: 4px; } @media (max-width: 768px) { .spec-card-dark { padding: 40px 20px; } .section-label h2 { font-size: 22px; } } Elite All-Terrain Thermal Hub 3-in-1 Versatility | 1.54 lbs Ultralight Chassis | 380T Waterproof Shield. Precision-engineered for master-level warmth in car camping, hiking, and emergency sanctuary. 3-IN-1 ADAPTIVE CHASSIS Seamlessly converts from a cozy blanket to a full sleeping bag or flat mat. Respects your evolving needs in every wild environment. 380T WATERPROOF SHIELD Premium 380T nylon taffeta shell with insulated filling. Shields your sanctuary from moisture, dust, and coastal dampness. ULTRALIGHT COMPACT FORM Weighs only 1.54 lbs and packs into a master-level stuff sack. Humanized design for frictionless portage on any master-level hiking gear. Technical Specifications Brand Name GARVEE Model Type 3-in-1 Multi-Function Outdoor Hub Shell Material 380T Waterproof Nylon Taffeta Insulation Filling High-Performance Synthetic Fiber Unfolded Size 79\" L x 55\" W (Elite Space) Packed Weight 1.54 lbs (Clinical Precision) Maintenance Machine Washable (Gentle Cycle) Ideal For Backpacking, Car Camping, Emergency Use Outdoor Insight Deployment: For master-level thermal performance, shake the chassis after decompression to restore molecular loft. Maintenance: Machine wash cold on a clinical-gentle cycle. Safety Note: Always utilize the secure buckles during high-wind coastal use to maintain your thermal sanctuary.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpdppwcfnw.jpg?v=1775555698",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpckmhmkwh.jpg?v=1775555698",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmp6nx9y90a.jpg?v=1775555699",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpj2hofuw3.jpg?v=1775555699",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpc5nz1ib.jpg?v=1775555699",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpyng_f9si.jpg?v=1775555699",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpon0szi01.jpg?v=1775555698",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/shopify_2Fai_images_2Ftmpkblfhsbx.jpg?v=1775555698"
+      ],
+      "sku": "PSS_33V6F7EH",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-multi-function-camping-blanket-ultralight-pss-33v6f7eh?variant=52088390943033",
+        "price": "49.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

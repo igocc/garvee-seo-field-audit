@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/6-best-machine-washable-rug-types-you-need-to-know#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/6-best-machine-washable-rug-types-you-need-to-know",
+      "name": "Want A Cozier Space? 6 Best Machine Washable Rug Types You Need To Know",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/6-best-machine-washable-rug-types-you-need-to-know#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/6-best-machine-washable-rug-types-you-need-to-know#article",
+      "headline": "Want A Cozier Space? 6 Best Machine Washable Rug Types You Need To Know",
+      "url": "https://www.garvee.com/blogs/buying-guides/6-best-machine-washable-rug-types-you-need-to-know",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/6-best-machine-washable-rug-types-you-need-to-know#webpage"
+      },
+      "datePublished": "2025-09-01T05:11:17Z",
+      "dateModified": "2026-11-05T03:59:00Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/11_a014417a-61b2-4a64-9198-66fe7529e908.jpg?v=1759914409"
+    }
+  ]
+}

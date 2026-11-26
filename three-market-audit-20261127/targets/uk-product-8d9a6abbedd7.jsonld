@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-large-dog-crate-48inch-wooden-indoor-pho_34t45jcy#webpage",
+      "url": "https://garvee.co.uk/products/garvee-large-dog-crate-48inch-wooden-indoor-pho_34t45jcy",
+      "name": "Garvee 118cm Rustic Brown Wooden Dog Crate Side Table Heavy Duty Indoor Pet Kennel with Double Doors and Removable Tray",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-large-dog-crate-48inch-wooden-indoor-pho_34t45jcy#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-large-dog-crate-48inch-wooden-indoor-pho_34t45jcy#product",
+      "name": "Garvee 118cm Rustic Brown Wooden Dog Crate Side Table Heavy Duty Indoor Pet Kennel with Double Doors and Removable Tray",
+      "url": "https://garvee.co.uk/products/garvee-large-dog-crate-48inch-wooden-indoor-pho_34t45jcy",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-large-dog-crate-48inch-wooden-indoor-pho_34t45jcy#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* 图片样式 - 极致缩紧下间距 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* 板块间距极致缩紧 */ .garvee-product-section { margin-bottom: 20px; } /* 图片标题样式 */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* 标题样式 */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* 特性列表布局 */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; flex-direction: column; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; font-size: 0.95em; } /* Key Details 列表样式：极致收紧 */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 4px; line-height: 1.4; } /* 规格表格样式 */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 手机端优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Eliminate unsightly wire cages with a sophisticated furniture-style dog crate that seamlessly integrates into your interior decor. Premium Furniture-Style Dog Crate: Elegant Domestic Integration Transform your pet’s living space with the GARVEE Professional Furniture-Style Dog Crate. Meticulously engineered to serve as both a secure, cosy haven for large breeds and an elegant addition to your British home, this crate effortlessly doubles as a highly functional television console, side table, or buffet unit. By maximising your floor space without ever compromising on aesthetic appeal, it provides the ultimate architectural solution for passionate pet owners. Engineered for Safety and Practicality Heavy-Duty Architecture Combines a robust steel framework with premium particle board, utilising thickened metal bars to actively resist chewing and ensure structural integrity. Effortless Maintenance Equipped with a highly durable, slide-out plastic tray at the base to make daily cleaning and accidental spill management incredibly quick and hassle-free. Multi-Functional Tabletop Features a wide, reinforced upper surface capable of safely supporting up to 90.7 kg, perfect for displaying televisions, lamps, or domestic plants. The generously proportioned 121.9 cm internal space provides ample room for large breeds to stretch out and relax comfortably. Spacious Comfort for Large Breeds Your furry companion deserves the ultimate space to stretch and unwind. The expansive 121.9 cm (48.0 in) interior offers abundant room for large breeds such as German Shepherds, Golden Retrievers, or Labradors. Furthermore, the intelligent open-view steel grid design guarantees exceptional cross-ventilation whilst allowing your pet an unobstructed view of their surroundings, actively reducing separation anxiety and ensuring absolute comfort. Constructed with highly resilient, chew-resistant steel bars to provide an uncompromisingly safe environment for your companion. The highly versatile dual-entry design ensures effortless accessibility regardless of where the crate is positioned in your room. Secure Dual-Door Accessibility Flexibility is paramount when integrating pet furniture into your domestic layout. This premium crate features intuitively positioned doors on both the front and side panels, empowering you to place the unit in tight corners or against any wall without ever blocking the entry point. Every door is fitted with robust, secure latches designed specifically to outsmart clever escape artists and provide you with total peace of mind. Hygiene is prioritised with a seamless slide-out plastic tray designed to instantly catch loose fur, dirt, and spills. Key Details Meticulously designed to seamlessly blend with your contemporary British interior this elegant furniture-style dog crate completely eliminates the need for unsightly wire cages by doubling as a sophisticated television console or display table. Measuring an expansive 118 centimetres in internal length this highly spacious kennel provides a remarkably comfortable and secure environment for large breeds such as Golden Retrievers to stand turn around and rest effortlessly. The intelligently engineered dual-entry architecture features highly robust doors on both the front and side panels allowing you to position the crate in tight corners whilst ensuring your pet always maintains easy access. Promoting exceptional domestic hygiene the base incorporates a leak-proof plastic tray that slides out completely effortlessly to allow for rapid cleaning of collected fur dirt or accidental spills in mere seconds. Constructed from premium engineered wood and reinforced with thickened steel grid bars this heavy-duty enclosure safely withstands moderate chewing and scratching whilst the sturdy tabletop effortlessly supports up to 90.7 kilograms of decorative items. Specifications Brand GARVEE Product Type Furniture-Style Dog Crate Overall Dimensions (L x W x H) 118.5 x 78.0 x 82.5 cm (46.7 x 30.7 x 32.5 in) Internal Length 118.5 cm (46.5 in) Material Specification Premium Particle Board & Heavy-Duty Steel Maximum Tabletop Capacity 90.7 kg (200.0 lbs) Access Points 2 (Front Door & Side Door) Hygiene System Removable Slide-Out Plastic Tray Recommended Breeds Large Breeds (Golden Retriever, Labrador, Husky) Create a Cosy Corner for Your Best Friend Give your dog the expansive comfort they deserve without sacrificing your home's aesthetic appeal. The GARVEE Furniture-Style Dog Crate represents the perfect blend of structural durability, daily functionality, and domestic elegance. Upgrade your pet's living space today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81rAPW4JwpL.jpg?v=1761811601",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81KtHeSCyML.jpg?v=1761811601",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81si3bqQaeL.jpg?v=1761811601",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/814RW39YAsL.jpg?v=1761811601",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81-0y6JhRVL.jpg?v=1761811601",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81wi5E-xj-L.jpg?v=1761811601",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81w6u-BMuJL.jpg?v=1761811601",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81jj5W7qX1L.jpg?v=1761811601"
+      ],
+      "sku": "PHO_34T45JCY",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-large-dog-crate-48inch-wooden-indoor-pho_34t45jcy?variant=54804303970377",
+        "price": "161.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

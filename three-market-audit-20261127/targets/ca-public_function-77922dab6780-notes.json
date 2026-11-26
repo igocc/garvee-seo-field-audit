@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "url": "https://www.garvee.ca/cdn-cgi/l/email-protection",
+  "pending": [
+    "先修复首次HTTP状态，再定义该页面的业务Schema。"
+  ],
+  "source_sha256": "3761660c06c4fcb3cd905b57479b68549f322f4147760e5a6a5c7f258304d22b",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/products/garvee-big-green-egg-grill-table-pho-3444wrdy#webpage",
+      "url": "https://www.garvee.com/products/garvee-big-green-egg-grill-table-pho-3444wrdy",
+      "name": "Garvee Big Green Egg Grill Table, Heavy Duty Outdoor Grill Station Prep Table with Storage, Garbage Bag Holder, Hooks, Paper Towel Rack, Wheels for Big Green Egg Accessories, Black",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/products/garvee-big-green-egg-grill-table-pho-3444wrdy#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.com/products/garvee-big-green-egg-grill-table-pho-3444wrdy#product",
+      "name": "Garvee Big Green Egg Grill Table, Heavy Duty Outdoor Grill Station Prep Table with Storage, Garbage Bag Holder, Hooks, Paper Towel Rack, Wheels for Big Green Egg Accessories, Black",
+      "url": "https://www.garvee.com/products/garvee-big-green-egg-grill-table-pho-3444wrdy",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/products/garvee-big-green-egg-grill-table-pho-3444wrdy#webpage"
+      },
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17378562295822155.jpg?v=1746523685",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17378562369782639.jpg?v=1750845783",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17378562333377586.jpg?v=1750845783",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17378562351474759.jpg?v=1750845783",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17378562385259338.jpg?v=1750845783",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17378562403475701.jpg?v=1750845783",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17378562423757487.jpg?v=1750845783",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17378562314463849.jpg?v=1750845783",
+        "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/fe17378562274745932.jpg?v=1750845783"
+      ],
+      "sku": "PHO_3444WRDY",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.com/products/garvee-big-green-egg-grill-table-pho-3444wrdy?variant=50669014516025",
+        "price": "602.99",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}

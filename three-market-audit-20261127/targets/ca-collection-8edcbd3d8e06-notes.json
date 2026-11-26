@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "url": "https://www.garvee.ca/collections/all",
+  "pending": [
+    "先修复首次HTTP状态，再定义该页面的业务Schema。"
+  ],
+  "source_sha256": "71358ccf756098ee176e4d47f06e7fce4f39677756e7961d6cad4e83636eec6d",
+  "external_validation": {
+    "state": "not_independently_validated"
+  }
+}

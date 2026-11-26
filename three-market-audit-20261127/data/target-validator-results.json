@@ -1,0 +1,92 @@
+{
+  "results": [
+    {
+      "sample_id": "us-product-f455f7eae08c",
+      "market": "US",
+      "page_type": "product",
+      "url": "https://www.garvee.com/products/garvee-gift-card",
+      "target_sha256": "a4e099ffa399259ca3d0e482ab81e60733dcf2e2a06f8640481bb8f588145085",
+      "input_sha256": "912e9ddd4a4cd9103c1d15d852634be366bfc0b290e07d7d1bb3093986a38ca7",
+      "state": "service_error_no_validation_result",
+      "validator": "https://validator.schema.org/",
+      "mode": "official UI / code snippet",
+      "at": "2026-11-26T23:00:51.549Z",
+      "message": "验证您的标记时出现错误。",
+      "scope": "不是候选Schema语义错误的判定，也不是校验通过；未重放原HTML的405请求。",
+      "ui_evidence_sha256": "de8fbd9987368adb2a5324754f7872842a67cbb65cfac5e210c2db22ade734db"
+    },
+    {
+      "sample_id": "uk-article-ad67123d6821",
+      "market": "UK",
+      "page_type": "article",
+      "url": "https://garvee.co.uk/blogs/buying-guides/gazebo-vs-canopy",
+      "target_sha256": "3b1f9fb28313c2a32d1ff4870abcaffd8cd28ddc563b8bb97355f71bd37e06bd",
+      "input_sha256": "584cf7ba8b2e39920e5834d91ab12f8673cad9bffdaa848315f1e55d73231518",
+      "state": "not_attempted_after_service_error",
+      "validator": "https://validator.schema.org/",
+      "mode": "official UI / code snippet",
+      "at": null,
+      "message": "首份目标稿未取得有效结果后停止。",
+      "scope": "不是候选Schema语义错误的判定，也不是校验通过；未重放原HTML的405请求。"
+    },
+    {
+      "sample_id": "ca-collection-d98fd2037ffa",
+      "market": "CA",
+      "page_type": "collection",
+      "url": "https://www.garvee.ca/collections/automotive",
+      "target_sha256": "a3ad08552d2dc042691fed38ab2a6589b3a0b09bd3933ab20f1917b85d590468",
+      "input_sha256": "dc88cc9e5948ae2bd2d726d712b26d6069003768fcc9c22635ca431dcb8c13f1",
+      "state": "not_attempted_after_service_error",
+      "validator": "https://validator.schema.org/",
+      "mode": "official UI / code snippet",
+      "at": null,
+      "message": "首份目标稿未取得有效结果后停止。",
+      "scope": "不是候选Schema语义错误的判定，也不是校验通过；未重放原HTML的405请求。"
+    },
+    {
+      "sample_id": "us-content-04c1f3fb4116",
+      "market": "US",
+      "page_type": "content",
+      "url": "https://www.garvee.com/pages/about-garvee",
+      "target_sha256": "78d5d270b9bfc06a67c51616af7ea8410f433515f5131acc90a117514f801103",
+      "input_sha256": "9a5c82d7367ab69e2c3f45d884e48d17cc5c2fe7d533fbfc93c7520de3960be6",
+      "state": "not_attempted_after_service_error",
+      "validator": "https://validator.schema.org/",
+      "mode": "official UI / code snippet",
+      "at": null,
+      "message": "首份目标稿未取得有效结果后停止。",
+      "scope": "不是候选Schema语义错误的判定，也不是校验通过；未重放原HTML的405请求。"
+    },
+    {
+      "sample_id": "uk-support-386c22f67273",
+      "market": "UK",
+      "page_type": "support",
+      "url": "https://garvee.co.uk/pages/contact-us",
+      "target_sha256": "90ebde46cd359ee27ccf7ec551414f78618399dfa949f2a47222077296b6349a",
+      "input_sha256": "78a2c442344f730e1e8f4010e0772240a86b6720fe9a6ef33f7ded8c9dda940d",
+      "state": "not_attempted_after_service_error",
+      "validator": "https://validator.schema.org/",
+      "mode": "official UI / code snippet",
+      "at": null,
+      "message": "首份目标稿未取得有效结果后停止。",
+      "scope": "不是候选Schema语义错误的判定，也不是校验通过；未重放原HTML的405请求。"
+    },
+    {
+      "sample_id": "ca-search-6fd8eece7191",
+      "market": "CA",
+      "page_type": "search",
+      "url": "https://www.garvee.ca/search",
+      "target_sha256": "ee5a5787e5fd6023bcefd91e34ff1c3802762a3af469fbd99b5e317a05c86d7b",
+      "input_sha256": "312ed991c26d3ad93ab14fd0ba9db3b37c486b5c0fe2a97519efcfb74d411c2a",
+      "state": "not_attempted_after_service_error",
+      "validator": "https://validator.schema.org/",
+      "mode": "official UI / code snippet",
+      "at": null,
+      "message": "首份目标稿未取得有效结果后停止。",
+      "scope": "不是候选Schema语义错误的判定，也不是校验通过；未重放原HTML的405请求。"
+    }
+  ],
+  "successful": 0,
+  "attempted": 1,
+  "planned": 6
+}

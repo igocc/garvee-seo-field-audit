@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.ca/#website",
+      "url": "https://www.garvee.ca/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.ca/products/garvee-stainless-steel-shed-ramp-29x24-anti-slip-lawn-atv-pls_33auwjj33#webpage",
+      "url": "https://www.garvee.ca/products/garvee-stainless-steel-shed-ramp-29x24-anti-slip-lawn-atv-pls_33auwjj33",
+      "name": "Garvee 750lbs Heavy-Duty Stainless Steel Shed Ramp, Anti-Slip Punch Ramp for Lawn Mower, ATV, 29\" x 24\", Silver",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.ca/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.ca/products/garvee-stainless-steel-shed-ramp-29x24-anti-slip-lawn-atv-pls_33auwjj33#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.garvee.ca/products/garvee-stainless-steel-shed-ramp-29x24-anti-slip-lawn-atv-pls_33auwjj33#product",
+      "name": "Garvee 750lbs Heavy-Duty Stainless Steel Shed Ramp, Anti-Slip Punch Ramp for Lawn Mower, ATV, 29\" x 24\", Silver",
+      "url": "https://www.garvee.ca/products/garvee-stainless-steel-shed-ramp-29x24-anti-slip-lawn-atv-pls_33auwjj33",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.ca/products/garvee-stainless-steel-shed-ramp-29x24-anti-slip-lawn-atv-pls_33auwjj33#webpage"
+      },
+      "description": "24-inch extra-wide stable platform: The stainless steel trailer ramps expanded platform accommodates wide tires on various equipment and fits different vehicle sizes, eliminating loading/unloading balance issues for smooth transitions in/out of storage areas. Superior Load Capacity: Reinforced stainless steel ramps construction supports up to 750 lbs, effortlessly handling heavy equipment like ATVs, lawn mowers, and garden carts. Rust-resistant material ensures year-round outdoor use, protecting equipment even with frequent loading and unloading. Slip-Resistant Performance: The shed ramp anti-slip surface delivers strong traction, securely gripping tires and soles in rainy or muddy conditions to prevent equipment slippage, minimizing loading/unloading accidents during hazardous weather. 12.7° Gentle Incline for Effortless Movement: Ramps for lawn mower bridges gaps up to 6.5 inches high. The gradual slope eliminates the need for heavy lifting or jarring impacts, allowing heavy equipment to pass with ease. Portable and versatile: Pre-drilled handles + modular design enable assembly/disassembly in minutes. Compact and lightweight for easy transport, rapidly deployable in sheds, garages, yards, and more.",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/615DaxHYRnL.jpg?v=1771998275",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81l0Ys50HML.jpg?v=1771998280",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81mQ_Di9bcL.jpg?v=1771998275",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/71TuZPH3GeL.jpg?v=1771998275",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81JcdxNYmnL.jpg?v=1771998276",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81njnQk1xeL.jpg?v=1771998275",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81ejZrX_sKL.jpg?v=1771998275",
+        "https://cdn.shopify.com/s/files/1/0966/1825/0528/files/81cKP-UXdrL.jpg?v=1771998275"
+      ],
+      "sku": "PLS_33AUWJ33",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.garvee.ca/products/garvee-stainless-steel-shed-ramp-29x24-anti-slip-lawn-atv-pls_33auwjj33?variant=51265083474208",
+        "price": "141.99",
+        "priceCurrency": "CAD"
+      }
+    }
+  ]
+}

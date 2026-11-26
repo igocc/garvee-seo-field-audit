@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/buying-guides/kitchen-cart-size-guide#webpage",
+      "url": "https://www.garvee.com/blogs/buying-guides/kitchen-cart-size-guide",
+      "name": "Kitchen Cart Size Guide: Width, Depth, Height & Clearance",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/kitchen-cart-size-guide#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/buying-guides/kitchen-cart-size-guide#article",
+      "headline": "Kitchen Cart Size Guide: Width, Depth, Height & Clearance",
+      "url": "https://www.garvee.com/blogs/buying-guides/kitchen-cart-size-guide",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/buying-guides/kitchen-cart-size-guide#webpage"
+      },
+      "datePublished": "2026-11-06T01:39:26Z",
+      "dateModified": "2026-11-25T05:21:15Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Kitchen_Cart_Size_Guide.png?v=1793929168"
+    }
+  ]
+}

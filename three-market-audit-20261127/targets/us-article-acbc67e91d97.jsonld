@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/trending-now/complete-summer-camping-guide#webpage",
+      "url": "https://www.garvee.com/blogs/trending-now/complete-summer-camping-guide",
+      "name": "Complete Summer Camping Guide: How To Stay Comfortable In Hot And Changing Weather",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/trending-now/complete-summer-camping-guide#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/trending-now/complete-summer-camping-guide#article",
+      "headline": "Complete Summer Camping Guide: How To Stay Comfortable In Hot And Changing Weather",
+      "url": "https://www.garvee.com/blogs/trending-now/complete-summer-camping-guide",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/trending-now/complete-summer-camping-guide#webpage"
+      },
+      "datePublished": "2026-08-13T07:56:26Z",
+      "dateModified": "2026-11-05T04:00:51Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-08-13T150135.501_3d4828a3-8ad1-4b3e-8bf7-06b0cc7a4895.jpg?v=1788428173"
+    }
+  ]
+}

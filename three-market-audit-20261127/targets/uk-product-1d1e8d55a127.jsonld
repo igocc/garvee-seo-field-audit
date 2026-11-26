@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-chicken-nesting-box-6hole-galvanized-steel-coop-green-pho_167au1bf#webpage",
+      "url": "https://garvee.co.uk/products/garvee-chicken-nesting-box-6hole-galvanized-steel-coop-green-pho_167au1bf",
+      "name": "Garvee 6-Hole Galvanised Steel Chicken Nesting Box – Poultry Laying Nest with Egg Collection Tray, Perch Rod & Training Eggs for Coops",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-chicken-nesting-box-6hole-galvanized-steel-coop-green-pho_167au1bf#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-chicken-nesting-box-6hole-galvanized-steel-coop-green-pho_167au1bf#product",
+      "name": "Garvee 6-Hole Galvanised Steel Chicken Nesting Box – Poultry Laying Nest with Egg Collection Tray, Perch Rod & Training Eggs for Coops",
+      "url": "https://garvee.co.uk/products/garvee-chicken-nesting-box-6hole-galvanized-steel-coop-green-pho_167au1bf",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-chicken-nesting-box-6hole-galvanized-steel-coop-green-pho_167au1bf#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; color: #333; line-height: 1.6; } /* Image Styles */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 5px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 5px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 5px; background-color: #f9f9f9; padding: 5px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Provide a secure and private egg-laying environment with a durable 6-hole green nesting box. Professional 6-Hole Galvanised Steel Nesting Box for Poultry Ensure the health and productivity of your flock with the GARVEE 6-Hole Chicken Nesting Box. Expertly designed for small to medium-sized coops, this nesting house provides six individual compartments where your hens can lay eggs in privacy and comfort. Measuring 76 x 43 x 17 cm, this robust metal unit helps keep eggs clean and organised, making it an essential upgrade for any serious poultry keeper. Durable Construction & Hygienic Design Galvanised Steel Constructed from high-tensile galvanised steel that is resistant to rust, pecking, and the elements, ensuring years of dependable use. Sloped Roof Features a smart sloped roof that prevents chickens from roosting on top, significantly reducing the build-up of waste on the box. Swing-up Perches Equipped with convenient perches that can be flipped up to prevent hens from sleeping in the nesting boxes overnight. The smooth metal surface and removable components ensure quick and thorough cleaning for better hygiene. Reliable Egg Collection & Maintenance This chicken nesting box is more than just a place for eggs; it is a maintenance-free solution for professional poultry management. Unlike wooden nesting boxes that can rot, harbour mites, or absorb moisture, the galvanised steel frame is built to remain clean and safe. Its vibrant Green finish adds a professional aesthetic to your coop while performing a vital role in protecting your eggs and maintaining an organised environment for your poultry farm. Achieve an organised and efficient egg-laying routine with a secure, swing-up perch system in Green. Details Provides six individual nesting compartments to encourage natural laying and increase egg production for multiple hens. Expertly crafted from heavy-duty galvanised steel for superior durability and resistance to rust in outdoor environments. Sloped roof design prevents roosting on top to ensure a cleaner and more hygienic coop for your poultry. Includes foldable swing-up perches to keep hens out at night and ensure nesting material stays fresh and dry. Vibrant Green finish and compact 76 x 43 x 17 cm size offer a professional and efficient solution for any chicken coop setup. Specifications Brand GARVEE Type Chicken Nesting Box / Poultry House Dimensions 76 x 43 x 17 cm Number of Holes 6 Holes Material Galvanised Steel Colour Green Features Sloped Roof, Swing-up Perches, Rust-Resistant Improve Your Egg Production Today Don't settle for unorganised egg laying. The GARVEE 6-Hole Nesting Box is the reliable, durable, and clean choice for every poultry enthusiast. Built to withstand the daily needs of your flock and keep eggs in top condition, it is the ultimate upgrade for your farm. Order yours today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/91F9rnnqdjL.jpg?v=1776912422",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/91D2Nwh1AcL.jpg?v=1776912748",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/91w-v7Op2hL.jpg?v=1776913077",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71Oi0smeI_L_ce8cbd82-c810-44cd-99f4-412f434523cb.jpg?v=1776913497",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71ErpDc-FNL.jpg?v=1776913770",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81kurDzFw7L.jpg?v=1776914094"
+      ],
+      "sku": "PHO_167AU1BF",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-chicken-nesting-box-6hole-galvanized-steel-coop-green-pho_167au1bf?variant=55361661370441",
+        "price": "76.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

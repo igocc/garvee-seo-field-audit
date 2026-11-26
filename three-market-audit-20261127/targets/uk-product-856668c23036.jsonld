@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-hydraulic-jack-10t-portable-automotive-pls_3375pfk3#webpage",
+      "url": "https://garvee.co.uk/products/garvee-hydraulic-jack-10t-portable-automotive-pls_3375pfk3",
+      "name": "Garvee 10 Ton Hydraulic Jack Kit with 4.6 ft Oil Hose Portable Hydraulic Jack for Automotive Garage Farm Heavy Equipment Mechanic",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-hydraulic-jack-10t-portable-automotive-pls_3375pfk3#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-hydraulic-jack-10t-portable-automotive-pls_3375pfk3#product",
+      "name": "Garvee 10 Ton Hydraulic Jack Kit with 4.6 ft Oil Hose Portable Hydraulic Jack for Automotive Garage Farm Heavy Equipment Mechanic",
+      "url": "https://garvee.co.uk/products/garvee-hydraulic-jack-10t-portable-automotive-pls_3375pfk3",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-hydraulic-jack-10t-portable-automotive-pls_3375pfk3#webpage"
+      },
+      "description": "/* Global Container Styles */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 15px; color: #333; line-height: 1.5; } /* Image Styles - Tightened Spacing */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 8px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } /* Section Spacing Tightened */ .garvee-product-section { margin-bottom: 20px; } /* Image Caption Styles */ .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 12px; color: #666; display: block; margin-top: 0; font-size: 0.9em; } /* Heading Styles */ .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 6px; margin-top: 12px; margin-bottom: 8px; } /* Feature List Flexbox */ .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: -15px; } .garvee-feature-item { flex-basis: calc(33.333% - 15px); margin-bottom: 15px; background-color: #f9f9f9; padding: 12px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; flex-direction: column; } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; margin-bottom: 6px; font-size: 1.1em; } .garvee-feature-item p { margin: 0; font-size: 0.95em; } /* Key Details List Styling - Tightened Spacing */ .garvee-compact-list { padding-left: 20px; margin-top: 5px; margin-bottom: 15px; } .garvee-compact-list li { margin-bottom: 4px; line-height: 1.4; } /* Table Styles */ .garvee-specifications { border-collapse: collapse; width: 100%; margin-top: 5px; } .garvee-specifications td { border: 1px solid #ddd; padding: 8px 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* Mobile Optimization */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } .garvee-product-description { padding-top: 0px !important; margin-top: -10px; padding-left: 10px; padding-right: 10px; } } Professional-grade hydraulic power for precision vehicle bodywork and industrial frame realignment in a high-visibility red finish. 10-Ton Industrial Hydraulic Porta Power Kit - Professional Red The GARVEE 10-Ton Hydraulic Porta Power Jack is the definitive tool for motor professionals and serious workshop enthusiasts across Britain. Engineered for heavy lifting, pushing, bending, and straightening, this kit provides the raw force required to accurately realign vehicle chassis and industrial equipment. With its leak-proof pump design and vibrant red industrial finish, it delivers reliable high-pressure performance exactly where you need it most for professional-standard panel beating. Precision Engineered for Heavy Loading High Output Force Delivers massive hydraulic pressure that allows for effortless chassis straightening and machinery positioning with millimetre-perfect precision. Extended 2.0 m Reach The extra-long 2.0-metre (6.6-ft) high-pressure hose provides a significant safety margin and improved accessibility in cramped engine bays. Safety Overload Valve Includes an integrated safety bypass valve that automatically prevents the pump from exceeding its capacity, protecting the operator and tool. Reinforced red steel construction with industrial-grade corrosion protection for long-term workshop reliability. Effortless Repair & Industrial Durability Built to withstand the rigorous daily demands of a professional British workshop, this kit features high-carbon forged steel components that resist warping under extreme pressure. The intuitive quick-connect system allows for the rapid assembly of red extension tubes and rams, while the durable rust-resistant finish ensures long-term structural reliability. Whether you are straightening a modern vehicle chassis or lifting heavy agricultural machinery, GARVEE provides the robust foundation your repair projects deserve. Straighten, bend, and lift with absolute confidence and professional red hydraulic control. Key Details Provides a massive hydraulic output of exactly 10,160 kg (10.0 tons), making vehicle chassis realignment and industrial lifting significantly more efficient than standard light-duty jacks. Manufactured from reinforced high-carbon forged steel with a vibrant red industrial coating to withstand over seven years of heavy workshop use without structural failure or warping. Incorporates an extra-long 2.0-metre (6.6-ft) high-pressure hose that allows the operator to maintain a safe working distance during critical high-load operations in the garage. Supplied as a comprehensive attachment suite including interchangeable red extension tubes and spreader rams that empower you to tackle complex pushing and pulling tasks from any angle. Housed within a heavy-duty portable storage case that keeps every professional red component organised and secure for rapid transport between garage bays or diverse industrial work sites. Specifications Brand GARVEE Product Type Hydraulic Porta Power Kit Load Capacity 10,160 kg (10.0 tons) Colour Industrial Red Hose Length 2.0 m (6.6 ft) Construction Material High-Carbon Forged Steel Primary Application Bodywork Repair, Construction, Industrial Lifting Start Your Professional Repair Today When your bodywork or industrial job demands uncompromising force, the GARVEE 10-Ton Hydraulic Porta Power Kit in Professional Red is ready to deliver. Its combination of advanced safety features, durable red steel construction, and versatile attachments makes it an essential investment for any professional workshop. Order your set today and realign with confidence!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/710x6GgdzjL.jpg?v=1768790866",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81NQj6sL9zL_004fc385-6ac0-4169-879c-6701e401c7fb.jpg?v=1768790866",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/81xJgJxZPmL.jpg?v=1768790866",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71nz4t6HskL.jpg?v=1768790866",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71Q9OKhB0EL_65488109-91c5-4133-9648-9c2b28dd419b.jpg?v=1768790866",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/71oldvWRCRL.jpg?v=1768790866",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/710lAQwFMnL_021915dc-ed5c-453a-ad55-37ce16b0f6b4.jpg?v=1768790866"
+      ],
+      "sku": "PLS_3375PFK3",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-hydraulic-jack-10t-portable-automotive-pls_3375pfk3?variant=55441130815561",
+        "price": "112.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

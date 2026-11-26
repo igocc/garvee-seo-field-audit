@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://garvee.co.uk/#website",
+      "url": "https://garvee.co.uk/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://garvee.co.uk/products/garvee-chafing-dish-5qt-stainless-steel-buffet-phk_34djcss4#webpage",
+      "url": "https://garvee.co.uk/products/garvee-chafing-dish-5qt-stainless-steel-buffet-phk_34djcss4",
+      "name": "Garvee 6 Pack 4.7L Stainless Steel Chafing Dishes with Lid for Buffet Parties Weddings Events Silver",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://garvee.co.uk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://garvee.co.uk/products/garvee-chafing-dish-5qt-stainless-steel-buffet-phk_34djcss4#product"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://garvee.co.uk/products/garvee-chafing-dish-5qt-stainless-steel-buffet-phk_34djcss4#product",
+      "name": "Garvee 6 Pack 4.7L Stainless Steel Chafing Dishes with Lid for Buffet Parties Weddings Events Silver",
+      "url": "https://garvee.co.uk/products/garvee-chafing-dish-5qt-stainless-steel-buffet-phk_34djcss4",
+      "mainEntityOfPage": {
+        "@id": "https://garvee.co.uk/products/garvee-chafing-dish-5qt-stainless-steel-buffet-phk_34djcss4#webpage"
+      },
+      "description": "/* 全局容器样式 */ .garvee-product-description { font-family: Arial, sans-serif; max-width: 100%; margin: 0 auto; padding: 20px; /* 电脑端保持舒适的留白 */ color: #333; line-height: 1.6; } /* 🔥 核心修改：图片自动圆角，无需改链接 */ .garvee-product-description img { width: 100%; max-width: 970px; margin: 0 auto 20px; display: block; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); height: auto; } .garvee-product-section { margin-bottom: 40px; } .garvee-image-caption { text-align: center; font-style: italic; margin-bottom: 20px; color: #666; display: block; } .garvee-product-description h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-top: 30px; } .garvee-feature-list { display: flex; flex-wrap: wrap; justify-content: space-between; } .garvee-feature-item { flex-basis: calc(33.333% - 20px); margin-bottom: 30px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } .garvee-feature-item h3 { color: #2980b9; margin-top: 0; } .garvee-specifications { border-collapse: collapse; width: 100%; } .garvee-specifications td { border: 1px solid #ddd; padding: 12px; } .garvee-specifications tr:nth-child(even) { background-color: #f2f2f2; } /* 📱 手机端专属优化 */ @media (max-width: 768px) { .garvee-feature-item { flex-basis: 100%; } /* 🔥 修复大间隙问题 */ .garvee-product-description { padding-top: 0px !important; /* 强制去掉顶部内边距 */ margin-top: -10px; /*稍微往上提一点，抵消主题自带的间距 */ padding-left: 10px; /* 手机左右留白改小一点，视野更大 */ padding-right: 10px; } /* 手机端图片下方的间距也稍微收紧一点 */ .garvee-product-image { margin-bottom: 15px; } } Maintain perfect serving temperatures for your buffet guests with elegance. Commercial Chafing Dish 4.7L Stainless Steel Buffet Food Warmer Elevate your catering presentation with the Garvee Commercial Chafing Dish. Featuring a generous 4.7 Litre food pan, this warmer is the professional solution for keeping hot dishes at optimal serving temperatures throughout any event. Constructed from mirror-finish, food-grade stainless steel, this chafing dish is not only durable and hygienic but also adds a touch of sophistication to buffets, banquets, and parties. Design Excellence for Professional Events Superior Food-Grade Stainless Steel Built with robust stainless steel that resists rust, corrosion, and is easy to clean, ensuring the highest standards of food hygiene and lasting brilliance. Complete Thermal System Designed with a tiered system—including the outer water pan and inner food pan—to efficiently and safely transfer heat from the fuel holder, maintaining consistent temperature without drying out the food. Convenient Lid Management The roll-top or integrated lid stand allows the cover to be held upright while guests are serving themselves, promoting hygiene and preventing drips onto the table. A complete, multi-part system for optimal heat retention and serving. Effortless Setup and Maintenance This chafing dish is designed for quick assembly and breakdown, a crucial feature for caterers and event planners. The smooth stainless steel finish is non-porous and easy to wipe down, significantly simplifying post-event cleaning. Whether you need a single unit or a multi-set configuration (2, 4, or 6 pieces), this reliable design is your foundation for successful catering. Perfect for wedding buffets, corporate events, and large family gatherings. Details The integrated fuel holder system ensures a steady, controlled temperature, keeping your culinary creations deliciously warm without drying them out. It's the perfect way to present hot food consistently throughout any event, from a small family gathering to a grand banquet. Crafted from high-grade, food-safe stainless steel, this elegant buffet warmer boasts a dazzling, mirror-polished finish that adds a touch of sophistication to any table setting. Not only is it aesthetically pleasing, but it also offers exceptional durability and rust resistance for years of reliable service. Featuring a substantial 4.7-litre capacity, this round chafing dish is ideal for serving large portions of your main courses, sides, or desserts. Spend less time refilling and more time enjoying your guests. Designed with a robust, wide base and secure handles, the unit provides superior stability, minimising the risk of spills or accidents in a busy serving environment. You can place your trust in its reliable and safe performance. The thoughtful design incorporates smooth surfaces and removable components, making post-event cleanup surprisingly simple. The stainless steel insert is dishwasher-safe, allowing you to quickly dismantle, wash, and store the unit with minimal effort. Specifications Brand Garvee Type Commercial Chafing Dish / Buffet Warmer Capacity (Food Pan) 4.7 Litres Construction Material Food-Grade Stainless Steel Heating Method Chafing Fuel Can (Sterno) Key Feature Tiered System, Integrated Lid Holder Ideal Use Catering, Banquets, Events, Buffet Service Catering Success: Reliable Presentation Ensure your guests enjoy every dish at the perfect temperature. The GARVEE Chafing Dish provides the reliable performance and elegant presentation your professional catering demands. Order your required set size today!",
+      "image": [
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Garvee_4_7_L_Edelstahl_Chafing_Dish_Set_6-teilig_Speisenwarmer_fur_Catering_Buffets.jpg?v=1781574567",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Garvee4_7LEdelstahlChafingDishSet_2-teilig_SpeisenwarmerfurCatering_Buffets_5_97955f5c-7b28-4827-9a44-e4f8efd9f199.jpg?v=1768369465",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Garvee4_7LEdelstahlChafingDishSet_2-teilig_SpeisenwarmerfurCatering_Buffets_7_cb5e94ad-6191-4449-99df-149acc044977.jpg?v=1768369465",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Garvee4_7LEdelstahlChafingDishSet_2-teilig_SpeisenwarmerfurCatering_Buffets_4_e56a4e26-115d-455d-ab1c-c766d0eaddff.jpg?v=1768369465",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Garvee4_7LEdelstahlChafingDishSet_2-teilig_SpeisenwarmerfurCatering_Buffets_2_011d76f3-cf59-483a-8115-f368ab7fe743.jpg?v=1768369465",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Garvee4_7LEdelstahlChafingDishSet_2-teilig_SpeisenwarmerfurCatering_Buffets_6_d91a73a0-7b31-4941-8481-3a5d6cceb90d.jpg?v=1768369465",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Garvee4_7LEdelstahlChafingDishSet_2-teilig_SpeisenwarmerfurCatering_Buffets_3_031fe600-b591-4ad7-b8a9-126899ba4e2f.jpg?v=1768369465",
+        "https://cdn.shopify.com/s/files/1/0956/1125/6905/files/Garvee4_7LEdelstahlChafingDishSet_2-teilig_SpeisenwarmerfurCatering_Buffets_1_43b66a9a-40bf-4132-8543-7b0b8f59526f.jpg?v=1768369465"
+      ],
+      "sku": "PHK_34DJCSS4",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://garvee.co.uk/products/garvee-chafing-dish-5qt-stainless-steel-buffet-phk_34djcss4?variant=54804310458441",
+        "price": "128.99",
+        "priceCurrency": "GBP"
+      }
+    }
+  ]
+}

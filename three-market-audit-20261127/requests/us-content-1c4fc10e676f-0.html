@@ -1,0 +1,563 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>GARVEE Newsroom — November Preview · US | GARVEE 抽样审计</title><link rel="stylesheet" href="../report.css"><script defer src="../filters.js"></script></head><body><a class="skip" href="#main">跳到正文</a><header><nav aria-label="审计报告"><a href="../index.html">三站报告</a><a href="../states.html">参数与请求</a><a href="../footer.html">首页页脚</a><a href="../method.html">方法与边界</a><a href="../rules.html">规则与验证</a></nav></header><main id="main"><h1>GARVEE Newsroom — November Preview · US</h1><p class="eyebrow">US / 内容页</p><div class="request-summary"><a href="https://www.garvee.com/pages/news-room">https://www.garvee.com/pages/news-room</a><p>HTTP 200 · 文档响应 329272 字节 · 2026-11-26T18:02:32.513889+00:00</p><p class="source-id">原始文档 SHA-256：17f143e927900495e53ff440efcde5e87cbabe6e0a67206ec29ee7a2bac43b36</p></div><details class="section" open><summary>取证层与校验状态</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="该请求的证据层"><table><caption>该请求的证据层</caption><thead><tr><th scope="col">层级</th><th scope="col">已取得的证据</th></tr></thead><tbody><tr><th scope="row">E0 HTTP / 完整初始字节</th><td>已归档并核对哈希</td></tr><tr><th scope="row">E1 普通 HTML</th><td>已解析，排除脚本、模板、标题等元数据后的正文单列</td></tr><tr><th scope="row">E2 JSON-LD / 其他内嵌数据</th><td>0 个原生JSON-LD块；其他内嵌脚本有位置摘要，未一律视为可见正文</td></tr><tr><th scope="row">E3 禁用脚本 DOM</th><td>已归档 · 2026-11-26T21:31:36.593Z · load</td></tr><tr><th scope="row">E4 启用脚本 DOM</th><td>已归档 · 2026-11-26T21:31:38.023Z · load</td></tr><tr><th scope="row">E5 交互后状态</th><td>未有该精确URL状态的独立回执</td></tr></tbody></table></div><p>DOMContentLoaded 快照不保证全部异步模块已经稳定；交互与平台展示另核。</p><p>Schema.org 官方：本请求尚无成功校验回执；批次在 HTTP 405 后停止。</p></div></details><details class="section"><summary>浏览器快照逐次记录（同URL的交互不合并）</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="快照与交互证据"><table><caption>快照与交互证据</caption><thead><tr><th scope="col">层级 / 时间</th><th scope="col">观察条件或交互</th><th scope="col">DOM哈希</th></tr></thead><tbody><tr><th scope="row">E3<br>2026-11-26T21:31:36.593Z</th><td>load</td><td><pre>8243154a822c3e0269345c252ad5183b6b4d418c121991e903b572bdd6ec3df6</pre></td></tr><tr><th scope="row">E4<br>2026-11-26T21:31:38.023Z</th><td>load</td><td><pre>2b53fa78d37f30195f6b21eda4f984a613ef28e34e9a476ecbd8f53950937541</pre></td></tr></tbody></table></div></div></details><details class="section"><summary>HTML与Open Graph的限定范围判定</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="每条结论须连同范围阅读"><table><caption>每条结论须连同范围阅读</caption><thead><tr><th scope="col">规则 / 状态</th><th scope="col">当前值与节点</th><th scope="col">判定范围与依据</th></tr></thead><tbody><tr><th scope="row">og.core.og:title<p>正确</p></th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE Newsroom — November Preview&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[9]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.core.og:type<p>正确</p></th><td><pre>[
+  {
+    &quot;value&quot;: &quot;website&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[11]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.core.og:image<p>错误</p></th><td><pre>[]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr><tr><th scope="row">og.core.og:url<p>错误</p></th><td><pre>[]</pre></td><td>已使用Open Graph的页面应包含四个基础必需字段；这里只判字段存在且非空，不判值的业务真实性、预览效果或搜索排名。<p><a href="https://ogp.me/">原始规范</a></p></td></tr></tbody></table></div></div></details><details class="section"><summary>禁用与启用脚本的DOM对照</summary><div class="section-body"><p>初始HTML与序列化DOM的有限结构对照；不包含全部iframe与Shadow DOM内部。不证明可见性、稳定水合、索引、卡片数量或因果。不同时间响应、A/B及已有cookie可能影响内容。</p><pre>{
+  &quot;market&quot;: &quot;US&quot;,
+  &quot;sample_id&quot;: &quot;us-content-1c4fc10e676f&quot;,
+  &quot;url&quot;: &quot;https://www.garvee.com/pages/news-room&quot;,
+  &quot;page_type&quot;: &quot;content&quot;,
+  &quot;initial_http&quot;: {
+    &quot;at&quot;: &quot;2026-11-26T18:02:32.513889+00:00&quot;,
+    &quot;sha256&quot;: &quot;17f143e927900495e53ff440efcde5e87cbabe6e0a67206ec29ee7a2bac43b36&quot;,
+    &quot;requested_url&quot;: &quot;https://www.garvee.com/pages/news-room&quot;,
+    &quot;final_url&quot;: &quot;https://www.garvee.com/pages/news-room&quot;,
+    &quot;ready&quot;: null,
+    &quot;lifecycle&quot;: &quot;complete_initial_HTTP_bytes&quot;,
+    &quot;viewport&quot;: null,
+    &quot;main_elements&quot;: 1,
+    &quot;title&quot;: [
+      &quot;GARVEE Newsroom — November Preview&quot;
+    ],
+    &quot;h1&quot;: [
+      &quot;G Stands for Better.&quot;
+    ],
+    &quot;canonical&quot;: [],
+    &quot;main_or_document_product_hrefs&quot;: [],
+    &quot;images&quot;: 21,
+    &quot;images_with_nonempty_src_or_srcset&quot;: 21,
+    &quot;images_with_detected_deferred_attributes&quot;: 0,
+    &quot;images_with_detected_script_only_source&quot;: 0,
+    &quot;image_scope&quot;: &quot;仅核对非空属性和列明的常见延迟属性；src可能仍为占位图，不证明图片加载、可见或已提供真实主图。&quot;,
+    &quot;schema_type_instances&quot;: {},
+    &quot;invalid_jsonld_blocks&quot;: 0,
+    &quot;invalid_type_values&quot;: 0,
+    &quot;iframe_count&quot;: 0,
+    &quot;extraction_scope&quot;: &quot;有main时取第一个main的链接和图片，否则取全文件；排除template，E4另排除noscript。E1/E3中noscript仍可能参与计数。&quot;
+  },
+  &quot;layers&quot;: {
+    &quot;E3&quot;: {
+      &quot;at&quot;: &quot;2026-11-26T21:31:36.593Z&quot;,
+      &quot;sha256&quot;: &quot;8243154a822c3e0269345c252ad5183b6b4d418c121991e903b572bdd6ec3df6&quot;,
+      &quot;requested_url&quot;: &quot;https://www.garvee.com/pages/news-room&quot;,
+      &quot;final_url&quot;: &quot;https://www.garvee.com/pages/news-room&quot;,
+      &quot;ready&quot;: &quot;complete&quot;,
+      &quot;lifecycle&quot;: &quot;load&quot;,
+      &quot;viewport&quot;: {
+        &quot;width&quot;: 1900,
+        &quot;height&quot;: 845,
+        &quot;dpr&quot;: 1
+      },
+      &quot;main_elements&quot;: 1,
+      &quot;title&quot;: [
+        &quot;GARVEE Newsroom — November Preview&quot;
+      ],
+      &quot;h1&quot;: [
+        &quot;G Stands for Better.&quot;
+      ],
+      &quot;canonical&quot;: [],
+      &quot;main_or_document_product_hrefs&quot;: [],
+      &quot;images&quot;: 21,
+      &quot;images_with_nonempty_src_or_srcset&quot;: 21,
+      &quot;images_with_detected_deferred_attributes&quot;: 0,
+      &quot;images_with_detected_script_only_source&quot;: 0,
+      &quot;image_scope&quot;: &quot;仅核对非空属性和列明的常见延迟属性；src可能仍为占位图，不证明图片加载、可见或已提供真实主图。&quot;,
+      &quot;schema_type_instances&quot;: {},
+      &quot;invalid_jsonld_blocks&quot;: 0,
+      &quot;invalid_type_values&quot;: 0,
+      &quot;iframe_count&quot;: 0,
+      &quot;extraction_scope&quot;: &quot;有main时取第一个main的链接和图片，否则取全文件；排除template，E4另排除noscript。E1/E3中noscript仍可能参与计数。&quot;
+    },
+    &quot;E4&quot;: {
+      &quot;at&quot;: &quot;2026-11-26T21:31:38.023Z&quot;,
+      &quot;sha256&quot;: &quot;2b53fa78d37f30195f6b21eda4f984a613ef28e34e9a476ecbd8f53950937541&quot;,
+      &quot;requested_url&quot;: &quot;https://www.garvee.com/pages/news-room&quot;,
+      &quot;final_url&quot;: &quot;https://www.garvee.com/pages/news-room&quot;,
+      &quot;ready&quot;: &quot;complete&quot;,
+      &quot;lifecycle&quot;: &quot;load&quot;,
+      &quot;viewport&quot;: {
+        &quot;width&quot;: 1900,
+        &quot;height&quot;: 845,
+        &quot;dpr&quot;: 1
+      },
+      &quot;main_elements&quot;: 1,
+      &quot;title&quot;: [
+        &quot;GARVEE Newsroom — November Preview&quot;
+      ],
+      &quot;h1&quot;: [
+        &quot;G Stands for Better.&quot;
+      ],
+      &quot;canonical&quot;: [],
+      &quot;main_or_document_product_hrefs&quot;: [],
+      &quot;images&quot;: 21,
+      &quot;images_with_nonempty_src_or_srcset&quot;: 21,
+      &quot;images_with_detected_deferred_attributes&quot;: 0,
+      &quot;images_with_detected_script_only_source&quot;: 0,
+      &quot;image_scope&quot;: &quot;仅核对非空属性和列明的常见延迟属性；src可能仍为占位图，不证明图片加载、可见或已提供真实主图。&quot;,
+      &quot;schema_type_instances&quot;: {},
+      &quot;invalid_jsonld_blocks&quot;: 0,
+      &quot;invalid_type_values&quot;: 0,
+      &quot;iframe_count&quot;: 1,
+      &quot;extraction_scope&quot;: &quot;有main时取第一个main的链接和图片，否则取全文件；排除template，E4另排除noscript。E1/E3中noscript仍可能参与计数。&quot;
+    }
+  },
+  &quot;comparison_status&quot;: &quot;paired&quot;,
+  &quot;difference&quot;: {
+    &quot;added_product_hrefs&quot;: [],
+    &quot;removed_product_hrefs&quot;: [],
+    &quot;title_changed&quot;: false,
+    &quot;h1_changed&quot;: false,
+    &quot;schema_type_counts_changed&quot;: false,
+    &quot;canonical_changed&quot;: false
+  },
+  &quot;verdict&quot;: &quot;人工复核&quot;,
+  &quot;scope&quot;: &quot;初始HTML与序列化DOM的有限结构对照；不包含全部iframe与Shadow DOM内部。不证明可见性、稳定水合、索引、卡片数量或因果。不同时间响应、A/B及已有cookie可能影响内容。&quot;,
+  &quot;same_final_document_url&quot;: true,
+  &quot;difference_scope&quot;: &quot;相同最终URL的有限结构对照&quot;
+}</pre></div></details><details class="section"><summary>Head、标题与元数据</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="元数据原值与定位"><table><caption>元数据原值与定位</caption><thead><tr><th scope="col">字段</th><th scope="col">原值 / 节点</th></tr></thead><tbody><tr><th scope="row">title</th><td><pre>[
+  &quot;GARVEE Newsroom — November Preview&quot;
+]</pre></td></tr><tr><th scope="row">html.lang</th><td><pre>en</pre></td></tr><tr><th scope="row">canonical</th><td><pre>[]</pre></td></tr><tr><th scope="row">H1</th><td><pre>[
+  {
+    &quot;level&quot;: &quot;h1&quot;,
+    &quot;text&quot;: &quot;G Stands for Better.&quot;,
+    &quot;xpath&quot;: &quot;/html/body/div/main/div/section[1]/div/div[1]/div[1]/h1&quot;,
+    &quot;line&quot;: 612
+  }
+]</pre></td></tr><tr><th scope="row">charset</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;utf-8&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[1]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">viewport</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[2]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">applovin-domain-verification</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;c89bdb0b-b01d-4867-8847-a4daa2b30ccd&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[3]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">garvee-build-id</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;4f08aef669e6f26e5df72a8c142c767f9cd09873&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[4]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">theme-color</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;#F3F4F6&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[5]&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;value&quot;: &quot;#F3F4F6&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[6]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">description</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;Garvee Solves: practical, accessible solutions that create more value for homes, businesses, and the people behind them.&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[7]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">robots</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;index,follow&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[8]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:title</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE Newsroom — November Preview&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[9]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:description</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;Garvee Solves: practical, accessible solutions that create more value for homes, businesses, and the people behind them.&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[10]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">og:type</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;website&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[11]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">twitter:card</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;summary&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[12]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">twitter:title</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;GARVEE Newsroom — November Preview&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[13]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">twitter:description</th><td><pre>[
+  {
+    &quot;value&quot;: &quot;Garvee Solves: practical, accessible solutions that create more value for homes, businesses, and the people behind them.&quot;,
+    &quot;xpath&quot;: &quot;/html/head/meta[14]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr><tr><th scope="row">next-size-adjust</th><td><pre>[
+  {
+    &quot;value&quot;: null,
+    &quot;xpath&quot;: &quot;/html/head/meta[15]&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></td></tr></tbody></table></div></div></details><details class="section"><summary>正文、链接与媒体</summary><div class="section-body"><p>普通 HTML 正文文本 3065 字符；商品链接 0 个（全页去重，含导航等模块，不能当成主列表卡片数）。</p><div class="table " role="region" tabindex="0" aria-label="标题层级"><table><caption>标题层级</caption><thead><tr><th scope="col">标签</th><th scope="col">文本</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row">h1</th><td>G Stands for Better.</td><td><pre>/html/body/div/main/div/section[1]/div/div[1]/div[1]/h1</pre></td></tr><tr><th scope="row">h2</th><td>What Garveesolves.</td><td><pre>/html/body/div/main/div/section[2]/div/div[1]/h2</pre></td></tr><tr><th scope="row">h2</th><td>What madethe news</td><td><pre>/html/body/div/main/div/section[3]/div/div/div/h2</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026</td><td><pre>/html/body/div/main/div/section[3]/div/article/div[2]/div/h3</pre></td></tr><tr><th scope="row">h2</th><td>From thenews desk</td><td><pre>/html/body/div/main/div/section[4]/div/div[1]/div/h2</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Launches 2026 Black Friday Sale With Up to 60% Off Across Six Shopping Categories</td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[1]/div/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE: Better Solutions, Better Investment for Everyday Life</td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[2]/div/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Showcases Furniture Solutions to Help Make Every Space Count</td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[3]/div/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026</td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[4]/div/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Brings Smarter Self-Service Shopping to Workplaces, Gyms, and Residential Communities</td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[5]/div/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Brings Style and Everyday Comfort Together with Its Area Rug Collection</td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[6]/div/h3</pre></td></tr><tr><th scope="row">h3</th><td>GARVEE Inspires Young Builders Through Interactive Ride-On Excavator Adventures</td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[7]/div/h3</pre></td></tr><tr><th scope="row">h3</th><td>More Than a Ride: GARVEE Brings Families Together Through Shared Adventures</td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[8]/div/h3</pre></td></tr><tr><th scope="row">h3</th><td>Make Room for What You Love: Practical Upgrades for an Interest-Filled Home</td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[9]/div/h3</pre></td></tr><tr><th scope="row">h2</th><td>In the media</td><td><pre>/html/body/div/main/div/section[5]/div/div[1]/div/h2</pre></td></tr><tr><th scope="row">h2</th><td>The Garveebrand kit.</td><td><pre>/html/body/div/main/div/section[6]/div/div/div[1]/h2</pre></td></tr><tr><th scope="row">h3</th><td>Wordmark package</td><td><pre>/html/body/div/main/div/section[6]/div/div/div[2]/div/h3</pre></td></tr><tr><th scope="row">h2</th><td>Let’s makea story move.</td><td><pre>/html/body/div/footer/div/div[1]/div/h2</pre></td></tr></tbody></table></div><div class="table " role="region" tabindex="0" aria-label="图片与媒体的原生属性"><table><caption>图片与媒体的原生属性</caption><thead><tr><th scope="col">元素</th><th scope="col">原值</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/garvee-wordmark-light.f399228e.svg&quot;,
+  &quot;alt&quot;: &quot;GARVEE&quot;
+}</pre></td><td><pre>/html/body/div/header/div/a/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/screenshot_2026-11-12_10-41-47.png?v=1794451337&amp;width=1920&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/section[1]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/digital-trends.2c934705.svg&quot;,
+  &quot;alt&quot;: &quot;Digital Trends&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[1]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/homes-gardens.b675460b.svg&quot;,
+  &quot;alt&quot;: &quot;Homes &amp; Gardens&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[2]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/ap.4a20b172.svg&quot;,
+  &quot;alt&quot;: &quot;AP&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[3]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/yahoo-finance.e599134d.svg&quot;,
+  &quot;alt&quot;: &quot;Yahoo Finance&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[4]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/usa-today.d489ff82.svg&quot;,
+  &quot;alt&quot;: &quot;USA Today&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[5]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/msn.796c1788.svg&quot;,
+  &quot;alt&quot;: &quot;msn&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[6]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/business-insider.52a89c52.svg&quot;,
+  &quot;alt&quot;: &quot;Business Insider&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[7]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/toms-guide.f2967e51.svg&quot;,
+  &quot;alt&quot;: &quot;Tom&#x27;s Guide&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[8]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/techradar.6c74b3f8.svg&quot;,
+  &quot;alt&quot;: &quot;TechRadar&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[9]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/digital-trends.2c934705.svg&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[1]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/homes-gardens.b675460b.svg&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[2]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/ap.4a20b172.svg&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[3]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/yahoo-finance.e599134d.svg&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[4]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/usa-today.d489ff82.svg&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[5]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/msn.796c1788.svg&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[6]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/business-insider.52a89c52.svg&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[7]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/toms-guide.f2967e51.svg&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[8]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/techradar.6c74b3f8.svg&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[9]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/screenshot_2026-11-12_11-09-12.png?v=1794453075&amp;width=1200&amp;format=webp&amp;quality=85&quot;,
+  &quot;alt&quot;: &quot;&quot;
+}</pre></td><td><pre>/html/body/div/main/div/section[3]/div/article/div[1]/img</pre></td></tr><tr><th scope="row">img</th><td><pre>{
+  &quot;src&quot;: &quot;/_next/static/media/garvee-wordmark-dark.1c864d52.svg&quot;,
+  &quot;alt&quot;: &quot;GARVEE&quot;
+}</pre></td><td><pre>/html/body/div/main/div/section[6]/div/div/div[2]/div/img</pre></td></tr></tbody></table></div><p>src / srcset 与 loading="lazy" 可属于原生加载；只有 data-src 等属性时，不能据此认定已有原生图片源。图片实际可达性、视觉内容与可访问名称还需各自证据。</p></div></details><details class="section"><summary>全页链接、正文节点与其他内嵌脚本</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="链接实例与来源节点"><table><caption>链接实例与来源节点</caption><thead><tr><th scope="col">文本 / 辅助名称</th><th scope="col">原始href</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row"><br>Garvee Newsroom home</th><td><pre>https://www.garvee.com</pre></td><td><pre>/html/body/div/header/div/a</pre></td></tr><tr><th scope="row">Latest news<br>—</th><td><pre>#news</pre></td><td><pre>/html/body/div/header/div/nav/a[1]</pre></td></tr><tr><th scope="row">In the media<br>—</th><td><pre>#coverage</pre></td><td><pre>/html/body/div/header/div/nav/a[2]</pre></td></tr><tr><th scope="row">Brand assets<br>—</th><td><pre>#resources</pre></td><td><pre>/html/body/div/header/div/nav/a[3]</pre></td></tr><tr><th scope="row">Contact<br>—</th><td><pre>#contact</pre></td><td><pre>/html/body/div/header/div/nav/a[4]</pre></td></tr><tr><th scope="row">See what Garvee solves<br>—</th><td><pre>#solves</pre></td><td><pre>/html/body/div/main/div/section[1]/div/div[1]/div[2]/div/a[1]</pre></td></tr><tr><th scope="row">Explore the newsroom<br>—</th><td><pre>#news</pre></td><td><pre>/html/body/div/main/div/section[1]/div/div[1]/div[2]/div/a[2]</pre></td></tr><tr><th scope="row"><br>Read Digital Trends coverage</th><td><pre>https://www.digitaltrends.com/brc/garvee-makes-premium-home-cooling-more-affordable-this-summer/</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[1]</pre></td></tr><tr><th scope="row"><br>Read Homes &amp; Gardens coverage</th><td><pre>https://www.homesandgardens.com/household/home-tech/garvee-summer-discounts-2026</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[2]</pre></td></tr><tr><th scope="row"><br>Read AP coverage</th><td><pre>https://apnews.com/press-release/globenewswire-mobile/garvee-com-and-ashley-furniture-express-mutual-interest-in-strengthening-home-furnishing-ecosystem-fbfc3f1f2b239ee4db871e213984a4b2</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[3]</pre></td></tr><tr><th scope="row"><br>Read Yahoo Finance coverage</th><td><pre>https://finance.yahoo.com/news/city-furniture-garvee-explore-omnichannel-100000652.html</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[4]</pre></td></tr><tr><th scope="row"><br>Read USA Today coverage</th><td><pre>https://www.usatoday.com/press-release/story/44577/garvee-introduces-eight-fall-2026-products-for-small-space-living-home-organization-and-outdoor-trips/</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[5]</pre></td></tr><tr><th scope="row"><br>Read msn coverage</th><td><pre>https://www.msn.com/en-us/news/other/make-room-for-what-you-love-practical-upgrades-for-an-interestfilled-home/ar-AA2d1azA?disableErrorRedirect=true&amp;infiniteContentCount=0</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[6]</pre></td></tr><tr><th scope="row"><br>Read Business Insider coverage</th><td><pre>https://markets.businessinsider.com/news/stocks/from-living-rooms-to-garages-garvee-expands-affordable-cooling-solutions-for-summer-2026-1036263754</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[7]</pre></td></tr><tr><th scope="row"><br>Read Tom&#x27;s Guide coverage</th><td><pre>https://www.tomsguide.com/home/stay-cool-this-summer-with-up-to-55-percent-off-air-conditioners-at-garvee</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[8]</pre></td></tr><tr><th scope="row"><br>Read TechRadar coverage</th><td><pre>https://www.techradar.com/computing/one-cool-deal-up-to-55-percent-off-air-conditioners-at-garvee</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[1]/a[9]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://www.digitaltrends.com/brc/garvee-makes-premium-home-cooling-more-affordable-this-summer/</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[1]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://www.homesandgardens.com/household/home-tech/garvee-summer-discounts-2026</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[2]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://apnews.com/press-release/globenewswire-mobile/garvee-com-and-ashley-furniture-express-mutual-interest-in-strengthening-home-furnishing-ecosystem-fbfc3f1f2b239ee4db871e213984a4b2</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[3]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://finance.yahoo.com/news/city-furniture-garvee-explore-omnichannel-100000652.html</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[4]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://www.usatoday.com/press-release/story/44577/garvee-introduces-eight-fall-2026-products-for-small-space-living-home-organization-and-outdoor-trips/</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[5]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://www.msn.com/en-us/news/other/make-room-for-what-you-love-practical-upgrades-for-an-interestfilled-home/ar-AA2d1azA?disableErrorRedirect=true&amp;infiniteContentCount=0</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[6]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://markets.businessinsider.com/news/stocks/from-living-rooms-to-garages-garvee-expands-affordable-cooling-solutions-for-summer-2026-1036263754</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[7]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://www.tomsguide.com/home/stay-cool-this-summer-with-up-to-55-percent-off-air-conditioners-at-garvee</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[8]</pre></td></tr><tr><th scope="row"><br>—</th><td><pre>https://www.techradar.com/computing/one-cool-deal-up-to-55-percent-off-air-conditioners-at-garvee</pre></td><td><pre>/html/body/div/main/div/div/div/div/div[2]/a[9]</pre></td></tr><tr><th scope="row">See November coverage<br>—</th><td><pre>#news</pre></td><td><pre>/html/body/div/main/div/section[3]/div/div/a</pre></td></tr><tr><th scope="row">Read the coverage »<br>—</th><td><pre>https://www.garvee.com/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026</pre></td><td><pre>/html/body/div/main/div/section[3]/div/article/div[2]/a</pre></td></tr><tr><th scope="row">View media highlights<br>—</th><td><pre>#coverage</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[1]/a</pre></td></tr><tr><th scope="row">GARVEE Launches 2026 Black Friday Sale With Up to 60% Off Across Six Shopping Categories<br>—</th><td><pre>/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[1]/div/h3/a</pre></td></tr><tr><th scope="row">Read story ↗<br>—</th><td><pre>/blogs/news/garvee-launches-2026-black-friday-sale-with-up-to-60-off-across-six-shopping-categories</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[1]/a</pre></td></tr><tr><th scope="row">GARVEE: Better Solutions, Better Investment for Everyday Life<br>—</th><td><pre>/blogs/news/garvee-better-solutions-better-investment-for-everyday-life</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[2]/div/h3/a</pre></td></tr><tr><th scope="row">Read story ↗<br>—</th><td><pre>/blogs/news/garvee-better-solutions-better-investment-for-everyday-life</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[2]/a</pre></td></tr><tr><th scope="row">GARVEE Showcases Furniture Solutions to Help Make Every Space Count<br>—</th><td><pre>/blogs/news/garvee-showcases-furniture-solutions-to-help-make-every-space-count</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[3]/div/h3/a</pre></td></tr><tr><th scope="row">Read story ↗<br>—</th><td><pre>/blogs/news/garvee-showcases-furniture-solutions-to-help-make-every-space-count</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[3]/a</pre></td></tr><tr><th scope="row">GARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026<br>—</th><td><pre>/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[4]/div/h3/a</pre></td></tr><tr><th scope="row">Read story ↗<br>—</th><td><pre>/blogs/news/garvee-and-maxsa-innovations-showcase-automotive-aftermarket-solutions-at-sema-2026</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[4]/a</pre></td></tr><tr><th scope="row">GARVEE Brings Smarter Self-Service Shopping to Workplaces, Gyms, and Residential Communities<br>—</th><td><pre>/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[5]/div/h3/a</pre></td></tr><tr><th scope="row">Read story ↗<br>—</th><td><pre>/blogs/news/garvee-brings-smarter-self-service-shopping-to-workplaces-gyms-and-residential-communities</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[5]/a</pre></td></tr><tr><th scope="row">GARVEE Brings Style and Everyday Comfort Together with Its Area Rug Collection<br>—</th><td><pre>/blogs/news/garvee-brings-style-and-everyday-comfort-together-with-its-area-rug-collection</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[6]/div/h3/a</pre></td></tr><tr><th scope="row">Read story ↗<br>—</th><td><pre>/blogs/news/garvee-brings-style-and-everyday-comfort-together-with-its-area-rug-collection</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[6]/a</pre></td></tr><tr><th scope="row">GARVEE Inspires Young Builders Through Interactive Ride-On Excavator Adventures<br>—</th><td><pre>/blogs/news/garvee-inspires-young-builders-through-interactive-ride-on-excavator-adventures</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[7]/div/h3/a</pre></td></tr><tr><th scope="row">Read story ↗<br>—</th><td><pre>/blogs/news/garvee-inspires-young-builders-through-interactive-ride-on-excavator-adventures</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[7]/a</pre></td></tr><tr><th scope="row">More Than a Ride: GARVEE Brings Families Together Through Shared Adventures<br>—</th><td><pre>/blogs/news/more-than-a-ride-garvee-brings-families-together-through-shared-adventures</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[8]/div/h3/a</pre></td></tr><tr><th scope="row">Read story ↗<br>—</th><td><pre>/blogs/news/more-than-a-ride-garvee-brings-families-together-through-shared-adventures</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[8]/a</pre></td></tr><tr><th scope="row">Make Room for What You Love: Practical Upgrades for an Interest-Filled Home<br>—</th><td><pre>https://www.garvee.com/blogs/news/make-room-for-what-you-love-practical-upgrades-for-an-interest-filled-home</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[9]/div/h3/a</pre></td></tr><tr><th scope="row">Read story ↗<br>—</th><td><pre>https://www.garvee.com/blogs/news/make-room-for-what-you-love-practical-upgrades-for-an-interest-filled-home</pre></td><td><pre>/html/body/div/main/div/section[4]/div/div[2]/article[9]/a</pre></td></tr><tr><th scope="row">TechRadarUp to 55% off Garvee air conditioners for summer cooling.Read coverage ↗<br>Read TechRadar coverage</th><td><pre>https://www.techradar.com/computing/one-cool-deal-up-to-55-percent-off-air-conditioners-at-garvee</pre></td><td><pre>/html/body/div/main/div/section[5]/div/div[2]/a[1]</pre></td></tr><tr><th scope="row">Tom’s GuideSummer cooling coverage featuring Garvee air-conditioner offers.Read coverage ↗<br>Read Tom’s Guide coverage</th><td><pre>https://www.tomsguide.com/home/stay-cool-this-summer-with-up-to-55-percent-off-air-conditioners-at-garvee</pre></td><td><pre>/html/body/div/main/div/section[5]/div/div[2]/a[2]</pre></td></tr><tr><th scope="row">Homes &amp; GardensSmart home climate-solution offers for staying cool this summer.Read coverage ↗<br>Read Homes and Gardens coverage</th><td><pre>https://www.homesandgardens.com/household/home-tech/garvee-summer-discounts-2026</pre></td><td><pre>/html/body/div/main/div/section[5]/div/div[2]/a[3]</pre></td></tr><tr><th scope="row">Download logo SVG<br>—</th><td><pre>/_next/static/media/garvee-wordmark-dark.1c864d52.svg</pre></td><td><pre>/html/body/div/main/div/section[6]/div/div/div[2]/a</pre></td></tr><tr><th scope="row">branding@garvee.com<br>—</th><td><pre>mailto:branding@garvee.com</pre></td><td><pre>/html/body/div/footer/div/div[1]/a</pre></td></tr><tr><th scope="row">Back to top<br>—</th><td><pre>#top</pre></td><td><pre>/html/body/div/footer/div/div[2]/a</pre></td></tr></tbody></table></div><div class="table " role="region" tabindex="0" aria-label="段落、列表项与表格文字"><table><caption>段落、列表项与表格文字</caption><thead><tr><th scope="col">文字</th><th scope="col">XPath</th></tr></thead><tbody><tr><th scope="row"><pre>Garvee Solves / Press &amp; perspective</pre></th><td><pre>/html/body/div/main/div/section[1]/div/div[1]/p</pre></td></tr><tr><th scope="row"><pre>Better Solutions. Better Investment.</pre></th><td><pre>/html/body/div/main/div/section[1]/div/div[1]/div[1]/p[1]</pre></td></tr><tr><th scope="row"><pre>This is where the GARVEE story happens — in real time.</pre></th><td><pre>/html/body/div/main/div/section[1]/div/div[1]/div[1]/p[2]</pre></td></tr><tr><th scope="row"><pre>From living rooms and garages to backyards and beyond, we build products that make everyday life easier and every purchase worth it. Here in our Newsroom, discover our latest launches, campaigns, and the moments our community loves.</pre></th><td><pre>/html/body/div/main/div/section[1]/div/div[1]/div[2]/p</pre></td></tr><tr><th scope="row"><pre>The solution lens</pre></th><td><pre>/html/body/div/main/div/section[2]/div/div[1]/p</pre></td></tr><tr><th scope="row"><pre>A one-stop shopping experience makes quality, everyday essentials easier to find and easier to choose.</pre></th><td><pre>/html/body/div/main/div/section[2]/div/div[2]/div[1]/p</pre></td></tr><tr><th scope="row"><pre>A broad, considered assortment helps people shape spaces around real needs, not narrow categories.</pre></th><td><pre>/html/body/div/main/div/section[2]/div/div[2]/div[2]/p</pre></td></tr><tr><th scope="row"><pre>Reliable service, clear value, and practical innovation make Garvee a partner customers can return to—and believe in.</pre></th><td><pre>/html/body/div/main/div/section[2]/div/div[2]/div[3]/p</pre></td></tr><tr><th scope="row"><pre>01 / November highlight</pre></th><td><pre>/html/body/div/main/div/section[3]/div/div/div/p</pre></td></tr><tr><th scope="row"><pre>Nov. 6, 2026</pre></th><td><pre>/html/body/div/main/div/section[3]/div/article/div[2]/div/p[1]</pre></td></tr><tr><th scope="row"><pre>The joint exhibit featured six product categories and highlighted how GARVEE’s U.S. warehouse network, spanning approximately 3 million square feet, supports fulfillment for large and heavy products.</pre></th><td><pre>/html/body/div/main/div/section[3]/div/article/div[2]/div/p[2]</pre></td></tr><tr><th scope="row"><pre>02 / November 2026</pre></th><td><pre>/html/body/div/main/div/section[4]/div/div[1]/div/p</pre></td></tr><tr><th scope="row"><pre>03 / Featured coverage</pre></th><td><pre>/html/body/div/main/div/section[5]/div/div[1]/div/p</pre></td></tr><tr><th scope="row"><pre>Selected coverage, linked to the original published stories.</pre></th><td><pre>/html/body/div/main/div/section[5]/div/div[1]/p</pre></td></tr><tr><th scope="row"><pre>Up to 55% off Garvee air conditioners for summer cooling.</pre></th><td><pre>/html/body/div/main/div/section[5]/div/div[2]/a[1]/div/p</pre></td></tr><tr><th scope="row"><pre>Summer cooling coverage featuring Garvee air-conditioner offers.</pre></th><td><pre>/html/body/div/main/div/section[5]/div/div[2]/a[2]/div/p</pre></td></tr><tr><th scope="row"><pre>Smart home climate-solution offers for staying cool this summer.</pre></th><td><pre>/html/body/div/main/div/section[5]/div/div[2]/a[3]/div/p</pre></td></tr><tr><th scope="row"><pre>04 / Brand assets</pre></th><td><pre>/html/body/div/main/div/section[6]/div/div/div[1]/p[1]</pre></td></tr><tr><th scope="row"><pre>Download our approved primary wordmark for editorial, partner, and press use. Please keep the mark clear, legible, and exactly as supplied.</pre></th><td><pre>/html/body/div/main/div/section[6]/div/div/div[1]/p[2]</pre></td></tr><tr><th scope="row"><pre>Official wordmark · SVG · No symbol or sub-brand variants</pre></th><td><pre>/html/body/div/main/div/section[6]/div/div/div[2]/div/p</pre></td></tr><tr><th scope="row"><pre>Press &amp; partnerships</pre></th><td><pre>/html/body/div/footer/div/div[1]/div/p</pre></td></tr></tbody></table></div><details class="section"><summary>完整普通HTML正文文本（仅字面提取，不判可见性）</summary><div class="section-body"><pre>Latest newsIn the mediaBrand assetsContactNewsroomGarvee Solves / Press &amp; perspectiveG Stands for Better.Better Solutions. Better Investment.This is where the GARVEE story happens — in real time.See what Garvee solvesExplore the newsroomFrom living rooms and garages to backyards and beyond, we build products that make everyday life easier and every purchase worth it. Here in our Newsroom, discover our latest launches, campaigns, and the moments our community loves.Scroll to exploreAs seen inselected coverageAs seen inselected coverageThe solution lensWhat Garveesolves.AccessAssortmentAssuranceAccess, without the trade-offA one-stop shopping experience makes quality, everyday essentials easier to find and easier to choose.More useful choiceA broad, considered assortment helps people shape spaces around real needs, not narrow categories.Confidence that lastsReliable service, clear value, and practical innovation make Garvee a partner customers can return to—and believe in.01 / November highlightWhat madethe newsSee November coverageNOVEMBERNov. 6, 2026GARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026The joint exhibit featured six product categories and highlighted how GARVEE’s U.S. warehouse network, spanning approximately 3 million square feet, supports fulfillment for large and heavy products.Read the coverage »02 / November 2026From thenews deskView media highlightsNOV 20/2026GARVEE Launches 2026 Black Friday Sale With Up to 60% Off Across Six Shopping CategoriesRead story ↗NOV 10/2026GARVEE: Better Solutions, Better Investment for Everyday LifeRead story ↗NOV 09/2026GARVEE Showcases Furniture Solutions to Help Make Every Space CountRead story ↗NOV 06/2026GARVEE and MAXSA Innovations Showcase Automotive Aftermarket Solutions at SEMA 2026Read story ↗NOV 05/2026GARVEE Brings Smarter Self-Service Shopping to Workplaces, Gyms, and Residential CommunitiesRead story ↗NOV 03/2026GARVEE Brings Style and Everyday Comfort Together with Its Area Rug CollectionRead story ↗NOV 03/2026GARVEE Inspires Young Builders Through Interactive Ride-On Excavator AdventuresRead story ↗NOV 02/2026More Than a Ride: GARVEE Brings Families Together Through Shared AdventuresRead story ↗SEP 26/2026Make Room for What You Love: Practical Upgrades for an Interest-Filled HomeRead story ↗03 / Featured coverageIn the mediaSelected coverage, linked to the original published stories.TechRadarUp to 55% off Garvee air conditioners for summer cooling.Read coverage ↗Tom’s GuideSummer cooling coverage featuring Garvee air-conditioner offers.Read coverage ↗Homes &amp; GardensSmart home climate-solution offers for staying cool this summer.Read coverage ↗04 / Brand assetsThe Garveebrand kit.Download our approved primary wordmark for editorial, partner, and press use. Please keep the mark clear, legible, and exactly as supplied.Wordmark packageOfficial wordmark · SVG · No symbol or sub-brand variantsDownload logo SVGPress &amp; partnershipsLet’s makea story move.branding@garvee.com© Garvee 2026Back to topNewsroom / Brand resources</pre></div></details><div class="table " role="region" tabindex="0" aria-label="其他内嵌脚本清单"><table><caption>其他内嵌脚本清单</caption><thead><tr><th scope="col">type / id</th><th scope="col">字节与哈希</th><th scope="col">水合 / Flight 标记</th></tr></thead><tbody><tr><th scope="row">None / garvee-early-error-catcher</th><td><pre>{
+  &quot;bytes&quot;: 2034,
+  &quot;sha256&quot;: &quot;0e2c1c411ac29a168b6e2632457a378e5ee1d7a63b30205e11ea18b3394fc707&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / garvee-storage-quota-guard</th><td><pre>{
+  &quot;bytes&quot;: 5553,
+  &quot;sha256&quot;: &quot;69023027a423ffe8d9216af01cbee82c177ff48c9c19dde9ee567c8a32862bdc&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / gtm-user-id-init</th><td><pre>{
+  &quot;bytes&quot;: 195,
+  &quot;sha256&quot;: &quot;972815bc0838ea7d43c71792a7235681773697cdb946d18450959fb637971b6c&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / riskified-beacon-boot</th><td><pre>{
+  &quot;bytes&quot;: 910,
+  &quot;sha256&quot;: &quot;145d3e07ca7ce858cde659c2f4c86ca3cf69c1c9c8d871fac4d3e62a7b2d9826&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / virtual-referrer-interceptor</th><td><pre>{
+  &quot;bytes&quot;: 860,
+  &quot;sha256&quot;: &quot;e5a01c1b05486a5dbc618c7cbd96da84e6945e520673bf01c562c60b9100fd79&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / trailing-dot-fix</th><td><pre>{
+  &quot;bytes&quot;: 508,
+  &quot;sha256&quot;: &quot;27f035ee41ee5b3876de22eb2e49a58db609cdcb9574f4f48c9f89687ba7f24a&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / dom-translation-protection</th><td><pre>{
+  &quot;bytes&quot;: 1103,
+  &quot;sha256&quot;: &quot;bf480659683e6ba2b016164da7fe200df09fbcacb72daee06411e9c38226c6dc&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / garvee-html-bust</th><td><pre>{
+  &quot;bytes&quot;: 1627,
+  &quot;sha256&quot;: &quot;b54a231009fd53e4b7ce2407d51808ff3eaf3c30b35a7c525ebe0879e93c0ea0&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / server-action-skew-protection</th><td><pre>{
+  &quot;bytes&quot;: 8189,
+  &quot;sha256&quot;: &quot;f0defa79e5dc1b683e94cee1c3e981f0c8e48620838561d99834c13617c19cfb&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / convbox-init</th><td><pre>{
+  &quot;bytes&quot;: 2701,
+  &quot;sha256&quot;: &quot;8403cdee7c74d4aa2178f7d3c7d2fd93ac27a985a670f3f349ca35c6848c9ff4&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / klaviyo-init</th><td><pre>{
+  &quot;bytes&quot;: 2532,
+  &quot;sha256&quot;: &quot;0ed0629ee7eb08d8064a344908a21bd81790d1255997765a91c42a27dabc37b9&quot;
+}</pre></td><td>False</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 72,
+  &quot;sha256&quot;: &quot;43ef2d3ec8d5b620ec8c5fc2bfc14c3a9836620f75a0a14a0c025ab753cf6f68&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1136,
+  &quot;sha256&quot;: &quot;fd6e8b95e186032662ec60c00e57b57efce0edc97803ed85bbe57e4e3aeeeac1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1199,
+  &quot;sha256&quot;: &quot;0aaf921dd4d034b38a542336342d5cd61dffd21ae16885c42ac2ad0c67ed5258&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 27316,
+  &quot;sha256&quot;: &quot;18f36e0e3bdf76f0f6a1901091c342183fb0fc8c24c8486177564415469038fb&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2196,
+  &quot;sha256&quot;: &quot;ee0e883fdb994b364bbdc5b388f5423b4ee72e06393d86de7945a6bf685d871e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 29,
+  &quot;sha256&quot;: &quot;a7d20eed197c9882b4d5a756618de5e6dccfd550da57ed889443237787a77f0a&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 5780,
+  &quot;sha256&quot;: &quot;17ffb6cedfb3f9ea923e820875aaefaa3ca5b1e45a57808fcce49bae71eaa140&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2235,
+  &quot;sha256&quot;: &quot;74a4946580993cbf88aed7111bbde41f88477738d01f102be154adb39cc31efb&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 748,
+  &quot;sha256&quot;: &quot;7e051dc82ae971b53975bbfcd70ddff3a07664f3821b17a8d4373833c23cf843&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 8735,
+  &quot;sha256&quot;: &quot;2ff15c0b9f31f1ad2dfa6cea16d65bf03c0f2f72bc0d22f6b785794bb8f190da&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 34,
+  &quot;sha256&quot;: &quot;ecc17cd6198024b455f3d18eef8b5f5d2996191093ce2a57609bbb93ac5d2213&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2780,
+  &quot;sha256&quot;: &quot;17b5de100ff800845df2eceec368fdd17975eb68b069f12420334ed306b10761&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 34,
+  &quot;sha256&quot;: &quot;2b035964f3b3a93a1abb3ae565c196101fb827c86e63e664243b292d326a303a&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2613,
+  &quot;sha256&quot;: &quot;950f40e3aef6b2ea5213716dd9cc2d614704feaedeb14d77acb44310eef7bd20&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 5277,
+  &quot;sha256&quot;: &quot;1f9878809bc569d3d445a4e783634bef1211eea7c39df1cc57f302ca6c8ae3b1&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1673,
+  &quot;sha256&quot;: &quot;1f24a7100af9183ac0dd06260f226a38453ee85ef2e23b27392546842cc726ce&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;3ceaa80c87f0815227640f6a641786a5cc1529129434545a988f2bca07bba4ad&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;0433b209a94931991fa278fe9779c8d92e34abddded764af1c54fed45b9955c3&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;9677ca2f753a123ae7247828bd0bd67c8c001486e41eb92950fd71bc9f353b81&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2244,
+  &quot;sha256&quot;: &quot;f66fc4245c11a288c838c4ed83b757a7270e663a81863916b5c50a42e74aba7e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;a96cbf7ca9ca2a2560b0ddeb4593ca3d1979bf2553b7d66d6b2142c6d0f820fc&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;1d0ad32c893af920c7a1c50fbf5cf710a26521e28a00c1e0cacbc1e58b9e0698&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2242,
+  &quot;sha256&quot;: &quot;6d145c22144e05ad23985929b126a585857345ff2f96e624b7e768ff7a07bbca&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;754dcf586d02a82f7627868b88eab9f206ce08389e697249ec683b84cb5ec5b0&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;50cce25353a852187ce6557be91fc9e20484a604876a053b4a1de6a7a336ac34&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2257,
+  &quot;sha256&quot;: &quot;ef6cb8b41b3c1c816a07cacbe8cfb97e0d3e5f70aec07affa482266a6c0a4ce9&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1310,
+  &quot;sha256&quot;: &quot;8639220e54e786aace727d184247f649646aaba0df40d6b8a3a8180c0e32a0ff&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 8214,
+  &quot;sha256&quot;: &quot;e46f680be25a2e1a332468d07f15325a3cf620250ddae05c705b175bf724ed50&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;0fd245447434089bc00da4e65313b7fb226855eee8c7aefea00e990b42298211&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;d8e0bbc89c33bb45827a21d20cd3dc67c6e5f63a006bb2a40a982ebdf57357bb&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;c6a6944857f8a680f6e4c1ad2bba5cad333209dffd2710b81995f815cd991b55&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;6ed8f2f2ae95c1b326e3d6d39d421b3fbfc17a9e95a4755975d15fe5f176e278&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;5789676842b92f7c0b33c39b47565df58aa098ed1e6c4a314024a8cafba242c8&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;1caef67c9fd4cad38673d0000f18dfff672344cc05420f90a34e71454735d613&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;9b60bd59d3f080e7d7c624ccebdf34a00e933755821c6b91317d95e7d5f23456&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;af26ab79041db642dcd6cc1f745b0feb415774b0f50293bc63a21979602a5944&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2245,
+  &quot;sha256&quot;: &quot;3e02dfbebd2b85cbf116e3496c131348ac90842ce226dc4298ac26a09d1c1892&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;b6ec0d637274bcfd2292096ed83797c4a57c5425e72a009fabecf69d98c44d7e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;9d123764b831ca3752a08806399205876915803e76425bbe6be78e4b1fbe1964&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2243,
+  &quot;sha256&quot;: &quot;74b7f685a67cee15eae97000c5f014bfc2c1c4779e10c682babd165bf5984419&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;f1e1432e17c240283f86f5f64373cbcba8af3b956d9dceffba6fbe1e9705757a&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 826,
+  &quot;sha256&quot;: &quot;fe6c389a6ae505559cd0642afb0f5978d59466faa4e8770c888e9aa44e0f9d8c&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 25131,
+  &quot;sha256&quot;: &quot;2544098c1ecde669a1d1d6039e8076d43d87a3febb8b436dbc9ec1238fbed12e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;c58ce842b44f1c20211d6a6e89c7571e42c05d218c07eb1617d5e340dfa36d01&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1024,
+  &quot;sha256&quot;: &quot;a37ce9b037f91cec10a58f30b0262a2bd2480110d5c0e0588ba5904f2dffee14&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;65bbeb19e7fed965e69666dd178741a696bc16cb16351edc98e94c50e94cd60e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2240,
+  &quot;sha256&quot;: &quot;9aafc684d462c8ce895fea099736061a703691d7cef49b074eafbdcc011345b7&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2236,
+  &quot;sha256&quot;: &quot;c21e158e32513b8fc1ca18067facf8233767534587ec2f4360cc68ae9f400193&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2244,
+  &quot;sha256&quot;: &quot;010ce1f88ae9377570c1e6e18e594109aea3a5fff0008fabb1d83bf532946278&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2236,
+  &quot;sha256&quot;: &quot;5d0353276c9b404f3e0f8ffb22796dedc930786af189be99c02cdd89e41c7d09&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2242,
+  &quot;sha256&quot;: &quot;f9aadc2d0f2fb0aab9b68f19bb48c4c6c60147e3d35186499eca6370cee75df7&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2239,
+  &quot;sha256&quot;: &quot;930d5f862b0fa173d5268d6470b7f191e3c97c90d61744e5dcfb27f106217997&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2241,
+  &quot;sha256&quot;: &quot;18351f71d8c6da331616ebf44646237f04904ab277b584a57afb4aaaa546290c&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2245,
+  &quot;sha256&quot;: &quot;fbe242ef3dc66ea344c4e8845538610830957fe04d65b36c8c7e2693f3046f91&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2373,
+  &quot;sha256&quot;: &quot;7467abe28a89821892a3b9e571f33b30583f10e9a43a8ed2243bc2fbe652afab&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2349,
+  &quot;sha256&quot;: &quot;1c797d1d602aebed8a10ab578b591c1fe70fb7906bf16aed14c064d22e21e604&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2417,
+  &quot;sha256&quot;: &quot;2f79f8402efba155c480346a56e9a36049a83a81e6d5ce00dd0f3f6b6ec21aa0&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2450,
+  &quot;sha256&quot;: &quot;5d4280e72d0e0e3d548347138efde5bf5bdb077dd461855d463d3def0dc10aba&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2432,
+  &quot;sha256&quot;: &quot;2c154e3bba1f6366a8038705ce59ab1111eca1a28843beaa46596c4eec1ad2c0&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2397,
+  &quot;sha256&quot;: &quot;efc8a53d0b5120be0b6d60d4fa80710943a2ec29cd4c6703a0320f8f627a6838&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2370,
+  &quot;sha256&quot;: &quot;4354ad5d8b356191c59603ad89438c477593e855f5d151f51a4901dd1e840311&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2396,
+  &quot;sha256&quot;: &quot;c2cee983ad03c768032b7506aa845591c76656d26a464bb941d2dd1558178c0a&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2392,
+  &quot;sha256&quot;: &quot;1713b41faadb3561cfcd69fb40134a4a73ff44c4b0135dcb3c2ce36dcce179dd&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2402,
+  &quot;sha256&quot;: &quot;52f027721652b9f3be2c813d034dde50f9ab43a149520c713b5cf9d3e077f908&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2393,
+  &quot;sha256&quot;: &quot;cd437e8acb426ed4bae62dcf60024c1b7398d15b7ad1a11559d2b04be3182783&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2395,
+  &quot;sha256&quot;: &quot;0ce9529728b738efeeb4349f240e4626d680fd8b06c1583adc4074e88c069e7c&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2409,
+  &quot;sha256&quot;: &quot;e9767058e740b0cd536ab3df5c1e0f91266872e2d4b5488ca8459b0c1a48b7f3&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2383,
+  &quot;sha256&quot;: &quot;66f652c46603237a9433b975c8fcbd1a250ec22652a6afa9bddfe15a54307c97&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2368,
+  &quot;sha256&quot;: &quot;c69e1aa41404b324bd12d6877f947f9f4df4552460ad26648e6fcd0bc9082fa9&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2390,
+  &quot;sha256&quot;: &quot;7d32e5d23ee6777030dcd3d4fc009426bd06c12baac6960dd36ea865de8e1cd6&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 2346,
+  &quot;sha256&quot;: &quot;dc6bc1a657a91a52a3b069b167935e94f4cca30d4faf66d82024da31e264ac7e&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 1981,
+  &quot;sha256&quot;: &quot;d264b4366a52fd545336e389ef8b33b1a2a27f896e93d8584eb6e4e4784d545a&quot;
+}</pre></td><td>True</td></tr><tr><th scope="row">None / None</th><td><pre>{
+  &quot;bytes&quot;: 57839,
+  &quot;sha256&quot;: &quot;110410d2f1ba8998ef4251b8dbf99c5fd62a8145970022e428545d360ff3c2af&quot;
+}</pre></td><td>True</td></tr></tbody></table></div></div></details><details class="section"><summary>后台业务字段对账</summary><div class="section-body"><p>绑定依据：同句柄后台实体未发布或非ACTIVE；公开页面确实可读取，但尚未证明其使用该后台内容版本。</p><div class="table " role="region" tabindex="0" aria-label="后台参考与本请求的绑定对账"><table><caption>后台参考与本请求的绑定对账</caption><thead><tr><th scope="col">字段 / 后台路径</th><th scope="col">后台参考值</th><th scope="col">源码对应值 / 指针</th><th scope="col">结论范围</th></tr></thead><tbody><tr><th scope="row">Page.name<pre>sampled content.title</pre></th><td><pre>News Room</pre></td><td><pre>[]</pre></td><td>人工复核<br>参考对比；发布实体或内容版本绑定未确认<p>同句柄后台实体未发布或非ACTIVE；公开页面确实可读取，但尚未证明其使用该后台内容版本。</p></td></tr><tr><th scope="row">body.title_literal<pre>content.title</pre></th><td><pre>News Room</pre></td><td><pre>{
+  &quot;matched_in_ordinary_html&quot;: false
+}</pre></td><td>人工复核<br>参考对比；发布实体或内容版本绑定未确认<p>同句柄后台实体未发布或非ACTIVE；公开页面确实可读取，但尚未证明其使用该后台内容版本。</p></td></tr></tbody></table></div></div></details><details class="section"><summary>原生 JSON-LD 与逐字段记录</summary><div class="section-body"><div class="table " role="region" tabindex="0" aria-label="逐字段观察，不是全部适用规则分母"><table><caption>逐字段观察，不是全部适用规则分母</caption><thead><tr><th scope="col">位置</th><th scope="col">属性 / 所属类型</th><th scope="col">原值</th><th scope="col">词表核验</th><th scope="col">本次结论及范围</th></tr></thead><tbody></tbody></table></div><p>词表识别、JSON语法正确、业务正确、Google功能资格及实际展示分别处理。未列出“不存在的字段”，不能用已观察字段数计算整体正确率。</p></div></details><details class="section"><summary>目标 Schema 候选与待补证据</summary><div class="section-body"><p><a href="../targets/us-content-1c4fc10e676f.jsonld">下载本页目标 Schema 候选</a> · <a href="../targets/us-content-1c4fc10e676f-notes.json">下载候选说明</a></p><ul><li>候选草稿，不是已通过全部业务、平台与外部校验的可直接上线版本。</li><li>不把集团品牌、当地经营主体与仓库地址自动合并；组织信息待按公开主体声明绑定。</li><li>退货、运费、评论、库存与促销条件未获充分证据时不补造。</li><li>未完成该页面后台实体绑定；目前仅有已捕获页面信息。</li><li>同句柄后台实体未发布或非ACTIVE；公开页面确实可读取，但尚未证明其使用该后台内容版本。</li></ul><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;WebSite&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/&quot;,
+      &quot;name&quot;: &quot;GARVEE&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;WebPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/news-room#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/pages/news-room&quot;,
+      &quot;name&quot;: &quot;GARVEE Newsroom — November Preview&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      }
+    }
+  ]
+}</pre></div></details></main><footer class="report-footer">GARVEE US · UK · CA / 本轮新取证 / 结论只适用于标注样本和状态</footer></body></html>

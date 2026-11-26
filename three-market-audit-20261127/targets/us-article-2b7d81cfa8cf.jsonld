@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.garvee.com/#website",
+      "url": "https://www.garvee.com/",
+      "name": "GARVEE"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.garvee.com/blogs/how-tos/how-to-clean-dry-fold-and-store-your-inflatable-paddle-board#webpage",
+      "url": "https://www.garvee.com/blogs/how-tos/how-to-clean-dry-fold-and-store-your-inflatable-paddle-board",
+      "name": "How To Clean, Dry, Fold And Store Your Inflatable Paddle Board (Complete Care Guide)",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.garvee.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.garvee.com/blogs/how-tos/how-to-clean-dry-fold-and-store-your-inflatable-paddle-board#article"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.garvee.com/blogs/how-tos/how-to-clean-dry-fold-and-store-your-inflatable-paddle-board#article",
+      "headline": "How To Clean, Dry, Fold And Store Your Inflatable Paddle Board (Complete Care Guide)",
+      "url": "https://www.garvee.com/blogs/how-tos/how-to-clean-dry-fold-and-store-your-inflatable-paddle-board",
+      "mainEntityOfPage": {
+        "@id": "https://www.garvee.com/blogs/how-tos/how-to-clean-dry-fold-and-store-your-inflatable-paddle-board#webpage"
+      },
+      "datePublished": "2026-07-27T07:59:13Z",
+      "dateModified": "2026-11-05T04:00:47Z",
+      "image": "https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/SplIt_AC_-_2026-07-27T142522.283_d745cbff-4858-4eb2-ba18-00842f05bd01.jpg?v=1788416150"
+    }
+  ]
+}
