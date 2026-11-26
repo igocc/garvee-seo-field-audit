@@ -1,0 +1,572 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Protection Plans | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>Protection Plans</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-04 正式站历史源码 · WebPage · 首页页脚目标</p><code>https://www.garvee.com/pages/extended-service-protection</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://www.garvee.com/pages/extended-service-protection</td></tr><tr><th scope="row">无参路径</th><td>https://www.garvee.com/pages/extended-service-protection</td></tr><tr><th scope="row">Query 原值</th><td>无参数</td></tr><tr><th scope="row">最终响应 URL</th><td>https://www.garvee.com/pages/extended-service-protection</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td><span class="muted">无对应证据</span></td></tr><tr><th scope="row">采样时间</th><td>2026-11-04T13:34:38.060748+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>66a7b5527539b3c5d60be47957ee04de9c9ce1de3b2f4ed75d8031afc6e46eea</td></tr><tr><th scope="row">原始字节数</th><td>394080</td></tr></tbody></table></div></div></details><details class="section" id="source" open><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://www.garvee.com/pages/extended-service-protection&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com/pages/extended-service-protection&quot;
+]</pre></details></td><td>声明一致</td><td>https://www.garvee.com/pages/extended-service-protection</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>已提取，按页面角色判定</td><td>应索引内容允许索引；订单查询等功能页单验</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;Extended Service Protection | GARVEE&quot; ] …</summary><pre>[
+  &quot;Extended Service Protection | GARVEE&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td><details><summary>[ &quot;Register Now To Extend Your Warranty and get the most out of your purchases.&quot; ] …</summary><pre>[
+  &quot;Register Now To Extend Your Warranty and get the most out of your purchases.&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://www.garvee.com/pages/extended-service-protection&quot;, &quot;line&quot; …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/pages/extended-service-protection&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-GB&quot;,
+    &quot;href&quot;: &quot;https://garvee.co.uk/pages/extended-service-protection&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-CA&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca/pages/extended-service-protection&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/pages/extended-service-protection&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></details></td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;GARVEE - Quality Tools &amp; Home Essentials&quot; ] …</summary><pre>[
+  &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:url</td><td><details><summary>[ &quot;https://www.garvee.com&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:site_name</td><td><details><summary>[ &quot;GARVEE&quot; ] …</summary><pre>[
+  &quot;GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:locale</td><td><details><summary>[ &quot;en&quot; ] …</summary><pre>[
+  &quot;en&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;website&quot; ] …</summary><pre>[
+  &quot;website&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;GARVEE - Quality Tools &amp; Home Essentials&quot; ] …</summary><pre>[
+  &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 578, &quot;id&quot;: &quot;main-content&quot; }, { &quot;line&quot;: 578, &quot;id&quot;: null } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: &quot;main-content&quot;
+  },
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: null
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h3&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;Register Now To Extend Your Warranty&quot; }, { &quot;tag&quot;: &quot;h2&quot;,  …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Register Now To Extend Your Warranty&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Why Choose Extended Service Protection?&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Comprehensive Coverage&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Convenient Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Extended Period&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Quick Registration&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;The Right Solution&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Real-time Online Support&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Get the Most Out of Your Purchases&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Covered Categories&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Automotive&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Furniture&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Appliances&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Plumbing&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Lawn &amp; Garden&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Material Handling&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Sports &amp; Outdoors&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Power &amp; Hand Tools&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Restaurant &amp; Food Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Building &amp; Construction&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Cleaning &amp; Janitorial Supplies&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Toys &amp; Games&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Office Supplies&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Electrical&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Arts &amp; Crafts &amp; Sewing&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Can&#x27;t find the answer you are looking for?&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/assets/flag/us.png?format=webp&quot;, &quot;alt&quot;: &quot;Un …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/assets/flag/us.png?format=webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/assets/tabIcon/icon_1.png?format=webp&quot;,
+    &quot;alt&quot;: &quot;Comprehensive Coverage&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/assets/tabIcon/icon_2.png?format=webp&quot;,
+    &quot;alt&quot;: &quot;Convenient Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/assets/tabIcon/icon_3.png?format=webp&quot;,
+    &quot;alt&quot;: &quot;Extended Period&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/assets/tabIcon/icon_4.png?format=webp&quot;,
+    &quot;alt&quot;: &quot;Quick Registration&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/assets/tabIcon/icon_5.png?format=webp&quot;,
+    &quot;alt&quot;: &quot;The Right Solution&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/assets/tabIcon/icon_6.png?format=webp&quot;,
+    &quot;alt&quot;: &quot;Real-time Online Support&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1_Automotive_c7359049-6210-45a8-abf6-39b2eac36ca4.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1_Automotive_c7359049-6210-45a8-abf6-39b2eac36ca4.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/1_Automotive_c7359049-6210-45a8-abf6-39b2eac36ca4.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Automotive&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/2_Furniture_9fabcce2-8c86-4975-99c7-d15f5ff03ec1.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/2_Furniture_9fabcce2-8c86-4975-99c7-d15f5ff03ec1.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/2_Furniture_9fabcce2-8c86-4975-99c7-d15f5ff03ec1.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Furniture&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/3_Appliances_f4bfb662-81eb-4f10-99a6-d2d4baa8ceef.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/3_Appliances_f4bfb662-81eb-4f10-99a6-d2d4baa8ceef.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/3_Appliances_f4bfb662-81eb-4f10-99a6-d2d4baa8ceef.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Appliances&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/4_Plumbing.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/4_Plumbing.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/4_Plumbing.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Plumbing&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/5_Lawn_Garden.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/5_Lawn_Garden.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/5_Lawn_Garden.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Lawn &amp; Garden&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/6_Material_Handling.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/6_Material_Handling.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/6_Material_Handling.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Material Handling&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_Sports_Outdoors.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_Sports_Outdoors.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_Sports_Outdoors.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Sports &amp; Outdoors&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/8_Power_Hand_Tools.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/8_Power_Hand_Tools.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/8_Power_Hand_Tools.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Power &amp; Hand Tools&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/9_Restaurant_Food_Service.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/9_Restaurant_Food_Service.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/9_Restaurant_Food_Service.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Restaurant &amp; Food Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/10_Building_Construction.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/10_Building_Construction.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/10_Building_Construction.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Building &amp; Construction&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/11_Cleaning_Janitorial_Supplies.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/11_Cleaning_Janitorial_Supplies.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/11_Cleaning_Janitorial_Supplies.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Cleaning &amp; Janitorial Supplies&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/12_Toys_Games.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/12_Toys_Games.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/12_Toys_Games.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Toys &amp; Games&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/13_OffceSupplies.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/13_OffceSupplies.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/13_OffceSupplies.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Office Supplies&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/14_Electrical.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/14_Electrical.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/14_Electrical.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Electrical&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/15_Arts_Crafts_Sewing.jpg?format=webp&amp;width=400&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/15_Arts_Crafts_Sewing.jpg?format=webp&amp;width=400&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/15_Arts_Crafts_Sewing.jpg?format=webp&amp;width=800&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Arts &amp; Crafts &amp; Sewing&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+    &quot;alt&quot;: &quot;GARVEE&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;Submit&quot; }, { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot; …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Submit&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Chat with us&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Subscribe&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Subscribe&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;,
+    &quot;id&quot;: &quot;radix-:R1sijqm6jsq:&quot;,
+    &quot;aria-label&quot;: &quot;Select country and region&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Customer Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Close Top Bar&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Welcome Sign-in Reward:10% OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Expand DIY Projects &amp; Ideas&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td><details><summary>[ { &quot;tag&quot;: &quot;form&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;Your Name * Email Address * Phone Number * Order Numbe …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Your Name * Email Address * Phone Number * Order Number * Submit By continuing, you agree the GARVEE ESP Privacy Policy (Details) * Email and text me with updates and offers (unsubscribe anytime)&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;action&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;action&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 0 条</summary><div class="section-body"><p>未抽取到符合定位条件的正文文本节点。</p></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 10 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><div class="table" role="region" aria-label="原生 Schema 逐字段" tabindex="0"><table><caption>原生 Schema 逐字段</caption><thead><tr><th scope="col">位置</th><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">依据</th></tr></thead><tbody><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/@context</td><td>BreadcrumbList</td><td>https://schema.org</td><td>Schema.org 上下文</td><td>检查本字段的声明，词汇与属性资格另验。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/@type</td><td>BreadcrumbList</td><td>BreadcrumbList</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/position</td><td>ListItem</td><td>1</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/item/@id</td><td>ListItem</td><td>/</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/item/name</td><td>ListItem</td><td>Home</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/position</td><td>ListItem</td><td>2</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/item/@id</td><td>ListItem</td><td>/pages/extended-service-protection</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/item/name</td><td>ListItem</td><td>Extended Service Protection</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr></tbody></table></div><details><summary>脚本 1 · 第 578 行 · 原文</summary><pre>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;item&quot;:{&quot;@id&quot;:&quot;/&quot;,&quot;name&quot;:&quot;Home&quot;}},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;item&quot;:{&quot;@id&quot;:&quot;/pages/extended-service-protection&quot;,&quot;name&quot;:&quot;Extended Service Protection&quot;}}]}</pre></details><h2>目标 JSON-LD</h2><p>完整品牌仅组织介绍/联系页；政策和会员页保留其所属组织；其他页按publisher/provider角色使用精简身份或只引用稳定ID。WebSite完整定义在站点首页。</p><div class="table" role="region" aria-label="目标 Schema 逐字段" tabindex="0"><table><caption>目标 Schema 逐字段</caption><thead><tr><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">目标值</th><th scope="col">验证边界</th></tr></thead><tbody><tr><th scope="row">$/@context</th><td><span class="muted">无对应证据</span></td><td>https://schema.org</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@type</th><td>Organization</td><td>Organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@id</th><td>Organization</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/name</th><td>Organization</td><td>GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/url</th><td>Organization</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@type</th><td>BreadcrumbList</td><td>BreadcrumbList</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@id</th><td>BreadcrumbList</td><td>https://www.garvee.com/pages/extended-service-protection#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/position</th><td>ListItem</td><td>1</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/name</th><td>ListItem</td><td>Home</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/item</th><td>ListItem</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/position</th><td>ListItem</td><td>2</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/name</th><td>ListItem</td><td>Extended Service Protection</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/item</th><td>ListItem</td><td>https://www.garvee.com/pages/extended-service-protection</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@type</th><td>Service</td><td>Service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@id</th><td>Service</td><td>https://www.garvee.com/pages/extended-service-protection#service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/name</th><td>Service</td><td>GARVEE Extended Service Protection</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/url</th><td>Service</td><td>https://www.garvee.com/pages/extended-service-protection</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/serviceType</th><td>Service</td><td>GARVEE Extended Service Protection</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/provider/@id</th><td>Service</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/description</th><td>Service</td><td>Register Now To Extend Your Warranty and get the most out of your purchases.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/@type</th><td>WarrantyPromise</td><td>WarrantyPromise</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/@id</th><td>WarrantyPromise</td><td>https://www.garvee.com/pages/extended-service-protection#extended-warranty</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/description</th><td>WarrantyPromise</td><td>Additional protection of 6–12 months for eligible products; registration, exclusions and the full ESP terms apply.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/durationOfWarranty/@type</th><td>QuantitativeValue</td><td>QuantitativeValue</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/durationOfWarranty/minValue</th><td>QuantitativeValue</td><td>6</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/durationOfWarranty/maxValue</th><td>QuantitativeValue</td><td>12</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/durationOfWarranty/unitCode</th><td>QuantitativeValue</td><td>MON</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/@type</th><td>WebPage</td><td>WebPage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/@id</th><td>WebPage</td><td>https://www.garvee.com/pages/extended-service-protection#webpage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/url</th><td>WebPage</td><td>https://www.garvee.com/pages/extended-service-protection</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/name</th><td>WebPage</td><td>Extended Service Protection | GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/inLanguage</th><td>WebPage</td><td>en</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/isPartOf/@id</th><td>WebPage</td><td>https://www.garvee.com/#website</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/description</th><td>WebPage</td><td>Register Now To Extend Your Warranty and get the most out of your purchases.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/breadcrumb/@id</th><td>WebPage</td><td>https://www.garvee.com/pages/extended-service-protection#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/mainEntity/@id</th><td>WebPage</td><td>https://www.garvee.com/pages/extended-service-protection#service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/about/@id</th><td>WebPage</td><td>https://www.garvee.com/pages/extended-service-protection#extended-warranty</td><td>历史目标示例，部署与当前验证待核</td></tr></tbody></table></div><details><summary>完整目标 JSON</summary><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;Organization&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;,
+      &quot;name&quot;: &quot;GARVEE&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/extended-service-protection#breadcrumb&quot;,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;name&quot;: &quot;Home&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;name&quot;: &quot;Extended Service Protection&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/pages/extended-service-protection&quot;
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;Service&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/extended-service-protection#service&quot;,
+      &quot;name&quot;: &quot;GARVEE Extended Service Protection&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/pages/extended-service-protection&quot;,
+      &quot;serviceType&quot;: &quot;GARVEE Extended Service Protection&quot;,
+      &quot;provider&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+      },
+      &quot;description&quot;: &quot;Register Now To Extend Your Warranty and get the most out of your purchases.&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;WarrantyPromise&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/extended-service-protection#extended-warranty&quot;,
+      &quot;description&quot;: &quot;Additional protection of 6–12 months for eligible products; registration, exclusions and the full ESP terms apply.&quot;,
+      &quot;durationOfWarranty&quot;: {
+        &quot;@type&quot;: &quot;QuantitativeValue&quot;,
+        &quot;minValue&quot;: 6,
+        &quot;maxValue&quot;: 12,
+        &quot;unitCode&quot;: &quot;MON&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;WebPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/extended-service-protection#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/pages/extended-service-protection&quot;,
+      &quot;name&quot;: &quot;Extended Service Protection | GARVEE&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      },
+      &quot;description&quot;: &quot;Register Now To Extend Your Warranty and get the most out of your purchases.&quot;,
+      &quot;breadcrumb&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/pages/extended-service-protection#breadcrumb&quot;
+      },
+      &quot;mainEntity&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/pages/extended-service-protection#service&quot;
+      },
+      &quot;about&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/pages/extended-service-protection#extended-warranty&quot;
+      }
+    }
+  ]
+}
+</pre></details></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>

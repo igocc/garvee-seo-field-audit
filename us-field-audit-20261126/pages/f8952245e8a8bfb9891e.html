@@ -1,0 +1,243 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Terms Of Service | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>Terms Of Service</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-04 正式站历史源码 · WebPage · 首页页脚目标</p><code>https://www.garvee.com/policies/terms-of-service</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://www.garvee.com/policies/terms-of-service</td></tr><tr><th scope="row">无参路径</th><td>https://www.garvee.com/policies/terms-of-service</td></tr><tr><th scope="row">Query 原值</th><td>无参数</td></tr><tr><th scope="row">最终响应 URL</th><td>https://www.garvee.com/policies/terms-of-service</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td><span class="muted">无对应证据</span></td></tr><tr><th scope="row">采样时间</th><td>2026-11-04T13:34:30.252928+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>07fd3a934a48ea5410b1f7264382eb299195fc6031e8dd6980bce9c45d35beeb</td></tr><tr><th scope="row">原始字节数</th><td>434179</td></tr></tbody></table></div></div></details><details class="section" id="source" open><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://www.garvee.com/policies/terms-of-service&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com/policies/terms-of-service&quot;
+]</pre></details></td><td>声明一致</td><td>https://www.garvee.com/policies/terms-of-service</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>已提取，按页面角色判定</td><td>应索引内容允许索引；订单查询等功能页单验</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;Terms of Service - GARVEE - GARVEE&quot; ] …</summary><pre>[
+  &quot;Terms of Service - GARVEE - GARVEE&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td><details><summary>[ &quot;GARVEE Terms Of Service&quot; ] …</summary><pre>[
+  &quot;GARVEE Terms Of Service&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://www.garvee.com/policies/terms-of-service&quot;, &quot;line&quot;: 1 }, { …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/policies/terms-of-service&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-GB&quot;,
+    &quot;href&quot;: &quot;https://garvee.co.uk/pages/terms-of-service&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-CA&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca/pages/terms-of-service&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/policies/terms-of-service&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></details></td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;GARVEE - Quality Tools &amp; Home Essentials&quot; ] …</summary><pre>[
+  &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:url</td><td><details><summary>[ &quot;https://www.garvee.com&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:site_name</td><td><details><summary>[ &quot;GARVEE&quot; ] …</summary><pre>[
+  &quot;GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:locale</td><td><details><summary>[ &quot;en&quot; ] …</summary><pre>[
+  &quot;en&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;website&quot; ] …</summary><pre>[
+  &quot;website&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;GARVEE - Quality Tools &amp; Home Essentials&quot; ] …</summary><pre>[
+  &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 578, &quot;id&quot;: &quot;main-content&quot; }, { &quot;line&quot;: 578, &quot;id&quot;: null } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: &quot;main-content&quot;
+  },
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: null
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h1&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;Terms of Service&quot; } ] …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h1&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Terms of Service&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 728, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/images/region/us.webp&quot;, &quot;alt&quot;: &quot;United Stat …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+    &quot;alt&quot;: &quot;GARVEE&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td><details><summary>[ { &quot;tag&quot;: &quot;ol&quot;, &quot;line&quot;: 584, &quot;text&quot;: &quot;By filling in the required fields on registration page,  …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;ol&quot;,
+    &quot;line&quot;: 584,
+    &quot;text&quot;: &quot;By filling in the required fields on registration page, reading and accepting this Agreement, or completing the entire registration process on the Platform, you are deemed to be the Member (the \&quot;Member\&quot;) on the Platform. You acknowledge that when completing the registration process or using the Services in such manner as permitted by the Platform, you are a natural person of capacity for civil rights and civil conducts, or a legal person or other legal entity duly established and lawfully existing under applicable civil laws. If you are not qualified as aforementioned, please do not use the Services, otherwise all consequences incurred will be assumed solely by you and/or your guardian. The Platform further reserves the right to cancel (freeze) your account and claim damages against you and your guardian. If you are a company or any other legal person or organization, you shall represent and warrant that, you have authorized a natural person to operate on the Platform for and on behalf of you with the legal consequences and liabilities to be assumed by you with respect to the Platform. When completing registration or activating the process, you shall provide accurate information as instructed on appropriate page in accordance with applicable laws and regulations and keep it updated so as to make sure the relevant information remains authentic, updated, complete and accurate. You shall indemnify and hold harmless the Platform against or from any loss or damage caused to the Platform as a result of your incorrectness, inaccuracy, obsolescence or incompleteness of the information. You shall keep your own account name, nickname and password in secure and confidential, and you shall be solely liable for the activities in connection with the account name, nickname and password, including but not limited to information release, disclosure or submission. Unless required by applicable laws or judicial authorities, without the consent of the Platform, you shall not lease, borrow, assign, offer for free or pass onto any third party your account name, nickname and password in any manner whatsoever. You understand that, in the event of any unauthorized use of your account name, nick name, password or any other violation of confidentiality, it takes a reasonable time for the Platform to take actions in respond to your request, therefore we will not be liable for the consequences (including loss) that have occurred before such actions are taken .&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ol&quot;,
+    &quot;line&quot;: 654,
+    &quot;text&quot;: &quot;You expressly understand and agree that, regardless whether the platform is informed of the possibility of loss, we shall not be liable for any loss, including but not limited to profit loss, goodwill loss or the loss incurred in connection with use of data and other aspects, whether tangible or intangible, caused as a result of:&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 714, &quot;text&quot;: &quot;&quot;, &quot;aria-label&quot;: &quot;Subscribe&quot; }, { &quot;tag&quot;: &quot;button&quot;, &quot; …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 714,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Subscribe&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 714,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Subscribe&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;,
+    &quot;id&quot;: &quot;radix-:R1sijqm6jsq:&quot;,
+    &quot;aria-label&quot;: &quot;Select country and region&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;Customer Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Close Top Bar&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;Welcome Sign-in Reward:10% OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Expand DIY Projects &amp; Ideas&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 728,
+    &quot;text&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td><details><summary>[ { &quot;tag&quot;: &quot;form&quot;, &quot;line&quot;: 714, &quot;text&quot;: &quot;&quot;, &quot;action&quot;: &quot;&quot; }, { &quot;tag&quot;: &quot;form&quot;, &quot;line&quot;: 714, &quot;text …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 714,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;action&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 714,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;action&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 0 条</summary><div class="section-body"><p>未抽取到符合定位条件的正文文本节点。</p></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 10 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><div class="table" role="region" aria-label="原生 Schema 逐字段" tabindex="0"><table><caption>原生 Schema 逐字段</caption><thead><tr><th scope="col">位置</th><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">依据</th></tr></thead><tbody><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/@context</td><td>BreadcrumbList</td><td>https://schema.org</td><td>Schema.org 上下文</td><td>检查本字段的声明，词汇与属性资格另验。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/@type</td><td>BreadcrumbList</td><td>BreadcrumbList</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/position</td><td>ListItem</td><td>1</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/item/@id</td><td>ListItem</td><td>/</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/item/name</td><td>ListItem</td><td>Home</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/position</td><td>ListItem</td><td>2</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/item/@id</td><td>ListItem</td><td>/policies/terms-of-service</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/item/name</td><td>ListItem</td><td>Terms of Service</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr></tbody></table></div><details><summary>脚本 1 · 第 578 行 · 原文</summary><pre>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;item&quot;:{&quot;@id&quot;:&quot;/&quot;,&quot;name&quot;:&quot;Home&quot;}},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;item&quot;:{&quot;@id&quot;:&quot;/policies/terms-of-service&quot;,&quot;name&quot;:&quot;Terms of Service&quot;}}]}</pre></details><h2>目标 JSON-LD</h2><p>完整品牌仅组织介绍/联系页；政策和会员页保留其所属组织；其他页按publisher/provider角色使用精简身份或只引用稳定ID。WebSite完整定义在站点首页。</p><div class="table" role="region" aria-label="目标 Schema 逐字段" tabindex="0"><table><caption>目标 Schema 逐字段</caption><thead><tr><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">目标值</th><th scope="col">验证边界</th></tr></thead><tbody><tr><th scope="row">$/@context</th><td><span class="muted">无对应证据</span></td><td>https://schema.org</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@type</th><td>BreadcrumbList</td><td>BreadcrumbList</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@id</th><td>BreadcrumbList</td><td>https://www.garvee.com/policies/terms-of-service#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/position</th><td>ListItem</td><td>1</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/name</th><td>ListItem</td><td>Home</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/item</th><td>ListItem</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/position</th><td>ListItem</td><td>2</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/name</th><td>ListItem</td><td>Terms of Service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/item</th><td>ListItem</td><td>https://www.garvee.com/policies/terms-of-service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@type</th><td>WebPage</td><td>WebPage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@id</th><td>WebPage</td><td>https://www.garvee.com/policies/terms-of-service#webpage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/url</th><td>WebPage</td><td>https://www.garvee.com/policies/terms-of-service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/name</th><td>WebPage</td><td>Terms of Service - GARVEE - GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/inLanguage</th><td>WebPage</td><td>en</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/isPartOf/@id</th><td>WebPage</td><td>https://www.garvee.com/#website</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/description</th><td>WebPage</td><td>GARVEE Terms Of Service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/breadcrumb/@id</th><td>WebPage</td><td>https://www.garvee.com/policies/terms-of-service#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/about/@id</th><td>WebPage</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr></tbody></table></div><details><summary>完整目标 JSON</summary><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/policies/terms-of-service#breadcrumb&quot;,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;name&quot;: &quot;Home&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;name&quot;: &quot;Terms of Service&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/policies/terms-of-service&quot;
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;WebPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/policies/terms-of-service#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/policies/terms-of-service&quot;,
+      &quot;name&quot;: &quot;Terms of Service - GARVEE - GARVEE&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      },
+      &quot;description&quot;: &quot;GARVEE Terms Of Service&quot;,
+      &quot;breadcrumb&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/policies/terms-of-service#breadcrumb&quot;
+      },
+      &quot;about&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+      }
+    }
+  ]
+}
+</pre></details></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>

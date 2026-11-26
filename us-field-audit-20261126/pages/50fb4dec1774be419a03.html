@@ -1,0 +1,268 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Payments Policy | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>Payments Policy</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-04 正式站历史源码 · WebPage · 首页页脚目标</p><code>https://www.garvee.com/pages/payments-policy</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://www.garvee.com/pages/payments-policy</td></tr><tr><th scope="row">无参路径</th><td>https://www.garvee.com/pages/payments-policy</td></tr><tr><th scope="row">Query 原值</th><td>无参数</td></tr><tr><th scope="row">最终响应 URL</th><td>https://www.garvee.com/pages/payments-policy</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td><span class="muted">无对应证据</span></td></tr><tr><th scope="row">采样时间</th><td>2026-11-04T13:34:32.994142+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>f654761f514b41a4c7e78b8ca7327659bdb2d84937ed16b84c7830db9acedbbb</td></tr><tr><th scope="row">原始字节数</th><td>376942</td></tr></tbody></table></div></div></details><details class="section" id="source" open><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://www.garvee.com/pages/payments-policy&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com/pages/payments-policy&quot;
+]</pre></details></td><td>声明一致</td><td>https://www.garvee.com/pages/payments-policy</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>已提取，按页面角色判定</td><td>应索引内容允许索引；订单查询等功能页单验</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;Payments Policy - GARVEE&quot; ] …</summary><pre>[
+  &quot;Payments Policy - GARVEE&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td>[]</td><td>缺失或重复</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://www.garvee.com/pages/payments-policy&quot;, &quot;line&quot;: 1 }, { &quot;la …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/pages/payments-policy&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-GB&quot;,
+    &quot;href&quot;: &quot;https://garvee.co.uk/pages/payments-policy&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-CA&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca/pages/payments-policy&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/pages/payments-policy&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></details></td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;Payments Policy - GARVEE&quot; ] …</summary><pre>[
+  &quot;Payments Policy - GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;article&quot; ] …</summary><pre>[
+  &quot;article&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;Payments Policy - GARVEE&quot; ] …</summary><pre>[
+  &quot;Payments Policy - GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 578, &quot;id&quot;: &quot;main-content&quot; }, { &quot;line&quot;: 592, &quot;id&quot;: null } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: &quot;main-content&quot;
+  },
+  {
+    &quot;line&quot;: 592,
+    &quot;id&quot;: null
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h1&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;Payments Policy&quot; }, { &quot;tag&quot;: &quot;h5&quot;, &quot;line&quot;: 592, &quot;text&quot;:  …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h1&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Payments Policy&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Payment Methods Accepted:&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 595,
+    &quot;text&quot;: &quot;Payment by PayPal&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 598,
+    &quot;text&quot;: &quot;Payment by Credit Card&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 605,
+    &quot;text&quot;: &quot;Klarna&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 609,
+    &quot;text&quot;: &quot;Further Payment Notes&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 624,
+    &quot;text&quot;: &quot;Contact us if you have further questions about payment&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 625,
+    &quot;text&quot;: &quot;Support Email&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 627,
+    &quot;text&quot;: &quot;Customer Phone Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 630,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 631,
+    &quot;text&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/images/region/us.webp&quot;, &quot;alt&quot;: &quot;United Stat …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+    &quot;alt&quot;: &quot;GARVEE&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 603,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/payment9_480x480.png?v=1704879738&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td><details><summary>[ { &quot;tag&quot;: &quot;ul&quot;, &quot;line&quot;: 610, &quot;text&quot;: &quot;Please do not send cash. Please do not send cheques or m …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 610,
+    &quot;text&quot;: &quot;Please do not send cash. Please do not send cheques or money orders. Please do not email us details of bank accounts or credit cards (unless it is instructed by us, in which case please closely follow our instructions). We cannot accept Western Union money transfers. We also do not accept other online payment systems except the ones we mentioned above. Please do not attempt to use another person&#x27;s credit card or PayPal account for payments, unless you are certain the credit card/PayPal owner will be able to provide us with direct confirmation that the charge is authorized.&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;, &quot;id&quot;: &quot;radix-: …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;,
+    &quot;id&quot;: &quot;radix-:R1sijqm6jsq:&quot;,
+    &quot;aria-label&quot;: &quot;Select country and region&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Customer Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Close Top Bar&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Welcome Sign-in Reward:10% OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Expand DIY Projects &amp; Ideas&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 0 条</summary><div class="section-body"><p>未抽取到符合定位条件的正文文本节点。</p></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 10 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><div class="table" role="region" aria-label="原生 Schema 逐字段" tabindex="0"><table><caption>原生 Schema 逐字段</caption><thead><tr><th scope="col">位置</th><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">依据</th></tr></thead><tbody><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@context</td><td>BreadcrumbList</td><td>https://schema.org</td><td>Schema.org 上下文</td><td>检查本字段的声明，词汇与属性资格另验。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@type</td><td>BreadcrumbList</td><td>BreadcrumbList</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/position</td><td>ListItem</td><td>1</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/item/@id</td><td>ListItem</td><td>/</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/item/name</td><td>ListItem</td><td>Home</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/position</td><td>ListItem</td><td>2</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/item/@id</td><td>ListItem</td><td>/pages/payments-policy</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/item/name</td><td>ListItem</td><td>Payments Policy</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr></tbody></table></div><details><summary>脚本 1 · 第 592 行 · 原文</summary><pre>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;item&quot;:{&quot;@id&quot;:&quot;/&quot;,&quot;name&quot;:&quot;Home&quot;}},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;item&quot;:{&quot;@id&quot;:&quot;/pages/payments-policy&quot;,&quot;name&quot;:&quot;Payments Policy&quot;}}]}</pre></details><h2>目标 JSON-LD</h2><p>完整品牌仅组织介绍/联系页；政策和会员页保留其所属组织；其他页按publisher/provider角色使用精简身份或只引用稳定ID。WebSite完整定义在站点首页。</p><div class="table" role="region" aria-label="目标 Schema 逐字段" tabindex="0"><table><caption>目标 Schema 逐字段</caption><thead><tr><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">目标值</th><th scope="col">验证边界</th></tr></thead><tbody><tr><th scope="row">$/@context</th><td><span class="muted">无对应证据</span></td><td>https://schema.org</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@type</th><td>OnlineStore</td><td>OnlineStore</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@id</th><td>OnlineStore</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/name</th><td>OnlineStore</td><td>GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/url</th><td>OnlineStore</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/acceptedPaymentMethod/0</th><td>OnlineStore</td><td>PayPal</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/acceptedPaymentMethod/1</th><td>OnlineStore</td><td>Visa</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/acceptedPaymentMethod/2</th><td>OnlineStore</td><td>MasterCard</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/acceptedPaymentMethod/3</th><td>OnlineStore</td><td>Klarna (US resident address required; subject to Klarna terms)</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@type</th><td>BreadcrumbList</td><td>BreadcrumbList</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@id</th><td>BreadcrumbList</td><td>https://www.garvee.com/pages/payments-policy#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/position</th><td>ListItem</td><td>1</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/name</th><td>ListItem</td><td>Home</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/item</th><td>ListItem</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/position</th><td>ListItem</td><td>2</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/name</th><td>ListItem</td><td>Payments Policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/item</th><td>ListItem</td><td>https://www.garvee.com/pages/payments-policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@type</th><td>WebPage</td><td>WebPage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@id</th><td>WebPage</td><td>https://www.garvee.com/pages/payments-policy#webpage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/url</th><td>WebPage</td><td>https://www.garvee.com/pages/payments-policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/name</th><td>WebPage</td><td>Payments Policy - GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/inLanguage</th><td>WebPage</td><td>en</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/isPartOf/@id</th><td>WebPage</td><td>https://www.garvee.com/#website</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/breadcrumb/@id</th><td>WebPage</td><td>https://www.garvee.com/pages/payments-policy#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/about/@id</th><td>WebPage</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr></tbody></table></div><details><summary>完整目标 JSON</summary><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;OnlineStore&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;,
+      &quot;name&quot;: &quot;GARVEE&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/&quot;,
+      &quot;acceptedPaymentMethod&quot;: [
+        &quot;PayPal&quot;,
+        &quot;Visa&quot;,
+        &quot;MasterCard&quot;,
+        &quot;Klarna (US resident address required; subject to Klarna terms)&quot;
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/payments-policy#breadcrumb&quot;,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;name&quot;: &quot;Home&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;name&quot;: &quot;Payments Policy&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/pages/payments-policy&quot;
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;WebPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/payments-policy#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/pages/payments-policy&quot;,
+      &quot;name&quot;: &quot;Payments Policy - GARVEE&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      },
+      &quot;breadcrumb&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/pages/payments-policy#breadcrumb&quot;
+      },
+      &quot;about&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+      }
+    }
+  ]
+}
+</pre></details></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>

@@ -1,0 +1,389 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>官方问答页 | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>官方问答页</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-04 正式站历史源码 · FAQPage · 页面样本</p><code>https://www.garvee.com/pages/faqs</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://www.garvee.com/pages/faqs</td></tr><tr><th scope="row">无参路径</th><td>https://www.garvee.com/pages/faqs</td></tr><tr><th scope="row">Query 原值</th><td>无参数</td></tr><tr><th scope="row">最终响应 URL</th><td>https://www.garvee.com/pages/faqs</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td><span class="muted">无对应证据</span></td></tr><tr><th scope="row">采样时间</th><td>2026-11-04T13:39:36.524927+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>61a39ecdbb0a9b800cde82f25b75c5cd427e6e654123ba9f994d6bb424dae107</td></tr><tr><th scope="row">原始字节数</th><td>373981</td></tr></tbody></table></div></div></details><details class="section" id="source" open><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://www.garvee.com/pages/faqs&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com/pages/faqs&quot;
+]</pre></details></td><td>声明一致</td><td>https://www.garvee.com/pages/faqs</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>已提取，按页面角色判定</td><td>应索引内容允许索引；订单查询等功能页单验</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;Help &amp; FAQs - GARVEE&quot; ] …</summary><pre>[
+  &quot;Help &amp; FAQs - GARVEE&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td>[]</td><td>缺失或重复</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td>[]</td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;Help &amp; FAQs - GARVEE&quot; ] …</summary><pre>[
+  &quot;Help &amp; FAQs - GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;article&quot; ] …</summary><pre>[
+  &quot;article&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;Help &amp; FAQs - GARVEE&quot; ] …</summary><pre>[
+  &quot;Help &amp; FAQs - GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 592, &quot;id&quot;: &quot;main-content&quot; }, { &quot;line&quot;: 592, &quot;id&quot;: null } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 592,
+    &quot;id&quot;: &quot;main-content&quot;
+  },
+  {
+    &quot;line&quot;: 592,
+    &quot;id&quot;: null
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h1&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;Help &amp; FAQs&quot; }, { &quot;tag&quot;: &quot;h5&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;Ord …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h1&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Help &amp; FAQs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Order Issues&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 595,
+    &quot;text&quot;: &quot;Shipping &amp; Delivery&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 598,
+    &quot;text&quot;: &quot;Return &amp; Refund&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 601,
+    &quot;text&quot;: &quot;Payment &amp; Promos&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 604,
+    &quot;text&quot;: &quot;My Account&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/images/region/us.webp&quot;, &quot;alt&quot;: &quot;United Stat …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+    &quot;alt&quot;: &quot;GARVEE&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;, &quot;id&quot;: &quot;radix-: …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;,
+    &quot;id&quot;: &quot;radix-:R1sijqm6jsq:&quot;,
+    &quot;aria-label&quot;: &quot;Select country and region&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Customer Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Close Top Bar&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Welcome Sign-in Reward:10% OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Expand DIY Projects &amp; Ideas&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 4 条</summary><div class="section-body"><p>按正文语义标签采样并切分文本。引用按原意审读；未覆盖裸文本、动态交互和全文句法分析。</p><div class="table" role="region" aria-label="逐句复核台账" tabindex="0"><table><caption>逐句复核台账</caption><thead><tr><th scope="col">HTML 位置</th><th scope="col">源码原句</th><th scope="col">核对项</th><th scope="col">证据结论</th><th scope="col">判断依据</th></tr></thead><tbody><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Get 10% OFF First Buy + Points on Every Order</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Enjoy 10% OFF Member Pricing</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Member Pricing：10% OFF + $20</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Get 10% OFF First Buy + Points on Every Order</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr></tbody></table></div></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 10 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><div class="table" role="region" aria-label="原生 Schema 逐字段" tabindex="0"><table><caption>原生 Schema 逐字段</caption><thead><tr><th scope="col">位置</th><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">依据</th></tr></thead><tbody><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@context</td><td>BreadcrumbList</td><td>https://schema.org</td><td>Schema.org 上下文</td><td>检查本字段的声明，词汇与属性资格另验。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@type</td><td>BreadcrumbList</td><td>BreadcrumbList</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/position</td><td>ListItem</td><td>1</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/item/@id</td><td>ListItem</td><td>/</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/item/name</td><td>ListItem</td><td>Home</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/position</td><td>ListItem</td><td>2</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/item/@id</td><td>ListItem</td><td>/pages/faqs</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/item/name</td><td>ListItem</td><td>Help &amp; FAQs</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr></tbody></table></div><details><summary>脚本 1 · 第 592 行 · 原文</summary><pre>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;item&quot;:{&quot;@id&quot;:&quot;/&quot;,&quot;name&quot;:&quot;Home&quot;}},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;item&quot;:{&quot;@id&quot;:&quot;/pages/faqs&quot;,&quot;name&quot;:&quot;Help &amp; FAQs&quot;}}]}</pre></details><h2>目标 JSON-LD</h2><p>完整品牌仅组织介绍/联系页；政策和会员页保留其所属组织；其他页按publisher/provider角色使用精简身份或只引用稳定ID。WebSite完整定义在站点首页。</p><div class="table" role="region" aria-label="目标 Schema 逐字段" tabindex="0"><table><caption>目标 Schema 逐字段</caption><thead><tr><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">目标值</th><th scope="col">验证边界</th></tr></thead><tbody><tr><th scope="row">$/@context</th><td><span class="muted">无对应证据</span></td><td>https://schema.org</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@type</th><td>BreadcrumbList</td><td>BreadcrumbList</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@id</th><td>BreadcrumbList</td><td>https://www.garvee.com/pages/faqs#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/position</th><td>ListItem</td><td>1</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/name</th><td>ListItem</td><td>Home</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/item</th><td>ListItem</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/position</th><td>ListItem</td><td>2</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/name</th><td>ListItem</td><td>Help &amp; FAQs</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/item</th><td>ListItem</td><td>https://www.garvee.com/pages/faqs</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@type</th><td>FAQPage</td><td>FAQPage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@id</th><td>FAQPage</td><td>https://www.garvee.com/pages/faqs#webpage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/url</th><td>FAQPage</td><td>https://www.garvee.com/pages/faqs</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/name</th><td>FAQPage</td><td>Help &amp; FAQs - GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/inLanguage</th><td>FAQPage</td><td>en</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/isPartOf/@id</th><td>FAQPage</td><td>https://www.garvee.com/#website</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/breadcrumb/@id</th><td>FAQPage</td><td>https://www.garvee.com/pages/faqs#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/0/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/0/name</th><td>Question</td><td>Why didn&#x27;t I receive an order confirmation email?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/0/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/0/acceptedAnswer/text</th><td>Answer</td><td>If you did not receive your order confirmation email, please check your spam folder. Please email the customer service team with your transaction ID.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/1/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/1/name</th><td>Question</td><td>Can I cancel my order?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/1/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/1/acceptedAnswer/text</th><td>Answer</td><td><details><summary>If you want to cancel an order, Please sent an email to our customer servece support@garvee.com …</summary><pre>If you want to cancel an order, Please sent an email to our customer servece support@garvee.com. You will receive a canceled order confirmation email later. If the order is already in transit, we need to contact the shipping company to recall the order and arrange a full refund for you.</pre></details></td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/2/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/2/name</th><td>Question</td><td>How do I check order status？</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/2/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/2/acceptedAnswer/text</th><td>Answer</td><td>Your current order status is displayed on the My Orders and Tracking page.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/3/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/3/name</th><td>Question</td><td>Can I change the delivery address after payment?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/3/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/3/acceptedAnswer/text</th><td>Answer</td><td>Please contact us to change your address before your item ships.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/4/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/4/name</th><td>Question</td><td>Where is the product shipped from?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/4/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/4/acceptedAnswer/text</th><td>Answer</td><td>Our warehouses are located in America, We will prioritize the delivery of your package from the warehouse closest to you.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/5/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/5/name</th><td>Question</td><td>How long is the delivery time?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/5/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/5/acceptedAnswer/text</th><td>Answer</td><td>Warewhouse processing time 1-2 business days, delivery time is 2-4 business days.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/6/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/6/name</th><td>Question</td><td>How do I get tracking information?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/6/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/6/acceptedAnswer/text</th><td>Answer</td><td>Tracking information will be updated on the orders page at the same time after the package is shipped.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/7/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/7/name</th><td>Question</td><td>Why is the tracking number invalid?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/7/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/7/acceptedAnswer/text</th><td>Answer</td><td>Please wait patiently. Tracking numbers are not valid until the carrier scans the package and uploads the information.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/8/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/8/name</th><td>Question</td><td>What should I do if the delivery fails?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/8/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/8/acceptedAnswer/text</th><td>Answer</td><td>Please contact the local carrier and re-schedule the delivery.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/9/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/9/name</th><td>Question</td><td>How long is the warranty period?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/9/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/9/acceptedAnswer/text</th><td>Answer</td><td>We provide a 12 months warranty for products sold on the official website.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/10/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/10/name</th><td>Question</td><td>Can I return my product?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/10/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/10/acceptedAnswer/text</th><td>Answer</td><td>Yes, please read our Returns Policy carefully before returning your product. If you have further questions, please contact the customer service team.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/11/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/11/name</th><td>Question</td><td>How can I get a refund?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/11/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/11/acceptedAnswer/text</th><td>Answer</td><td>Please contact us with corresponding pictures and videos.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/12/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/12/name</th><td>Question</td><td>How soon can I receive a refund?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/12/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/12/acceptedAnswer/text</th><td>Answer</td><td>Refunds will be settled within 15 business days of receipt of the returned item. The specific date of the transfer refund is determined by the payment channel bank.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/13/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/13/name</th><td>Question</td><td>What should I do if I don&#x27;t receive a refund?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/13/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/13/acceptedAnswer/text</th><td>Answer</td><td>Please contact your payment bank first to confirm that the refund has been cleared. If the bank confirms that the payment did not go through, please contact us next.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/14/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/14/name</th><td>Question</td><td>How can I get a discount code?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/14/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/14/acceptedAnswer/text</th><td>Answer</td><td>Please pay close attention to the promotion activities on our website to get a discount code.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/15/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/15/name</th><td>Question</td><td>What can I do if I forget to use the discount code?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/15/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/15/acceptedAnswer/text</th><td>Answer</td><td>Please use the discount code on your next purchase before the code expires.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/16/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/16/name</th><td>Question</td><td>Why is my discount code invalid?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/16/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/16/acceptedAnswer/text</th><td>Answer</td><td>Please read the usable product range, time and other regulations of the discount code. Please contact us next for more details.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/17/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/17/name</th><td>Question</td><td>Can I use more than one discount code on one order?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/17/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/17/acceptedAnswer/text</th><td>Answer</td><td>Only one discount code can be used on one order.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/18/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/18/name</th><td>Question</td><td>What are the accepted payment methods?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/18/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/18/acceptedAnswer/text</th><td>Answer</td><td>Paying by PayPal, Klarna and credit card is accepted.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/19/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/19/name</th><td>Question</td><td>What can I do if my payment fails?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/19/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/19/acceptedAnswer/text</th><td>Answer</td><td>Please check your network environment, payment method, and bank settings.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/20/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/20/name</th><td>Question</td><td>How can I login when forgot my password?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/20/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/20/acceptedAnswer/text</th><td>Answer</td><td>If you have forgotten your password and cannot log in, you can click &quot; Forgot Your Password &quot; from the login page.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/21/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/21/name</th><td>Question</td><td>Why can&#x27;t I log in my account?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/21/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/21/acceptedAnswer/text</th><td>Answer</td><td>Please check whether the account and the password are correct. If you are still having difficulties logging in, please contact Customer Service Team to get more support.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/22/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/22/name</th><td>Question</td><td>How can I close my account?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/22/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/22/acceptedAnswer/text</th><td>Answer</td><td>Sorry, you can&#x27;t close your account by yourself. If you don&#x27;t want your account, you can contact us to delete it after all your orders have been completed and coupons have been used up.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/23/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/23/name</th><td>Question</td><td>How can I unsubscribe?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/23/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/mainEntity/23/acceptedAnswer/text</th><td>Answer</td><td>You may click &quot; Unsubscribe &quot; at the bottom of the promotional email to unsubscribe. Or you can contact us to unsubscribe.</td><td>历史目标示例，部署与当前验证待核</td></tr></tbody></table></div><details><summary>完整目标 JSON</summary><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/faqs#breadcrumb&quot;,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;name&quot;: &quot;Home&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;name&quot;: &quot;Help &amp; FAQs&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/pages/faqs&quot;
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;FAQPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/faqs#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/pages/faqs&quot;,
+      &quot;name&quot;: &quot;Help &amp; FAQs - GARVEE&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      },
+      &quot;breadcrumb&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/pages/faqs#breadcrumb&quot;
+      },
+      &quot;mainEntity&quot;: [
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Why didn&#x27;t I receive an order confirmation email?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;If you did not receive your order confirmation email, please check your spam folder. Please email the customer service team with your transaction ID.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Can I cancel my order?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;If you want to cancel an order, Please sent an email to our customer servece support@garvee.com. You will receive a canceled order confirmation email later. If the order is already in transit, we need to contact the shipping company to recall the order and arrange a full refund for you.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How do I check order status？&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Your current order status is displayed on the My Orders and Tracking page.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Can I change the delivery address after payment?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please contact us to change your address before your item ships.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Where is the product shipped from?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Our warehouses are located in America, We will prioritize the delivery of your package from the warehouse closest to you.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How long is the delivery time?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Warewhouse processing time 1-2 business days, delivery time is 2-4 business days.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How do I get tracking information?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Tracking information will be updated on the orders page at the same time after the package is shipped.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Why is the tracking number invalid?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please wait patiently. Tracking numbers are not valid until the carrier scans the package and uploads the information.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What should I do if the delivery fails?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please contact the local carrier and re-schedule the delivery.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How long is the warranty period?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;We provide a 12 months warranty for products sold on the official website.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Can I return my product?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Yes, please read our Returns Policy carefully before returning your product. If you have further questions, please contact the customer service team.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How can I get a refund?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please contact us with corresponding pictures and videos.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How soon can I receive a refund?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Refunds will be settled within 15 business days of receipt of the returned item. The specific date of the transfer refund is determined by the payment channel bank.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What should I do if I don&#x27;t receive a refund?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please contact your payment bank first to confirm that the refund has been cleared. If the bank confirms that the payment did not go through, please contact us next.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How can I get a discount code?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please pay close attention to the promotion activities on our website to get a discount code.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What can I do if I forget to use the discount code?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please use the discount code on your next purchase before the code expires.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Why is my discount code invalid?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please read the usable product range, time and other regulations of the discount code. Please contact us next for more details.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Can I use more than one discount code on one order?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Only one discount code can be used on one order.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What are the accepted payment methods?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Paying by PayPal, Klarna and credit card is accepted.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What can I do if my payment fails?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please check your network environment, payment method, and bank settings.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How can I login when forgot my password?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;If you have forgotten your password and cannot log in, you can click \&quot; Forgot Your Password \&quot; from the login page.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Why can&#x27;t I log in my account?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Please check whether the account and the password are correct. If you are still having difficulties logging in, please contact Customer Service Team to get more support.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How can I close my account?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Sorry, you can&#x27;t close your account by yourself. If you don&#x27;t want your account, you can contact us to delete it after all your orders have been completed and coupons have been used up.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;How can I unsubscribe?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;You may click \&quot; Unsubscribe \&quot; at the bottom of the promotional email to unsubscribe. Or you can contact us to unsubscribe.&quot;
+          }
+        }
+      ]
+    }
+  ]
+}
+</pre></details><div class="table" role="region" aria-label="目标 Schema 证据缺口" tabindex="0"><table><caption>目标 Schema 证据缺口</caption><thead><tr><th scope="col">字段</th><th scope="col">理由</th><th scope="col">补证要求</th></tr></thead><tbody><tr><th scope="row">FAQ 业务事实一致性</th><td>FAQ 写运输 2–4 工作日，与配送页 Express 3–5 及 Truck 7–10/10–15 口径不同。</td><td>示例忠实保留该页问答；上线前统一业务范围与条款，再同步正文和 JSON-LD。Google FAQ 富结果已移除。</td></tr></tbody></table></div></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>

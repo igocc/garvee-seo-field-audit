@@ -1,0 +1,359 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy Policy | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>Privacy Policy</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-04 正式站历史源码 · WebPage · 首页页脚目标</p><code>https://www.garvee.com/policies/privacy-policy</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://www.garvee.com/policies/privacy-policy</td></tr><tr><th scope="row">无参路径</th><td>https://www.garvee.com/policies/privacy-policy</td></tr><tr><th scope="row">Query 原值</th><td>无参数</td></tr><tr><th scope="row">最终响应 URL</th><td>https://www.garvee.com/policies/privacy-policy</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td><span class="muted">无对应证据</span></td></tr><tr><th scope="row">采样时间</th><td>2026-11-04T13:34:31.623366+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>a1a79d0f36188acef832408ac2d72afccc9cea2b8a9d7f358581a3d34cea2937</td></tr><tr><th scope="row">原始字节数</th><td>396477</td></tr></tbody></table></div></div></details><details class="section" id="source" open><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://www.garvee.com/policies/privacy-policy&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com/policies/privacy-policy&quot;
+]</pre></details></td><td>声明一致</td><td>https://www.garvee.com/policies/privacy-policy</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>已提取，按页面角色判定</td><td>应索引内容允许索引；订单查询等功能页单验</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;Privacy Policy - GARVEE - GARVEE&quot; ] …</summary><pre>[
+  &quot;Privacy Policy - GARVEE - GARVEE&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td><details><summary>[ &quot;GARVEE Privacy Policy&quot; ] …</summary><pre>[
+  &quot;GARVEE Privacy Policy&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://www.garvee.com/policies/privacy-policy&quot;, &quot;line&quot;: 1 }, { &quot; …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/policies/privacy-policy&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-GB&quot;,
+    &quot;href&quot;: &quot;https://garvee.co.uk/pages/privacy-policy&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-CA&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca/pages/privacy-policy&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/policies/privacy-policy&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></details></td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;GARVEE - Quality Tools &amp; Home Essentials&quot; ] …</summary><pre>[
+  &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:url</td><td><details><summary>[ &quot;https://www.garvee.com&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:site_name</td><td><details><summary>[ &quot;GARVEE&quot; ] …</summary><pre>[
+  &quot;GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:locale</td><td><details><summary>[ &quot;en&quot; ] …</summary><pre>[
+  &quot;en&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;website&quot; ] …</summary><pre>[
+  &quot;website&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;GARVEE - Quality Tools &amp; Home Essentials&quot; ] …</summary><pre>[
+  &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 578, &quot;id&quot;: &quot;main-content&quot; }, { &quot;line&quot;: 578, &quot;id&quot;: null } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: &quot;main-content&quot;
+  },
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: null
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h1&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;Privacy Policy&quot; }, { &quot;tag&quot;: &quot;h2&quot;, &quot;line&quot;: 581, &quot;text&quot;: &quot; …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h1&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Privacy Policy&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 581,
+    &quot;text&quot;: &quot;Personal Information We Collect or Process&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 593,
+    &quot;text&quot;: &quot;Personal Information Sources&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 601,
+    &quot;text&quot;: &quot;How We Use Your Personal Information&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 610,
+    &quot;text&quot;: &quot;SMS and RCS Communications&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 611,
+    &quot;text&quot;: &quot;Marketing Communications&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 614,
+    &quot;text&quot;: &quot;SMS and RCS Program&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 633,
+    &quot;text&quot;: &quot;SMS/RCS Service Providers and Data Processing&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 650,
+    &quot;text&quot;: &quot;SMS/RCS Opt-Out and Customer Care&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 657,
+    &quot;text&quot;: &quot;How We Disclose Personal Information&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 668,
+    &quot;text&quot;: &quot;Relationship with Shopify&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 670,
+    &quot;text&quot;: &quot;Third Party Websites and Links&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 672,
+    &quot;text&quot;: &quot;Children&#x27;s Data&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 674,
+    &quot;text&quot;: &quot;Security and Retention of Your Information&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 677,
+    &quot;text&quot;: &quot;Your Rights and Choices&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 690,
+    &quot;text&quot;: &quot;Complaints&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 692,
+    &quot;text&quot;: &quot;International Transfers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 695,
+    &quot;text&quot;: &quot;Changes to This Privacy Policy&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 697,
+    &quot;text&quot;: &quot;Contact&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 712, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/images/region/us.webp&quot;, &quot;alt&quot;: &quot;United Stat …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+    &quot;alt&quot;: &quot;GARVEE&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td><details><summary>[ { &quot;tag&quot;: &quot;ul&quot;, &quot;line&quot;: 583, &quot;text&quot;: &quot;Contact details including your name, address, billing ad …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 583,
+    &quot;text&quot;: &quot;Contact details including your name, address, billing address, shipping address, phone number, and email address. Financial information including credit card, debit card, and financial account numbers, payment card information, financial account information, transaction details, form of payment, payment confirmation and other payment details. Account information including your username, password, security questions, preferences and settings. Transaction information including the items you view, put in your cart, add to your wishlist, or purchase, return, exchange or cancel and your past transactions. Communications with us including the information you include in communications with us, for example, when sending a customer support inquiry. Device information including information about your device, browser, or network connection, your IP address, and other unique identifiers. Usage information including information regarding your interaction with the Services, including how and when you interact with or navigate the Services. Messaging information including your SMS or RCS subscription status, opt-in and opt-out records, consent date, consent source, mobile phone number, message interactions, delivery information, and communication preferences.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 595,
+    &quot;text&quot;: &quot;Directly from you including when you create an account, visit or use the Services, communicate with us, or otherwise provide us with your personal information; Automatically through the Services including from your device when you use our products or services or visit our websites, and through the use of cookies and similar technologies; From our service providers including when we engage them to enable certain technology and when they collect or process your personal information on our behalf; From our partners or other third parties.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 603,
+    &quot;text&quot;: &quot;Provide, Tailor, and Improve the Services. We use your personal information to provide you with the Services, including to perform our contract with you, to process your payments, to fulfill your orders, to remember your preferences and items you are interested in, to send notifications to you related to your account, to process purchases, returns, exchanges or other transactions, to create, maintain and otherwise manage your account, to arrange for shipping, to facilitate any returns and exchanges, to enable you to post reviews, and to create a customized shopping experience for you, such as recommending products related to your purchases. This may include using your personal information to better tailor and improve the Services. Marketing and Advertising. We use your personal information for marketing and promotional purposes, such as to send marketing, advertising and promotional communications by email, text message or postal mail, and to show you online advertisements for products or services on the Services or other websites, including based on items you previously have purchased or added to your cart and other activity on the Services. SMS and RCS messages are sent only where permitted by applicable law and, where required, after you have provided the appropriate consent for the applicable messaging program. Security and Fraud Prevention. We use your personal information to authenticate your account, to provide a secure payment and shopping experience, detect, investigate or take action regarding possible fraudulent, illegal, unsafe, or malicious activity, protect public safety, and to secure our services. If you choose to use the Services and register an account, you are responsible for keeping your account credentials safe. We highly recommend that you do not share your username, password or other access details with anyone else. Communicating with You. We use your personal information to provide you with customer support, to be responsive to you, to provide effective services to you and to maintain our business relationship with you. Legal Reasons. We use your personal information to comply with applicable law or respond to valid legal process, including requests from law enforcement or government agencies, to investigate or participate in civil discovery, potential or actual litigation, or other adversarial legal proceedings, and to enforce or investigate potential violations of our terms or policies.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 617,
+    &quot;text&quot;: &quot;Promotions and discount offers; Product recommendations; Cart and checkout reminders; Back-in-stock notifications; Price alerts; Loyalty or rewards information; Order and delivery updates; Account notifications; Customer-care messages; and Other informational or promotional communications.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 636,
+    &quot;text&quot;: &quot;Your mobile phone number; SMS or RCS subscription status; Opt-in, opt-out, and consent records; The date, time, source, and method of consent; Message delivery and engagement information; Message interactions; Customer-care requests; Communication preferences; and Information necessary to prevent fraud, abuse, or unauthorized messaging.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 661,
+    &quot;text&quot;: &quot;With Shopify, vendors and other third parties who perform services on our behalf (e.g. IT management, payment processing, data analytics, customer support, cloud storage, fulfillment and shipping). With business and marketing partners to provide marketing services and advertise to you. For example, we use Shopify to support personalized advertising with third-party services based on your online activity with different merchants and websites. Our business and marketing partners will use your information in accordance with their own privacy notices. Depending on where you reside, you may have a right to direct us not to share information about you to show you targeted advertisements and marketing based on your online activity with different merchants and websites. You can exercise your rights to opt-out of those uses here . When you direct, request us or otherwise consent to our disclosure of certain information to third parties, such as to ship you products or through your use of social media widgets or login integrations. With our affiliates or otherwise within our corporate group. In connection with a business transaction such as a merger or bankruptcy, to comply with any applicable legal obligations (including to respond to subpoenas, search warrants and similar requests), to enforce any applicable terms of service or policies, and to protect or defend the Services, our rights, and the rights of our users or others.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 679,
+    &quot;text&quot;: &quot;Right to Access / Know. You may have a right to request access to personal information that we hold about you. Right to Delete. You may have a right to request that we delete personal information we maintain about you. Right to Correct. You may have a right to request that we correct inaccurate personal information we maintain about you. Right of Portability. You may have a right to receive a copy of the personal information we hold about you and to request that we transfer it to a third party, in certain circumstances and with certain exceptions. Right to Opt out of Sale or Sharing for Targeted Advertising. Depending on where you reside, you may have a right to opt out of the \&quot;sale\&quot; or \&quot;share\&quot; of your personal information or to opt out of the processing of your personal information for purposes considered to be \&quot;targeted advertising\&quot;, as defined in applicable privacy laws. You can exercise your rights to opt-out of those uses here . Please note that if you visit our website with the Global Privacy Control opt-out preference signal enabled, depending on where you are, we will automatically treat this as a request to opt-out for the device and browser that you use to visit the website. If we are able to associate the device sending the signal to a Shopify account, we will apply the opt out request to the account as well. To learn more about Global Privacy Control, you can visit https://globalprivacycontrol.org/. Other than the Global Privacy Control, we do not recognize other \&quot;Do Not Track\&quot; signals that may be sent from your web browser or device. Managing Communication Preferences. We may send you promotional emails, and you may opt out of receiving these at any time by using the unsubscribe option displayed in our emails to you. If you opt out, we may still send you non-promotional emails, such as those about your account or orders that you have made.&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 698, &quot;text&quot;: &quot;&quot;, &quot;aria-label&quot;: &quot;Subscribe&quot; }, { &quot;tag&quot;: &quot;button&quot;, &quot; …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 698,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Subscribe&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 698,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Subscribe&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;,
+    &quot;id&quot;: &quot;radix-:R1sijqm6jsq:&quot;,
+    &quot;aria-label&quot;: &quot;Select country and region&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;Customer Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Close Top Bar&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;Welcome Sign-in Reward:10% OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Expand DIY Projects &amp; Ideas&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 712,
+    &quot;text&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td><details><summary>[ { &quot;tag&quot;: &quot;form&quot;, &quot;line&quot;: 698, &quot;text&quot;: &quot;&quot;, &quot;action&quot;: &quot;&quot; }, { &quot;tag&quot;: &quot;form&quot;, &quot;line&quot;: 698, &quot;text …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 698,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;action&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 698,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;action&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 0 条</summary><div class="section-body"><p>未抽取到符合定位条件的正文文本节点。</p></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 10 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><div class="table" role="region" aria-label="原生 Schema 逐字段" tabindex="0"><table><caption>原生 Schema 逐字段</caption><thead><tr><th scope="col">位置</th><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">依据</th></tr></thead><tbody><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/@context</td><td>BreadcrumbList</td><td>https://schema.org</td><td>Schema.org 上下文</td><td>检查本字段的声明，词汇与属性资格另验。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/@type</td><td>BreadcrumbList</td><td>BreadcrumbList</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/position</td><td>ListItem</td><td>1</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/item/@id</td><td>ListItem</td><td>/</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/item/name</td><td>ListItem</td><td>Home</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/position</td><td>ListItem</td><td>2</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/item/@id</td><td>ListItem</td><td>/policies/privacy-policy</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/item/name</td><td>ListItem</td><td>Privacy Policy</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr></tbody></table></div><details><summary>脚本 1 · 第 578 行 · 原文</summary><pre>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;item&quot;:{&quot;@id&quot;:&quot;/&quot;,&quot;name&quot;:&quot;Home&quot;}},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;item&quot;:{&quot;@id&quot;:&quot;/policies/privacy-policy&quot;,&quot;name&quot;:&quot;Privacy Policy&quot;}}]}</pre></details><h2>目标 JSON-LD</h2><p>完整品牌仅组织介绍/联系页；政策和会员页保留其所属组织；其他页按publisher/provider角色使用精简身份或只引用稳定ID。WebSite完整定义在站点首页。</p><div class="table" role="region" aria-label="目标 Schema 逐字段" tabindex="0"><table><caption>目标 Schema 逐字段</caption><thead><tr><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">目标值</th><th scope="col">验证边界</th></tr></thead><tbody><tr><th scope="row">$/@context</th><td><span class="muted">无对应证据</span></td><td>https://schema.org</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@type</th><td>BreadcrumbList</td><td>BreadcrumbList</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@id</th><td>BreadcrumbList</td><td>https://www.garvee.com/policies/privacy-policy#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/position</th><td>ListItem</td><td>1</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/name</th><td>ListItem</td><td>Home</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/0/item</th><td>ListItem</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/position</th><td>ListItem</td><td>2</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/name</th><td>ListItem</td><td>Privacy Policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/itemListElement/1/item</th><td>ListItem</td><td>https://www.garvee.com/policies/privacy-policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@type</th><td>WebPage</td><td>WebPage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@id</th><td>WebPage</td><td>https://www.garvee.com/policies/privacy-policy#webpage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/url</th><td>WebPage</td><td>https://www.garvee.com/policies/privacy-policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/name</th><td>WebPage</td><td>Privacy Policy - GARVEE - GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/inLanguage</th><td>WebPage</td><td>en</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/isPartOf/@id</th><td>WebPage</td><td>https://www.garvee.com/#website</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/description</th><td>WebPage</td><td>GARVEE Privacy Policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/dateModified</th><td>WebPage</td><td>2026-09-09</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/breadcrumb/@id</th><td>WebPage</td><td>https://www.garvee.com/policies/privacy-policy#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/about/@id</th><td>WebPage</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr></tbody></table></div><details><summary>完整目标 JSON</summary><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/policies/privacy-policy#breadcrumb&quot;,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;name&quot;: &quot;Home&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;name&quot;: &quot;Privacy Policy&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/policies/privacy-policy&quot;
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;WebPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/policies/privacy-policy#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/policies/privacy-policy&quot;,
+      &quot;name&quot;: &quot;Privacy Policy - GARVEE - GARVEE&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      },
+      &quot;description&quot;: &quot;GARVEE Privacy Policy&quot;,
+      &quot;dateModified&quot;: &quot;2026-09-09&quot;,
+      &quot;breadcrumb&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/policies/privacy-policy#breadcrumb&quot;
+      },
+      &quot;about&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+      }
+    }
+  ]
+}
+</pre></details></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>

@@ -1,0 +1,308 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>短期活动 /pages/activity-valentines-day-sale [+12345] | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>短期活动 /pages/activity-valentines-day-sale [+12345]</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-02 美国测试站 · campaign · default</p><code>https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale?12345</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale?12345</td></tr><tr><th scope="row">无参路径</th><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale</td></tr><tr><th scope="row">Query 原值</th><td>12345</td></tr><tr><th scope="row">最终响应 URL</th><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale?12345</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td>[]</td></tr><tr><th scope="row">采样时间</th><td>2026-11-02T07:54:08.486377+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>f592684ef80c70b31133bb84ad6df435ac738a86177ad354a7c49859b8176a6f</td></tr><tr><th scope="row">原始字节数</th><td>560247</td></tr></tbody></table></div></div></details><details class="section" id="query" open><summary>逐参数值与同批对照</summary><div class="section-body"><div class="table" role="region" aria-label="每个参数值" tabindex="0"><table><caption>每个参数值</caption><thead><tr><th scope="col">位置</th><th scope="col">原编码段</th><th scope="col">参数</th><th scope="col">解码值</th><th scope="col">最终 URL</th><th scope="col">功能判断</th><th scope="col">验证标准</th></tr></thead><tbody><tr><th scope="row">1</th><td>12345</td><td>12345</td><td>未提供等号和值</td><td>最终 URL 保留原字节</td><td>已观测历史响应；功能须按字段证据核对</td><td>核对索引声明、路由与核心内容是否受影响</td></tr></tbody></table></div><h2>带参响应与基准响应</h2><p><a href="444091ed3d1757920fe1.html">查看同批基准请求</a></p><p><a href="444091ed3d1757920fe1.html">查看添加探测参数前的原请求</a></p><div class="table" role="region" aria-label="参数差异观察" tabindex="0"><table><caption>参数差异观察</caption><thead><tr><th scope="col">比较字段</th><th scope="col">当前响应</th><th scope="col">基准响应</th><th scope="col">观察</th><th scope="col">判断依据</th></tr></thead><tbody><tr><th scope="row">首份源码商品链接顺序</th><td>[]</td><td>[]</td><td>证据不足，源码无充分商品链接</td><td>这里仅统计去重后的商品路径；推荐商品或其他区块混入时须单独定位列表。</td></tr></tbody></table></div></div></details><details class="section" id="source"><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-s …</summary><pre>[
+  &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale&quot;
+]</pre></details></td><td>声明一致</td><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>Meta 待核或不符</td><td>noindex,follow</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot; ] …</summary><pre>[
+  &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td><details><summary>[ &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save …</summary><pre>[
+  &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save on your favorite garden and outdoor gear from Feb 6 to Feb 15. Shop now and grab the best deals!&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/page …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></details></td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot; ] …</summary><pre>[
+  &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:description</td><td><details><summary>[ &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save …</summary><pre>[
+  &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save on your favorite garden and outdoor gear from Feb 6 to Feb 15. Shop now and grab the best deals!&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;article&quot; ] …</summary><pre>[
+  &quot;article&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot; ] …</summary><pre>[
+  &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:description</td><td><details><summary>[ &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save …</summary><pre>[
+  &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save on your favorite garden and outdoor gear from Feb 6 to Feb 15. Shop now and grab the best deals!&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-011</th><td>请求参数 12345</td><td></td><td>待核实际响应状态</td><td>核对去参、跳转和索引声明</td><td>请求参数本身不能证明页面功能生效。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 592, &quot;id&quot;: &quot;main-content&quot; } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 592,
+    &quot;id&quot;: &quot;main-content&quot;
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h2&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;Shop By Categories&quot; }, { &quot;tag&quot;: &quot;h2&quot;, &quot;line&quot;: 592, &quot;text …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Shop By Categories&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Flash Deals&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;New Arrivals&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Best Sellers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Clearance&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/images/region/us.webp&quot;, &quot;alt&quot;: &quot;United Stat …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/LOGO.d67a60a9.svg&quot;,
+    &quot;alt&quot;: &quot;GARVEE&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/0-720x344-m_564728fc-c95e-40b4-9f98-7b843d73db7a.jpg?v=1778484969&amp;format=webp&amp;width=720&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/0-720x344-m_564728fc-c95e-40b4-9f98-7b843d73db7a.jpg?v=1778484969&amp;format=webp&amp;width=720&amp;quality=85 720w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/0-720x344-m_564728fc-c95e-40b4-9f98-7b843d73db7a.jpg?v=1778484969&amp;format=webp&amp;width=1440&amp;quality=85 1440w&quot;,
+    &quot;alt&quot;: &quot;Christmas Final Rush 2025: Get $40 OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/PC-1920-400_71b6365d-7c30-49df-a04d-5268aff1aa49.jpg?v=1778484970&amp;format=webp&amp;width=1920&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/PC-1920-400_71b6365d-7c30-49df-a04d-5268aff1aa49.jpg?v=1778484970&amp;format=webp&amp;width=1920&amp;quality=85 1920w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/PC-1920-400_71b6365d-7c30-49df-a04d-5268aff1aa49.jpg?v=1778484970&amp;format=webp&amp;width=3840&amp;quality=85 3840w&quot;,
+    &quot;alt&quot;: &quot;Christmas Final Rush 2025: Get $40 OFF&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;, &quot;id&quot;: &quot;radix-: …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;,
+    &quot;id&quot;: &quot;radix-:R1sijqm6jsq:&quot;,
+    &quot;aria-label&quot;: &quot;Select country and region&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Customer Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Close Top Bar&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Welcome Sign-in Reward:10% OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 4 条</summary><div class="section-body"><p>按正文语义标签采样并切分文本。引用按原意审读；未覆盖裸文本、动态交互和全文句法分析。</p><div class="table" role="region" aria-label="逐句复核台账" tabindex="0"><table><caption>逐句复核台账</caption><thead><tr><th scope="col">HTML 位置</th><th scope="col">源码原句</th><th scope="col">核对项</th><th scope="col">证据结论</th><th scope="col">判断依据</th></tr></thead><tbody><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Get 10% OFF First Buy + Points on Every Order</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Enjoy 10% OFF Member Pricing</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Member Pricing：10% OFF + $20</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Get 10% OFF First Buy + Points on Every Order</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr></tbody></table></div></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 0 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><p>这份源码未识别出 JSON-LD 脚本。</p></div></details><details class="section" id="prior"><summary>原 GitHub 检测的规则判定</summary><div class="section-body"><h2>原 GitHub 报告的逐字段判断</h2><div class="table" role="region" aria-label="seo" tabindex="0"><table><caption>seo</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">html lang</th><td>正确</td><td>en</td><td>合法语言标签；en 本身有效</td><td>HTML 语言标签格式</td><td>不把通用 en 自动报成区域 SEO 致命错误</td></tr><tr><th scope="row">charset</th><td>正确</td><td><details><summary>[ &quot;utf-8&quot; ] …</summary><pre>[
+  &quot;utf-8&quot;
+]</pre></details></td><td>UTF-8</td><td>项目 Head 字段</td><td>核对源码编码声明</td></tr><tr><th scope="row">viewport</th><td>正确</td><td><details><summary>[ &quot;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&quot; ] …</summary><pre>[
+  &quot;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&quot;
+]</pre></details></td><td>提供响应式 viewport</td><td>项目 Head 字段</td><td>单独关注禁用缩放的可访问性限制，不当作搜索索引失败</td></tr><tr><th scope="row">favicon</th><td>正确</td><td><details><summary>[ &quot;/favicon.ico&quot; ] …</summary><pre>[
+  &quot;/favicon.ico&quot;
+]</pre></details></td><td>有效图标链接</td><td>项目 Head 字段</td><td>本轮仅核对标签存在</td></tr><tr><th scope="row">title</th><td>待验证</td><td><details><summary>[ &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot; ] …</summary><pre>[
+  &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot;
+]</pre></details></td><td>单一非空值，且准确描述当前页</td><td>项目实施规则</td><td>存在不代表内容准确；语义尚未独立核验</td></tr><tr><th scope="row">description</th><td>待验证</td><td><details><summary>[ &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save …</summary><pre>[
+  &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save on your favorite garden and outdoor gear from Feb 6 to Feb 15. Shop now and grab the best deals!&quot;
+]</pre></details></td><td>单一非空值，且准确描述当前页</td><td>项目实施规则</td><td>存在不代表内容准确；语义尚未独立核验</td></tr><tr><th scope="row">keywords</th><td>未处理</td><td>[]</td><td>单一非空值，且准确描述当前页</td><td>项目实施规则</td><td>存在不代表内容准确；语义尚未独立核验</td></tr><tr><th scope="row">canonical</th><td>正确</td><td><details><summary>[ &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-s …</summary><pre>[
+  &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale&quot;
+]</pre></details></td><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale</td><td>项目实施规则</td><td>按已确认项目规则设置 Canonical</td></tr><tr><th scope="row">og:title</th><td>待验证</td><td><details><summary>[ &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot; ] …</summary><pre>[
+  &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">og:description</th><td>待验证</td><td><details><summary>[ &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save …</summary><pre>[
+  &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save on your favorite garden and outdoor gear from Feb 6 to Feb 15. Shop now and grab the best deals!&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">og:image</th><td>未处理</td><td>[]</td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">og:type</th><td>待验证</td><td><details><summary>[ &quot;article&quot; ] …</summary><pre>[
+  &quot;article&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">og:url</th><td>未处理</td><td>[]</td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">twitter:card</th><td>待验证</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">twitter:title</th><td>待验证</td><td><details><summary>[ &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot; ] …</summary><pre>[
+  &quot;GARVEE Valentine&#x27;s Day Sale 2026 - Extra 12% Off Everything&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">twitter:description</th><td>待验证</td><td><details><summary>[ &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save …</summary><pre>[
+  &quot;Celebrate our Valentine&#x27;s Day Sale with an extra 12% off site-wide! Use code SWEET12 to save on your favorite garden and outdoor gear from Feb 6 to Feb 15. Shop now and grab the best deals!&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">twitter:image</th><td>未处理</td><td>[]</td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">robots</th><td>值错误</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>noindex,follow</td><td>项目实施规则</td><td>有参数页面遵循项目索引规则</td></tr><tr><th scope="row">hreflang[0] 格式</th><td>正确</td><td><details><summary>{ &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/ …</summary><pre>{
+  &quot;lang&quot;: &quot;en-US&quot;,
+  &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale&quot;
+}</pre></details></td><td>合法语言标签 + 绝对 URL</td><td>项目绝对 URL / 语言标签格式</td><td>格式通过不代表同实体、存在性与互返已通过</td></tr><tr><th scope="row">hreflang[1] 格式</th><td>正确</td><td><details><summary>{ &quot;lang&quot;: &quot;x-default&quot;, &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pa …</summary><pre>{
+  &quot;lang&quot;: &quot;x-default&quot;,
+  &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale&quot;
+}</pre></details></td><td>合法语言标签 + 绝对 URL</td><td>项目绝对 URL / 语言标签格式</td><td>格式通过不代表同实体、存在性与互返已通过</td></tr><tr><th scope="row">hreflang 同实体与互返</th><td>待验证</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/page …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale&quot;
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/pages/activity-valentines-day-sale&quot;
+  }
+]</pre></details></td><td>实际存在的对应实体；目标 Canonical；互返链接</td><td>证据边界</td><td>未核实的第七市场和实体映射不生成伪造链接</td></tr></tbody></table></div><div class="table" role="region" aria-label="ssr" tabindex="0"><table><caption>ssr</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">源码与渲染取证</th><td>正确</td><td><details><summary>{ &quot;source&quot;: true, &quot;nojs&quot;: true, &quot;rendered&quot;: true } …</summary><pre>{
+  &quot;source&quot;: true,
+  &quot;nojs&quot;: true,
+  &quot;rendered&quot;: true
+}</pre></details></td><td>三种证据均取得</td><td>证据采集状态</td><td>采集成功不代表所有模块 SSR 验收通过</td></tr><tr><th scope="row">逐模块 SSR 完整性</th><td>待验证</td><td><details><summary>{ &quot;nojs_chars&quot;: 1616, &quot;js_chars&quot;: 1907 } …</summary><pre>{
+  &quot;nojs_chars&quot;: 1616,
+  &quot;js_chars&quot;: 1907
+}</pre></details></td><td>逐模块定位并核对完整内容</td><td>证据边界</td><td>存在可见正文不代表导航、评论、弹窗等模块均完整直出</td></tr><tr><th scope="row">SSR · 全局导航</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;selector&quot;: &quot;header nav&quot;, &quot;nodes&quot;: 1, &quot;text_chars&quot;: 106, &quot;links&quot;: 8, &quot;images&quot;: 0, …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;selector&quot;: &quot;header nav&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 106,
+    &quot;links&quot;: 8,
+    &quot;images&quot;: 0,
+    &quot;text_sample&quot;: &quot;New Arrivals Best Sellers🔥 Flash Deals⚡ Top Deals DIY Projects &amp; Ideas News Room About Us Rewards &amp; Points&quot;
+  },
+  &quot;rendered&quot;: {
+    &quot;selector&quot;: &quot;header nav&quot;,
+    &quot;nodes&quot;: 3,
+    &quot;text_chars&quot;: 520,
+    &quot;links&quot;: 16,
+    &quot;images&quot;: 6,
+    &quot;text_sample&quot;: &quot;Track Order Help Center Garvee Rewards New Arrivals Best Sellers🔥 Flash Deals⚡ Top Deals DIY Projects &amp; Ideas Trending Now Everything You Need to Know About Rug Sizes and Placement Find the Right One for Your Business Needs Buying Guides Po&quot;
+  }
+}</pre></details></td><td>完整一级类目 + 展开的二级/三级；不能截断首批，不能 hover 后才请求</td><td>既有组件定位器 / 本轮源码与 DOM；完整性仍需校准</td><td>选择器命中只作定位证据；需核对组件身份与完整数据。</td></tr><tr><th scope="row">SSR · 页脚</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;selector&quot;: &quot;footer&quot;, &quot;nodes&quot;: 1, &quot;text_chars&quot;: 914, &quot;links&quot;: 26, &quot;images&quot;: 2, &quot;t …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;selector&quot;: &quot;footer&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 914,
+    &quot;links&quot;: 26,
+    &quot;images&quot;: 2,
+    &quot;text_sample&quot;: &quot;Garvee Info About Garvee Special Outlets DIY Projects &amp; Ideas Terms Of Service Privacy Policy Accessibility Customer Service Track Your Order Payments Policy Shipping Policy Warranty Policy Refund &amp; Return Policy Worry-Free Purchase Contact&quot;
+  },
+  &quot;rendered&quot;: {
+    &quot;selector&quot;: &quot;footer&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 914,
+    &quot;links&quot;: 26,
+    &quot;images&quot;: 2,
+    &quot;text_sample&quot;: &quot;Garvee Info About Garvee Special Outlets DIY Projects &amp; Ideas Terms Of Service Privacy Policy Accessibility Customer Service Track Your Order Payments Policy Shipping Policy Warranty Policy Refund &amp; Return Policy Worry-Free Purchase Contact&quot;
+  }
+}</pre></details></td><td>完整分组与政策链接</td><td>既有组件定位器 / 本轮源码与 DOM；完整性仍需校准</td><td>选择器命中只作定位证据；需核对组件身份与完整数据。</td></tr><tr><th scope="row">SSR · 面包屑</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;nodes&quot;: 0, &quot;text_chars&quot;: 0, &quot;links&quot;: 0, &quot;images&quot;: 0 }, &quot;rendered&quot;: { &quot;nodes&quot;: 0, …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;nodes&quot;: 0,
+    &quot;text_chars&quot;: 0,
+    &quot;links&quot;: 0,
+    &quot;images&quot;: 0
+  },
+  &quot;rendered&quot;: {
+    &quot;nodes&quot;: 0,
+    &quot;text_chars&quot;: 0,
+    &quot;links&quot;: 0,
+    &quot;images&quot;: 0
+  }
+}</pre></details></td><td>有序层级，当前页 aria-current</td><td>既有组件定位器 / 本轮源码与 DOM；完整性仍需校准</td><td>源码与渲染均未定位到实质内容；定位器未校准，不能据此宣称内容为空。</td></tr><tr><th scope="row">SSR · 首页轮播 Banner</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;nodes&quot;: 0, &quot;text_chars&quot;: 0, &quot;links&quot;: 0, &quot;images&quot;: 0 }, &quot;rendered&quot;: { &quot;nodes&quot;: 0, …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;nodes&quot;: 0,
+    &quot;text_chars&quot;: 0,
+    &quot;links&quot;: 0,
+    &quot;images&quot;: 0
+  },
+  &quot;rendered&quot;: {
+    &quot;nodes&quot;: 0,
+    &quot;text_chars&quot;: 0,
+    &quot;links&quot;: 0,
+    &quot;images&quot;: 0
+  }
+}</pre></details></td><td>视频板块豁免，其余必须直出</td><td>既有组件定位器 / 本轮源码与 DOM；完整性仍需校准</td><td>源码与渲染均未定位到实质内容；定位器未校准，不能据此宣称内容为空。</td></tr><tr><th scope="row">SSR · 楼层板块</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;selector&quot;: &quot;section&quot;, &quot;nodes&quot;: 8, &quot;text_chars&quot;: 105, &quot;links&quot;: 5, &quot;images&quot;: 2, &quot;t …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;selector&quot;: &quot;section&quot;,
+    &quot;nodes&quot;: 8,
+    &quot;text_chars&quot;: 105,
+    &quot;links&quot;: 5,
+    &quot;images&quot;: 2,
+    &quot;text_sample&quot;: &quot; Shop By Categories   Flash Deals See More New Arrivals See More Best Sellers See More Clearance See More&quot;
+  },
+  &quot;rendered&quot;: {
+    &quot;selector&quot;: &quot;section&quot;,
+    &quot;nodes&quot;: 7,
+    &quot;text_chars&quot;: 18956,
+    &quot;links&quot;: 51,
+    &quot;images&quot;: 934,
+    &quot;text_sample&quot;: &quot; Shop By Categories Ride on Toys Restaurant &amp; Food Service Home &amp; Furniture Rugs Health &amp; Household Air Conditioners Lawn &amp; Garden Agriculture &amp; Forestry Power &amp; Hand Tools Automotive Material Handling Pumps Best Sellers See More Deals Garv&quot;
+  }
+}</pre></details></td><td>各楼层标题与卡片</td><td>既有组件定位器 / 本轮源码与 DOM；完整性仍需校准</td><td>选择器命中只作定位证据；需核对组件身份与完整数据。</td></tr></tbody></table></div><div class="table" role="region" aria-label="geo" tabindex="0"><table><caption>geo</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">AI 可读取内容</th><td>待验证</td><td><span class="muted">无对应证据</span></td><td>页面实质内容可读取且实体信息准确</td><td>证据边界</td><td>本轮未发起 AI 平台引用测试，不计算引用率或 GEO 得分</td></tr></tbody></table></div><div class="table" role="region" aria-label="面包屑 · 历史 Schema 检测" tabindex="0"><table><caption>面包屑 · 历史 Schema 检测</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">BreadcrumbList 整块</th><td>未处理</td><td><span class="muted">无对应证据</span></td><td>项目要求的实体节点</td><td>项目页面类型契约</td><td>缺少该类型；按真实页面数据实现</td></tr></tbody></table></div><div class="table" role="region" aria-label="评论 · 历史 Schema 检测" tabindex="0"><table><caption>评论 · 历史 Schema 检测</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">适用性与有无</th><td>待验证</td><td><span class="muted">无对应证据</span></td><td>需先定位实际评论 / 问答组件</td><td>条件类型；未独立验证适用性</td><td>未发现对应 JSON-LD；不能凭全页出现 FAQ 链接判定缺失</td></tr></tbody></table></div><div class="table" role="region" aria-label="常见问答 · 历史 Schema 检测" tabindex="0"><table><caption>常见问答 · 历史 Schema 检测</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">适用性与有无</th><td>待验证</td><td><span class="muted">无对应证据</span></td><td>需先定位实际评论 / 问答组件</td><td>条件类型；未独立验证适用性</td><td>未发现对应 JSON-LD；不能凭全页出现 FAQ 链接判定缺失</td></tr></tbody></table></div><div class="table" role="region" aria-label="无 JS 和渲染测量" tabindex="0"><table><caption>无 JS 和渲染测量</caption><thead><tr><th scope="col">检查项</th><th scope="col">旧报告证据值</th></tr></thead><tbody><tr><th scope="row">source</th><td><details><summary>{ &quot;text_chars&quot;: 1373, &quot;main_count&quot;: 1, &quot;article_count&quot;: 0, &quot;h1&quot;: [], &quot;product_links&quot;: 0 } …</summary><pre>{
+  &quot;text_chars&quot;: 1373,
+  &quot;main_count&quot;: 1,
+  &quot;article_count&quot;: 0,
+  &quot;h1&quot;: [],
+  &quot;product_links&quot;: 0
+}</pre></details></td></tr><tr><th scope="row">nojs_capture</th><td>true</td></tr><tr><th scope="row">rendered_capture</th><td>true</td></tr><tr><th scope="row">nojs_visible_text_chars</th><td>1616</td></tr><tr><th scope="row">rendered_visible_text_chars</th><td>1907</td></tr><tr><th scope="row">note</th><td>innerText 仅记录可见文本，上限 12000 字符。模块是否完整不由全页文本量推断。</td></tr></tbody></table></div></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>

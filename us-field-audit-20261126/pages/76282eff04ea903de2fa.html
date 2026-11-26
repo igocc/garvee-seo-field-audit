@@ -1,0 +1,320 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Refund &amp; Return Policy | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>Refund &amp; Return Policy</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-04 正式站历史源码 · WebPage · 首页页脚目标</p><code>https://www.garvee.com/policies/refund-policy</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://www.garvee.com/policies/refund-policy</td></tr><tr><th scope="row">无参路径</th><td>https://www.garvee.com/policies/refund-policy</td></tr><tr><th scope="row">Query 原值</th><td>无参数</td></tr><tr><th scope="row">最终响应 URL</th><td>https://www.garvee.com/policies/refund-policy</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td><span class="muted">无对应证据</span></td></tr><tr><th scope="row">采样时间</th><td>2026-11-04T13:34:34.307666+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>752403478eb20eff122dfa1997d1abee5dc1903aad113b1b8d2287a4f10ba5cc</td></tr><tr><th scope="row">原始字节数</th><td>369932</td></tr></tbody></table></div></div></details><details class="section" id="source" open><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://www.garvee.com/policies/refund-policy&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com/policies/refund-policy&quot;
+]</pre></details></td><td>声明一致</td><td>https://www.garvee.com/policies/refund-policy</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>已提取，按页面角色判定</td><td>应索引内容允许索引；订单查询等功能页单验</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;Refund Policy - GARVEE - GARVEE&quot; ] …</summary><pre>[
+  &quot;Refund Policy - GARVEE - GARVEE&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td><details><summary>[ &quot;GARVEE Refund Policy&quot; ] …</summary><pre>[
+  &quot;GARVEE Refund Policy&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://www.garvee.com/policies/refund-policy&quot;, &quot;line&quot;: 1 }, { &quot;l …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/policies/refund-policy&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-GB&quot;,
+    &quot;href&quot;: &quot;https://garvee.co.uk/pages/refund-return-policy&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-CA&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca/pages/refund-return-policy&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/policies/refund-policy&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></details></td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;GARVEE - Quality Tools &amp; Home Essentials&quot; ] …</summary><pre>[
+  &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:url</td><td><details><summary>[ &quot;https://www.garvee.com&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:site_name</td><td><details><summary>[ &quot;GARVEE&quot; ] …</summary><pre>[
+  &quot;GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:locale</td><td><details><summary>[ &quot;en&quot; ] …</summary><pre>[
+  &quot;en&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;website&quot; ] …</summary><pre>[
+  &quot;website&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;GARVEE - Quality Tools &amp; Home Essentials&quot; ] …</summary><pre>[
+  &quot;GARVEE - Quality Tools &amp; Home Essentials&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 578, &quot;id&quot;: &quot;main-content&quot; }, { &quot;line&quot;: 578, &quot;id&quot;: null } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: &quot;main-content&quot;
+  },
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: null
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h1&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;Refund Policy&quot; }, { &quot;tag&quot;: &quot;h5&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;O …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h1&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Refund Policy&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Order Cancellations&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 604,
+    &quot;text&quot;: &quot;30-day Return Guarantee&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 608,
+    &quot;text&quot;: &quot;Reasons Supporting Free Return&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 675,
+    &quot;text&quot;: &quot;Reasons Not Supporting Free Return&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 718,
+    &quot;text&quot;: &quot;How to Return and Get a Refund/Replacement?&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h5&quot;,
+    &quot;line&quot;: 724,
+    &quot;text&quot;: &quot;In the Event of a Return, Who Is Responsible for the Costs?&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 746, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/images/region/us.webp&quot;, &quot;alt&quot;: &quot;United Stat …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+    &quot;alt&quot;: &quot;GARVEE&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td><details><summary>[ { &quot;tag&quot;: &quot;ul&quot;, &quot;line&quot;: 619, &quot;text&quot;: &quot;An item is physically broken or damaged. An item won&#x27;t t …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 619,
+    &quot;text&quot;: &quot;An item is physically broken or damaged. An item won&#x27;t turn on. An item doesn&#x27;t operate properly.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 629,
+    &quot;text&quot;: &quot;My order hasn&#x27;t arrived yet, where is it? There are issues with receiving the delivery due to Customs (if applicable). I received my package, but it&#x27;s missing one or more items.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 639,
+    &quot;text&quot;: &quot;I received a completely different item than what I ordered. The item I received is correct, but it lacks the functionality that was promised in the description.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 648,
+    &quot;text&quot;: &quot;I&#x27;m unable to make the product work and require assistance. An accessory, such as a cable, arrived damaged or is not functioning.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 657,
+    &quot;text&quot;: &quot;An item appears to be missing parts. An item seems to be missing accessories. An item is missing the manual.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 667,
+    &quot;text&quot;: &quot;The return is due to an error on our part for reasons other than those previously mentioned.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 670,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 686,
+    &quot;text&quot;: &quot;Arrived too late Not delivered by the specified date Incorrect address and phone number leading to delivery issues&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 696,
+    &quot;text&quot;: &quot;Don&#x27;t want/need/like it Receive the item but change your mind/Does not meet my expectations Order by mistake Price changes/High shipping cost/Found better products. Accidentally broke the product.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 708,
+    &quot;text&quot;: &quot;Any damage resulting from the user&#x27;s misuse will not be covered. Purchased the incorrect item due to user error.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 726,
+    &quot;text&quot;: &quot;Products not purchased from garvee.com. Products that are returned incomplete, without all the original accessories, including the box, manuals, parts, and any other items originally included at the time of purchase. Products with evidence of tampering or modifications. Products that do not match the item specified in the original order.&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td><details><summary>[ { &quot;tag&quot;: &quot;table&quot;, &quot;line&quot;: 580, &quot;text&quot;: &quot;Payment Method Refund Processing Time Note Credit Car …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;table&quot;,
+    &quot;line&quot;: 580,
+    &quot;text&quot;: &quot;Payment Method Refund Processing Time Note Credit Card Within 3-15 business days after receiving the refund email (depends on your card issuer) We will not impose any processing fee on you Paypal Within 3-7 business days after receiving the refund email / Klarna Depending on your financial institution, it may take up to 14 days for the refunded funds to show in your account. /&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;table&quot;,
+    &quot;line&quot;: 610,
+    &quot;text&quot;: &quot;Return reason Note DOA(Dead on Arrival) An item is physically broken or damaged. An item won&#x27;t turn on. An item doesn&#x27;t operate properly. Problems Receiving the Product My order hasn&#x27;t arrived yet, where is it? There are issues with receiving the delivery due to Customs (if applicable). I received my package, but it&#x27;s missing one or more items. Doesn&#x27;t Match the Description I received a completely different item than what I ordered. The item I received is correct, but it lacks the functionality that was promised in the description. Products Quality Issues I&#x27;m unable to make the product work and require assistance. An accessory, such as a cable, arrived damaged or is not functioning. Missing Parts An item appears to be missing parts. An item seems to be missing accessories. An item is missing the manual. Other Problems The return is due to an error on our part for reasons other than those previously mentioned.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;table&quot;,
+    &quot;line&quot;: 677,
+    &quot;text&quot;: &quot;Return reason Note Logistics Reasons Arrived too late Not delivered by the specified date Incorrect address and phone number leading to delivery issues Customer Reasons Don&#x27;t want/need/like it Receive the item but change your mind/Does not meet my expectations Order by mistake Price changes/High shipping cost/Found better products. Accidentally broke the product. Customer Operation Error Any damage resulting from the user&#x27;s misuse will not be covered. Purchased the incorrect item due to user error.&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 746, &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;, &quot;id&quot;: &quot;radix-: …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;,
+    &quot;id&quot;: &quot;radix-:R1sijqm6jsq:&quot;,
+    &quot;aria-label&quot;: &quot;Select country and region&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;Customer Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Close Top Bar&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;Welcome Sign-in Reward:10% OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Expand DIY Projects &amp; Ideas&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 746,
+    &quot;text&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 100 条</summary><div class="section-body"><p>按正文语义标签采样并切分文本。引用按原意审读；未覆盖裸文本、动态交互和全文句法分析。</p><div class="table" role="region" aria-label="逐句复核台账" tabindex="0"><table><caption>逐句复核台账</caption><thead><tr><th scope="col">HTML 位置</th><th scope="col">源码原句</th><th scope="col">核对项</th><th scope="col">证据结论</th><th scope="col">判断依据</th></tr></thead><tbody><tr><th scope="row">h1 · 第 578 行 · 片段 1</th><td>Refund Policy</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">h5 · 第 578 行 · 片段 1</th><td>Order Cancellations</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Should you wish to cancel an order, kindly send an email to our customer service at support@garvee.com.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>You will subsequently receive an email confirmation of your order cancellation.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>If your order has not yet been shipped, we will process a full refund, with all funds being returned to your original payment account.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 4</th><td>In the event that the order is already on its way, we will reach out to the shipping carrier to request the recall of the order and proceed with arranging your full refund.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 5</th><td>Should the recall attempt be unsuccessful, we request that you reject the delivery when the logistics service delivers the products.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 6</th><td>Upon the issuance of a refund, the money will be credited back to your payment account.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 7</th><td>For further details, please consult the table provided below.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 583 行 · 片段 1</th><td>Payment Method</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 584 行 · 片段 1</th><td>Refund Processing Time</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">td · 第 585 行 · 片段 1</th><td>Note</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 588 行 · 片段 1</th><td>Credit Card</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 589 行 · 片段 1</th><td>Within 3-15 business days after receiving the refund email (depends on your card issuer)</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">td · 第 590 行 · 片段 1</th><td>We will not impose any processing fee on you</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 593 行 · 片段 1</th><td>Paypal</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 594 行 · 片段 1</th><td>Within 3-7 business days after receiving the refund email</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">td · 第 595 行 · 片段 1</th><td>/</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 598 行 · 片段 1</th><td>Klarna</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 599 行 · 片段 1</th><td>Depending on your financial institution, it may take up to 14 days for the refunded funds to show in your account.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">td · 第 600 行 · 片段 1</th><td>/</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h5 · 第 604 行 · 片段 1</th><td>30-day Return Guarantee</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 605 行 · 片段 1</th><td>GARVEE offers a 30-day Return Guarantee.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 605 行 · 片段 2</th><td>If you are not content with a product you have purchased from GARVEE, you have the option to return it within 30 days for a replacement or a refund, whichever you prefer.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 605 行 · 片段 3</th><td>We will not cover the cost of shipping and handling unless the return is due to a mistake on our part.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 606 行 · 片段 1</th><td>To qualify for a return, the product must be in its brand new and unused state.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 606 行 · 片段 2</th><td>All returns or exchanges must come with their original packaging unaltered.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 606 行 · 片段 3</th><td>Any item that does not meet these conditions may not be eligible for a refund.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 606 行 · 片段 4</th><td>Please note, used products are not eligible for returns and are subject only to our warranty policy.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 607 行 · 片段 1</th><td>To begin a return process, please email our customer support at support@garvee.com and wait for a confirmation email regarding your return.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">h5 · 第 608 行 · 片段 1</th><td>Reasons Supporting Free Return</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 609 行 · 片段 1</th><td>Please note: For any of the above return scenarios, contact us with the necessary pictures or videos.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 609 行 · 片段 2</th><td>Once we have verified the issue, we will provide you with an appropriate solution.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 613 行 · 片段 1</th><td>Return reason</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">td · 第 614 行 · 片段 1</th><td>Note</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 617 行 · 片段 1</th><td>DOA(Dead on Arrival)</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 620 行 · 片段 1</th><td>An item is physically broken or damaged.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 621 行 · 片段 1</th><td>An item won&#x27;t turn on.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 622 行 · 片段 1</th><td>An item doesn&#x27;t operate properly.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 627 行 · 片段 1</th><td>Problems Receiving the Product</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 630 行 · 片段 1</th><td>My order hasn&#x27;t arrived yet, where is it?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 631 行 · 片段 1</th><td>There are issues with receiving the delivery due to Customs (if applicable).</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">li · 第 632 行 · 片段 1</th><td>I received my package, but it&#x27;s missing one or more items.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 637 行 · 片段 1</th><td>Doesn&#x27;t Match the Description</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 640 行 · 片段 1</th><td>I received a completely different item than what I ordered.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 641 行 · 片段 1</th><td>The item I received is correct, but it lacks the functionality that was promised in the description.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 646 行 · 片段 1</th><td>Products Quality Issues</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 649 行 · 片段 1</th><td>I&#x27;m unable to make the product work and require assistance.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 650 行 · 片段 1</th><td>An accessory, such as a cable, arrived damaged or is not functioning.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 655 行 · 片段 1</th><td>Missing Parts</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 658 行 · 片段 1</th><td>An item appears to be missing parts.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 659 行 · 片段 1</th><td>An item seems to be missing accessories.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 660 行 · 片段 1</th><td>An item is missing the manual.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 665 行 · 片段 1</th><td>Other Problems</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 668 行 · 片段 1</th><td>The return is due to an error on our part for reasons other than those previously mentioned.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">h5 · 第 675 行 · 片段 1</th><td>Reasons Not Supporting Free Return</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 676 行 · 片段 1</th><td>Note: For the return situations listed below, the buyer will be responsible for covering the cost of returning and restocking the item.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">td · 第 680 行 · 片段 1</th><td>Return reason</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">td · 第 681 行 · 片段 1</th><td>Note</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 684 行 · 片段 1</th><td>Logistics Reasons</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 687 行 · 片段 1</th><td>Arrived too late</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 688 行 · 片段 1</th><td>Not delivered by the specified date</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 689 行 · 片段 1</th><td>Incorrect address and phone number leading to delivery issues</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">td · 第 694 行 · 片段 1</th><td>Customer Reasons</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 697 行 · 片段 1</th><td>Don&#x27;t want/need/like it</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 698 行 · 片段 1</th><td>Receive the item but change your mind/Does not meet my expectations</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 699 行 · 片段 1</th><td>Order by mistake</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 700 行 · 片段 1</th><td>Price changes/High shipping cost/Found better products.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">li · 第 701 行 · 片段 1</th><td>Accidentally broke the product.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 706 行 · 片段 1</th><td>Customer Operation Error</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 709 行 · 片段 1</th><td>Any damage resulting from the user&#x27;s misuse will not be covered.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 710 行 · 片段 1</th><td>Purchased the incorrect item due to user error.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 717 行 · 片段 1</th><td>GARVEE offers a 12-month repair warranty for all products purchased from garvee.com, covering defects in quality.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 717 行 · 片段 2</th><td>The warranty period begins on the day the customer receives the package.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 717 行 · 片段 3</th><td>If a product has been with a customer for more than 30 days, any returns and refunds will be handled in accordance with our warranty policy.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">h5 · 第 718 行 · 片段 1</th><td>How to Return and Get a Refund/Replacement?</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 719 行 · 片段 1</th><td>Step 1: Contact Customer Service Please send an email to our customer service at support@garvee.com with the reason for the return.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 719 行 · 片段 2</th><td>Include any necessary photos or videos to help verify the problem with your order.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 720 行 · 片段 1</th><td>Step 2: Receive a Solution Once we receive your request, our customer service team will evaluate it and offer a resolution based on our return and refund policy.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 721 行 · 片段 1</th><td><details><summary>Step 3: Agree on the Solution After reaching an agreement on the solution between both parties, …</summary><pre>Step 3: Agree on the Solution After reaching an agreement on the solution between both parties, our customer service team will provide you with the return instructions (Please do not send your return to the sender&#x27;s address on your package).</pre></details></td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 722 行 · 片段 1</th><td>Step 4: Return the Product If required, send back the product according to our instructions within 30 days.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 722 行 · 片段 2</th><td>Upon receipt and inspection at our warehouse, our customer service team will proceed with the refund/replacement process.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 722 行 · 片段 3</th><td>We closely monitor returns and will keep you updated via email.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 722 行 · 片段 4</th><td>After your return has been received, please allow up to 1 week for us to process and inspect the contents.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 723 行 · 片段 1</th><td>Step 5: Refund Issuance You will receive your refund within 2-14 business days after the return process is completed.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 723 行 · 片段 2</th><td>The exact timing may vary depending on your card issuer</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h5 · 第 724 行 · 片段 1</th><td>In the Event of a Return, Who Is Responsible for the Costs?</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 725 行 · 片段 1</th><td>GARVEE will absorb all costs related to internal shipping, import duties, and the restocking process for defective products.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 725 行 · 片段 2</th><td>If our Quality Control (QC) engineers confirm that the returned products are indeed defective, we will provide compensation through repair, replacement, credit, or refund.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 725 行 · 片段 3</th><td>On the other hand, if the returned products are found to be in good working condition after testing, GARVEE reserves the right to refuse responsibility and may impose a restocking fee at our discretion.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 725 行 · 片段 4</th><td>For returning items that have been repaired to the customer, GARVEE fully covers the shipping costs.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 725 行 · 片段 5</th><td>If a product is irreparable, a full refund of the initial product price will be made to the original payment method, or the customer will receive a brand-new replacement item.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 725 行 · 片段 6</th><td>Please note that products received by GARVEE may be ineligible for a return and could be rejected under any of the following circumstances:</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">li · 第 727 行 · 片段 1</th><td>Products not purchased from garvee.com.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 728 行 · 片段 1</th><td>Products that are returned incomplete, without all the original accessories, including the box, manuals, parts, and any other items originally included at the time of purchase.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 729 行 · 片段 1</th><td>Products with evidence of tampering or modifications.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 730 行 · 片段 1</th><td>Products that do not match the item specified in the original order.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 732 行 · 片段 1</th><td><details><summary>Return Address : 14650 Levey Lane, Houston, TX 77047 Support Email : support@garvee.com Custome …</summary><pre>Return Address : 14650 Levey Lane, Houston, TX 77047 Support Email : support@garvee.com Customer Phone Service: +1 888 891 2855 Kind Reminder: Please be aware that GARVEE does not cover the shipping costs for returns initiated by the customer.</pre></details></td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 732 行 · 片段 2</th><td>All returns require authorization from our customer service team.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 732 行 · 片段 3</th><td>Upon receiving confirmation from customer service, make sure to follow their instructions carefully to carry out the return process.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr></tbody></table></div></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 10 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><div class="table" role="region" aria-label="原生 Schema 逐字段" tabindex="0"><table><caption>原生 Schema 逐字段</caption><thead><tr><th scope="col">位置</th><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">依据</th></tr></thead><tbody><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/@context</td><td>BreadcrumbList</td><td>https://schema.org</td><td>Schema.org 上下文</td><td>检查本字段的声明，词汇与属性资格另验。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/@type</td><td>BreadcrumbList</td><td>BreadcrumbList</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/position</td><td>ListItem</td><td>1</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/item/@id</td><td>ListItem</td><td>/</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/0/item/name</td><td>ListItem</td><td>Home</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/position</td><td>ListItem</td><td>2</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/item/@id</td><td>ListItem</td><td>/policies/refund-policy</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 578 行</th><td>$/itemListElement/1/item/name</td><td>ListItem</td><td>Refund Policy</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr></tbody></table></div><details><summary>脚本 1 · 第 578 行 · 原文</summary><pre>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;item&quot;:{&quot;@id&quot;:&quot;/&quot;,&quot;name&quot;:&quot;Home&quot;}},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;item&quot;:{&quot;@id&quot;:&quot;/policies/refund-policy&quot;,&quot;name&quot;:&quot;Refund Policy&quot;}}]}</pre></details><h2>目标 JSON-LD</h2><p>完整品牌仅组织介绍/联系页；政策和会员页保留其所属组织；其他页按publisher/provider角色使用精简身份或只引用稳定ID。WebSite完整定义在站点首页。</p><div class="table" role="region" aria-label="目标 Schema 逐字段" tabindex="0"><table><caption>目标 Schema 逐字段</caption><thead><tr><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">目标值</th><th scope="col">验证边界</th></tr></thead><tbody><tr><th scope="row">$/@context</th><td><span class="muted">无对应证据</span></td><td>https://schema.org</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@type</th><td>OnlineStore</td><td>OnlineStore</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@id</th><td>OnlineStore</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/name</th><td>OnlineStore</td><td>GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/url</th><td>OnlineStore</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/hasMerchantReturnPolicy/@type</th><td>MerchantReturnPolicy</td><td>MerchantReturnPolicy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/hasMerchantReturnPolicy/merchantReturnLink</th><td>MerchantReturnPolicy</td><td>https://www.garvee.com/policies/refund-policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/hasMerchantReturnPolicy/@id</th><td>MerchantReturnPolicy</td><td>https://www.garvee.com/policies/refund-policy#policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@type</th><td>BreadcrumbList</td><td>BreadcrumbList</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@id</th><td>BreadcrumbList</td><td>https://www.garvee.com/policies/refund-policy#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/position</th><td>ListItem</td><td>1</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/name</th><td>ListItem</td><td>Home</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/item</th><td>ListItem</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/position</th><td>ListItem</td><td>2</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/name</th><td>ListItem</td><td>Refund Policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/item</th><td>ListItem</td><td>https://www.garvee.com/policies/refund-policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@type</th><td>WebPage</td><td>WebPage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@id</th><td>WebPage</td><td>https://www.garvee.com/policies/refund-policy#webpage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/url</th><td>WebPage</td><td>https://www.garvee.com/policies/refund-policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/name</th><td>WebPage</td><td>Refund Policy - GARVEE - GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/inLanguage</th><td>WebPage</td><td>en</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/isPartOf/@id</th><td>WebPage</td><td>https://www.garvee.com/#website</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/description</th><td>WebPage</td><td>GARVEE Refund Policy</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/breadcrumb/@id</th><td>WebPage</td><td>https://www.garvee.com/policies/refund-policy#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/mainEntity/@id</th><td>WebPage</td><td>https://www.garvee.com/policies/refund-policy#policy</td><td>历史目标示例，部署与当前验证待核</td></tr></tbody></table></div><details><summary>完整目标 JSON</summary><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;OnlineStore&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;,
+      &quot;name&quot;: &quot;GARVEE&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/&quot;,
+      &quot;hasMerchantReturnPolicy&quot;: {
+        &quot;@type&quot;: &quot;MerchantReturnPolicy&quot;,
+        &quot;merchantReturnLink&quot;: &quot;https://www.garvee.com/policies/refund-policy&quot;,
+        &quot;@id&quot;: &quot;https://www.garvee.com/policies/refund-policy#policy&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/policies/refund-policy#breadcrumb&quot;,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;name&quot;: &quot;Home&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;name&quot;: &quot;Refund Policy&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/policies/refund-policy&quot;
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;WebPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/policies/refund-policy#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/policies/refund-policy&quot;,
+      &quot;name&quot;: &quot;Refund Policy - GARVEE - GARVEE&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      },
+      &quot;description&quot;: &quot;GARVEE Refund Policy&quot;,
+      &quot;breadcrumb&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/policies/refund-policy#breadcrumb&quot;
+      },
+      &quot;mainEntity&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/policies/refund-policy#policy&quot;
+      }
+    }
+  ]
+}
+</pre></details></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>

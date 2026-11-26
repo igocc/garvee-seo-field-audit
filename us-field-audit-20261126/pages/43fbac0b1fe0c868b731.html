@@ -1,0 +1,664 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>博客列表 | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>博客列表</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-04 正式站历史源码 · CollectionPage · 页面样本</p><code>https://www.garvee.com/blogs/buying-guides</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://www.garvee.com/blogs/buying-guides</td></tr><tr><th scope="row">无参路径</th><td>https://www.garvee.com/blogs/buying-guides</td></tr><tr><th scope="row">Query 原值</th><td>无参数</td></tr><tr><th scope="row">最终响应 URL</th><td>https://www.garvee.com/blogs/buying-guides</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td><span class="muted">无对应证据</span></td></tr><tr><th scope="row">采样时间</th><td>2026-11-04T13:39:07.827583+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>d80bb918dfb5e029d83fc9806e7c6b6f86cadb787136c16d91022157d37dbdbd</td></tr><tr><th scope="row">原始字节数</th><td>406057</td></tr></tbody></table></div></div></details><details class="section" id="source" open><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://www.garvee.com/blogs/buying-guides&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com/blogs/buying-guides&quot;
+]</pre></details></td><td>声明一致</td><td>https://www.garvee.com/blogs/buying-guides</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>已提取，按页面角色判定</td><td>应索引内容允许索引；订单查询等功能页单验</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;Buying Guides - GARVEE&quot; ] …</summary><pre>[
+  &quot;Buying Guides - GARVEE&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td>[]</td><td>缺失或重复</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://www.garvee.com/blogs/buying-guides&quot;, &quot;line&quot;: 1 }, { &quot;lang …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/blogs/buying-guides&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-GB&quot;,
+    &quot;href&quot;: &quot;https://garvee.co.uk/blogs/buying-guides&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-CA&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca/blogs/buying-guides&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/blogs/buying-guides&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></details></td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;Buying Guides - GARVEE&quot; ] …</summary><pre>[
+  &quot;Buying Guides - GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;website&quot; ] …</summary><pre>[
+  &quot;website&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;Buying Guides - GARVEE&quot; ] …</summary><pre>[
+  &quot;Buying Guides - GARVEE&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 592, &quot;id&quot;: &quot;main-content&quot; } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 592,
+    &quot;id&quot;: &quot;main-content&quot;
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h1&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;Buying Guides&quot; }, { &quot;tag&quot;: &quot;h3&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;C …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h1&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Buying Guides&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Cordless Pool Vacuum: Handheld Vs. Robotic Cleaners&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Tool Chest Size Guide: What Size Do You Need for a Home Garage?&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Abstract Rugs: Marble Swirls Vs. Geometric Patterns&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Chicken Coop Roosting Bars: Height, Spacing, And Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Garden Dump Cart vs. Folding Wagon Cart for Yard Work&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Evaporative Cooler Sizing: CFM and Room Layout Guide&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;12V vs. 110V Oil Drain Pan Pumps: Which Fits Your Work Area?&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Best Rug for a High-Traffic Living Room: What to Check&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Garden Arch Trellis Buying Guide: Choose the Right Frame&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Dresser Dimensions: How to Measure Room Fit, Drawer Clearance, and Delivery Path&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Rolling vs. Stationary Garage Storage Racks: Which Fits Your Routine?&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Corded vs. Cordless Snow Blower: Which Fits Your Driveway?&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/images/region/us.webp&quot;, &quot;alt&quot;: &quot;United Stat …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/LOGO.078afa17.svg&quot;,
+    &quot;alt&quot;: &quot;GARVEE&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/cordless_pool_vacuum.jpg?v=1793697819&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/cordless_pool_vacuum.jpg?v=1793697819&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/cordless_pool_vacuum.jpg?v=1793697819&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;Handheld cordless pool vacuum vs robotic pool cleaner&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Tool_Chest_Size_Guide.png?v=1793697501&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Tool_Chest_Size_Guide.png?v=1793697501&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Tool_Chest_Size_Guide.png?v=1793697501&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;Tool Chest Size Guide&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/abstract_rug.jpg?v=1793430735&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/abstract_rug.jpg?v=1793430735&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/abstract_rug.jpg?v=1793430735&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;Modern abstract rug with blue, ivory, and gold marble swirls between cream sofas&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/chicken_coop.jpg?v=1793430310&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/chicken_coop.jpg?v=1793430310&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/chicken_coop.jpg?v=1793430310&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;GARVEE chicken coop roosting bars with a hen perching in a covered outdoor run&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/wagon_cart.jpg?v=1793351599&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/wagon_cart.jpg?v=1793351599&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/wagon_cart.jpg?v=1793351599&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;Garden dump cart and folding wagon cart parked beside a raised garden bed&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/evaporative_cooler.jpg?v=1793350278&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/evaporative_cooler.jpg?v=1793350278&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/evaporative_cooler.jpg?v=1793350278&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;GARVEE evaporative cooler beside an open window in a home workshop&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/oil_drain_pan_4970c670-e5d6-4c48-9374-8bb91d5feff8.jpg?v=1793350798&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/oil_drain_pan_4970c670-e5d6-4c48-9374-8bb91d5feff8.jpg?v=1793350798&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/oil_drain_pan_4970c670-e5d6-4c48-9374-8bb91d5feff8.jpg?v=1793350798&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;GARVEE electric oil drain pan parked in a dry garage work area&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Best_Rug_for_a_High-Traffic_Living_Room.png?v=1793199042&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Best_Rug_for_a_High-Traffic_Living_Room.png?v=1793199042&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Best_Rug_for_a_High-Traffic_Living_Room.png?v=1793199042&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;Best Rug for a High-Traffic Living Room&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garden_arch_trellis.jpg?v=1793179316&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garden_arch_trellis.jpg?v=1793179316&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garden_arch_trellis.jpg?v=1793179316&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;Illustrative backyard scene with a GARVEE metal garden arch trellis over a gravel path&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/drawer_dresser.jpg?v=1793178091&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/drawer_dresser.jpg?v=1793178091&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/drawer_dresser.jpg?v=1793178091&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;White GARVEE three-drawer dresser in a bedroom with floor space for checking dresser dimensions and drawer clearance&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garage_storage_rack.jpg?v=1793177722&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garage_storage_rack.jpg?v=1793177722&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garage_storage_rack.jpg?v=1793177722&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;Black rolling wire garage storage rack with plastic storage bins, rolling vs stationary storage racks comparison&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/snow_blower.jpg?v=1793176712&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/snow_blower.jpg?v=1793176712&amp;width=1400&amp;format=webp&amp;quality=85 1400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/snow_blower.jpg?v=1793176712&amp;width=2800&amp;format=webp&amp;quality=85 2800w&quot;,
+    &quot;alt&quot;: &quot;GARVEE cordless snow blower on a cleared residential driveway beside fresh snow.&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;, &quot;id&quot;: &quot;radix-: …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;,
+    &quot;id&quot;: &quot;radix-:R1sijqm6jsq:&quot;,
+    &quot;aria-label&quot;: &quot;Select country and region&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Customer Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Close Top Bar&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Welcome Sign-in Reward:10% OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Expand DIY Projects &amp; Ideas&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td><details><summary>[ { &quot;tag&quot;: &quot;time&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;NOVEMBER 03, 2026&quot;, &quot;datetime&quot;: &quot;2026-11-03T09:23:38Z&quot; …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;NOVEMBER 03, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-11-03T09:23:38Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;NOVEMBER 03, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-11-03T09:18:40Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 31, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-31T07:12:14Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 31, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-31T07:05:09Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 30, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-30T09:13:18Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 30, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-30T08:51:16Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 30, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-30T08:31:58Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 28, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-28T14:50:40Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 28, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-28T09:21:55Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 28, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-28T09:01:30Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 28, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-28T08:55:20Z&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;time&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;OCTOBER 28, 2026&quot;,
+    &quot;datetime&quot;: &quot;2026-10-28T08:38:31Z&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 44 条</summary><div class="section-body"><p>按正文语义标签采样并切分文本。引用按原意审读；未覆盖裸文本、动态交互和全文句法分析。</p><div class="table" role="region" aria-label="逐句复核台账" tabindex="0"><table><caption>逐句复核台账</caption><thead><tr><th scope="col">HTML 位置</th><th scope="col">源码原句</th><th scope="col">核对项</th><th scope="col">证据结论</th><th scope="col">判断依据</th></tr></thead><tbody><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Get 10% OFF First Buy + Points on Every Order</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Enjoy 10% OFF Member Pricing</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Member Pricing：10% OFF + $20</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Get 10% OFF First Buy + Points on Every Order</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">h1 · 第 592 行 · 片段 1</th><td>Buying Guides</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Cordless Pool Vacuum: Handheld Vs.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 2</th><td>Robotic Cleaners</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>A few dirty steps and an open pool floor call for different cleaning routines.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>Compare handheld control with robotic floor cleaning before you choose.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Tool Chest Size Guide: What Size Do You Need for a Home Garage?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Choosing a tool chest is not just about drawer count.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>This guide shows how to measure your tools, match them to usable drawer space, check garage footprint and operating clearance, and allow room for future tools without oversizing the chest.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Abstract Rugs: Marble Swirls Vs.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 2</th><td>Geometric Patterns</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Marble swirls and repeated shapes bring different patterns into a room.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>Compare their lines and contrast with the furniture and flooring you already own.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Chicken Coop Roosting Bars: Height, Spacing, And Placement</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Work out how much fixed perch space your flock needs, then plan the height, ladder approach, and clear floor area before choosing a frame.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Garden Dump Cart vs.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 2</th><td>Folding Wagon Cart for Yard Work</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Compare garden dump carts and folding wagon carts for soil, mulch, tools, and plants.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>Choose by unloading method, yard paths, cargo size, and storage.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Evaporative Cooler Sizing: CFM and Room Layout Guide</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Start with the space you actually use.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>Learn how room volume, airflow paths, and water access help you compare portable coolers with realistic expectations.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>12V vs. 110V Oil Drain Pan Pumps: Which Fits Your Work Area?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Choose an electric oil drain pan around the place where you empty it.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>Compare 12V and 110V power, hose reach, and three GARVEE options.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Best Rug for a High-Traffic Living Room: What to Check</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>A rug can look great but still be wrong for a busy living room.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>Compare foot traffic, pile, backing, cleaning needs and practical product checks before choosing one for your home.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Garden Arch Trellis Buying Guide: Choose the Right Frame</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Compare five GARVEE trellis options, check garden-path clearance, and choose a frame for your raised bed or climbing plants.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Dresser Dimensions: How to Measure Room Fit, Drawer Clearance, and Delivery Path</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>A dresser needs room for more than its closed cabinet.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>Learn how to measure the wall, test open-drawer space, and check the delivery route before you order.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Rolling vs.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 2</th><td>Stationary Garage Storage Racks: Which Fits Your Routine?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Should your garage storage rack roll or stay put?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>Compare access, floor conditions, load limits, and clearances before choosing a setup for your routine.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 1</th><td>Corded vs.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 592 行 · 片段 2</th><td>Cordless Snow Blower: Which Fits Your Driveway?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 1</th><td>Choosing between corded and cordless?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 592 行 · 片段 2</th><td>Compare cord reach, battery planning, setup costs, and driveway layout to find the right snow blower for your route.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr></tbody></table></div></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 10 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><div class="table" role="region" aria-label="原生 Schema 逐字段" tabindex="0"><table><caption>原生 Schema 逐字段</caption><thead><tr><th scope="col">位置</th><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">依据</th></tr></thead><tbody><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@context</td><td>BreadcrumbList</td><td>https://schema.org</td><td>Schema.org 上下文</td><td>检查本字段的声明，词汇与属性资格另验。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@type</td><td>BreadcrumbList</td><td>BreadcrumbList</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/position</td><td>ListItem</td><td>1</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/item/@id</td><td>ListItem</td><td>/</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/0/item/name</td><td>ListItem</td><td>Home</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/@type</td><td>ListItem</td><td>ListItem</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/position</td><td>ListItem</td><td>2</td><td>正整数</td><td>项目要求按实际项顺序声明；这里只验单个位置值。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/item/@id</td><td>ListItem</td><td>/blogs/buying-guides</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/itemListElement/1/item/name</td><td>ListItem</td><td>Buying Guides</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr></tbody></table></div><details><summary>脚本 1 · 第 592 行 · 原文</summary><pre>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;BreadcrumbList&quot;,&quot;itemListElement&quot;:[{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:1,&quot;item&quot;:{&quot;@id&quot;:&quot;/&quot;,&quot;name&quot;:&quot;Home&quot;}},{&quot;@type&quot;:&quot;ListItem&quot;,&quot;position&quot;:2,&quot;item&quot;:{&quot;@id&quot;:&quot;/blogs/buying-guides&quot;,&quot;name&quot;:&quot;Buying Guides&quot;}}]}</pre></details><h2>目标 JSON-LD</h2><p>完整品牌仅组织介绍/联系页；政策和会员页保留其所属组织；其他页按publisher/provider角色使用精简身份或只引用稳定ID。WebSite完整定义在站点首页。</p><div class="table" role="region" aria-label="目标 Schema 逐字段" tabindex="0"><table><caption>目标 Schema 逐字段</caption><thead><tr><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">目标值</th><th scope="col">验证边界</th></tr></thead><tbody><tr><th scope="row">$/@context</th><td><span class="muted">无对应证据</span></td><td>https://schema.org</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@type</th><td>Organization</td><td>Organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@id</th><td>Organization</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/name</th><td>Organization</td><td>GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/url</th><td>Organization</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@type</th><td>BreadcrumbList</td><td>BreadcrumbList</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@id</th><td>BreadcrumbList</td><td>https://www.garvee.com/blogs/buying-guides#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/position</th><td>ListItem</td><td>1</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/name</th><td>ListItem</td><td>Home</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/0/item</th><td>ListItem</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/position</th><td>ListItem</td><td>2</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/name</th><td>ListItem</td><td>Buying Guides</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/itemListElement/1/item</th><td>ListItem</td><td>https://www.garvee.com/blogs/buying-guides</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@type</th><td>ItemList</td><td>ItemList</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@id</th><td>ItemList</td><td>https://www.garvee.com/blogs/buying-guides#items</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/name</th><td>ItemList</td><td>Articles shown on this page</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/numberOfItems</th><td>ItemList</td><td>12</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/0/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/0/position</th><td>ListItem</td><td>1</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/0/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/0/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/cordless-pool-vacuum-handheld-vs-robotic-cleaners#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/0/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/cordless-pool-vacuum-handheld-vs-robotic-cleaners</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/0/item/headline</th><td>BlogPosting</td><td>Cordless Pool Vacuum: Handheld Vs. Robotic Cleaners</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/0/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/0/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/cordless_pool_vacuum.jpg?v=1793697819&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/0/item/datePublished</th><td>BlogPosting</td><td>2026-11-03T09:23:38Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/1/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/1/position</th><td>ListItem</td><td>2</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/1/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/1/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/tool-chest-size-guide#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/1/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/tool-chest-size-guide</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/1/item/headline</th><td>BlogPosting</td><td>Tool Chest Size Guide: What Size Do You Need for a Home Garage?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/1/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/1/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Tool_Chest_Size_Guide.png?v=1793697501&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/1/item/datePublished</th><td>BlogPosting</td><td>2026-11-03T09:18:40Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/2/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/2/position</th><td>ListItem</td><td>3</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/2/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/2/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/abstract-rugs-marble-swirls-vs-geometric-patterns#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/2/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/abstract-rugs-marble-swirls-vs-geometric-patterns</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/2/item/headline</th><td>BlogPosting</td><td>Abstract Rugs: Marble Swirls Vs. Geometric Patterns</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/2/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/2/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/abstract_rug.jpg?v=1793430735&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/2/item/datePublished</th><td>BlogPosting</td><td>2026-10-31T07:12:14Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/3/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/3/position</th><td>ListItem</td><td>4</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/3/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/3/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/chicken-coop-roosting-bars-height-spacing-and-placement#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/3/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/chicken-coop-roosting-bars-height-spacing-and-placement</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/3/item/headline</th><td>BlogPosting</td><td>Chicken Coop Roosting Bars: Height, Spacing, And Placement</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/3/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/3/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/chicken_coop.jpg?v=1793430310&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/3/item/datePublished</th><td>BlogPosting</td><td>2026-10-31T07:05:09Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/4/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/4/position</th><td>ListItem</td><td>5</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/4/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/4/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/garden-dump-cart-vs-folding-wagon-cart-for-yard-work#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/4/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/garden-dump-cart-vs-folding-wagon-cart-for-yard-work</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/4/item/headline</th><td>BlogPosting</td><td>Garden Dump Cart vs. Folding Wagon Cart for Yard Work</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/4/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/4/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/wagon_cart.jpg?v=1793351599&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/4/item/datePublished</th><td>BlogPosting</td><td>2026-10-30T09:13:18Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/5/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/5/position</th><td>ListItem</td><td>6</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/5/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/5/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/evaporative-cooler-sizing-cfm-and-room-layout-guide#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/5/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/evaporative-cooler-sizing-cfm-and-room-layout-guide</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/5/item/headline</th><td>BlogPosting</td><td>Evaporative Cooler Sizing: CFM and Room Layout Guide</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/5/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/5/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/evaporative_cooler.jpg?v=1793350278&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/5/item/datePublished</th><td>BlogPosting</td><td>2026-10-30T08:51:16Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/6/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/6/position</th><td>ListItem</td><td>7</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/6/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/6/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/12v-vs-110v-oil-drain-pan-pumps-which-fits-your-work-area#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/6/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/12v-vs-110v-oil-drain-pan-pumps-which-fits-your-work-area</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/6/item/headline</th><td>BlogPosting</td><td>12V vs. 110V Oil Drain Pan Pumps: Which Fits Your Work Area?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/6/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/6/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/oil_drain_pan_4970c670-e5d6-4c48-9374-8bb91d5feff8.jpg?v=1793350798&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/6/item/datePublished</th><td>BlogPosting</td><td>2026-10-30T08:31:58Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/7/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/7/position</th><td>ListItem</td><td>8</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/7/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/7/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/best-rug-for-high-traffic-living-room#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/7/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/best-rug-for-high-traffic-living-room</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/7/item/headline</th><td>BlogPosting</td><td>Best Rug for a High-Traffic Living Room: What to Check</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/7/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/7/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Best_Rug_for_a_High-Traffic_Living_Room.png?v=1793199042&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/7/item/datePublished</th><td>BlogPosting</td><td>2026-10-28T14:50:40Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/8/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/8/position</th><td>ListItem</td><td>9</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/8/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/8/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/garden-arch-trellis-buying-guide-choose-the-right-frame#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/8/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/garden-arch-trellis-buying-guide-choose-the-right-frame</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/8/item/headline</th><td>BlogPosting</td><td>Garden Arch Trellis Buying Guide: Choose the Right Frame</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/8/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/8/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garden_arch_trellis.jpg?v=1793179316&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/8/item/datePublished</th><td>BlogPosting</td><td>2026-10-28T09:21:55Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/9/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/9/position</th><td>ListItem</td><td>10</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/9/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/9/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/dresser-dimensions-how-to-measure-room-fit-drawer-clearance-and-delivery-path#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/9/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/dresser-dimensions-how-to-measure-room-fit-drawer-clearance-and-delivery-path</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/9/item/headline</th><td>BlogPosting</td><td>Dresser Dimensions: How to Measure Room Fit, Drawer Clearance, and Delivery Path</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/9/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/9/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/drawer_dresser.jpg?v=1793178091&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/9/item/datePublished</th><td>BlogPosting</td><td>2026-10-28T09:01:30Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/10/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/10/position</th><td>ListItem</td><td>11</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/10/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/10/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/rolling-vs-stationary-garage-storage-racks-which-fits-your-routine#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/10/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/rolling-vs-stationary-garage-storage-racks-which-fits-your-routine</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/10/item/headline</th><td>BlogPosting</td><td>Rolling vs. Stationary Garage Storage Racks: Which Fits Your Routine?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/10/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/10/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garage_storage_rack.jpg?v=1793177722&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/10/item/datePublished</th><td>BlogPosting</td><td>2026-10-28T08:55:20Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/11/@type</th><td>ListItem</td><td>ListItem</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/11/position</th><td>ListItem</td><td>12</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/11/item/@type</th><td>BlogPosting</td><td>BlogPosting</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/11/item/@id</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/corded-vs-cordless-snow-blower-which-fits-your-driveway#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/11/item/url</th><td>BlogPosting</td><td>https://www.garvee.com/blogs/buying-guides/corded-vs-cordless-snow-blower-which-fits-your-driveway</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/11/item/headline</th><td>BlogPosting</td><td>Corded vs. Cordless Snow Blower: Which Fits Your Driveway?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/11/item/publisher/@id</th><td>BlogPosting</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/11/item/image</th><td>BlogPosting</td><td>https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/snow_blower.jpg?v=1793176712&amp;width=1400&amp;format=webp&amp;quality=85</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/itemListElement/11/item/datePublished</th><td>BlogPosting</td><td>2026-10-28T08:38:31Z</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/@type</th><td>Blog</td><td>Blog</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides#blog</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/name</th><td>Blog</td><td>Buying Guides</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/url</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/inLanguage</th><td>Blog</td><td>en</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/publisher/@id</th><td>Blog</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/0/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/cordless-pool-vacuum-handheld-vs-robotic-cleaners#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/1/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/tool-chest-size-guide#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/2/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/abstract-rugs-marble-swirls-vs-geometric-patterns#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/3/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/chicken-coop-roosting-bars-height-spacing-and-placement#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/4/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/garden-dump-cart-vs-folding-wagon-cart-for-yard-work#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/5/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/evaporative-cooler-sizing-cfm-and-room-layout-guide#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/6/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/12v-vs-110v-oil-drain-pan-pumps-which-fits-your-work-area#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/7/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/best-rug-for-high-traffic-living-room#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/8/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/garden-arch-trellis-buying-guide-choose-the-right-frame#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/9/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/dresser-dimensions-how-to-measure-room-fit-drawer-clearance-and-delivery-path#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/10/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/rolling-vs-stationary-garage-storage-racks-which-fits-your-routine#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/blogPost/11/@id</th><td>Blog</td><td>https://www.garvee.com/blogs/buying-guides/corded-vs-cordless-snow-blower-which-fits-your-driveway#article</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/@type</th><td>CollectionPage</td><td>CollectionPage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/@id</th><td>CollectionPage</td><td>https://www.garvee.com/blogs/buying-guides#webpage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/url</th><td>CollectionPage</td><td>https://www.garvee.com/blogs/buying-guides</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/name</th><td>CollectionPage</td><td>Buying Guides - GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/inLanguage</th><td>CollectionPage</td><td>en</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/isPartOf/@id</th><td>CollectionPage</td><td>https://www.garvee.com/#website</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/breadcrumb/@id</th><td>CollectionPage</td><td>https://www.garvee.com/blogs/buying-guides#breadcrumb</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/mainEntity/@id</th><td>CollectionPage</td><td>https://www.garvee.com/blogs/buying-guides#items</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/4/about/@id</th><td>CollectionPage</td><td>https://www.garvee.com/blogs/buying-guides#blog</td><td>历史目标示例，部署与当前验证待核</td></tr></tbody></table></div><details><summary>完整目标 JSON</summary><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;Organization&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;,
+      &quot;name&quot;: &quot;GARVEE&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides#breadcrumb&quot;,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;name&quot;: &quot;Home&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/&quot;
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;name&quot;: &quot;Buying Guides&quot;,
+          &quot;item&quot;: &quot;https://www.garvee.com/blogs/buying-guides&quot;
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;ItemList&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides#items&quot;,
+      &quot;name&quot;: &quot;Articles shown on this page&quot;,
+      &quot;numberOfItems&quot;: 12,
+      &quot;itemListElement&quot;: [
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 1,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/cordless-pool-vacuum-handheld-vs-robotic-cleaners#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/cordless-pool-vacuum-handheld-vs-robotic-cleaners&quot;,
+            &quot;headline&quot;: &quot;Cordless Pool Vacuum: Handheld Vs. Robotic Cleaners&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/cordless_pool_vacuum.jpg?v=1793697819&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-11-03T09:23:38Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 2,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/tool-chest-size-guide#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/tool-chest-size-guide&quot;,
+            &quot;headline&quot;: &quot;Tool Chest Size Guide: What Size Do You Need for a Home Garage?&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Tool_Chest_Size_Guide.png?v=1793697501&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-11-03T09:18:40Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 3,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/abstract-rugs-marble-swirls-vs-geometric-patterns#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/abstract-rugs-marble-swirls-vs-geometric-patterns&quot;,
+            &quot;headline&quot;: &quot;Abstract Rugs: Marble Swirls Vs. Geometric Patterns&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/abstract_rug.jpg?v=1793430735&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-31T07:12:14Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 4,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/chicken-coop-roosting-bars-height-spacing-and-placement#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/chicken-coop-roosting-bars-height-spacing-and-placement&quot;,
+            &quot;headline&quot;: &quot;Chicken Coop Roosting Bars: Height, Spacing, And Placement&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/chicken_coop.jpg?v=1793430310&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-31T07:05:09Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 5,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/garden-dump-cart-vs-folding-wagon-cart-for-yard-work#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/garden-dump-cart-vs-folding-wagon-cart-for-yard-work&quot;,
+            &quot;headline&quot;: &quot;Garden Dump Cart vs. Folding Wagon Cart for Yard Work&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/wagon_cart.jpg?v=1793351599&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-30T09:13:18Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 6,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/evaporative-cooler-sizing-cfm-and-room-layout-guide#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/evaporative-cooler-sizing-cfm-and-room-layout-guide&quot;,
+            &quot;headline&quot;: &quot;Evaporative Cooler Sizing: CFM and Room Layout Guide&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/evaporative_cooler.jpg?v=1793350278&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-30T08:51:16Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 7,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/12v-vs-110v-oil-drain-pan-pumps-which-fits-your-work-area#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/12v-vs-110v-oil-drain-pan-pumps-which-fits-your-work-area&quot;,
+            &quot;headline&quot;: &quot;12V vs. 110V Oil Drain Pan Pumps: Which Fits Your Work Area?&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/oil_drain_pan_4970c670-e5d6-4c48-9374-8bb91d5feff8.jpg?v=1793350798&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-30T08:31:58Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 8,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/best-rug-for-high-traffic-living-room#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/best-rug-for-high-traffic-living-room&quot;,
+            &quot;headline&quot;: &quot;Best Rug for a High-Traffic Living Room: What to Check&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/Best_Rug_for_a_High-Traffic_Living_Room.png?v=1793199042&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-28T14:50:40Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 9,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/garden-arch-trellis-buying-guide-choose-the-right-frame#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/garden-arch-trellis-buying-guide-choose-the-right-frame&quot;,
+            &quot;headline&quot;: &quot;Garden Arch Trellis Buying Guide: Choose the Right Frame&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garden_arch_trellis.jpg?v=1793179316&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-28T09:21:55Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 10,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/dresser-dimensions-how-to-measure-room-fit-drawer-clearance-and-delivery-path#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/dresser-dimensions-how-to-measure-room-fit-drawer-clearance-and-delivery-path&quot;,
+            &quot;headline&quot;: &quot;Dresser Dimensions: How to Measure Room Fit, Drawer Clearance, and Delivery Path&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/drawer_dresser.jpg?v=1793178091&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-28T09:01:30Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 11,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/rolling-vs-stationary-garage-storage-racks-which-fits-your-routine#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/rolling-vs-stationary-garage-storage-racks-which-fits-your-routine&quot;,
+            &quot;headline&quot;: &quot;Rolling vs. Stationary Garage Storage Racks: Which Fits Your Routine?&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/garage_storage_rack.jpg?v=1793177722&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-28T08:55:20Z&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;ListItem&quot;,
+          &quot;position&quot;: 12,
+          &quot;item&quot;: {
+            &quot;@type&quot;: &quot;BlogPosting&quot;,
+            &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/corded-vs-cordless-snow-blower-which-fits-your-driveway#article&quot;,
+            &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides/corded-vs-cordless-snow-blower-which-fits-your-driveway&quot;,
+            &quot;headline&quot;: &quot;Corded vs. Cordless Snow Blower: Which Fits Your Driveway?&quot;,
+            &quot;publisher&quot;: {
+              &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+            },
+            &quot;image&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/articles/snow_blower.jpg?v=1793176712&amp;width=1400&amp;format=webp&amp;quality=85&quot;,
+            &quot;datePublished&quot;: &quot;2026-10-28T08:38:31Z&quot;
+          }
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;Blog&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides#blog&quot;,
+      &quot;name&quot;: &quot;Buying Guides&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;publisher&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+      },
+      &quot;blogPost&quot;: [
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/cordless-pool-vacuum-handheld-vs-robotic-cleaners#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/tool-chest-size-guide#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/abstract-rugs-marble-swirls-vs-geometric-patterns#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/chicken-coop-roosting-bars-height-spacing-and-placement#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/garden-dump-cart-vs-folding-wagon-cart-for-yard-work#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/evaporative-cooler-sizing-cfm-and-room-layout-guide#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/12v-vs-110v-oil-drain-pan-pumps-which-fits-your-work-area#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/best-rug-for-high-traffic-living-room#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/garden-arch-trellis-buying-guide-choose-the-right-frame#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/dresser-dimensions-how-to-measure-room-fit-drawer-clearance-and-delivery-path#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/rolling-vs-stationary-garage-storage-racks-which-fits-your-routine#article&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides/corded-vs-cordless-snow-blower-which-fits-your-driveway#article&quot;
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;CollectionPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/blogs/buying-guides&quot;,
+      &quot;name&quot;: &quot;Buying Guides - GARVEE&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      },
+      &quot;breadcrumb&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides#breadcrumb&quot;
+      },
+      &quot;mainEntity&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides#items&quot;
+      },
+      &quot;about&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/blogs/buying-guides#blog&quot;
+      }
+    }
+  ]
+}
+</pre></details><div class="table" role="region" aria-label="目标 Schema 证据缺口" tabindex="0"><table><caption>目标 Schema 证据缺口</caption><thead><tr><th scope="col">字段</th><th scope="col">理由</th><th scope="col">补证要求</th></tr></thead><tbody><tr><th scope="row">Article card author / dateModified</th><td>列表没有逐条公开作者/修改时间；不冒用平台名或抓取时间。</td><td>详细文章的真实作者和日期由内容系统提供；列表与详情同源。</td></tr></tbody></table></div></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>

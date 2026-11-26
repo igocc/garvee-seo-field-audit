@@ -1,0 +1,426 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WholeSale Program | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>WholeSale Program</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-04 正式站历史源码 · WebPage · 首页页脚目标</p><code>https://www.garvee.com/pages/business</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://www.garvee.com/pages/business</td></tr><tr><th scope="row">无参路径</th><td>https://www.garvee.com/pages/business</td></tr><tr><th scope="row">Query 原值</th><td>无参数</td></tr><tr><th scope="row">最终响应 URL</th><td>https://www.garvee.com/pages/business</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td><span class="muted">无对应证据</span></td></tr><tr><th scope="row">采样时间</th><td>2026-11-04T13:34:38.551169+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>e6461408d3db290f4f9c0ee27c098a871df3b301a151e3535817e2d32a96478a</td></tr><tr><th scope="row">原始字节数</th><td>366345</td></tr></tbody></table></div></div></details><details class="section" id="source" open><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://www.garvee.com/pages/business&quot; ] …</summary><pre>[
+  &quot;https://www.garvee.com/pages/business&quot;
+]</pre></details></td><td>声明一致</td><td>https://www.garvee.com/pages/business</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>已提取，按页面角色判定</td><td>应索引内容允许索引；订单查询等功能页单验</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;GARVEE Business - Volume Pricing &amp; Wholesale&quot; ] …</summary><pre>[
+  &quot;GARVEE Business - Volume Pricing &amp; Wholesale&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td><details><summary>[ &quot;Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, c …</summary><pre>[
+  &quot;Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, custom quotes and business payment options.&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://www.garvee.com/pages/business&quot;, &quot;line&quot;: 1 }, { &quot;lang&quot;: &quot;e …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/pages/business&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-GB&quot;,
+    &quot;href&quot;: &quot;https://garvee.co.uk/pages/business&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-CA&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca/pages/business&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.com/pages/business&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></details></td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;GARVEE Business - Volume Pricing &amp; Wholesale&quot; ] …</summary><pre>[
+  &quot;GARVEE Business - Volume Pricing &amp; Wholesale&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:description</td><td><details><summary>[ &quot;Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, c …</summary><pre>[
+  &quot;Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, custom quotes and business payment options.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;article&quot; ] …</summary><pre>[
+  &quot;article&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary&quot; ] …</summary><pre>[
+  &quot;summary&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;GARVEE Business - Volume Pricing &amp; Wholesale&quot; ] …</summary><pre>[
+  &quot;GARVEE Business - Volume Pricing &amp; Wholesale&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:description</td><td><details><summary>[ &quot;Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, c …</summary><pre>[
+  &quot;Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, custom quotes and business payment options.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 578, &quot;id&quot;: &quot;main-content&quot; } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: &quot;main-content&quot;
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h1&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;Stock your business. Save as you grow.&quot; }, { &quot;tag&quot;: &quot;h2&quot; …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h1&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Stock your business. Save as you grow.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;From everyday purchases to larger orders.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Buying for your business. Or stocking your shelves.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Business Purchasing&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Wholesale for Retailers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Built around your purchasing needs.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Business savings&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Volume pricing&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Custom quotes&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Warehouse pickup&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Business support&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Verified membership&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;For the jobsite, stockroom and store.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;Your product list. One simple inquiry.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Equipment and supplies for your business.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;More units. More savings.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Warehouses nationwide. Pickup at select locations.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Find the right pickup location.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Pick up at a participating location&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Check inventory by location&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Need delivery instead?&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Confirm your pickup details&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Three steps to member pricing.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Flexible payment options for business orders.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Invoice via QuickBooks&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Card payment via Stripe&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;ACH transfer&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Wire transfer&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Corporate card&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Purchase order &amp; pro forma invoice&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Business buying, explained.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Join GARVEE Business.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Business membership application&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/_next/static/media/factory-operations.9218a …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/factory-operations.9218add7.webp&quot;,
+    &quot;alt&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/business-procurement.daa96faa.webp&quot;,
+    &quot;alt&quot;: &quot;Business procurement team reviewing a bulk purchase and logistics plan&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/6_Material_Handling.jpg?v=1748403287&amp;width=800&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/6_Material_Handling.jpg?v=1748403287&amp;width=400&amp;format=webp&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/6_Material_Handling.jpg?v=1748403287&amp;width=800&amp;format=webp&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Material handling equipment&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/10_Building_Construction.jpg?v=1748403421&amp;width=800&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/10_Building_Construction.jpg?v=1748403421&amp;width=400&amp;format=webp&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/10_Building_Construction.jpg?v=1748403421&amp;width=800&amp;format=webp&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Building and construction equipment&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/9_Restaurant_Food_Service.jpg?v=1748403405&amp;width=800&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/9_Restaurant_Food_Service.jpg?v=1748403405&amp;width=400&amp;format=webp&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/9_Restaurant_Food_Service.jpg?v=1748403405&amp;width=800&amp;format=webp&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Restaurant and food service equipment&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/11_Cleaning_Janitorial_Supplies.jpg?v=1748403439&amp;width=800&amp;format=webp&amp;quality=85&quot;,
+    &quot;srcset&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/11_Cleaning_Janitorial_Supplies.jpg?v=1748403439&amp;width=400&amp;format=webp&amp;quality=85 400w, https://cdn.shopify.com/s/files/1/0724/6698/9369/files/11_Cleaning_Janitorial_Supplies.jpg?v=1748403439&amp;width=800&amp;format=webp&amp;quality=85 800w&quot;,
+    &quot;alt&quot;: &quot;Cleaning and janitorial supplies&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/factory-operations.9218add7.webp&quot;,
+    &quot;alt&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td><details><summary>[ { &quot;tag&quot;: &quot;ul&quot;, &quot;line&quot;: 579, &quot;text&quot;: &quot;Eastern locations Central &amp; Southern locations Western l …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;ul&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Eastern locations Central &amp; Southern locations Western locations Seattle &amp; Norfolk&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;ol&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;✓ Business details ✓ EIN and business review ✓ Member pricing after approval&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td><details><summary>[ { &quot;tag&quot;: &quot;table&quot;, &quot;line&quot;: 579, &quot;text&quot;: &quot;Pricing for approved business accounts Pricing Minimu …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;table&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Pricing for approved business accounts Pricing Minimum qty. Discount Volume 50 units 10% OFF Volume 100 units 12% OFF Volume 300 units 15% OFF Contract Pricing Higher quantities Over 300 Get a quote → UP TO 25% OFF&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 579, &quot;text&quot;: &quot;Generate table&quot; }, { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 579, &quot; …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Generate table&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Copy table&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Submit inquiry&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Continue to EIN verification&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td><details><summary>[ { &quot;tag&quot;: &quot;form&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;What are you buying for? Business use — operations &amp; p …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;What are you buying for? Business use — operations &amp; projects Wholesale — inventory to sell Not sure yet Store name or website (optional) Product list (optional) One item per line: SKU or product URL, then quantity. You can paste two columns from a spreadsheet. Generate table Copy table Work email * ZIP code (for pickup or delivery) What else should we know? (optional with a product list) Submit inquiry No product list yet? A short description is enough. Do not include your EIN or payment information.&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 579,
+    &quot;text&quot;: &quot;Business membership application 1. Business details 2. EIN verification Business details Full name * Work email * Legal business name * Enter the name shown on your EIN documentation. Registered business address * City * State * Select state AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY ZIP code * Business website (optional) Continue to EIN verification We review your business name, address and EIN together before member pricing is activated. Do not send payment or banking information with this application.&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 142 条</summary><div class="section-body"><p>按正文语义标签采样并切分文本。引用按原意审读；未覆盖裸文本、动态交互和全文句法分析。</p><div class="table" role="region" aria-label="逐句复核台账" tabindex="0"><table><caption>逐句复核台账</caption><thead><tr><th scope="col">HTML 位置</th><th scope="col">源码原句</th><th scope="col">核对项</th><th scope="col">证据结论</th><th scope="col">判断依据</th></tr></thead><tbody><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>GARVEE BUSINESS</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h1 · 第 578 行 · 片段 1</th><td>Stock your business.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h1 · 第 578 行 · 片段 2</th><td>Save as you grow.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Save 10% on 50+ units, 12% on 100+ units and 15% on 300+ units per eligible SKU.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 2</th><td>Ordering more than 300 units?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 3</th><td>Ask about custom pricing with savings up to 25%.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>For approved business accounts.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 578 行 · 片段 1</th><td>From everyday purchases to larger orders.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 578 行 · 片段 1</th><td>Buying for your business.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 578 行 · 片段 2</th><td>Or stocking your shelves.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Tell us how you plan to use your order.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 2</th><td>We’ll help you source the right products, quantities and delivery options.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">h3 · 第 578 行 · 片段 1</th><td>Business Purchasing</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Equip your workplace, maintain your properties or supply your next job.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 2</th><td>For contractors, facilities teams, schools, restaurants and hospitality businesses.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 578 行 · 片段 1</th><td>Wholesale for Retailers</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Stock your store or online business with bulk inventory.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 2</th><td>Share your product list, order quantities and restocking needs so we can help plan your order.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Businesses in either group can apply for Business membership .</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 2</th><td>Quantity discounts apply to eligible products after approval.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 578 行 · 片段 1</th><td>Built around your purchasing needs.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Get help with product selection, pricing and delivery, from your first inquiry through repeat orders.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">h3 · 第 578 行 · 片段 1</th><td>Business savings</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Verified members save 10% on orders of 50+ units per eligible SKU.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">h3 · 第 578 行 · 片段 1</th><td>Volume pricing</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>100+ units: 12% off. 300+ units: 15% off.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 2</th><td>Minimums apply per eligible SKU.</td><td>规格或库存</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对商品和变体，规格需核对单位及测量对象。</td></tr><tr><th scope="row">h3 · 第 578 行 · 片段 1</th><td>Custom quotes</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Ordering more than 300 units?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 2</th><td>Ask about custom pricing with savings up to 25%.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">h3 · 第 578 行 · 片段 1</th><td>Warehouse pickup</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Multiple warehouse locations nationwide, with pickup options at select sites.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 578 行 · 片段 1</th><td>Business support</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Get help with availability, freight and repeat purchases.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 578 行 · 片段 1</th><td>Verified membership</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Business information and EIN review before member pricing is activated.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 578 行 · 片段 1</th><td>For the jobsite, stockroom and store.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Find the products and quantities you need, get business pricing, and coordinate delivery or pickup with our team.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">h2 · 第 578 行 · 片段 1</th><td>Your product list.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 578 行 · 片段 2</th><td>One simple inquiry.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Paste SKUs or GARVEE product links with quantities, or just tell us what you need.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 2</th><td>No account or EIN required.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 578 行 · 片段 1</th><td>Include your ZIP code so we can check inventory and pickup or delivery options for your order.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>No product list yet?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>A short description is enough.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>Do not include your EIN or payment information.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 579 行 · 片段 1</th><td>Equipment and supplies for your business.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Browse frequently purchased categories for facilities, projects, job sites and day-to-day operations.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 579 行 · 片段 1</th><td>More units.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 579 行 · 片段 2</th><td>More savings.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Volume discounts at 50, 100 and 300 units.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Ask about custom pricing for larger orders.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 579 行 · 片段 1</th><td>50 units</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 579 行 · 片段 1</th><td>10% OFF</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">td · 第 579 行 · 片段 1</th><td>100 units</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 579 行 · 片段 1</th><td>12% OFF</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">td · 第 579 行 · 片段 1</th><td>300 units</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 579 行 · 片段 1</th><td>15% OFF</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">td · 第 579 行 · 片段 1</th><td>Over 300 Get a quote →</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">td · 第 579 行 · 片段 1</th><td>UP TO 25% OFF</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Minimum quantities apply per eligible SKU.</td><td>规格或库存</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对商品和变体，规格需核对单位及测量对象。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>No custom quote is needed for the 10%, 12% or 15% volume discounts.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>For orders over 300 units, you can request Contract Pricing with savings up to 25%, subject to an individual quote.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">h2 · 第 579 行 · 片段 1</th><td>Warehouses nationwide.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 579 行 · 片段 2</th><td>Pickup at select locations.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>With warehouse locations across the country, we can help you find pickup options for eligible orders.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Share your product list and ZIP code so we can check availability.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Find the right pickup location.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Our team can check where your items are stocked and whether warehouse pickup is available for your order.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 579 行 · 片段 1</th><td>Eastern locations</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 579 行 · 片段 1</th><td>Central &amp; Southern locations</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 579 行 · 片段 1</th><td>Western locations</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 579 行 · 片段 1</th><td>Seattle &amp; Norfolk</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Inventory and pickup availability vary by product and location.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Confirm the pickup address and appointment details before traveling.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Pick up at a participating location</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Pickup may be available for eligible orders at select warehouses.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>We’ll confirm the address and pickup time with you.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Check inventory by location</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Send your product list and ZIP code so we can identify available stock and pickup options for your order.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Need delivery instead?</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Ask about parcel shipping or less-than-truckload (LTL) freight for eligible products and destinations.</td><td>履约及政策</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对适用地区、商品、条件、起算点及例外。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Confirm your pickup details</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>We’ll confirm product availability, the pickup address and any appointment requirements before you make the trip.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 579 行 · 片段 1</th><td>Three steps to member pricing.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Just need a quote?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Send a quick inquiry without completing membership verification.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Provide your work email, legal business name and registered business address.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Provide your EIN.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Supporting business documents may be requested during review.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Once approved, access the published quantity discounts and request custom pricing for larger orders.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 579 行 · 片段 1</th><td>Flexible payment options for business orders.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Your order confirmation or invoice will identify the available payment methods.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Do not enter banking information on this page.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Invoice via QuickBooks</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Receive an itemized invoice for your approved order and keep a copy for your records.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Card payment via Stripe</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Use a secure hosted payment link for eligible corporate card transactions.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>ACH transfer</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Bank-to-bank payment instructions are provided on the approved invoice.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Wire transfer</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Available for approved bulk orders using verified payment instructions.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Corporate card</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Major cards may be accepted depending on order value, account verification and applicable processing fees.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Purchase order &amp; pro forma invoice</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Reference your purchase order on a pro forma invoice.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Payment is required before order release unless otherwise stated.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>All payment methods are subject to account verification, product eligibility, order value and final invoice instructions.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Always verify bank instructions with an authorized GARVEE representative before sending payment.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 579 行 · 片段 1</th><td>Business buying, explained.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Choose Business Purchasing if you will use the products in your operations, facilities or projects.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Choose Wholesale for Retailers if you are buying inventory to sell through your store or online business.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>You can request a quote and apply for GARVEE Business membership with either option.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Yes.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Provide your work email and purchasing requirements through our quick inquiry form.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>An EIN is not required to request a quote.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Approved business accounts receive 10% off at 50+ units, 12% off at 100+ units and 15% off at 300+ units per eligible SKU.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>These volume discounts do not require a custom quote.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>Ordering more than 300 units?</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 4</th><td>You can request Contract Pricing with savings up to 25%, subject to an individual quote.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>GARVEE requires your work email, legal business name, registered business address and Employer Identification Number (EIN).</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Use the business name shown on your EIN documentation.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>We may request an EIN confirmation letter or business registration documents if additional review is needed.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>No.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Checking the nine-digit format is only the first step.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>Your business information must be reviewed before member pricing is activated.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Business verification and tax exemption are separate reviews.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>An EIN alone does not establish tax-exempt eligibility.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>Contact the business team about any applicable exemption documentation.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Pickup may be available for eligible products at select warehouse locations.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Share your SKUs, quantities and ZIP code, and our team will confirm stock, the pickup address and any appointment requirements.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Depending on your approved order, options include card payment via Stripe, ACH and wire transfer, with invoicing via QuickBooks.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Purchase orders can be referenced on your invoice.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 3</th><td>Your quote confirms the available payment methods.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h2 · 第 579 行 · 片段 1</th><td>Join GARVEE Business.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>Get volume pricing after approval: 10% off at 50 units, 12% off at 100 and 15% off at 300.</td><td>价格及权益</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对币种、适用 SKU、身份、门槛、叠加和期限。</td></tr><tr><th scope="row">li · 第 579 行 · 片段 1</th><td>✓ Business details</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 579 行 · 片段 1</th><td>✓ EIN and business review</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">li · 第 579 行 · 片段 1</th><td>✓ Member pricing after approval</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">h3 · 第 579 行 · 片段 1</th><td>Business membership application</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 1</th><td>We review your business name, address and EIN together before member pricing is activated.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr><tr><th scope="row">p · 第 579 行 · 片段 2</th><td>Do not send payment or banking information with this application.</td><td>正文或界面文本</td><td>已定位首份 HTML；业务取值待独立核实</td><td>核对页面主题与后台承担该文案的字段或组件。</td></tr></tbody></table></div></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 0 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><p>这份源码未识别出 JSON-LD 脚本。</p><h2>目标 JSON-LD</h2><p>完整品牌仅组织介绍/联系页；政策和会员页保留其所属组织；其他页按publisher/provider角色使用精简身份或只引用稳定ID。WebSite完整定义在站点首页。</p><div class="table" role="region" aria-label="目标 Schema 逐字段" tabindex="0"><table><caption>目标 Schema 逐字段</caption><thead><tr><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">目标值</th><th scope="col">验证边界</th></tr></thead><tbody><tr><th scope="row">$/@context</th><td><span class="muted">无对应证据</span></td><td>https://schema.org</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@type</th><td>Organization</td><td>Organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/@id</th><td>Organization</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/name</th><td>Organization</td><td>GARVEE</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/0/url</th><td>Organization</td><td>https://www.garvee.com/</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@type</th><td>Service</td><td>Service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/@id</th><td>Service</td><td>https://www.garvee.com/pages/business#service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/name</th><td>Service</td><td>GARVEE Business</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/url</th><td>Service</td><td>https://www.garvee.com/pages/business</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/serviceType</th><td>Service</td><td>GARVEE Business</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/provider/@id</th><td>Service</td><td>https://www.garvee.com/#organization</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/1/description</th><td>Service</td><td>Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, custom quotes and business payment options.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@type</th><td>WebPageElement</td><td>WebPageElement</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/@id</th><td>WebPageElement</td><td>https://www.garvee.com/pages/business#faq</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/name</th><td>WebPageElement</td><td>Frequently asked questions</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/0/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/0/name</th><td>Question</td><td>Which purchasing path should I choose?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/0/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/0/acceptedAnswer/text</th><td>Answer</td><td><details><summary>Choose Business Purchasing if you will use the products in your operations, facilities or proje …</summary><pre>Choose Business Purchasing if you will use the products in your operations, facilities or projects. Choose Wholesale for Retailers if you are buying inventory to sell through your store or online business. You can request a quote and apply for GARVEE Business membership with either option.</pre></details></td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/1/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/1/name</th><td>Question</td><td>Can I request a quote without an account?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/1/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/1/acceptedAnswer/text</th><td>Answer</td><td>Yes. Provide your work email and purchasing requirements through our quick inquiry form. An EIN is not required to request a quote.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/2/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/2/name</th><td>Question</td><td>What savings are available?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/2/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/2/acceptedAnswer/text</th><td>Answer</td><td><details><summary>Approved business accounts receive 10% off at 50+ units, 12% off at 100+ units and 15% off at 3 …</summary><pre>Approved business accounts receive 10% off at 50+ units, 12% off at 100+ units and 15% off at 300+ units per eligible SKU. These volume discounts do not require a custom quote. Ordering more than 300 units? You can request Contract Pricing with savings up to 25%, subject to an individual quote.</pre></details></td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/3/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/3/name</th><td>Question</td><td>What do I need for business verification?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/3/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/3/acceptedAnswer/text</th><td>Answer</td><td><details><summary>GARVEE requires your work email, legal business name, registered business address and Employer  …</summary><pre>GARVEE requires your work email, legal business name, registered business address and Employer Identification Number (EIN). Use the business name shown on your EIN documentation. We may request an EIN confirmation letter or business registration documents if additional review is needed.</pre></details></td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/4/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/4/name</th><td>Question</td><td>Does entering an EIN verify my account?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/4/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/4/acceptedAnswer/text</th><td>Answer</td><td>No. Checking the nine-digit format is only the first step. Your business information must be reviewed before member pricing is activated.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/5/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/5/name</th><td>Question</td><td>Does business membership include tax-exempt purchasing?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/5/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/5/acceptedAnswer/text</th><td>Answer</td><td>Business verification and tax exemption are separate reviews. An EIN alone does not establish tax-exempt eligibility. Contact the business team about any applicable exemption documentation.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/6/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/6/name</th><td>Question</td><td>Can I pick up my order from a warehouse?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/6/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/6/acceptedAnswer/text</th><td>Answer</td><td>Pickup may be available for eligible products at select warehouse locations. Share your SKUs, quantities and ZIP code, and our team will confirm stock, the pickup address and any appointment requirements.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/7/@type</th><td>Question</td><td>Question</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/7/name</th><td>Question</td><td>Which payment options are available?</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/7/acceptedAnswer/@type</th><td>Answer</td><td>Answer</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/2/hasPart/7/acceptedAnswer/text</th><td>Answer</td><td>Depending on your approved order, options include card payment via Stripe, ACH and wire transfer, with invoicing via QuickBooks. Purchase orders can be referenced on your invoice. Your quote confirms the available payment methods.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/@type</th><td>WebPage</td><td>WebPage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/@id</th><td>WebPage</td><td>https://www.garvee.com/pages/business#webpage</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/url</th><td>WebPage</td><td>https://www.garvee.com/pages/business</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/name</th><td>WebPage</td><td>GARVEE Business - Volume Pricing &amp; Wholesale</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/inLanguage</th><td>WebPage</td><td>en</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/isPartOf/@id</th><td>WebPage</td><td>https://www.garvee.com/#website</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/description</th><td>WebPage</td><td>Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, custom quotes and business payment options.</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/mainEntity/@id</th><td>WebPage</td><td>https://www.garvee.com/pages/business#service</td><td>历史目标示例，部署与当前验证待核</td></tr><tr><th scope="row">$/@graph/3/hasPart/@id</th><td>WebPage</td><td>https://www.garvee.com/pages/business#faq</td><td>历史目标示例，部署与当前验证待核</td></tr></tbody></table></div><details><summary>完整目标 JSON</summary><pre>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;Organization&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;,
+      &quot;name&quot;: &quot;GARVEE&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;Service&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/business#service&quot;,
+      &quot;name&quot;: &quot;GARVEE Business&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/pages/business&quot;,
+      &quot;serviceType&quot;: &quot;GARVEE Business&quot;,
+      &quot;provider&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#organization&quot;
+      },
+      &quot;description&quot;: &quot;Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, custom quotes and business payment options.&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;WebPageElement&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/business#faq&quot;,
+      &quot;name&quot;: &quot;Frequently asked questions&quot;,
+      &quot;hasPart&quot;: [
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Which purchasing path should I choose?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Choose Business Purchasing if you will use the products in your operations, facilities or projects. Choose Wholesale for Retailers if you are buying inventory to sell through your store or online business. You can request a quote and apply for GARVEE Business membership with either option.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Can I request a quote without an account?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Yes. Provide your work email and purchasing requirements through our quick inquiry form. An EIN is not required to request a quote.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What savings are available?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Approved business accounts receive 10% off at 50+ units, 12% off at 100+ units and 15% off at 300+ units per eligible SKU. These volume discounts do not require a custom quote. Ordering more than 300 units? You can request Contract Pricing with savings up to 25%, subject to an individual quote.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;What do I need for business verification?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;GARVEE requires your work email, legal business name, registered business address and Employer Identification Number (EIN). Use the business name shown on your EIN documentation. We may request an EIN confirmation letter or business registration documents if additional review is needed.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Does entering an EIN verify my account?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;No. Checking the nine-digit format is only the first step. Your business information must be reviewed before member pricing is activated.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Does business membership include tax-exempt purchasing?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Business verification and tax exemption are separate reviews. An EIN alone does not establish tax-exempt eligibility. Contact the business team about any applicable exemption documentation.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Can I pick up my order from a warehouse?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Pickup may be available for eligible products at select warehouse locations. Share your SKUs, quantities and ZIP code, and our team will confirm stock, the pickup address and any appointment requirements.&quot;
+          }
+        },
+        {
+          &quot;@type&quot;: &quot;Question&quot;,
+          &quot;name&quot;: &quot;Which payment options are available?&quot;,
+          &quot;acceptedAnswer&quot;: {
+            &quot;@type&quot;: &quot;Answer&quot;,
+            &quot;text&quot;: &quot;Depending on your approved order, options include card payment via Stripe, ACH and wire transfer, with invoicing via QuickBooks. Purchase orders can be referenced on your invoice. Your quote confirms the available payment methods.&quot;
+          }
+        }
+      ]
+    },
+    {
+      &quot;@type&quot;: &quot;WebPage&quot;,
+      &quot;@id&quot;: &quot;https://www.garvee.com/pages/business#webpage&quot;,
+      &quot;url&quot;: &quot;https://www.garvee.com/pages/business&quot;,
+      &quot;name&quot;: &quot;GARVEE Business - Volume Pricing &amp; Wholesale&quot;,
+      &quot;inLanguage&quot;: &quot;en&quot;,
+      &quot;isPartOf&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/#website&quot;
+      },
+      &quot;description&quot;: &quot;Apply for GARVEE Business to unlock volume pricing on eligible products, warehouse pickup, custom quotes and business payment options.&quot;,
+      &quot;mainEntity&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/pages/business#service&quot;
+      },
+      &quot;hasPart&quot;: {
+        &quot;@id&quot;: &quot;https://www.garvee.com/pages/business#faq&quot;
+      }
+    }
+  ]
+}
+</pre></details></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>

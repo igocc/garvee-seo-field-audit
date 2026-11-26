@@ -1,0 +1,569 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>首页 | GARVEE 审计</title><link rel="stylesheet" href="../report.css"></head><body><header><nav aria-label="报告"><a href="../index.html">检测报告</a><a href="../rules.html">规则及字段词典</a><a href="../footer.html">首页页脚</a></nav></header><main><h1>首页</h1><div class="request-summary"><p><span class="pill">HTTP 200</span> 11-02 美国测试站 · home · default</p><code>https://garvee-us-test-resolve-547493248390.us-east4.run.app/</code></div><details class="section" id="request"><summary>请求和取证信息</summary><div class="section-body"><div class="table" role="region" aria-label="请求与证据" tabindex="0"><table><caption>请求与证据</caption><thead><tr><th scope="col">字段</th><th scope="col">值</th></tr></thead><tbody><tr><th scope="row">请求 URL</th><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/</td></tr><tr><th scope="row">无参路径</th><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/</td></tr><tr><th scope="row">Query 原值</th><td>无参数</td></tr><tr><th scope="row">最终响应 URL</th><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/</td></tr><tr><th scope="row">HTTP 状态</th><td>200</td></tr><tr><th scope="row">响应跳转记录</th><td>[]</td></tr><tr><th scope="row">采样时间</th><td>2026-11-02T07:46:20.700708+00:00</td></tr><tr><th scope="row">原始 HTML SHA-256</th><td>4e8b0b9a509291a199ab68bf7a955d51cc2a6b682146b7f240b212be1df41686</td></tr><tr><th scope="row">原始字节数</th><td>765386</td></tr></tbody></table></div></div></details><details class="section" id="source" open><summary>首次 HTML 源码检查</summary><div class="section-body"><div class="table" role="region" aria-label="独立提取与判定" tabindex="0"><table><caption>独立提取与判定</caption><thead><tr><th scope="col">规则</th><th scope="col">字段</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">预期</th><th scope="col">证据边界</th></tr></thead><tbody><tr><th scope="row">SEO-011</th><td>Head canonical</td><td><details><summary>[ &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot; ] …</summary><pre>[
+  &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot;
+]</pre></details></td><td>声明一致</td><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/</td><td>按请求、已知参数合同与 HTML Head 独立比较。路径别名、HTTP Link 和规范目标有效性需单验。</td></tr><tr><th scope="row">SEO-009</th><td>Head robots</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>已提取，按页面角色判定</td><td>应索引内容允许索引；订单查询等功能页单验</td><td>这条只判通用 meta；UA 专属及 X-Robots-Tag 单验。</td></tr><tr><th scope="row">SEO-014</th><td>Head title</td><td><details><summary>[ &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot; ] …</summary><pre>[
+  &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>一个非空且真实的标题</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-015</th><td>Head description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>存在，业务语义待核</td><td>核对用途和页面正文；缺失不等于索引阻断</td><td>检查首次响应 Head 节点。</td></tr><tr><th scope="row">SEO-012</th><td>Head hreflang</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot;, &quot;l …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-GB&quot;,
+    &quot;href&quot;: &quot;https://garvee.co.uk&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;en-CA&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca&quot;,
+    &quot;line&quot;: 1
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot;,
+    &quot;line&quot;: 1
+  }
+]</pre></details></td><td>待验证互返和同一实体</td><td>按已知独立语言/市场和规范页策略判定</td><td>仅能从单份源码核对声明。</td></tr><tr><th scope="row">SEO-013</th><td>/html/@lang</td><td>en</td><td>存在</td><td>有效 BCP 47 标签并和语言一致</td><td>语言与市场是不同维度。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:title</td><td><details><summary>[ &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot; ] …</summary><pre>[
+  &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:site_name</td><td><details><summary>[ &quot;Garvee&quot; ] …</summary><pre>[
+  &quot;Garvee&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:locale</td><td><details><summary>[ &quot;en&quot; ] …</summary><pre>[
+  &quot;en&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:image</td><td><details><summary>[ &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_b376f5da-2df9-46dc-b361-030a8faa697 …</summary><pre>[
+  &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_b376f5da-2df9-46dc-b361-030a8faa697a.webp?v=1746696639&amp;width=1200&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:image:width</td><td><details><summary>[ &quot;1200&quot; ] …</summary><pre>[
+  &quot;1200&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:image:height</td><td><details><summary>[ &quot;675&quot; ] …</summary><pre>[
+  &quot;675&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:image:alt</td><td><details><summary>[ &quot;Garvee - Quality Tools and Home Improvement&quot; ] …</summary><pre>[
+  &quot;Garvee - Quality Tools and Home Improvement&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-021</th><td>Head meta og:type</td><td><details><summary>[ &quot;website&quot; ] …</summary><pre>[
+  &quot;website&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:card</td><td><details><summary>[ &quot;summary_large_image&quot; ] …</summary><pre>[
+  &quot;summary_large_image&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:title</td><td><details><summary>[ &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot; ] …</summary><pre>[
+  &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:description</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:image</td><td><details><summary>[ &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_b376f5da-2df9-46dc-b361-030a8faa697 …</summary><pre>[
+  &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_b376f5da-2df9-46dc-b361-030a8faa697a.webp?v=1746696639&amp;width=1200&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:image:width</td><td><details><summary>[ &quot;1200&quot; ] …</summary><pre>[
+  &quot;1200&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:image:height</td><td><details><summary>[ &quot;675&quot; ] …</summary><pre>[
+  &quot;675&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-022</th><td>Head meta twitter:image:alt</td><td><details><summary>[ &quot;Garvee - Quality Tools and Home Improvement&quot; ] …</summary><pre>[
+  &quot;Garvee - Quality Tools and Home Improvement&quot;
+]</pre></details></td><td>已提取，语义待核</td><td>依据页面实体与平台规则</td><td>直接从 Head 属性读取。多值属性按各自规范核实。</td></tr><tr><th scope="row">SEO-032</th><td>main</td><td><details><summary>[ { &quot;line&quot;: 578, &quot;id&quot;: &quot;main-content&quot; }, { &quot;line&quot;: 592, &quot;id&quot;: null } ] …</summary><pre>[
+  {
+    &quot;line&quot;: 578,
+    &quot;id&quot;: &quot;main-content&quot;
+  },
+  {
+    &quot;line&quot;: 592,
+    &quot;id&quot;: null
+  }
+]</pre></details></td><td>结构观察</td><td>有独立主区且包含主题正文</td><td>从首次源码 DOM 提取；实际可见性需无 JS 证据。</td></tr><tr><th scope="row">SEO-029</th><td>h1 / h2 / h3 / h4 / h5 / h6</td><td><details><summary>[ { &quot;tag&quot;: &quot;h2&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;Shop by Category&quot; }, { &quot;tag&quot;: &quot;h3&quot;, &quot;line&quot;: 592, &quot;text&quot;: …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;h2&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Shop by Category&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Garden Supplies&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Pet Supplies&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Agriculture &amp; Forestry&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Beverage Equipment&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Power &amp; Hand Tools&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Rugs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Air Conditioners &amp; Accessories&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Outdoor Shade&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Camping &amp; Hiking&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Automotive&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Ride on Toys&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;h3&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Living Room&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-031</th><td>img</td><td><details><summary>[ { &quot;tag&quot;: &quot;img&quot;, &quot;line&quot;: 592, &quot;text&quot;: &quot;&quot;, &quot;src&quot;: &quot;/images/region/us.webp&quot;, &quot;alt&quot;: &quot;United Stat …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/LOGO.d67a60a9.svg&quot;,
+    &quot;alt&quot;: &quot;GARVEE&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/9e608a23903e46955977933d996ffa500aa0736e58ebc2c26436a83e8ba66947.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Need to Know About Rug Sizes and Placement&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/9dbbad983541795398dd4cf94358e86f01a3f78e00ef9d3e845abf9c646fa265.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Find the Right One for Your Business Needs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/adb51b6f7f546e250283ca89c3ffbeeb0cd910465e848febc4fcc1a8d1b5b78b.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Power Tools Vs. Hand Tools: What You Need to Know&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/afe72d606651f5e6b636c8ba95760803b1b5bc8581a6dc87963fdf7dd955eb0f.png?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Everything You Should Know About Wine Cooler&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://qikify-cdn.nyc3.digitaloceanspaces.com/production/tmenu/instances/228774/37eae9310c8f843622a190791d993c3e25ad0625ddd6cf29b2fe6e4b89801372.jpeg?width=200&amp;format=webp&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Difference Between a Dresser and a Chest of Drawers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.qikify.com/production/tmenu/instances/228774/1b52b89359357c44537998739388b59f85f9776e1b899f0f4969d58ce4703456.webp?width=200&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Cheap Home Improvement Ideas Boost Your Home&#x27;s Value&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/images/region/us.webp&quot;,
+    &quot;alt&quot;: &quot;United States&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/banner1-m-850x352_914c485c-2051-4165-8b5a-50396b79d1f6.webp?v=1789450583&amp;width=850&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Fall Garden Refresh&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/banner1-m-850x352_914c485c-2051-4165-8b5a-50396b79d1f6.webp?v=1789450583&amp;width=850&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Fall Garden Refresh&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/banner2-m-850x352_2ef99ef2-0a8a-43b0-8355-2aad5a963f79.webp?v=1789450853&amp;width=850&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Best Sellers&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/banner3-m-850x352_56f7414e-330e-49e1-9f45-4e6ca37a06e2.webp?v=1789451262&amp;width=850&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;New Arrivals&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/banner4-m-850x352_73cf2ba3-3c24-4067-acd0-15e3442922fd.webp?v=1789451458&amp;width=850&amp;quality=85&quot;,
+    &quot;alt&quot;: &quot;Clearance Sale Up to 70% Off&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/garden-supplies-pc.5bf2fd90.webp&quot;,
+    &quot;alt&quot;: &quot;Garden Supplies&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/pets-supplies-m.f9458a44.webp&quot;,
+    &quot;alt&quot;: &quot;Pet Supplies&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/agriculture-forestry-pc.b281302b.webp&quot;,
+    &quot;alt&quot;: &quot;Agriculture &amp; Forestry&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/beverage-equipment-pc.e86d2a0a.webp&quot;,
+    &quot;alt&quot;: &quot;Beverage Equipment&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/power-hand-tools-pc.b35ecee3.webp&quot;,
+    &quot;alt&quot;: &quot;Power &amp; Hand Tools&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/rugs-pc.fc4c9895.webp&quot;,
+    &quot;alt&quot;: &quot;Rugs&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/air-conditioners-accessories-pc.8f8cbf0f.webp&quot;,
+    &quot;alt&quot;: &quot;Air Conditioners &amp; Accessories&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/outdoorshade-pc.2e5b537e.webp&quot;,
+    &quot;alt&quot;: &quot;Outdoor Shade&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/camping-hiking-1-pc.091c5d92.webp&quot;,
+    &quot;alt&quot;: &quot;Camping &amp; Hiking&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/automotive-pc.27f5986d.webp&quot;,
+    &quot;alt&quot;: &quot;Automotive&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/ride-ons-pc.916c2103.webp&quot;,
+    &quot;alt&quot;: &quot;Ride on Toys&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;img&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;src&quot;: &quot;/_next/static/media/living-room-pc.29662325.webp&quot;,
+    &quot;alt&quot;: &quot;Living Room&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-034</th><td>ul / ol</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-035</th><td>table</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-036</th><td>button</td><td><details><summary>[ { &quot;tag&quot;: &quot;button&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;&quot;, &quot;aria-label&quot;: &quot;Subscribe&quot; }, { &quot;tag&quot;: &quot;button&quot;, &quot; …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Subscribe&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Subscribe&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;United States ( USD$ ) / English US&quot;,
+    &quot;id&quot;: &quot;radix-:R1sijqm6jsq:&quot;,
+    &quot;aria-label&quot;: &quot;Select country and region&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Customer Service&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Close Top Bar&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;Welcome Sign-in Reward:10% OFF&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Previous slide&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;button&quot;,
+    &quot;line&quot;: 592,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;aria-label&quot;: &quot;Next slide&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-037</th><td>form</td><td><details><summary>[ { &quot;tag&quot;: &quot;form&quot;, &quot;line&quot;: 578, &quot;text&quot;: &quot;&quot;, &quot;action&quot;: &quot;&quot; }, { &quot;tag&quot;: &quot;form&quot;, &quot;line&quot;: 578, &quot;text …</summary><pre>[
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;action&quot;: &quot;&quot;
+  },
+  {
+    &quot;tag&quot;: &quot;form&quot;,
+    &quot;line&quot;: 578,
+    &quot;text&quot;: &quot;&quot;,
+    &quot;action&quot;: &quot;&quot;
+  }
+]</pre></details></td><td>首份源码存在</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">SEO-070</th><td>time</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr><tr><th scope="row">VIDEO</th><td>video / iframe</td><td>[]</td><td>未见该节点</td><td>核对页面类型和实际组件后判适用性</td><td>排除 header/nav/footer、template 与 noscript；此观察不验证样式可见性。</td></tr></tbody></table></div></div></details><details class="section" id="sentences"><summary>正文逐句台账 · 0 条</summary><div class="section-body"><p>未抽取到符合定位条件的正文文本节点。</p></div></details><details class="section" id="schema"><summary>Schema 字段判定 · 36 条原生字段</summary><div class="section-body"><h2>原生 JSON-LD</h2><div class="table" role="region" aria-label="原生 Schema 逐字段" tabindex="0"><table><caption>原生 Schema 逐字段</caption><thead><tr><th scope="col">位置</th><th scope="col">JSON Pointer</th><th scope="col">所属类型</th><th scope="col">源码值</th><th scope="col">判定</th><th scope="col">依据</th></tr></thead><tbody><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@context</td><td><span class="muted">无对应证据</span></td><td>https://schema.org</td><td>Schema.org 上下文</td><td>检查本字段的声明，词汇与属性资格另验。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/@type</td><td>Organization</td><td>Organization</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/@id</td><td>Organization</td><td>https://www.garvee.com/#organization</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/name</td><td>Organization</td><td>Garvee</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/legalName</td><td>Organization</td><td>Garvee Inc.</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/url</td><td>Organization</td><td>https://www.garvee.com</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/logo/@type</td><td>ImageObject</td><td>ImageObject</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/logo/url</td><td>ImageObject</td><td>https://www.garvee.com/images/logo.svg</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/description</td><td>Organization</td><td>Garvee is a direct-to-consumer commercial equipment, automotive shop tools, pet furniture, and home improvement brand delivering heavy-duty engineering at direct-from-manufacturer value.</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/sameAs/0</td><td>Organization</td><td>https://www.garvee.com</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/sameAs/1</td><td>Organization</td><td>https://www.garvee.ca</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/sameAs/2</td><td>Organization</td><td>https://garvee.co.uk</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/sameAs/3</td><td>Organization</td><td>https://www.youtube.com/@garveeofficial</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/sameAs/4</td><td>Organization</td><td>https://www.facebook.com/garveeofficial</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/sameAs/5</td><td>Organization</td><td>https://www.instagram.com/garvee_official/</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/sameAs/6</td><td>Organization</td><td>https://www.tiktok.com/@garvee_official</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/contactPoint/0/@type</td><td>ContactPoint</td><td>ContactPoint</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/contactPoint/0/contactType</td><td>ContactPoint</td><td>customer service</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/contactPoint/0/telephone</td><td>ContactPoint</td><td>+1-888-891-2855</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/contactPoint/0/email</td><td>ContactPoint</td><td>support@garvee.com</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/contactPoint/0/areaServed</td><td>ContactPoint</td><td>US</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/contactPoint/0/availableLanguage/0</td><td>ContactPoint</td><td>English</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/hasMerchantReturnPolicy/@type</td><td>MerchantReturnPolicy</td><td>MerchantReturnPolicy</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/hasMerchantReturnPolicy/applicableCountry</td><td>MerchantReturnPolicy</td><td>US</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/hasMerchantReturnPolicy/returnPolicyCategory</td><td>MerchantReturnPolicy</td><td>https://schema.org/MerchantReturnFiniteReturnWindow</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/hasMerchantReturnPolicy/merchantReturnDays</td><td>MerchantReturnPolicy</td><td>30</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/hasMerchantReturnPolicy/returnMethod</td><td>MerchantReturnPolicy</td><td>https://schema.org/ReturnByMail</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/0/hasMerchantReturnPolicy/merchantReturnLink</td><td>MerchantReturnPolicy</td><td>https://www.garvee.com/policies/refund-policy</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/1/@type</td><td>WebSite</td><td>WebSite</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/1/@id</td><td>WebSite</td><td>https://www.garvee.com/#website</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/1/name</td><td>WebSite</td><td>Garvee</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/1/url</td><td>WebSite</td><td>https://www.garvee.com</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/1/publisher/@id</td><td>WebSite</td><td>https://www.garvee.com/#organization</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/1/potentialAction/@type</td><td>SearchAction</td><td>SearchAction</td><td>已声明类型</td><td>声明不代表词汇、页面角色或搜索功能已验证。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/1/potentialAction/target</td><td>SearchAction</td><td>https://www.garvee.com/search?q={search_term_string}</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr><tr><th scope="row">脚本 1 · 第 592 行</th><td>$/@graph/1/potentialAction/query-input</td><td>SearchAction</td><td>required name=search_term_string</td><td>待核业务真实性</td><td>JSON 已解析；所属实体、取值范围及业务源须独立核对。</td></tr></tbody></table></div><details><summary>脚本 1 · 第 592 行 · 原文</summary><pre>{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@graph&quot;:[{&quot;@type&quot;:&quot;Organization&quot;,&quot;@id&quot;:&quot;https://www.garvee.com/#organization&quot;,&quot;name&quot;:&quot;Garvee&quot;,&quot;legalName&quot;:&quot;Garvee Inc.&quot;,&quot;url&quot;:&quot;https://www.garvee.com&quot;,&quot;logo&quot;:{&quot;@type&quot;:&quot;ImageObject&quot;,&quot;url&quot;:&quot;https://www.garvee.com/images/logo.svg&quot;},&quot;description&quot;:&quot;Garvee is a direct-to-consumer commercial equipment, automotive shop tools, pet furniture, and home improvement brand delivering heavy-duty engineering at direct-from-manufacturer value.&quot;,&quot;sameAs&quot;:[&quot;https://www.garvee.com&quot;,&quot;https://www.garvee.ca&quot;,&quot;https://garvee.co.uk&quot;,&quot;https://www.youtube.com/@garveeofficial&quot;,&quot;https://www.facebook.com/garveeofficial&quot;,&quot;https://www.instagram.com/garvee_official/&quot;,&quot;https://www.tiktok.com/@garvee_official&quot;],&quot;contactPoint&quot;:[{&quot;@type&quot;:&quot;ContactPoint&quot;,&quot;contactType&quot;:&quot;customer service&quot;,&quot;telephone&quot;:&quot;+1-888-891-2855&quot;,&quot;email&quot;:&quot;support@garvee.com&quot;,&quot;areaServed&quot;:&quot;US&quot;,&quot;availableLanguage&quot;:[&quot;English&quot;]}],&quot;hasMerchantReturnPolicy&quot;:{&quot;@type&quot;:&quot;MerchantReturnPolicy&quot;,&quot;applicableCountry&quot;:&quot;US&quot;,&quot;returnPolicyCategory&quot;:&quot;https://schema.org/MerchantReturnFiniteReturnWindow&quot;,&quot;merchantReturnDays&quot;:30,&quot;returnMethod&quot;:&quot;https://schema.org/ReturnByMail&quot;,&quot;merchantReturnLink&quot;:&quot;https://www.garvee.com/policies/refund-policy&quot;}},{&quot;@type&quot;:&quot;WebSite&quot;,&quot;@id&quot;:&quot;https://www.garvee.com/#website&quot;,&quot;name&quot;:&quot;Garvee&quot;,&quot;url&quot;:&quot;https://www.garvee.com&quot;,&quot;publisher&quot;:{&quot;@id&quot;:&quot;https://www.garvee.com/#organization&quot;},&quot;potentialAction&quot;:{&quot;@type&quot;:&quot;SearchAction&quot;,&quot;target&quot;:&quot;https://www.garvee.com/search?q={search_term_string}&quot;,&quot;query-input&quot;:&quot;required name=search_term_string&quot;}}]}</pre></details></div></details><details class="section" id="prior"><summary>原 GitHub 检测的规则判定</summary><div class="section-body"><h2>原 GitHub 报告的逐字段判断</h2><div class="table" role="region" aria-label="seo" tabindex="0"><table><caption>seo</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">html lang</th><td>正确</td><td>en</td><td>合法语言标签；en 本身有效</td><td>HTML 语言标签格式</td><td>不把通用 en 自动报成区域 SEO 致命错误</td></tr><tr><th scope="row">charset</th><td>正确</td><td><details><summary>[ &quot;utf-8&quot; ] …</summary><pre>[
+  &quot;utf-8&quot;
+]</pre></details></td><td>UTF-8</td><td>项目 Head 字段</td><td>核对源码编码声明</td></tr><tr><th scope="row">viewport</th><td>正确</td><td><details><summary>[ &quot;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&quot; ] …</summary><pre>[
+  &quot;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&quot;
+]</pre></details></td><td>提供响应式 viewport</td><td>项目 Head 字段</td><td>单独关注禁用缩放的可访问性限制，不当作搜索索引失败</td></tr><tr><th scope="row">favicon</th><td>正确</td><td><details><summary>[ &quot;/favicon.ico&quot; ] …</summary><pre>[
+  &quot;/favicon.ico&quot;
+]</pre></details></td><td>有效图标链接</td><td>项目 Head 字段</td><td>本轮仅核对标签存在</td></tr><tr><th scope="row">title</th><td>待验证</td><td><details><summary>[ &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot; ] …</summary><pre>[
+  &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot;
+]</pre></details></td><td>单一非空值，且准确描述当前页</td><td>项目实施规则</td><td>存在不代表内容准确；语义尚未独立核验</td></tr><tr><th scope="row">description</th><td>待验证</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>单一非空值，且准确描述当前页</td><td>项目实施规则</td><td>存在不代表内容准确；语义尚未独立核验</td></tr><tr><th scope="row">keywords</th><td>未处理</td><td>[]</td><td>单一非空值，且准确描述当前页</td><td>项目实施规则</td><td>存在不代表内容准确；语义尚未独立核验</td></tr><tr><th scope="row">canonical</th><td>正确</td><td><details><summary>[ &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot; ] …</summary><pre>[
+  &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot;
+]</pre></details></td><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/</td><td>项目实施规则</td><td>按已确认项目规则设置 Canonical</td></tr><tr><th scope="row">og:title</th><td>待验证</td><td><details><summary>[ &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot; ] …</summary><pre>[
+  &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">og:description</th><td>待验证</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">og:image</th><td>正确</td><td><details><summary>[ &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_b376f5da-2df9-46dc-b361-030a8faa697 …</summary><pre>[
+  &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_b376f5da-2df9-46dc-b361-030a8faa697a.webp?v=1746696639&amp;width=1200&quot;
+]</pre></details></td><td>非空分享图片；本轮不验证图片可用性</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">og:type</th><td>待验证</td><td><details><summary>[ &quot;website&quot; ] …</summary><pre>[
+  &quot;website&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">og:url</th><td>未处理</td><td>[]</td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">twitter:card</th><td>待验证</td><td><details><summary>[ &quot;summary_large_image&quot; ] …</summary><pre>[
+  &quot;summary_large_image&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">twitter:title</th><td>待验证</td><td><details><summary>[ &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot; ] …</summary><pre>[
+  &quot;GARVEE: Home Improvement, Automotive, Food Service, Power Tools&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">twitter:description</th><td>待验证</td><td><details><summary>[ &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm an …</summary><pre>[
+  &quot;Shop GARVEE for commercial equipment, power tools, auto parts, restaurant equipment, farm and garden supplies and more—great prices with free shipping.&quot;
+]</pre></details></td><td>单一非空值</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">twitter:image</th><td>正确</td><td><details><summary>[ &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_b376f5da-2df9-46dc-b361-030a8faa697 …</summary><pre>[
+  &quot;https://cdn.shopify.com/s/files/1/0724/6698/9369/files/7_b376f5da-2df9-46dc-b361-030a8faa697a.webp?v=1746696639&amp;width=1200&quot;
+]</pre></details></td><td>非空分享图片；本轮不验证图片可用性</td><td>项目实施规则</td><td>与实际页面内容一致</td></tr><tr><th scope="row">robots</th><td>待验证</td><td><details><summary>[ &quot;index,follow&quot; ] …</summary><pre>[
+  &quot;index,follow&quot;
+]</pre></details></td><td>根据实际页面索引策略验收</td><td>项目实施规则</td><td>无标签不等于自动缺陷</td></tr><tr><th scope="row">hreflang[0] 格式</th><td>正确</td><td><details><summary>{ &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot; } …</summary><pre>{
+  &quot;lang&quot;: &quot;en-US&quot;,
+  &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot;
+}</pre></details></td><td>合法语言标签 + 绝对 URL</td><td>项目绝对 URL / 语言标签格式</td><td>格式通过不代表同实体、存在性与互返已通过</td></tr><tr><th scope="row">hreflang[1] 格式</th><td>正确</td><td><details><summary>{ &quot;lang&quot;: &quot;en-GB&quot;, &quot;href&quot;: &quot;https://garvee.co.uk&quot; } …</summary><pre>{
+  &quot;lang&quot;: &quot;en-GB&quot;,
+  &quot;href&quot;: &quot;https://garvee.co.uk&quot;
+}</pre></details></td><td>合法语言标签 + 绝对 URL</td><td>项目绝对 URL / 语言标签格式</td><td>格式通过不代表同实体、存在性与互返已通过</td></tr><tr><th scope="row">hreflang[2] 格式</th><td>正确</td><td><details><summary>{ &quot;lang&quot;: &quot;en-CA&quot;, &quot;href&quot;: &quot;https://www.garvee.ca&quot; } …</summary><pre>{
+  &quot;lang&quot;: &quot;en-CA&quot;,
+  &quot;href&quot;: &quot;https://www.garvee.ca&quot;
+}</pre></details></td><td>合法语言标签 + 绝对 URL</td><td>项目绝对 URL / 语言标签格式</td><td>格式通过不代表同实体、存在性与互返已通过</td></tr><tr><th scope="row">hreflang[3] 格式</th><td>正确</td><td><details><summary>{ &quot;lang&quot;: &quot;x-default&quot;, &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot; } …</summary><pre>{
+  &quot;lang&quot;: &quot;x-default&quot;,
+  &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot;
+}</pre></details></td><td>合法语言标签 + 绝对 URL</td><td>项目绝对 URL / 语言标签格式</td><td>格式通过不代表同实体、存在性与互返已通过</td></tr><tr><th scope="row">hreflang 同实体与互返</th><td>待验证</td><td><details><summary>[ { &quot;lang&quot;: &quot;en-US&quot;, &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot; },  …</summary><pre>[
+  {
+    &quot;lang&quot;: &quot;en-US&quot;,
+    &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot;
+  },
+  {
+    &quot;lang&quot;: &quot;en-GB&quot;,
+    &quot;href&quot;: &quot;https://garvee.co.uk&quot;
+  },
+  {
+    &quot;lang&quot;: &quot;en-CA&quot;,
+    &quot;href&quot;: &quot;https://www.garvee.ca&quot;
+  },
+  {
+    &quot;lang&quot;: &quot;x-default&quot;,
+    &quot;href&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app&quot;
+  }
+]</pre></details></td><td>实际存在的对应实体；目标 Canonical；互返链接</td><td>证据边界</td><td>未核实的第七市场和实体映射不生成伪造链接</td></tr></tbody></table></div><div class="table" role="region" aria-label="ssr" tabindex="0"><table><caption>ssr</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">源码与渲染取证</th><td>正确</td><td><details><summary>{ &quot;source&quot;: true, &quot;nojs&quot;: true, &quot;rendered&quot;: true } …</summary><pre>{
+  &quot;source&quot;: true,
+  &quot;nojs&quot;: true,
+  &quot;rendered&quot;: true
+}</pre></details></td><td>三种证据均取得</td><td>证据采集状态</td><td>采集成功不代表所有模块 SSR 验收通过</td></tr><tr><th scope="row">禁用 JS 后页面可见正文</th><td>待验证</td><td><details><summary>{ &quot;nojs_chars&quot;: 0, &quot;js_chars&quot;: 1826 } …</summary><pre>{
+  &quot;nojs_chars&quot;: 0,
+  &quot;js_chars&quot;: 1826
+}</pre></details></td><td>核心内容无需 JS 即可呈现</td><td>初始观察；采集时机已发现反例</td><td>初始 no-JS 观察可能早于样式稳定；等待 load 后延时校准前不计作确定 SSR 缺陷。</td></tr><tr><th scope="row">SSR · 全局导航</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;selector&quot;: &quot;header nav&quot;, &quot;nodes&quot;: 1, &quot;text_chars&quot;: 106, &quot;links&quot;: 8, &quot;images&quot;: 0, …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;selector&quot;: &quot;header nav&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 106,
+    &quot;links&quot;: 8,
+    &quot;images&quot;: 0,
+    &quot;text_sample&quot;: &quot;New Arrivals Best Sellers🔥 Flash Deals⚡ Top Deals DIY Projects &amp; Ideas News Room About Us Rewards &amp; Points&quot;
+  },
+  &quot;rendered&quot;: {
+    &quot;selector&quot;: &quot;header nav&quot;,
+    &quot;nodes&quot;: 3,
+    &quot;text_chars&quot;: 520,
+    &quot;links&quot;: 16,
+    &quot;images&quot;: 6,
+    &quot;text_sample&quot;: &quot;Track Order Help Center Garvee Rewards New Arrivals Best Sellers🔥 Flash Deals⚡ Top Deals DIY Projects &amp; Ideas Trending Now Everything You Need to Know About Rug Sizes and Placement Find the Right One for Your Business Needs Buying Guides Po&quot;
+  }
+}</pre></details></td><td>完整一级类目 + 展开的二级/三级；不能截断首批，不能 hover 后才请求</td><td>初始观察；采集时机已发现反例</td><td>初始 no-JS 观察可能早于样式稳定；等待 load 后延时校准前不计作确定 SSR 缺陷。</td></tr><tr><th scope="row">SSR · 页脚</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;selector&quot;: &quot;footer&quot;, &quot;nodes&quot;: 1, &quot;text_chars&quot;: 914, &quot;links&quot;: 26, &quot;images&quot;: 2, &quot;t …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;selector&quot;: &quot;footer&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 914,
+    &quot;links&quot;: 26,
+    &quot;images&quot;: 2,
+    &quot;text_sample&quot;: &quot;Garvee Info About Garvee Special Outlets DIY Projects &amp; Ideas Terms Of Service Privacy Policy Accessibility Customer Service Track Your Order Payments Policy Shipping Policy Warranty Policy Refund &amp; Return Policy Worry-Free Purchase Contact&quot;
+  },
+  &quot;rendered&quot;: {
+    &quot;selector&quot;: &quot;footer&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 914,
+    &quot;links&quot;: 26,
+    &quot;images&quot;: 2,
+    &quot;text_sample&quot;: &quot;Garvee Info About Garvee Special Outlets DIY Projects &amp; Ideas Terms Of Service Privacy Policy Accessibility Customer Service Track Your Order Payments Policy Shipping Policy Warranty Policy Refund &amp; Return Policy Worry-Free Purchase Contact&quot;
+  }
+}</pre></details></td><td>完整分组与政策链接</td><td>初始观察；采集时机已发现反例</td><td>初始 no-JS 观察可能早于样式稳定；等待 load 后延时校准前不计作确定 SSR 缺陷。</td></tr><tr><th scope="row">SSR · 面包屑</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;nodes&quot;: 0, &quot;text_chars&quot;: 0, &quot;links&quot;: 0, &quot;images&quot;: 0 }, &quot;rendered&quot;: { &quot;nodes&quot;: 0, …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;nodes&quot;: 0,
+    &quot;text_chars&quot;: 0,
+    &quot;links&quot;: 0,
+    &quot;images&quot;: 0
+  },
+  &quot;rendered&quot;: {
+    &quot;nodes&quot;: 0,
+    &quot;text_chars&quot;: 0,
+    &quot;links&quot;: 0,
+    &quot;images&quot;: 0
+  }
+}</pre></details></td><td>有序层级，当前页 aria-current</td><td>既有组件定位器 / 本轮源码与 DOM；完整性仍需校准</td><td>源码与渲染均未定位到实质内容；定位器未校准，不能据此宣称内容为空。</td></tr><tr><th scope="row">SSR · 首页轮播 Banner</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;selector&quot;: &quot;[class*=\&quot;hero\&quot;]&quot;, &quot;nodes&quot;: 1, &quot;text_chars&quot;: 0, &quot;links&quot;: 4, &quot;images …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;selector&quot;: &quot;[class*=\&quot;hero\&quot;]&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 0,
+    &quot;links&quot;: 4,
+    &quot;images&quot;: 5,
+    &quot;text_sample&quot;: &quot;&quot;
+  },
+  &quot;rendered&quot;: {
+    &quot;selector&quot;: &quot;[class*=\&quot;hero\&quot;]&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 0,
+    &quot;links&quot;: 4,
+    &quot;images&quot;: 5,
+    &quot;text_sample&quot;: &quot;&quot;
+  }
+}</pre></details></td><td>视频板块豁免，其余必须直出</td><td>既有组件定位器 / 本轮源码与 DOM；完整性仍需校准</td><td>选择器命中只作定位证据；需核对组件身份与完整数据。</td></tr><tr><th scope="row">SSR · Shop by Category 图标网格</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;selector&quot;: &quot;section:has(h2:-soup-contains(\&quot;Shop by Category\&quot;))&quot;, &quot;nodes&quot;: 1, &quot; …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;selector&quot;: &quot;section:has(h2:-soup-contains(\&quot;Shop by Category\&quot;))&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 209,
+    &quot;links&quot;: 12,
+    &quot;images&quot;: 12,
+    &quot;text_sample&quot;: &quot;Shop by Category Garden Supplies Pet Supplies Agriculture &amp; Forestry Beverage Equipment Power &amp; Hand Tools Rugs Air Conditioners &amp; Accessories Outdoor Shade Camping &amp; Hiking Automotive Ride on Toys Living Room&quot;
+  },
+  &quot;rendered&quot;: {
+    &quot;selector&quot;: &quot;section:has(h2:-soup-contains(\&quot;Shop by Category\&quot;))&quot;,
+    &quot;nodes&quot;: 1,
+    &quot;text_chars&quot;: 209,
+    &quot;links&quot;: 12,
+    &quot;images&quot;: 12,
+    &quot;text_sample&quot;: &quot;Shop by Category Garden Supplies Pet Supplies Agriculture &amp; Forestry Beverage Equipment Power &amp; Hand Tools Rugs Air Conditioners &amp; Accessories Outdoor Shade Camping &amp; Hiking Automotive Ride on Toys Living Room&quot;
+  }
+}</pre></details></td><td>带图标的类目入口</td><td>既有组件定位器 / 本轮源码与 DOM；完整性仍需校准</td><td>选择器命中只作定位证据；需核对组件身份与完整数据。</td></tr><tr><th scope="row">SSR · 楼层板块</th><td>待验证</td><td><details><summary>{ &quot;source&quot;: { &quot;selector&quot;: &quot;section&quot;, &quot;nodes&quot;: 10, &quot;text_chars&quot;: 218, &quot;links&quot;: 16, &quot;images&quot;: 17, …</summary><pre>{
+  &quot;source&quot;: {
+    &quot;selector&quot;: &quot;section&quot;,
+    &quot;nodes&quot;: 10,
+    &quot;text_chars&quot;: 218,
+    &quot;links&quot;: 16,
+    &quot;images&quot;: 17,
+    &quot;text_sample&quot;: &quot; Shop by Category Garden Supplies Pet Supplies Agriculture &amp; Forestry Beverage Equipment Power &amp; Hand Tools Rugs Air Conditioners &amp; Accessories Outdoor Shade Camping &amp; Hiking Automotive Ride on Toys Living Room        &quot;
+  },
+  &quot;rendered&quot;: {
+    &quot;selector&quot;: &quot;section&quot;,
+    &quot;nodes&quot;: 11,
+    &quot;text_chars&quot;: 18817,
+    &quot;links&quot;: 61,
+    &quot;images&quot;: 856,
+    &quot;text_sample&quot;: &quot; Shop by Category Garden Supplies Pet Supplies Agriculture &amp; Forestry Beverage Equipment Power &amp; Hand Tools Rugs Air Conditioners &amp; Accessories Outdoor Shade Camping &amp; Hiking Automotive Ride on Toys Living Room Top Deals View More Deals Gar&quot;
+  }
+}</pre></details></td><td>各楼层标题与卡片</td><td>既有组件定位器 / 本轮源码与 DOM；完整性仍需校准</td><td>选择器命中只作定位证据；需核对组件身份与完整数据。</td></tr><tr><th scope="row">延时 no-JS 可见正文</th><td>值错误</td><td><details><summary>{ &quot;url&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/&quot;, &quot;family&quot;: &quot;home&quot;, &quot;ma …</summary><pre>{
+  &quot;url&quot;: &quot;https://garvee-us-test-resolve-547493248390.us-east4.run.app/&quot;,
+  &quot;family&quot;: &quot;home&quot;,
+  &quot;market&quot;: &quot;us&quot;,
+  &quot;status&quot;: 200,
+  &quot;initial_visible_chars&quot;: 0,
+  &quot;after_load_and_2s_chars&quot;: 0,
+  &quot;captured_at&quot;: &quot;2026-11-02T08:13:43.627883+00:00&quot;
+}</pre></details></td><td>核心正文无需 JS 即可呈现</td><td>本轮独立延时浏览器校准；仅适用该实际 URL</td><td>本次样本在 load 完成且等待 2 秒后仍无可见正文；启用 JS 后有正文，需检查隐藏片段及显示依赖。</td></tr></tbody></table></div><div class="table" role="region" aria-label="geo" tabindex="0"><table><caption>geo</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">AI 可读取内容</th><td>待验证</td><td><span class="muted">无对应证据</span></td><td>页面实质内容可读取且实体信息准确</td><td>证据边界</td><td>本轮未发起 AI 平台引用测试，不计算引用率或 GEO 得分</td></tr></tbody></table></div><div class="table" role="region" aria-label="在线店铺信息 · 历史 Schema 检测" tabindex="0"><table><caption>在线店铺信息 · 历史 Schema 检测</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">$.@graph[0].@type</th><td>正确</td><td>Organization</td><td>Schema.org 已定义类型</td><td>Schema.org 词汇 / 数据类型</td><td></td></tr><tr><th scope="row">$.@graph[0].@id</th><td>正确</td><td>https://www.garvee.com/#organization</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].@id · Canonical</th><td>值错误</td><td>https://www.garvee.com/#organization</td><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/#organization</td><td>项目 Canonical 与实体一致性</td><td>将实体文档 URL 对齐项目规范目标；实体 @id 可保留片段标识</td></tr><tr><th scope="row">$.@graph[0].name</th><td>待验证</td><td>Garvee</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].legalName</th><td>待验证</td><td>Garvee Inc.</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].url</th><td>正确</td><td>https://www.garvee.com</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].url · Canonical</th><td>值错误</td><td>https://www.garvee.com</td><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/</td><td>项目 Canonical 与实体一致性</td><td>将实体文档 URL 对齐项目规范目标；实体 @id 可保留片段标识</td></tr><tr><th scope="row">$.@graph[0].description</th><td>待验证</td><td>Garvee is a direct-to-consumer commercial equipment, automotive shop tools, pet furniture, and home improvement brand delivering heavy-duty engineering at direct-from-manufacturer value.</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].sameAs[0]</th><td>正确</td><td>https://www.garvee.com</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].sameAs[1]</th><td>正确</td><td>https://www.garvee.ca</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].sameAs[2]</th><td>正确</td><td>https://garvee.co.uk</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].sameAs[3]</th><td>正确</td><td>https://www.youtube.com/@garveeofficial</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].sameAs[4]</th><td>正确</td><td>https://www.facebook.com/garveeofficial</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].sameAs[5]</th><td>正确</td><td>https://www.instagram.com/garvee_official/</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].sameAs[6]</th><td>正确</td><td>https://www.tiktok.com/@garvee_official</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].logo.@type</th><td>正确</td><td>ImageObject</td><td>Schema.org 已定义类型</td><td>Schema.org 词汇 / 数据类型</td><td></td></tr><tr><th scope="row">$.@graph[0].logo.url</th><td>正确</td><td>https://www.garvee.com/images/logo.svg</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[0].contactPoint[0].@type</th><td>正确</td><td>ContactPoint</td><td>Schema.org 已定义类型</td><td>Schema.org 词汇 / 数据类型</td><td></td></tr><tr><th scope="row">$.@graph[0].contactPoint[0].contactType</th><td>待验证</td><td>customer service</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].contactPoint[0].telephone</th><td>待验证</td><td>+1-888-891-2855</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].contactPoint[0].email</th><td>待验证</td><td>support@garvee.com</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].contactPoint[0].areaServed</th><td>待验证</td><td>US</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].contactPoint[0].availableLanguage[0]</th><td>待验证</td><td>English</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].hasMerchantReturnPolicy.@type</th><td>正确</td><td>MerchantReturnPolicy</td><td>Schema.org 已定义类型</td><td>Schema.org 词汇 / 数据类型</td><td></td></tr><tr><th scope="row">$.@graph[0].hasMerchantReturnPolicy.applicableCountry</th><td>待验证</td><td>US</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].hasMerchantReturnPolicy.returnPolicyCategory</th><td>待验证</td><td>https://schema.org/MerchantReturnFiniteReturnWindow</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].hasMerchantReturnPolicy.merchantReturnDays</th><td>待验证</td><td>30</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].hasMerchantReturnPolicy.returnMethod</th><td>待验证</td><td>https://schema.org/ReturnByMail</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[0].hasMerchantReturnPolicy.merchantReturnLink</th><td>正确</td><td>https://www.garvee.com/policies/refund-policy</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[1].@type</th><td>正确</td><td>WebSite</td><td>Schema.org 已定义类型</td><td>Schema.org 词汇 / 数据类型</td><td></td></tr><tr><th scope="row">$.@graph[1].@id</th><td>正确</td><td>https://www.garvee.com/#website</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[1].@id · Canonical</th><td>值错误</td><td>https://www.garvee.com/#website</td><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/#website</td><td>项目 Canonical 与实体一致性</td><td>将实体文档 URL 对齐项目规范目标；实体 @id 可保留片段标识</td></tr><tr><th scope="row">$.@graph[1].name</th><td>待验证</td><td>Garvee</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr><tr><th scope="row">$.@graph[1].url</th><td>正确</td><td>https://www.garvee.com</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[1].url · Canonical</th><td>值错误</td><td>https://www.garvee.com</td><td>https://garvee-us-test-resolve-547493248390.us-east4.run.app/</td><td>项目 Canonical 与实体一致性</td><td>将实体文档 URL 对齐项目规范目标；实体 @id 可保留片段标识</td></tr><tr><th scope="row">$.@graph[1].publisher.@id</th><td>正确</td><td>https://www.garvee.com/#organization</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[1].potentialAction.@type</th><td>正确</td><td>SearchAction</td><td>Schema.org 已定义类型</td><td>Schema.org 词汇 / 数据类型</td><td></td></tr><tr><th scope="row">$.@graph[1].potentialAction.target</th><td>正确</td><td>https://www.garvee.com/search?q={search_term_string}</td><td>绝对 HTTP(S) URL</td><td>用户绝对 URL 规则；仅验证格式</td><td></td></tr><tr><th scope="row">$.@graph[1].potentialAction.query-input</th><td>待验证</td><td>required name=search_term_string</td><td>与可见内容 / 业务来源一致</td><td>字段存在；语义真实性待核验</td><td>属性已提供；业务真实性未独立验证</td></tr></tbody></table></div><div class="table" role="region" aria-label="评论 · 历史 Schema 检测" tabindex="0"><table><caption>评论 · 历史 Schema 检测</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">适用性与有无</th><td>待验证</td><td><span class="muted">无对应证据</span></td><td>需先定位实际评论 / 问答组件</td><td>条件类型；未独立验证适用性</td><td>未发现对应 JSON-LD；不能凭全页出现 FAQ 链接判定缺失</td></tr></tbody></table></div><div class="table" role="region" aria-label="常见问答 · 历史 Schema 检测" tabindex="0"><table><caption>常见问答 · 历史 Schema 检测</caption><thead><tr><th scope="col">字段</th><th scope="col">当时结论</th><th scope="col">实际值</th><th scope="col">预期</th><th scope="col">规则依据</th><th scope="col">复核或修复</th></tr></thead><tbody><tr><th scope="row">适用性与有无</th><td>待验证</td><td><span class="muted">无对应证据</span></td><td>需先定位实际评论 / 问答组件</td><td>条件类型；未独立验证适用性</td><td>未发现对应 JSON-LD；不能凭全页出现 FAQ 链接判定缺失</td></tr></tbody></table></div><div class="table" role="region" aria-label="无 JS 和渲染测量" tabindex="0"><table><caption>无 JS 和渲染测量</caption><thead><tr><th scope="col">检查项</th><th scope="col">旧报告证据值</th></tr></thead><tbody><tr><th scope="row">source</th><td><details><summary>{ &quot;text_chars&quot;: 0, &quot;main_count&quot;: 2, &quot;article_count&quot;: 0, &quot;h1&quot;: [], &quot;product_links&quot;: 0 } …</summary><pre>{
+  &quot;text_chars&quot;: 0,
+  &quot;main_count&quot;: 2,
+  &quot;article_count&quot;: 0,
+  &quot;h1&quot;: [],
+  &quot;product_links&quot;: 0
+}</pre></details></td></tr><tr><th scope="row">nojs_capture</th><td>true</td></tr><tr><th scope="row">rendered_capture</th><td>true</td></tr><tr><th scope="row">nojs_visible_text_chars</th><td>0</td></tr><tr><th scope="row">rendered_visible_text_chars</th><td>1826</td></tr><tr><th scope="row">note</th><td>innerText 仅记录可见文本，上限 12000 字符。模块是否完整不由全页文本量推断。</td></tr></tbody></table></div></div></details><p class="muted">Shopify 后台原值留在内部工作区。本页列出历史公开页面证据和待核项。</p></main></body></html>
