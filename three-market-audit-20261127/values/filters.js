@@ -1,0 +1,32 @@
+'use strict';
+const query = document.querySelector('#query');
+if (query) {
+  const rows = [...document.querySelectorAll('tr[data-filter]')];
+  const text = rows.map(row => [row.closest('details.entity')?.querySelector(':scope > summary')?.textContent || '', ...[...row.cells].slice(0, 4).map(cell => cell.textContent)].join(' ').toLocaleLowerCase());
+  const market = document.querySelector('#market');
+  const kind = document.querySelector('#kind');
+  const result = document.querySelector('#result');
+  const attention = new Set(['错误', '不同', '缺失', '不同页面', '格式待核对', '待核对']);
+  let timer;
+  const apply = () => {
+    const needle = query.value.trim().toLocaleLowerCase();
+    const selected = result.value;
+    let count = 0;
+    rows.forEach((row, index) => {
+      const state = row.dataset.status;
+      const matchesResult = !selected || (selected === 'attention' ? attention.has(state) : selected === '未取得' ? ['未取得', '未绑定'].includes(state) : state === selected);
+      const matches = (!market?.value || row.dataset.market === market.value) && (!kind?.value || row.dataset.kind === kind.value) && matchesResult && (!needle || text[index].includes(needle));
+      row.hidden = !matches;
+      if (matches) count++;
+    });
+    for (const section of document.querySelectorAll('details.entity, details.group')) {
+      const visible = section.querySelector('tr[data-filter]:not([hidden])');
+      section.hidden = !visible;
+      if (visible && (needle || selected)) section.open = true;
+    }
+    document.querySelector('#count').textContent = `显示 ${count} / ${rows.length} 条记录`;
+  };
+  query.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 180); });
+  for (const control of [market, kind, result]) control?.addEventListener('change', apply);
+  apply();
+}

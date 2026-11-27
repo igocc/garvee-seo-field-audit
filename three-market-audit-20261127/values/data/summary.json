@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-11-27T03:54:38.391220+00:00",
+  "pages": 436,
+  "rows": 259029,
+  "check_definitions": 271,
+  "status_counts": {
+    "正确": 7949,
+    "相同": 131528,
+    "已记录": 7339,
+    "未声明": 90910,
+    "错误": 3740,
+    "不同": 2337,
+    "未绑定": 15177,
+    "不同页面": 49
+  },
+  "image_instances_in_two_layers": 391446,
+  "scope": "Same frozen evidence, expanded value extraction and checks. Row counts include observations and conditional checks, not an applicable overall correctness denominator."
+}

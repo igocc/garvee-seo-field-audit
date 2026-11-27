@@ -1,0 +1,3875 @@
+[
+  {
+    "field_id": "F01-robots_status",
+    "module": "站点文件",
+    "field": "robots_status",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "站点文件：HTTP状态",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-robots_body",
+    "module": "站点文件",
+    "field": "robots_body",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "站点文件：全部有效指令",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-robots_encoding",
+    "module": "站点文件",
+    "field": "robots_encoding",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "站点文件：UTF-8字节数；未执行全部编码容错规则",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-robots_agent",
+    "module": "站点文件",
+    "field": "robots_agent",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "站点文件：User-agent原文",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-robots_allow",
+    "module": "站点文件",
+    "field": "robots_allow",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "站点文件：Allow原文",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-robots_disallow",
+    "module": "站点文件",
+    "field": "robots_disallow",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "站点文件：Disallow原文",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-robots_sitemap",
+    "module": "站点文件",
+    "field": "robots_sitemap",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "站点文件：Sitemap原始URL与主机名",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-sitemap_status",
+    "module": "站点文件",
+    "field": "sitemap_status",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "首页：Sitemap HTTP",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-sitemap_type",
+    "module": "站点文件",
+    "field": "sitemap_type",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "首页：Sitemap根元素和命名空间",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-sitemap_loc",
+    "module": "站点文件",
+    "field": "sitemap_loc",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "首页：根文件所有loc地址；未遍历子sitemap",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-sitemap_lastmod",
+    "module": "站点文件",
+    "field": "sitemap_lastmod",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "首页：根文件lastmod原文；日期真实性尚未证明",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-sitemap_count",
+    "module": "站点文件",
+    "field": "sitemap_count",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "首页：根文件条目数量与解压字节限制；不当作全站URL数",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-image_sitemap",
+    "module": "站点文件",
+    "field": "image_sitemap",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-video_sitemap",
+    "module": "站点文件",
+    "field": "video_sitemap",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-favicon",
+    "module": "站点文件",
+    "field": "favicon",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-manifest",
+    "module": "站点文件",
+    "field": "manifest",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-well_known",
+    "module": "站点文件",
+    "field": "well_known",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-indexnow",
+    "module": "站点文件",
+    "field": "indexnow",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F01-llms_txt",
+    "module": "站点文件",
+    "field": "llms_txt",
+    "condition": "每源站；扩展项按启用条件",
+    "planned_logic": "分用户代理、状态、协议、索引意图和内容核对；可选接口按适用性判断",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-01",
+      "R-D01-02",
+      "R-D01-03",
+      "R-D01-04",
+      "R-D01-05",
+      "R-D01-06",
+      "R-D01-10",
+      "R-D01-11"
+    ]
+  },
+  {
+    "field_id": "F02-status",
+    "module": "HTTP与市场",
+    "field": "status",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "HTTP状态",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-redirect_hops",
+    "module": "HTTP与市场",
+    "field": "redirect_hops",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "每页：本请求已记录跳转次数",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-location",
+    "module": "HTTP与市场",
+    "field": "location",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "响应头 location",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-content_type",
+    "module": "HTTP与市场",
+    "field": "content_type",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "响应头 content-type",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-encoding",
+    "module": "HTTP与市场",
+    "field": "encoding",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "每页：HTTP压缩编码",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-tls",
+    "module": "HTTP与市场",
+    "field": "tls",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-locale",
+    "module": "HTTP与市场",
+    "field": "locale",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-country",
+    "module": "HTTP与市场",
+    "field": "country",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "页面市场归属；不等于用户地理位置",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-currency",
+    "module": "HTTP与市场",
+    "field": "currency",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "priceCurrency与后台市场币种",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-market_id",
+    "module": "HTTP与市场",
+    "field": "market_id",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-publication_id",
+    "module": "HTTP与市场",
+    "field": "publication_id",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F02-cache_profile",
+    "module": "HTTP与市场",
+    "field": "cache_profile",
+    "condition": "全部 HTML 及基础参数状态",
+    "planned_logic": "逐响应链与最终会话数据核对；公共目录可由多市场共享且须获授权发布",
+    "implementation": "响应头 cache-control / vary",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D01-07",
+      "R-D01-08",
+      "R-D01-09",
+      "R-D02-03",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F03-lang",
+    "module": "Head",
+    "field": "lang",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "页面语言",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-doctype",
+    "module": "Head",
+    "field": "doctype",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-charset",
+    "module": "Head",
+    "field": "charset",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-viewport",
+    "module": "Head",
+    "field": "viewport",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "viewport",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-title",
+    "module": "Head",
+    "field": "title",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "文档标题、数量与字符数",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-description",
+    "module": "Head",
+    "field": "description",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "description、描述字符数",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-canonical",
+    "module": "Head",
+    "field": "canonical",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "canonical原值、数量与格式",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-alternate_language",
+    "module": "Head",
+    "field": "alternate_language",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "hreflang目标",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-alternate_url",
+    "module": "Head",
+    "field": "alternate_url",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "hreflang目标",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-robots_meta",
+    "module": "Head",
+    "field": "robots_meta",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "robots / googlebot / bingbot",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-x_robots_tag",
+    "module": "Head",
+    "field": "x_robots_tag",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "响应头 x-robots-tag",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-preview_directives",
+    "module": "Head",
+    "field": "preview_directives",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-preload",
+    "module": "Head",
+    "field": "preload",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F03-preconnect",
+    "module": "Head",
+    "field": "preconnect",
+    "condition": "每 HTML 页面和影响索引状态",
+    "planned_logic": "检查位置、重复与有效值；搜索/空页依政策；不评估为真实排名或收录结果",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D02-01",
+      "R-D02-02",
+      "R-D02-04",
+      "R-D02-05",
+      "R-D02-06",
+      "R-D02-07",
+      "R-D02-08",
+      "R-D03-01",
+      "R-D03-02",
+      "R-D03-03",
+      "R-D03-04",
+      "R-D03-05",
+      "R-D03-06"
+    ]
+  },
+  {
+    "field_id": "F04-logo",
+    "module": "导航",
+    "field": "logo",
+    "condition": "存在该版式模块时；首页逐入口",
+    "planned_logic": "标记可达、同市场端点和受控切换；链与链接实例各自计数",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-01",
+      "R-D04-02",
+      "R-D04-03"
+    ]
+  },
+  {
+    "field_id": "F04-link_text",
+    "module": "导航",
+    "field": "link_text",
+    "condition": "存在该版式模块时；首页逐入口",
+    "planned_logic": "标记可达、同市场端点和受控切换；链与链接实例各自计数",
+    "implementation": "原证据版链接文本；新报告主区域链接汇总",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-01",
+      "R-D04-02",
+      "R-D04-03"
+    ]
+  },
+  {
+    "field_id": "F04-accessible_name",
+    "module": "导航",
+    "field": "accessible_name",
+    "condition": "存在该版式模块时；首页逐入口",
+    "planned_logic": "标记可达、同市场端点和受控切换；链与链接实例各自计数",
+    "implementation": "文本、aria-label和img.alt有限检查，非完整名称算法",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-01",
+      "R-D04-02",
+      "R-D04-03"
+    ]
+  },
+  {
+    "field_id": "F04-href",
+    "module": "导航",
+    "field": "href",
+    "condition": "存在该版式模块时；首页逐入口",
+    "planned_logic": "标记可达、同市场端点和受控切换；链与链接实例各自计数",
+    "implementation": "主区域商品href原值与原证据版链接列表",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-01",
+      "R-D04-02",
+      "R-D04-03"
+    ]
+  },
+  {
+    "field_id": "F04-target_status",
+    "module": "导航",
+    "field": "target_status",
+    "condition": "存在该版式模块时；首页逐入口",
+    "planned_logic": "标记可达、同市场端点和受控切换；链与链接实例各自计数",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-01",
+      "R-D04-02",
+      "R-D04-03"
+    ]
+  },
+  {
+    "field_id": "F04-locale_selector",
+    "module": "导航",
+    "field": "locale_selector",
+    "condition": "存在该版式模块时；首页逐入口",
+    "planned_logic": "标记可达、同市场端点和受控切换；链与链接实例各自计数",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-01",
+      "R-D04-02",
+      "R-D04-03"
+    ]
+  },
+  {
+    "field_id": "F04-currency_selector",
+    "module": "导航",
+    "field": "currency_selector",
+    "condition": "存在该版式模块时；首页逐入口",
+    "planned_logic": "标记可达、同市场端点和受控切换；链与链接实例各自计数",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-01",
+      "R-D04-02",
+      "R-D04-03"
+    ]
+  },
+  {
+    "field_id": "F04-selection_result",
+    "module": "导航",
+    "field": "selection_result",
+    "condition": "存在该版式模块时；首页逐入口",
+    "planned_logic": "标记可达、同市场端点和受控切换；链与链接实例各自计数",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-01",
+      "R-D04-02",
+      "R-D04-03"
+    ]
+  },
+  {
+    "field_id": "F04-submenu_index",
+    "module": "导航",
+    "field": "submenu_index",
+    "condition": "存在该版式模块时；首页逐入口",
+    "planned_logic": "标记可达、同市场端点和受控切换；链与链接实例各自计数",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-01",
+      "R-D04-02",
+      "R-D04-03"
+    ]
+  },
+  {
+    "field_id": "F05-message",
+    "module": "公告",
+    "field": "message",
+    "condition": "出现促销/通知时",
+    "planned_logic": "原句拆成可核对业务声明；折扣和包邮门槛分开",
+    "implementation": "正文原句，尚未按公告模块切分",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-04",
+      "R-D05-07"
+    ]
+  },
+  {
+    "field_id": "F05-discount",
+    "module": "公告",
+    "field": "discount",
+    "condition": "出现促销/通知时",
+    "planned_logic": "原句拆成可核对业务声明；折扣和包邮门槛分开",
+    "implementation": "正文百分比与促销条件原句",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-04",
+      "R-D05-07"
+    ]
+  },
+  {
+    "field_id": "F05-threshold",
+    "module": "公告",
+    "field": "threshold",
+    "condition": "出现促销/通知时",
+    "planned_logic": "原句拆成可核对业务声明；折扣和包邮门槛分开",
+    "implementation": "正文金额和单位，尚未完成门槛实体绑定",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-04",
+      "R-D05-07"
+    ]
+  },
+  {
+    "field_id": "F05-currency",
+    "module": "公告",
+    "field": "currency",
+    "condition": "出现促销/通知时",
+    "planned_logic": "原句拆成可核对业务声明；折扣和包邮门槛分开",
+    "implementation": "正文金额保留币种符号",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-04",
+      "R-D05-07"
+    ]
+  },
+  {
+    "field_id": "F05-effective_start",
+    "module": "公告",
+    "field": "effective_start",
+    "condition": "出现促销/通知时",
+    "planned_logic": "原句拆成可核对业务声明；折扣和包邮门槛分开",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-04",
+      "R-D05-07"
+    ]
+  },
+  {
+    "field_id": "F05-effective_end",
+    "module": "公告",
+    "field": "effective_end",
+    "condition": "出现促销/通知时",
+    "planned_logic": "原句拆成可核对业务声明；折扣和包邮门槛分开",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-04",
+      "R-D05-07"
+    ]
+  },
+  {
+    "field_id": "F05-region",
+    "module": "公告",
+    "field": "region",
+    "condition": "出现促销/通知时",
+    "planned_logic": "原句拆成可核对业务声明；折扣和包邮门槛分开",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-04",
+      "R-D05-07"
+    ]
+  },
+  {
+    "field_id": "F05-cta",
+    "module": "公告",
+    "field": "cta",
+    "condition": "出现促销/通知时",
+    "planned_logic": "原句拆成可核对业务声明；折扣和包邮门槛分开",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-04",
+      "R-D05-07"
+    ]
+  },
+  {
+    "field_id": "F06-label",
+    "module": "面包屑",
+    "field": "label",
+    "condition": "存在面包屑或平台特性计划覆盖",
+    "planned_logic": "比较顺序、名称、链接及页面身份；末项依适用规则处理",
+    "implementation": "ListItem.name原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-05",
+      "R-D09-04",
+      "SC-09"
+    ]
+  },
+  {
+    "field_id": "F06-href",
+    "module": "面包屑",
+    "field": "href",
+    "condition": "存在面包屑或平台特性计划覆盖",
+    "planned_logic": "比较顺序、名称、链接及页面身份；末项依适用规则处理",
+    "implementation": "ListItem.item原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-05",
+      "R-D09-04",
+      "SC-09"
+    ]
+  },
+  {
+    "field_id": "F06-position",
+    "module": "面包屑",
+    "field": "position",
+    "condition": "存在面包屑或平台特性计划覆盖",
+    "planned_logic": "比较顺序、名称、链接及页面身份；末项依适用规则处理",
+    "implementation": "position序列、正整数与重复检查",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-05",
+      "R-D09-04",
+      "SC-09"
+    ]
+  },
+  {
+    "field_id": "F06-identity",
+    "module": "面包屑",
+    "field": "identity",
+    "condition": "存在面包屑或平台特性计划覆盖",
+    "planned_logic": "比较顺序、名称、链接及页面身份；末项依适用规则处理",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D04-05",
+      "R-D09-04",
+      "SC-09"
+    ]
+  },
+  {
+    "field_id": "F06-schema_path",
+    "module": "面包屑",
+    "field": "schema_path",
+    "condition": "存在面包屑或平台特性计划覆盖",
+    "planned_logic": "比较顺序、名称、链接及页面身份；末项依适用规则处理",
+    "implementation": "结构化实体定位见可展开证据",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D04-05",
+      "R-D09-04",
+      "SC-09"
+    ]
+  },
+  {
+    "field_id": "F07-primary_heading",
+    "module": "主正文",
+    "field": "primary_heading",
+    "condition": "每页面主内容",
+    "planned_logic": "核对主旨语义，记录 JS 依赖和首屏遮挡；结构差异按实际影响",
+    "implementation": "H1文字和数量",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-01",
+      "R-D05-13",
+      "R-D11-04"
+    ]
+  },
+  {
+    "field_id": "F07-heading_outline",
+    "module": "主正文",
+    "field": "heading_outline",
+    "condition": "每页面主内容",
+    "planned_logic": "核对主旨语义，记录 JS 依赖和首屏遮挡；结构差异按实际影响",
+    "implementation": "标题层级",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-01",
+      "R-D05-13",
+      "R-D11-04"
+    ]
+  },
+  {
+    "field_id": "F07-body_text",
+    "module": "主正文",
+    "field": "body_text",
+    "condition": "每页面主内容",
+    "planned_logic": "核对主旨语义，记录 JS 依赖和首屏遮挡；结构差异按实际影响",
+    "implementation": "完整正文、字符数、具体条件片段",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-01",
+      "R-D05-13",
+      "R-D11-04"
+    ]
+  },
+  {
+    "field_id": "F07-locale",
+    "module": "主正文",
+    "field": "locale",
+    "condition": "每页面主内容",
+    "planned_logic": "核对主旨语义，记录 JS 依赖和首屏遮挡；结构差异按实际影响",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-01",
+      "R-D05-13",
+      "R-D11-04"
+    ]
+  },
+  {
+    "field_id": "F07-desktop_mobile_parity",
+    "module": "主正文",
+    "field": "desktop_mobile_parity",
+    "condition": "每页面主内容",
+    "planned_logic": "核对主旨语义，记录 JS 依赖和首屏遮挡；结构差异按实际影响",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-01",
+      "R-D05-13",
+      "R-D11-04"
+    ]
+  },
+  {
+    "field_id": "F07-overlay_obstruction",
+    "module": "主正文",
+    "field": "overlay_obstruction",
+    "condition": "每页面主内容",
+    "planned_logic": "核对主旨语义，记录 JS 依赖和首屏遮挡；结构差异按实际影响",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-01",
+      "R-D05-13",
+      "R-D11-04"
+    ]
+  },
+  {
+    "field_id": "F08-section_id",
+    "module": "首页楼层",
+    "field": "section_id",
+    "condition": "首页全量楼层与各 Tab",
+    "planned_logic": "每实例登记，分别判 URL/文本直出、资料与互动；按发现分母",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-02",
+      "R-D04-04",
+      "R-D05-03"
+    ]
+  },
+  {
+    "field_id": "F08-ordinal",
+    "module": "首页楼层",
+    "field": "ordinal",
+    "condition": "首页全量楼层与各 Tab",
+    "planned_logic": "每实例登记，分别判 URL/文本直出、资料与互动；按发现分母",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-02",
+      "R-D04-04",
+      "R-D05-03"
+    ]
+  },
+  {
+    "field_id": "F08-module_type",
+    "module": "首页楼层",
+    "field": "module_type",
+    "condition": "首页全量楼层与各 Tab",
+    "planned_logic": "每实例登记，分别判 URL/文本直出、资料与互动；按发现分母",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-02",
+      "R-D04-04",
+      "R-D05-03"
+    ]
+  },
+  {
+    "field_id": "F08-tab_id",
+    "module": "首页楼层",
+    "field": "tab_id",
+    "condition": "首页全量楼层与各 Tab",
+    "planned_logic": "每实例登记，分别判 URL/文本直出、资料与互动；按发现分母",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-02",
+      "R-D04-04",
+      "R-D05-03"
+    ]
+  },
+  {
+    "field_id": "F08-heading",
+    "module": "首页楼层",
+    "field": "heading",
+    "condition": "首页全量楼层与各 Tab",
+    "planned_logic": "每实例登记，分别判 URL/文本直出、资料与互动；按发现分母",
+    "implementation": "标题层级原文",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-02",
+      "R-D04-04",
+      "R-D05-03"
+    ]
+  },
+  {
+    "field_id": "F08-content",
+    "module": "首页楼层",
+    "field": "content",
+    "condition": "首页全量楼层与各 Tab",
+    "planned_logic": "每实例登记，分别判 URL/文本直出、资料与互动；按发现分母",
+    "implementation": "完整正文值，尚未按楼层配置绑定",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-02",
+      "R-D04-04",
+      "R-D05-03"
+    ]
+  },
+  {
+    "field_id": "F08-link",
+    "module": "首页楼层",
+    "field": "link",
+    "condition": "首页全量楼层与各 Tab",
+    "planned_logic": "每实例登记，分别判 URL/文本直出、资料与互动；按发现分母",
+    "implementation": "主区域链接，未当作主列表卡片计数",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-02",
+      "R-D04-04",
+      "R-D05-03"
+    ]
+  },
+  {
+    "field_id": "F08-hero_media",
+    "module": "首页楼层",
+    "field": "hero_media",
+    "condition": "首页全量楼层与各 Tab",
+    "planned_logic": "每实例登记，分别判 URL/文本直出、资料与互动；按发现分母",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-02",
+      "R-D04-04",
+      "R-D05-03"
+    ]
+  },
+  {
+    "field_id": "F08-offer_note",
+    "module": "首页楼层",
+    "field": "offer_note",
+    "condition": "首页全量楼层与各 Tab",
+    "planned_logic": "每实例登记，分别判 URL/文本直出、资料与互动；按发现分母",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-02",
+      "R-D04-04",
+      "R-D05-03"
+    ]
+  },
+  {
+    "field_id": "F09-product_id",
+    "module": "商品卡片",
+    "field": "product_id",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F09-title",
+    "module": "商品卡片",
+    "field": "title",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F09-href",
+    "module": "商品卡片",
+    "field": "href",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "主区域商品href去重值；未唯一绑定每张卡片",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F09-image",
+    "module": "商品卡片",
+    "field": "image",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F09-price",
+    "module": "商品卡片",
+    "field": "price",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "正文金额候选，未当作每张卡片售价",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F09-currency",
+    "module": "商品卡片",
+    "field": "currency",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "金额保留币种符号；未唯一绑定卡片",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F09-compare_price",
+    "module": "商品卡片",
+    "field": "compare_price",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F09-availability",
+    "module": "商品卡片",
+    "field": "availability",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F09-variant_hint",
+    "module": "商品卡片",
+    "field": "variant_hint",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F09-promotion",
+    "module": "商品卡片",
+    "field": "promotion",
+    "condition": "卡片实际呈现与模板应有字段",
+    "planned_logic": "逐卡对账；从价或价格范围依选择逻辑；缺少可选标签单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-03",
+      "R-D05-11",
+      "R-D07-01"
+    ]
+  },
+  {
+    "field_id": "F10-listing_title",
+    "module": "集合与搜索",
+    "field": "listing_title",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "H1文字",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F10-result_count",
+    "module": "集合与搜索",
+    "field": "result_count",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F10-card_order",
+    "module": "集合与搜索",
+    "field": "card_order",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F10-query",
+    "module": "集合与搜索",
+    "field": "query",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "参数页保留原始查询串",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F10-filters",
+    "module": "集合与搜索",
+    "field": "filters",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "参数页实际请求；不代表所有组合",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F10-sort",
+    "module": "集合与搜索",
+    "field": "sort",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "参数页实际请求；尚未验证排序正确性",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F10-pagination",
+    "module": "集合与搜索",
+    "field": "pagination",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "参数页实际请求；尚未验证跨页集合",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F10-empty_message",
+    "module": "集合与搜索",
+    "field": "empty_message",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "查询/列表状态原句",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F10-clear_link",
+    "module": "集合与搜索",
+    "field": "clear_link",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F10-indexing_intent",
+    "module": "集合与搜索",
+    "field": "indexing_intent",
+    "condition": "基础、已知参数值与无结果；有分页或交互时",
+    "planned_logic": "对结果、排序、链接和 canonical 各作可独立判断；记录商品可售性",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-09",
+      "R-D05-14",
+      "R-D10-01",
+      "R-D10-02",
+      "R-D02-05",
+      "R-D02-07"
+    ]
+  },
+  {
+    "field_id": "F11-product_id",
+    "module": "PDP与变体",
+    "field": "product_id",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-group_id",
+    "module": "PDP与变体",
+    "field": "group_id",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-variant_id",
+    "module": "PDP与变体",
+    "field": "variant_id",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-options",
+    "module": "PDP与变体",
+    "field": "options",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "后台变体选项",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-sku",
+    "module": "PDP与变体",
+    "field": "sku",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "Product/Offer.sku及后台对应SKU",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-gtin",
+    "module": "PDP与变体",
+    "field": "gtin",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "已声明GTIN长度/校验位及后台barcode参考",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-mpn",
+    "module": "PDP与变体",
+    "field": "mpn",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "结构化mpn原值与缺失检查",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-brand",
+    "module": "PDP与变体",
+    "field": "brand",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "结构化brand原值；未把vendor自动当品牌",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-color",
+    "module": "PDP与变体",
+    "field": "color",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "已声明结构化color及条件缺失",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-size",
+    "module": "PDP与变体",
+    "field": "size",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "已声明结构化size及条件缺失",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-voltage",
+    "module": "PDP与变体",
+    "field": "voltage",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-plug",
+    "module": "PDP与变体",
+    "field": "plug",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-dimensions",
+    "module": "PDP与变体",
+    "field": "dimensions",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-weight",
+    "module": "PDP与变体",
+    "field": "weight",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-unit",
+    "module": "PDP与变体",
+    "field": "unit",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-material",
+    "module": "PDP与变体",
+    "field": "material",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "已声明结构化material及条件缺失",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-model",
+    "module": "PDP与变体",
+    "field": "model",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-image",
+    "module": "PDP与变体",
+    "field": "image",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "结构化image及逐图片属性",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-selected_url",
+    "module": "PDP与变体",
+    "field": "selected_url",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "礼品卡四个Offer直达URL及实际面额；其他商品未完成交互绑定",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-price",
+    "module": "PDP与变体",
+    "field": "price",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "同变体Offer价格、后台情境价、十进制差额",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-compare_price",
+    "module": "PDP与变体",
+    "field": "compare_price",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "后台比较价与基础价；不冒充公开折后价",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-currency",
+    "module": "PDP与变体",
+    "field": "currency",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "结构化币种与后台市场币种",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-tax",
+    "module": "PDP与变体",
+    "field": "tax",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-inventory_status",
+    "module": "PDP与变体",
+    "field": "inventory_status",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "声明availability与后台availableForSale分别记录，尚未证明相等",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-sale_enabled",
+    "module": "PDP与变体",
+    "field": "sale_enabled",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "后台availableForSale原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-preorder",
+    "module": "PDP与变体",
+    "field": "preorder",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-warranty",
+    "module": "PDP与变体",
+    "field": "warranty",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-rating",
+    "module": "PDP与变体",
+    "field": "rating",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "结构化ratingValue与评分范围",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-count",
+    "module": "PDP与变体",
+    "field": "count",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "结构化ratingCount/reviewCount非负整数",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F11-visible_review",
+    "module": "PDP与变体",
+    "field": "visible_review",
+    "condition": "每入样 PDP 逐相关变体；可选字段依实际和平台功能",
+    "planned_logic": "渲染初态、直接带参和切换后变体一致；按不同价格、库存、商品状态及单位核对",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-04",
+      "R-D05-05",
+      "R-D05-06",
+      "R-D05-14",
+      "R-D09-05",
+      "SC-21"
+    ]
+  },
+  {
+    "field_id": "F12-legal_name",
+    "module": "政策与实体",
+    "field": "legal_name",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "Organization.legalName原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-brand",
+    "module": "政策与实体",
+    "field": "brand",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "Organization.name与商品brand分开",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-registered_address",
+    "module": "政策与实体",
+    "field": "registered_address",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "声明address原值，未查工商登记",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-contact_type",
+    "module": "政策与实体",
+    "field": "contact_type",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-email",
+    "module": "政策与实体",
+    "field": "email",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "声明email原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-phone",
+    "module": "政策与实体",
+    "field": "phone",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "声明telephone原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-registration_id",
+    "module": "政策与实体",
+    "field": "registration_id",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-tax_id",
+    "module": "政策与实体",
+    "field": "tax_id",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-region",
+    "module": "政策与实体",
+    "field": "region",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-shipping_cost",
+    "module": "政策与实体",
+    "field": "shipping_cost",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "金额及运费条件原句；尚未绑定全部适用条件",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-free_shipping_threshold",
+    "module": "政策与实体",
+    "field": "free_shipping_threshold",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-delivery_window",
+    "module": "政策与实体",
+    "field": "delivery_window",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-return_window",
+    "module": "政策与实体",
+    "field": "return_window",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "天数与退货条件原句；尚未绑定全部适用条件",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-return_method",
+    "module": "政策与实体",
+    "field": "return_method",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-return_fee",
+    "module": "政策与实体",
+    "field": "return_fee",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "returnFees原值和政策原句",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-restocking_fee",
+    "module": "政策与实体",
+    "field": "restocking_fee",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "已声明restockingFee与政策原句",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-warranty",
+    "module": "政策与实体",
+    "field": "warranty",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-exception",
+    "module": "政策与实体",
+    "field": "exception",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-effective_date",
+    "module": "政策与实体",
+    "field": "effective_date",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F12-source_clause",
+    "module": "政策与实体",
+    "field": "source_clause",
+    "condition": "各市场政策实际适用；商品例外单列",
+    "planned_logic": "逐主张记录适用对象、时间、数值单位、条件；按商城页和报价作用域对账",
+    "implementation": "完整正文与政策条件片段",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-07",
+      "R-D05-08",
+      "R-D09-03",
+      "SC-11",
+      "SC-22"
+    ]
+  },
+  {
+    "field_id": "F13-link_group",
+    "module": "Footer",
+    "field": "link_group",
+    "condition": "三站首页全量目标；其他页脚看模板一致性",
+    "planned_logic": "链接实例与独立目的地双表，外链和锚点各单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D06-01",
+      "R-D06-02"
+    ]
+  },
+  {
+    "field_id": "F13-link_text",
+    "module": "Footer",
+    "field": "link_text",
+    "condition": "三站首页全量目标；其他页脚看模板一致性",
+    "planned_logic": "链接实例与独立目的地双表，外链和锚点各单列",
+    "implementation": "原证据版页脚入口文本",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D06-01",
+      "R-D06-02"
+    ]
+  },
+  {
+    "field_id": "F13-href",
+    "module": "Footer",
+    "field": "href",
+    "condition": "三站首页全量目标；其他页脚看模板一致性",
+    "planned_logic": "链接实例与独立目的地双表，外链和锚点各单列",
+    "implementation": "原证据版43个同站页脚目标",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D06-01",
+      "R-D06-02"
+    ]
+  },
+  {
+    "field_id": "F13-target_identity",
+    "module": "Footer",
+    "field": "target_identity",
+    "condition": "三站首页全量目标；其他页脚看模板一致性",
+    "planned_logic": "链接实例与独立目的地双表，外链和锚点各单列",
+    "implementation": "原证据版逐跳请求与最终URL",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D06-01",
+      "R-D06-02"
+    ]
+  },
+  {
+    "field_id": "F13-redirects",
+    "module": "Footer",
+    "field": "redirects",
+    "condition": "三站首页全量目标；其他页脚看模板一致性",
+    "planned_logic": "链接实例与独立目的地双表，外链和锚点各单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D06-01",
+      "R-D06-02"
+    ]
+  },
+  {
+    "field_id": "F13-social_platform",
+    "module": "Footer",
+    "field": "social_platform",
+    "condition": "三站首页全量目标；其他页脚看模板一致性",
+    "planned_logic": "链接实例与独立目的地双表，外链和锚点各单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D06-01",
+      "R-D06-02"
+    ]
+  },
+  {
+    "field_id": "F13-legal_footer",
+    "module": "Footer",
+    "field": "legal_footer",
+    "condition": "三站首页全量目标；其他页脚看模板一致性",
+    "planned_logic": "链接实例与独立目的地双表，外链和锚点各单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D06-01",
+      "R-D06-02"
+    ]
+  },
+  {
+    "field_id": "F13-payment_icon",
+    "module": "Footer",
+    "field": "payment_icon",
+    "condition": "三站首页全量目标；其他页脚看模板一致性",
+    "planned_logic": "链接实例与独立目的地双表，外链和锚点各单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D06-01",
+      "R-D06-02"
+    ]
+  },
+  {
+    "field_id": "F13-copyright",
+    "module": "Footer",
+    "field": "copyright",
+    "condition": "三站首页全量目标；其他页脚看模板一致性",
+    "planned_logic": "链接实例与独立目的地双表，外链和锚点各单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D06-01",
+      "R-D06-02"
+    ]
+  },
+  {
+    "field_id": "F14-media_kind",
+    "module": "媒体",
+    "field": "media_kind",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-raw_src",
+    "module": "媒体",
+    "field": "raw_src",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "逐图片src",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-raw_srcset",
+    "module": "媒体",
+    "field": "raw_srcset",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "逐图片srcset",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-picture_source",
+    "module": "媒体",
+    "field": "picture_source",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-lazy_flag",
+    "module": "媒体",
+    "field": "lazy_flag",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "loading与原生lazy数量",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-js_placeholder",
+    "module": "媒体",
+    "field": "js_placeholder",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "非空src/srcset及延迟源检查；未判断图片像素",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-alt",
+    "module": "媒体",
+    "field": "alt",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "逐图片alt，缺省和空值分开",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-width",
+    "module": "媒体",
+    "field": "width",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "逐图片width原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-height",
+    "module": "媒体",
+    "field": "height",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "逐图片height原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-selected_resource",
+    "module": "媒体",
+    "field": "selected_resource",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-resource_status",
+    "module": "媒体",
+    "field": "resource_status",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-content_type",
+    "module": "媒体",
+    "field": "content_type",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-decode_ok",
+    "module": "媒体",
+    "field": "decode_ok",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-poster",
+    "module": "媒体",
+    "field": "poster",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-thumbnail",
+    "module": "媒体",
+    "field": "thumbnail",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F14-transcript",
+    "module": "媒体",
+    "field": "transcript",
+    "condition": "按内容图、装饰、视频及响应尺寸判定",
+    "planned_logic": "URL 直出、选图、请求成功、解码、懒加载时点独立；CSS 图与 data-* 单列",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D07-01",
+      "R-D07-02",
+      "R-D07-03",
+      "R-D07-04",
+      "R-D09-09"
+    ]
+  },
+  {
+    "field_id": "F15-og_title",
+    "module": "分享",
+    "field": "og_title",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "og:title",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-og_type",
+    "module": "分享",
+    "field": "og_type",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "og:type",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-og_image",
+    "module": "分享",
+    "field": "og_image",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "og:image",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-og_url",
+    "module": "分享",
+    "field": "og_url",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "og:url",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-og_description",
+    "module": "分享",
+    "field": "og_description",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "og:description",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-og_locale",
+    "module": "分享",
+    "field": "og_locale",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "og:locale",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-og_site_name",
+    "module": "分享",
+    "field": "og_site_name",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "og:site_name",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-og_product_price",
+    "module": "分享",
+    "field": "og_product_price",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "product:price:amount",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-og_currency",
+    "module": "分享",
+    "field": "og_currency",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "product:price:currency",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-twitter_card",
+    "module": "分享",
+    "field": "twitter_card",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "twitter:card",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-twitter_title",
+    "module": "分享",
+    "field": "twitter_title",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "twitter:title",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-twitter_description",
+    "module": "分享",
+    "field": "twitter_description",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "twitter:description",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F15-twitter_image",
+    "module": "分享",
+    "field": "twitter_image",
+    "condition": "启用 OG、声明 X 字段或做分享观察时",
+    "planned_logic": "区分基础 OGP 属性与扩展；X 难证资格留人工复核，不以缺字段扣分",
+    "implementation": "twitter:image",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D08-01",
+      "R-D08-02",
+      "R-D08-03"
+    ]
+  },
+  {
+    "field_id": "F16-article_title",
+    "module": "博客与内容",
+    "field": "article_title",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "H1/文档标题与后台SEO标题",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F16-href",
+    "module": "博客与内容",
+    "field": "href",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F16-headline",
+    "module": "博客与内容",
+    "field": "headline",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "结构化headline与已发布后台标题",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F16-author",
+    "module": "博客与内容",
+    "field": "author",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "结构化author原值与条件缺失，身份未验证",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F16-publisher",
+    "module": "博客与内容",
+    "field": "publisher",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "结构化publisher原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F16-published",
+    "module": "博客与内容",
+    "field": "published",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "datePublished原值及后台publishedAt",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F16-modified",
+    "module": "博客与内容",
+    "field": "modified",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "dateModified原值及后台updatedAt",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F16-article_body",
+    "module": "博客与内容",
+    "field": "article_body",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "完整正文值，尚未与全文后台逐句对账",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F16-image",
+    "module": "博客与内容",
+    "field": "image",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "结构化image与DOM图片",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F16-related_products",
+    "module": "博客与内容",
+    "field": "related_products",
+    "condition": "列表逐卡片、文章正文与模板启用字段",
+    "planned_logic": "核对展示与结构化实体，分清媒体/导购类型和平台推荐",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-12",
+      "R-D09-06",
+      "SC-17"
+    ]
+  },
+  {
+    "field_id": "F17-campaign_id",
+    "module": "活动",
+    "field": "campaign_id",
+    "condition": "持续、将结束、已结束或地域限制活动",
+    "planned_logic": "按时间/市场/目录/优惠核对，记录结束后 HTTP 和索引策略",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-10",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F17-offer_text",
+    "module": "活动",
+    "field": "offer_text",
+    "condition": "持续、将结束、已结束或地域限制活动",
+    "planned_logic": "按时间/市场/目录/优惠核对，记录结束后 HTTP 和索引策略",
+    "implementation": "正文促销条件片段",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-10",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F17-start",
+    "module": "活动",
+    "field": "start",
+    "condition": "持续、将结束、已结束或地域限制活动",
+    "planned_logic": "按时间/市场/目录/优惠核对，记录结束后 HTTP 和索引策略",
+    "implementation": "已声明validFrom / startDate原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-10",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F17-end",
+    "module": "活动",
+    "field": "end",
+    "condition": "持续、将结束、已结束或地域限制活动",
+    "planned_logic": "按时间/市场/目录/优惠核对，记录结束后 HTTP 和索引策略",
+    "implementation": "已声明validThrough / endDate原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D05-10",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F17-rules_url",
+    "module": "活动",
+    "field": "rules_url",
+    "condition": "持续、将结束、已结束或地域限制活动",
+    "planned_logic": "按时间/市场/目录/优惠核对，记录结束后 HTTP 和索引策略",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-10",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F17-cta",
+    "module": "活动",
+    "field": "cta",
+    "condition": "持续、将结束、已结束或地域限制活动",
+    "planned_logic": "按时间/市场/目录/优惠核对，记录结束后 HTTP 和索引策略",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-10",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F17-sku_scope",
+    "module": "活动",
+    "field": "sku_scope",
+    "condition": "持续、将结束、已结束或地域限制活动",
+    "planned_logic": "按时间/市场/目录/优惠核对，记录结束后 HTTP 和索引策略",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-10",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F17-availability",
+    "module": "活动",
+    "field": "availability",
+    "condition": "持续、将结束、已结束或地域限制活动",
+    "planned_logic": "按时间/市场/目录/优惠核对，记录结束后 HTTP 和索引策略",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-10",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F17-expired_behavior",
+    "module": "活动",
+    "field": "expired_behavior",
+    "condition": "持续、将结束、已结束或地域限制活动",
+    "planned_logic": "按时间/市场/目录/优惠核对，记录结束后 HTTP 和索引策略",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D05-10",
+      "R-D05-11"
+    ]
+  },
+  {
+    "field_id": "F18-syntax",
+    "module": "结构化标记",
+    "field": "syntax",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "JSON-LD块数与解析错误",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-context",
+    "module": "结构化标记",
+    "field": "context",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-node_id",
+    "module": "结构化标记",
+    "field": "node_id",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "已声明@id原值，内部GID脱敏",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-type",
+    "module": "结构化标记",
+    "field": "type",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "实体类型与数量",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-property",
+    "module": "结构化标记",
+    "field": "property",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "逐标量值、对应实体与缺失项",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-expected_range",
+    "module": "结构化标记",
+    "field": "expected_range",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-inherited_from",
+    "module": "结构化标记",
+    "field": "inherited_from",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-enum_uri",
+    "module": "结构化标记",
+    "field": "enum_uri",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "已确认CustomerReturnFees无效；未把其他所有枚举都宣称验证完成",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-main_entity",
+    "module": "结构化标记",
+    "field": "main_entity",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "已声明mainEntity相关字段",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-part_of",
+    "module": "结构化标记",
+    "field": "part_of",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "已声明isPartOf相关字段",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-product_offer",
+    "module": "结构化标记",
+    "field": "product_offer",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "Offer按SKU/明确变体URL绑定后台",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-return_scope",
+    "module": "结构化标记",
+    "field": "return_scope",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "退货声明原值及具体政策文字，未完成所有责任分支",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-platform_feature",
+    "module": "结构化标记",
+    "field": "platform_feature",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-validation_report",
+    "module": "结构化标记",
+    "field": "validation_report",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "原证据版官方校验回执，目标稿仍未成功外部验证",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F18-function_result",
+    "module": "结构化标记",
+    "field": "function_result",
+    "condition": "全部存在标记；平台按具体功能与地区激活",
+    "planned_logic": "提取所有块，校验正式 URI、类型和值域、同一作用域冲突、真实功能、平台资格",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D09-01",
+      "R-D09-02",
+      "R-D09-03",
+      "R-D09-04",
+      "R-D09-05",
+      "R-D09-06",
+      "R-D09-07",
+      "R-D09-08",
+      "R-D09-09",
+      "R-D09-10",
+      "SC-18"
+    ]
+  },
+  {
+    "field_id": "F19-bot_token",
+    "module": "搜索与AI",
+    "field": "bot_token",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-robots_scope",
+    "module": "搜索与AI",
+    "field": "robots_scope",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "robots原始指令及robots meta；未完整执行每个bot匹配器",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-bot_access",
+    "module": "搜索与AI",
+    "field": "bot_access",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-preview_controls",
+    "module": "搜索与AI",
+    "field": "preview_controls",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "robots / googlebot原值",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-training_policy",
+    "module": "搜索与AI",
+    "field": "training_policy",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-search_policy",
+    "module": "搜索与AI",
+    "field": "search_policy",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-raw_coverage",
+    "module": "搜索与AI",
+    "field": "raw_coverage",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "源码与DOM字符数及字段差异，不作索引资格结论",
+    "execution_scope": "有限取值/检查，按具体定义阅读",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-feed_market",
+    "module": "搜索与AI",
+    "field": "feed_market",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-feed_id",
+    "module": "搜索与AI",
+    "field": "feed_id",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-feed_price",
+    "module": "搜索与AI",
+    "field": "feed_price",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-feed_stock",
+    "module": "搜索与AI",
+    "field": "feed_stock",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  },
+  {
+    "field_id": "F19-feed_landing",
+    "module": "搜索与AI",
+    "field": "feed_landing",
+    "condition": "按市场、机器人角色、启用商品渠道",
+    "planned_logic": "验证抓取、训练、预览和富展示独立，不宣称纳入；Feed 对照同市场 Shopify、页面及 Schema",
+    "implementation": "当前版本未实现该项的完整取值与检查。",
+    "execution_scope": "未完成",
+    "rule_sources": [
+      "R-D11-01",
+      "R-D11-02",
+      "R-D11-03",
+      "R-D11-04",
+      "R-D11-05"
+    ]
+  }
+]
