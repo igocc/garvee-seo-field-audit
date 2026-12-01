@@ -1,16 +1,19 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>名词与阅读说明 · GARVEE 三站审计</title><link rel="stylesheet" href="report.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>名词与阅读说明 · GARVEE 三站审计</title><link rel="stylesheet" href="report.css?v=20261201-html"></head>
 <body><a class="skip" href="#main">跳到正文</a><header><nav aria-label="报告导航"><a href="./">GARVEE · 三站页面审计</a><a href="sample-ledger.csv">样本台账 CSV</a><a href="../three-market-audit-20261127/values/">历史报告</a></nav></header>
 <main id="main"><p class="eyebrow">如何阅读本轮结果</p><h1>名词、证据与判定边界</h1><p class="lede">两列分别回答“服务器返回了什么”和“浏览器运行脚本后有什么”。字段存在、内容正确和搜索平台是否采用，是三个不同的问题。</p>
 <div class="legend-grid">
 <section><h2>查看源代码</h2><p>来自本轮归档的原始文档响应。普通HTML、隐藏标记与脚本内声明分别保留；源码里存在文字，不等于用户在屏幕上能看到。源码可见性写“未测量”，不写成不可见。</p></section>
 <section><h2>JS 渲染后</h2><p>来自启用JavaScript后的DOM与布局记录。可区分CSS隐藏、折叠内容、视口外和已布局元素，但快照不能独立证明没有遮挡或跨域iframe内容完整。美国新增商品页的JS侧采用问答展开后的状态，之前观察仍保留。</p></section>
 <section><h2>后台参考</h2><p>先核验独立店铺、市场和商品身份，再按SKU或明确变体匹配。参考值放在字段说明里，不是第三个页面观察层。相同价格或标题不能用于反推实体；供应商字段也不自动等于品牌。</p></section>
-<section><h2>Head / Body / Footer</h2><p>Head为文档声明区域。可见页头和导航归Body，全站Footer单独组织。页面板块以实际容器与DOM顺序为依据；结构化数据按所属商品、报价、规格、运退、评论等业务含义归组，声明位置另留证据。</p></section>
+<section><h2>Head / Body / Footer</h2><p>Head为文档声明区域。可见页头和导航归Body，全站Footer单独比较。页面板块以实际容器与DOM顺序为依据；结构化数据在独立栏目中按商品、报价、规格、运退、评论等业务含义归组，并注明脚本在原页面的实际位置。源码与JS各出现一份声明属于跨层观察，重复只在同一文档内单独检查。</p></section>
 </div>
+<h2>建议的检查顺序</h2><ol><li>先看页面结论与问题清单，再进入对应板块。</li><li>在 Body / Footer 对比中看源码与 JS 的正文、链接和真实 HTML，确认内容是否直出。</li><li>按“核心／重要／辅助或条件项”筛选 Head 标签与结构化数据，结合适用条件判断。</li><li>用建议确定修改范围，以同一 URL、同一板块的两层代码与业务参考复查。</li></ol>
+<h2>直出结论如何理解</h2><p>“已观察文字／链接均直出”仅表示本次 JS 快照的可比较正文与链接在对应源码板块中已找到，不代表所有未展开状态均已检查。“部分内容直出”会列出未找到的链接或文字；变化也可能来自运行时更新。“板块对应关系待确认”不能当作源码缺失。默认折叠的真实 HTML 与仅存在于脚本 JSON 的菜单数据不同，后者不算正文或导航链接已直出。隐藏框架传输容器里的 HTML 也不能等同于目标正文位置已直出。</p><p>重要分类入口、主内容和政策链接通常建议直出；菜单展开、动画、个性化推荐、弹窗反馈不要求全部直出。直出是 HTML 输出观察，不能据此区分 SSR、SSG 或缓存预渲染。</p>
+<h2>重要性与检查结果分开</h2><p>“核心／重要／辅助或条件项”是本报告的工程优先级，不是排名权重，也不是一份通用必填表。Google 必需／推荐属性仅在对应搜索功能和条件适用时成立；HTML、协议、Schema.org 词表与项目建议分别引用依据。</p>
 <h2>状态不是一个“通过率”</h2>
 <div class="table-wrap" role="region" aria-label="状态解释" tabindex="0"><table><caption>读状态时同时看适用条件和核验依据</caption><thead><tr><th scope="col">状态</th><th scope="col">含义</th></tr></thead><tbody>
-<tr><th scope="row">已声明 / 已观察</th><td>有具体值或内容记录；不代表业务正确、平台合格或已索引。</td></tr><tr><th scope="row">需修正</th><td>已触发明确格式或协议问题，例如启用OG后缺少基础字段。不能据此量化排名损失。</td></tr><tr><th scope="row">需核验</th><td>词表、数值、身份或范围出现疑点。先看实体归属、采集时间和依据，再确定修正值。</td></tr><tr><th scope="row">未声明 / 未观察</th><td>在当前证据里没有该字段。必需、条件和建议项分开；可选项不统一记错。</td></tr><tr><th scope="row">适用性待确认</th><td>尚不能确定对应业务、媒体、功能或平台场景是否适用；不以字段缺失反推不适用。</td></tr><tr><th scope="row">证据不足 / 未测量</th><td>缺少执行或独立证据，不能当作页面字段不存在。</td></tr><tr><th scope="row">不适用 / 本轮范围外</th><td>已有明确条件排除，或用户限定不做此类验证。例如一般切换、搜索、排序功能测试不在本轮范围。</td></tr>
+<tr><th scope="row">已输出 / 已观察 · 尚未全面核验</th><td>有具体值或内容记录；不代表业务正确、平台合格或已索引。</td></tr><tr><th scope="row">需修正</th><td>已触发明确格式或协议问题，例如启用OG后缺少基础字段。不能据此量化排名损失。</td></tr><tr><th scope="row">需核验</th><td>词表、数值、身份或范围出现疑点。先看实体归属、采集时间和依据，再确定修正值。</td></tr><tr><th scope="row">未声明 / 未观察</th><td>在当前证据里没有该字段。必需、条件和建议项分开；可选项不统一记错。</td></tr><tr><th scope="row">适用性待确认</th><td>尚不能确定对应业务、媒体、功能或平台场景是否适用；不以字段缺失反推不适用。</td></tr><tr><th scope="row">证据不足 / 未测量</th><td>缺少执行或独立证据，不能当作页面字段不存在。</td></tr><tr><th scope="row">不适用 / 本轮范围外</th><td>已有明确条件排除，或用户限定不做此类验证。例如一般切换、搜索、排序功能测试不在本轮范围。</td></tr>
 </tbody></table></div>
 <h2>容易混淆的字段</h2><div class="read-width">
 <p><strong>canonical</strong> 是页面声明的规范地址；实际请求地址、声明地址和经确认的业务规范化政策分开记录。不会为获得一致性而任意删除查询参数。<strong>hreflang</strong> 需要等价内容和正确目标，不能仅替换域名编造其他市场地址。</p>
@@ -18,9 +21,9 @@
 <p><strong>JSON-LD / Schema.org</strong> 是机器可读的实体与关系声明。<code>Product</code>是商品，<code>Offer</code>是报价，<code>ProductGroup</code>是变体组，<code>PropertyValue</code>是规格，<code>QuantitativeValue</code>是带单位或范围的计量值。它们按真实父子与引用关系归组，不能把推荐商品的报价当作主商品价格。</p>
 <p><strong>数值相等</strong> 仅表示同一绑定对象在两个时点的数值比较一致。划线价、会员价、促销条件价、单位价、运费和结账价不能混用。<code>0</code>、<code>false</code>、显式<code>null</code>、空字符串、空数组、空对象与缺少属性分别保留。</p>
 <p><strong>库存与缺货</strong> 需同时判断商品状态、变体范围、是否追踪库存、数量、超卖政策和可售状态。仅<code>availableForSale=false</code>不够。隐藏响应式购买控件不是当前可购买的证明；整件缺货、部分变体缺货、下架和不可访问分开。</p>
-<p><strong>评论与问答</strong> 的标题、计数、正文、作者身份和真实性是不同检查。美国新增页的源码只含Q&A占位标题，展开后取得两组回答；英国指定起吊夹的五组FAQ在源码正文中已有。不能将一个市场的答案套到另一个市场。</p>
+<p><strong>评论与问答</strong> 的标题、计数、正文、作者身份和真实性是不同检查。只有标题或计数不能当作正文已直出；完整问答与首批评论可以分别提出建议，后续分页内容不要求一次全部输出。各市场按自己页面的证据核验。</p>
 <p><strong>Google功能与AI展示</strong> 以具体消费场景的现行条件为准。Schema.org开放词表不等于Google展示清单。FAQ富结果已移除，FAQ内容仍可有语义价值；Google AI没有额外必需的专用Schema，缺少<code>llms.txt</code>不作为AI资格失败。未验证真实收录、AI引用、Merchant Center和Search Console状态。</p>
 </div>
-<h2>覆盖与完整值</h2><p class="read-width">报告保留失败入口、别名、技术探针与补充状态，因此证据条目数不等于有效唯一业务URL数。英国最后指定页与此前替代样本分开保留；同URL新增观察不重复计数。报告中的预览会标明“预览”，可展开或分批查看全部记录，也可下载本页完整JSON；压缩和结构共享不截断记录。原始HTML、逐节点布局细节及后台原始对象保留在私有存档。</p>
+<h2>覆盖与完整值</h2><p class="read-width">报告保留失败入口、别名、技术探针与补充状态，因此证据条目数不等于有效唯一业务URL数。各市场及同SKU商品独立核验；同URL新增观察不重复计数。报告中的预览会标明“预览”，可展开或分批查看全部记录，也可下载本页完整JSON；压缩和结构共享不截断记录。公开代码直接切自归档 HTML 或当时的 DOM，并对内部标识脱敏；代码作为文字展示，不执行。原始凭证、逐节点布局细节及后台原始对象保留在私有存档。</p>
 <p><a href="catalog.json.gz" download>下载本轮字段目录与官方来源（压缩JSON）</a> · <a href="sample-ledger.csv">下载样本台账</a> · <a href="./">返回报告</a></p>
 </main><footer>格式示例不是GARVEE实际承诺。真实价格、政策、身份与单位须有对应证据。</footer></body></html>
