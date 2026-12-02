@@ -40,7 +40,7 @@ function table(ids,label,extra){
 }
 function details(label,child,open=false){const d=node('details');d.open=open;d.append(node('summary',label),child);return d;}
 function showEntry(term,focus){
-  const a=el('entry');a.replaceChildren();current=term;const t=data.terms[term];
+  const a=el('entry');a.replaceChildren();current=term;const t=Object.hasOwn(data.terms,term)?data.terms[term]:null;
   if(!t){a.append(node('h2','核心词未收录'),node('p','请从左侧搜索结果选择历史词形。'));return;}
   const [sources,kind,why,specific,taxa,status,basis,inferred]=t;
   const trail=node('div','适用类型 · '+kind);trail.className='trail';a.append(trail,node('h2',term));const subtitle=node('p',sources.map(s=>names[s]).join(' / ')+'　·　'+status);subtitle.className='subtle';a.append(subtitle);
@@ -48,10 +48,10 @@ function showEntry(term,focus){
   if(status!=='商品'){a.append(node('p','此词保留在历史索引。确认实际出售的实体、页面用途及目标渠道资格后，再选择规则。'),anchor('Google 商品数据规范',data.sources.feed));if(focus)a.focus();return;}
   const type=kind.split('（')[0];a.append(anchor('Schema.org · '+type,'https://schema.org/'+type));
   if(taxa.length){const tc=node('div');for(const [id,path] of taxa)tc.append(node('p',id+' · '+path));tc.append(anchor('Google 分类表',data.sources.taxonomyList));a.append(details('Google 分类候选 · '+basis,tc));}
-  const ids=[...new Set([...data.base,...specific])];const actions=node('div');actions.className='actions';const dl=node('button','下载本词空白填报表');dl.type='button';dl.className='button';dl.addEventListener('click',()=>csvDownload(term,ids));const jump=anchor('查看本词 JSON-LD','#code-sample');jump.addEventListener('click',e=>{e.preventDefault();el('code-sample').open=true;el('code-sample').scrollIntoView();});actions.append(dl,jump);a.append(actions);
+  const ids=[...new Set([...data.base,...specific])];const actions=node('div');actions.className='actions';const dl=node('button','下载本词空白填报表');dl.type='button';dl.className='button';dl.addEventListener('click',()=>csvDownload(term,ids));const jump=anchor('查看本词 JSON-LD','#code-sample');jump.addEventListener('click',e=>{e.preventDefault();el('code-sample').open=true;el('code-sample').scrollIntoView();});actions.append(dl,jump,anchor('按类目查资质与证明','qualifications.html'));a.append(actions);
   if(specific.length)a.append(details(`该产品可选字段 · ${specific.length} 项`,table(specific,'按核心词和配置选择的字段',inferred),true));
   else a.append(node('p','该词目前仅能从通用商品和资料字段确定填报范围，专用规格需结合实际型号资料补充。'));
-  for(const title of ['商品与报价','按配置填写','资料与资质','外观与规格']){
+  for(const title of ['商品与报价','按配置填写','外观与规格']){
     const subset=data.base.filter(k=>data.rules[k].group===title);if(subset.length)a.append(details(`${title} · ${subset.length} 项`,table(subset,title,[])));
   }
   const pre=node('pre');pre.append(node('code',JSON.stringify(GuideSamples.create(term,t,data.rules),null,2)));const sample=node('div');sample.append(node('p','示意商品、URL、报价及参数均为虚构。带条件的专用类型仅用于符合上述定义的配置。'),pre,anchor('查看其他品类及文档关联示例','examples.html'));

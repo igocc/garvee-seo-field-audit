@@ -1,0 +1,858 @@
+{
+  "market": "US",
+  "pageType": "Product detail page",
+  "categories": {
+    "暖通与家电": [
+      {
+        "id": "hvac-doe",
+        "类目": "暖通与家电",
+        "证明或资料": "DOE 能效合规认证记录",
+        "规则性质": "法规适用时",
+        "触发条件": "落入美国 DOE 规管产品定义与适用标准的设备，例如受规移动空调；由负责申报的制造商或进口商确认。",
+        "应填内容": "制度、产品组、基本型号、单机型号对应关系、申报主体、符合性记录或数据库链接。ASHRAE 制冷量与 DOE/SACC 测量口径分别留档。",
+        "示例值（虚构）": "DOE CCMS｜基本型号 DEMO-PAC-A",
+        "形态": "D",
+        "官方依据": "DOE CCMS",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "DOE 移动空调",
+            "url": "https://www.energy.gov/cmei/buildings/portable-air-conditioners"
+          },
+          {
+            "label": "10 CFR Part 429 家电设备合规认证",
+            "url": "https://www.govinfo.gov/link/cfr/10/429"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      },
+      {
+        "id": "hvac-ahri",
+        "类目": "暖通与家电",
+        "证明或资料": "AHRI 性能认证目录记录",
+        "规则性质": "自愿认证／声明触发",
+        "触发条件": "公开主张 AHRI 认证或提供其参考号时；分体机按实际室内机、室外机和其他列明部件组合填写。",
+        "应填内容": "AHRI 参考号、认证项目、室内机／室外机型号、额定组合、目录链接、有效状态。",
+        "示例值（虚构）": "AHRI 参考号 DEMO-01｜室内机 I-A＋室外机 O-A",
+        "形态": "C",
+        "官方依据": "AHRI",
+        "GMC 专项": "",
+        "Schema 路径": "Product.hasCertification → Certification",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "AHRI 认证设备目录",
+            "url": "https://www.ahridirectory.org/"
+          },
+          {
+            "label": "Schema.org Certification",
+            "url": "https://schema.org/Certification"
+          }
+        ]
+      },
+      {
+        "id": "hvac-star",
+        "类目": "暖通与家电",
+        "证明或资料": "ENERGY STAR",
+        "规则性质": "自愿认证／声明触发",
+        "触发条件": "该设备类型属于 ENERGY STAR 项目且对应在售型号正式获证时，例如符合项目范围的除湿机或部分空调。",
+        "应填内容": "项目名称、EPA、ENERGY STAR Unique ID、目录型号、销售地区、名录链接。是否为 Most Efficient 按真实认定填写。",
+        "示例值（虚构）": "ENERGY STAR｜Unique ID 以名录为准",
+        "形态": "C",
+        "官方依据": "STAR ENERGY",
+        "GMC 专项": "energy",
+        "Schema 路径": "Product.hasCertification → Certification",
+        "channelNote": "美国 GMC 可按 ENERGY STAR 专项提交 EPA、项目名称、Unique ID。",
+        "sources": [
+          {
+            "label": "ENERGY STAR 产品目录",
+            "url": "https://www.energystar.gov/productfinder/"
+          },
+          {
+            "label": "Google 美国及加拿大 ENERGY STAR 提交规则",
+            "url": "https://support.google.com/merchants/answer/16568172?hl=en"
+          },
+          {
+            "label": "Schema.org Certification",
+            "url": "https://schema.org/Certification"
+          }
+        ]
+      },
+      {
+        "id": "hvac-nrtl",
+        "类目": "暖通与家电",
+        "证明或资料": "整机电气或燃气安全列名",
+        "规则性质": "应用环境／声明触发",
+        "触发条件": "实际使用场合、当地规范、采购或销售渠道要求列名，或商家声称获列名时；适用于相应空调、取暖器、风扇、热水设备等。",
+        "应填内容": "认证机构、目录号、标准版本、整机或部件、型号、额定电气／燃气配置、目录链接。",
+        "示例值（虚构）": "Example Lab｜LIST-DEMO-01｜整机型号 HVAC-A",
+        "形态": "C",
+        "官方依据": "OSHA ETL ETCERT",
+        "GMC 专项": "",
+        "Schema 路径": "Product.hasCertification → Certification",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "OSHA NRTL 常见问题",
+            "url": "https://www.osha.gov/nationally-recognized-testing-laboratory-program/frequently-asked-questions"
+          },
+          {
+            "label": "Intertek ETL 产品目录",
+            "url": "https://www.intertek.com/directories/etl-listed-mark/"
+          },
+          {
+            "label": "UL Product iQ 列名查询",
+            "url": "https://productiq.ulprospector.com/"
+          },
+          {
+            "label": "Schema.org Certification",
+            "url": "https://schema.org/Certification"
+          }
+        ]
+      }
+    ],
+    "商用餐饮与水槽": [
+      {
+        "id": "food-contact",
+        "类目": "商用餐饮与水槽",
+        "证明或资料": "食品接触材料依据",
+        "规则性质": "用途与材料触发",
+        "触发条件": "有食品接触部件的冰淇淋机、餐炉、食物容器、水槽等，按部件、接触食品类型、温度和接触时间判断适用依据。",
+        "应填内容": "部件名、材料或配方识别、接触条件、供应商及适用法规或有效通知依据、公开声明或文件位置。",
+        "示例值（虚构）": "料斗内壁｜DEMO-ALLOY-A｜声明 DOC-DEMO-01",
+        "形态": "D",
+        "官方依据": "FCS",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "FDA 食品接触物质",
+            "url": "https://www.fda.gov/food/food-ingredients-packaging/packaging-food-contact-substances-fcs"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      },
+      {
+        "id": "food-nsf",
+        "类目": "商用餐饮与水槽",
+        "证明或资料": "整机或部件卫生认证／列名",
+        "规则性质": "应用环境／声明触发",
+        "触发条件": "适用当地、采购或渠道要求，或页面主张 NSF 等认证时。商用水槽、龙头、冰淇淋机按目录分别确认覆盖对象。",
+        "应填内容": "机构、标准、列名编号或目录条目、被认证对象及型号、附件范围、有效状态与目录链接。",
+        "示例值（虚构）": "LIST-DEMO-A｜仅槽体型号 SINK-A",
+        "形态": "C",
+        "官方依据": "NSFF NSFW",
+        "GMC 专项": "",
+        "Schema 路径": "Product.hasCertification → Certification",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "NSF 食品设备认证目录",
+            "url": "https://info.nsf.org/Certified/Food/"
+          },
+          {
+            "label": "NSF 饮水处理设备目录",
+            "url": "https://info.nsf.org/Certified/DWTU/"
+          },
+          {
+            "label": "Schema.org Certification",
+            "url": "https://schema.org/Certification"
+          }
+        ]
+      }
+    ],
+    "净水与涉水设备": [
+      {
+        "id": "water-treatment",
+        "类目": "净水与涉水设备",
+        "证明或资料": "饮水处理系统认证",
+        "规则性质": "制度适用或作认证声明时",
+        "触发条件": "滤水器、RO 系统等确有饮水处理认证时，按获证整机及滤芯组合和声明范围填写。蒸馏机的工艺名称本身不能推出认证或削减率。",
+        "应填内容": "发证机构、标准及版本、主机型号、滤芯型号、获证污染物／适用范围、证书编号及目录链接。",
+        "示例值（虚构）": "Example certifier｜DEMO-WATER-A＋FILTER-A",
+        "形态": "C",
+        "官方依据": "NSFW",
+        "GMC 专项": "",
+        "Schema 路径": "Product.hasCertification → Certification",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "NSF 饮水处理设备目录",
+            "url": "https://info.nsf.org/Certified/DWTU/"
+          },
+          {
+            "label": "Schema.org Certification",
+            "url": "https://schema.org/Certification"
+          }
+        ]
+      },
+      {
+        "id": "water-claim",
+        "类目": "净水与涉水设备",
+        "证明或资料": "污染物削减性能报告",
+        "规则性质": "性能声明触发",
+        "触发条件": "对外发布某项污染物削减率、处理容量、流量等指标或承诺时。",
+        "应填内容": "报告编号、实验室、整机与滤芯配置、具体污染物、进水条件、流量、处理容量、结果、方法与报告链接。",
+        "示例值（虚构）": "REPORT-WATER-DEMO｜污染物 A｜规定压力下测试",
+        "形态": "R",
+        "官方依据": "NSFW REPORT",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → Report",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "NSF 饮水处理设备目录",
+            "url": "https://info.nsf.org/Certified/DWTU/"
+          },
+          {
+            "label": "Schema.org Report",
+            "url": "https://schema.org/Report"
+          }
+        ]
+      }
+    ],
+    "儿童玩具与儿童用品": [
+      {
+        "id": "toy-cpc",
+        "类目": "儿童玩具与儿童用品",
+        "证明或资料": "Children’s Product Certificate（CPC）",
+        "规则性质": "法规适用时",
+        "触发条件": "面向 12 岁及以下儿童且受至少一项 CPSC 儿童产品安全规则约束。儿童电动骑乘玩具适用玩具规则时列明相应条款；儿童家具和儿童地毯按自身适用规则判断。",
+        "应填内容": "产品识别、适用规则、美国制造商或进口商、测试记录联系人、生产时间地点、测试时间地点、CPSC 认可第三方实验室。",
+        "示例值（虚构）": "CPC-DEMO-01｜款型 RIDE-A｜出具方 Example Importer",
+        "形态": "D",
+        "官方依据": "CPC CPCFIELDS TOY",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "CPSC 儿童产品证书",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "16 CFR Part 1110 合规证书",
+            "url": "https://www.govinfo.gov/link/cfr/16/1110"
+          },
+          {
+            "label": "CPSC 玩具安全与 ASTM F963",
+            "url": "https://www.govinfo.gov/link/cfr/16/1250"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      },
+      {
+        "id": "toy-report",
+        "类目": "儿童玩具与儿童用品",
+        "证明或资料": "第三方检测报告",
+        "规则性质": "法规适用时",
+        "触发条件": "受测试和认证要求约束的儿童产品，按年龄、材料、结构及所适用规则确认检测项目。",
+        "应填内容": "报告号、认可实验室、样品型号、批次、地点日期、适用规则和条款、结果、公开链接或内部位置。",
+        "示例值（虚构）": "REPORT-TOY-DEMO｜样品 RIDE-A｜方法见报告",
+        "形态": "R",
+        "官方依据": "CPC TESTS TOY",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → Report",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "CPSC 儿童产品证书",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "16 CFR Part 1107 儿童产品测试",
+            "url": "https://www.govinfo.gov/link/cfr/16/1107"
+          },
+          {
+            "label": "CPSC 玩具安全与 ASTM F963",
+            "url": "https://www.govinfo.gov/link/cfr/16/1250"
+          },
+          {
+            "label": "Schema.org Report",
+            "url": "https://schema.org/Report"
+          }
+        ]
+      },
+      {
+        "id": "toy-label",
+        "类目": "儿童玩具与儿童用品",
+        "证明或资料": "追踪标签及适龄／安全告知",
+        "规则性质": "法规或安全告知适用时",
+        "触发条件": "适用儿童产品的追踪标签规则时，根据规则和实际标签记录；小零件、充电或骑乘警示按各自触发条件填写。",
+        "应填内容": "制造或自有品牌主体、生产地点与日期、批次识别、标签位置，以及适用年龄／警示的发布位置。",
+        "示例值（虚构）": "LOT-DEMO-A｜包装与机身标签示意",
+        "形态": "D",
+        "官方依据": "TRACK TOY",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "CPSC 儿童产品追踪标签",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "CPSC 玩具安全与 ASTM F963",
+            "url": "https://www.govinfo.gov/link/cfr/16/1250"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      }
+    ],
+    "无线与遥控设备": [
+      {
+        "id": "rf-fcc",
+        "类目": "无线与遥控设备",
+        "证明或资料": "FCC 设备授权记录或 SDoC",
+        "规则性质": "法规适用时",
+        "触发条件": "设备含蓝牙、Wi‑Fi 或无线家长遥控等射频功能时按 FCC 设备类别判断适用路径；模块授权范围和最终产品义务需分别确认。",
+        "应填内容": "授权路径、FCC ID（适用时）、授权主体、模块及整机型号、授权时间和官方链接；若是 SDoC 则填责任方、文件及覆盖范围。",
+        "示例值（虚构）": "DEMO-FCC-ID｜遥控模块 REMOTE-A",
+        "形态": "D",
+        "官方依据": "FCC",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "FCC 设备授权程序",
+            "url": "https://www.govinfo.gov/link/cfr/47/2"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      }
+    ],
+    "锂电与电动出行": [
+      {
+        "id": "battery-un",
+        "类目": "锂电与电动出行",
+        "证明或资料": "UN 38.3 测试摘要与运输资料",
+        "规则性质": "运输适用时",
+        "触发条件": "适用锂电池运输规定的电助力车、骑乘玩具、电动工具、轮椅等，按实际随附或安装电池型号填。",
+        "应填内容": "电芯／电池制造商和型号、试验机构、报告或摘要识别编号及日期、化学体系、覆盖电池包、摘要链接或文件位置。",
+        "示例值（虚构）": "TS-DEMO-01｜电池包 PACK-A",
+        "形态": "D",
+        "官方依据": "BAT",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "49 CFR §173.185 锂电池运输",
+            "url": "https://www.govinfo.gov/link/cfr/49/173?sectionnum=185"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      },
+      {
+        "id": "battery-cert",
+        "类目": "锂电与电动出行",
+        "证明或资料": "电动自行车系统、电池及充电器认证",
+        "规则性质": "应用环境／声明触发",
+        "触发条件": "适用地方、渠道规则或公开提出相关认证声明时，范围按整车系统、电池包、充电器分别核对，不由电池包认证外推整车获证。",
+        "应填内容": "制度标准、发证机构、被认证对象、整车型号及配套电池／充电器、证号及目录链接。",
+        "示例值（虚构）": "LIST-DEMO-BIKE｜整车、电池包和充电器范围见附件",
+        "形态": "C",
+        "官方依据": "BICYCLE ETCERT",
+        "GMC 专项": "",
+        "Schema 路径": "Product.hasCertification → Certification",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "16 CFR Part 1512 自行车联邦规则（按车型适用）",
+            "url": "https://www.govinfo.gov/link/cfr/16/1512"
+          },
+          {
+            "label": "UL Product iQ 列名查询",
+            "url": "https://productiq.ulprospector.com/"
+          },
+          {
+            "label": "Schema.org Certification",
+            "url": "https://schema.org/Certification"
+          }
+        ]
+      }
+    ],
+    "起重、农机与承载附件": [
+      {
+        "id": "lifting-load",
+        "类目": "起重、农机与承载附件",
+        "证明或资料": "承载、制动或稳定性检测报告",
+        "规则性质": "性能声明或适用标准触发",
+        "触发条件": "原木夹、托盘叉、坡道、货架、钢丝绳葫芦等声明承载时，按产品真实安装、负载和用途取证。核对具体设备后再引用适用标准。",
+        "应填内容": "报告号、试验主体、样品型号、载荷类型、单件／成对／单绳／双绳、载荷中心、工况、结果、方法及文件。",
+        "示例值（虚构）": "REPORT-LOAD-DEMO｜成对、距叉根指定位置",
+        "形态": "R",
+        "官方依据": "REPORT HOIST",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → Report",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "Schema.org Report",
+            "url": "https://schema.org/Report"
+          },
+          {
+            "label": "29 CFR 1910.179 桥式及龙门起重机（按适用设备参考）",
+            "url": "https://www.govinfo.gov/link/cfr/29/1910?sectionnum=179"
+          }
+        ]
+      },
+      {
+        "id": "lifting-warning",
+        "类目": "起重、农机与承载附件",
+        "证明或资料": "铭牌与操作／安全告知",
+        "规则性质": "安全资料或配置触发",
+        "触发条件": "受载荷配置、安装方式或禁止用途限制时，记录制造商实际发布的手册、铭牌和警示。",
+        "应填内容": "制造商、铭牌／文档版本、适用型号、载荷工况、安装配置、警示原文、资料或告知 URL。",
+        "示例值（虚构）": "MANUAL-LIFT-DEMO｜适用 LIFT-A｜禁止用途以说明书为准",
+        "形态": "N",
+        "官方依据": "NOTICE ISO",
+        "GMC 专项": "",
+        "Schema 路径": "Product.consumerNotice",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "Schema.org consumerNotice",
+            "url": "https://schema.org/consumerNotice"
+          },
+          {
+            "label": "ISO 20607 机械使用说明书",
+            "url": "https://www.iso.org/standard/68519.html"
+          }
+        ]
+      }
+    ],
+    "配电与电气外壳": [
+      {
+        "id": "enclosure-test",
+        "类目": "配电与电气外壳",
+        "证明或资料": "IP／NEMA 外壳防护证据",
+        "规则性质": "性能声明触发",
+        "触发条件": "接线箱、控制箱、户外外壳公开声明 IP 或 NEMA 等级时，按成品安装与密封条件分别取证。",
+        "应填内容": "标准及版本、等级、报告编号、实验室、受测外壳配置、孔位／密封件／安装条件与结果。",
+        "示例值（虚构）": "REPORT-CASE-DEMO｜密封垫与封堵件配置 A",
+        "形态": "R",
+        "官方依据": "IP NEMA",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → Report",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "IEC 60529 IP 等级",
+            "url": "https://webstore.iec.ch/en/publication/2452"
+          },
+          {
+            "label": "ANSI 标准目录 NEMA 250",
+            "url": "https://webstore.ansi.org/standards/nema/nema2502020"
+          },
+          {
+            "label": "Schema.org Report",
+            "url": "https://schema.org/Report"
+          }
+        ]
+      }
+    ],
+    "家具、储物柜与建材": [
+      {
+        "id": "furniture-stability",
+        "类目": "家具、储物柜与建材",
+        "证明或资料": "衣物储藏柜防倾倒测试与符合性文件",
+        "规则性质": "法规适用时",
+        "触发条件": "商品满足 16 CFR Part 1261 的衣物储藏柜定义时。按受规产品对应的一般用途或儿童产品认证路径准备资料。",
+        "应填内容": "型号、适用法规、测试方法和工况、报告号、 GCC 或 CPC 文件、随附防倾倒装置与警示标签。报告走 Report，符合性文件走 DigitalDocument。",
+        "示例值（虚构）": "DOC-DRESSER-DEMO｜衣物柜 A｜报告 R-DEMO",
+        "形态": "D",
+        "官方依据": "DRESS GCC CPC",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "16 CFR Part 1261 衣物储藏柜",
+            "url": "https://www.govinfo.gov/link/cfr/16/1261"
+          },
+          {
+            "label": "CPSC 普通符合性证书",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "CPSC 儿童产品证书",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      },
+      {
+        "id": "furniture-wood",
+        "类目": "家具、储物柜与建材",
+        "证明或资料": "TSCA Title VI 复合木合规标签与资料",
+        "规则性质": "法规适用时",
+        "触发条件": "实际使用受规硬木胶合板、刨花板或 MDF 等时，按材料、成品和在供应链中的角色确认标签和资料义务。",
+        "应填内容": "板材类型、生产商或制造商、批次、标签位置、适用的第三方认证及供应链凭证、成品适用范围。",
+        "示例值（虚构）": "BOARD-DEMO-MDF｜批次 B-A｜附成品标签",
+        "形态": "D",
+        "官方依据": "WOOD",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "EPA 复合木 TSCA Title VI",
+            "url": "https://www.epa.gov/formaldehyde/frequent-questions-consumers-about-formaldehyde-standards-composite-wood-products-act"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      },
+      {
+        "id": "furniture-green",
+        "类目": "家具、储物柜与建材",
+        "证明或资料": "FSC、GREENGUARD 或 C2C 证书",
+        "规则性质": "自愿认证／声明触发",
+        "触发条件": "木质家具、地板等公开宣称相关认证且证书覆盖准确对象时。材料与包装侧资质分别填写。",
+        "应填内容": "制度、机构、证号、等级或声明类型、持证人、产品／材料／包装范围及查询链接。",
+        "示例值（虚构）": "DEMO-FSC-A｜声明范围为包装纸材",
+        "形态": "C",
+        "官方依据": "FSC ULGREEN C2C NOVI",
+        "GMC 专项": "novi",
+        "Schema 路径": "Product.hasCertification → Certification",
+        "channelNote": "美国 GMC 仅提交其官方支持清单中的制度及精确枚举，核对编号和覆盖范围。",
+        "sources": [
+          {
+            "label": "FSC 证书和许可查询",
+            "url": "https://search.fsc.org/en/"
+          },
+          {
+            "label": "UL GREENGUARD 项目",
+            "url": "https://www.ul.com/services/ul-greenguard-certification"
+          },
+          {
+            "label": "Cradle to Cradle Certified 产品目录",
+            "url": "https://c2ccertified.org/certified-products"
+          },
+          {
+            "label": "Google 美国可持续认证提交规则",
+            "url": "https://support.google.com/merchants/answer/18204167?hl=en"
+          },
+          {
+            "label": "Schema.org Certification",
+            "url": "https://schema.org/Certification"
+          }
+        ]
+      }
+    ],
+    "地毯及家纺": [
+      {
+        "id": "rug-fire",
+        "类目": "地毯及家纺",
+        "证明或资料": "地毯表面易燃性资料",
+        "规则性质": "法规适用时",
+        "触发条件": "落入美国地毯或小地毯表面易燃性规则时，按尺寸和商品用途确定 16 CFR 1630 或 1631。",
+        "应填内容": "适用法规、实验室、报告号、面层和背衬配置、产品尺寸、测试结果、适用标签或符合性凭证。",
+        "示例值（虚构）": "REPORT-RUG-DEMO｜面层 FAB-A／背衬 BACK-A",
+        "形态": "R",
+        "官方依据": "RUG RUGSM GCC CPC",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → Report",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "CPSC 地毯和小地毯易燃性",
+            "url": "https://www.govinfo.gov/link/cfr/16/1630"
+          },
+          {
+            "label": "16 CFR Part 1631 小地毯",
+            "url": "https://www.govinfo.gov/link/cfr/16/1631"
+          },
+          {
+            "label": "CPSC 普通符合性证书",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "CPSC 儿童产品证书",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "Schema.org Report",
+            "url": "https://schema.org/Report"
+          }
+        ]
+      },
+      {
+        "id": "rug-textile",
+        "类目": "地毯及家纺",
+        "证明或资料": "OEKO-TEX 等纺织认证",
+        "规则性质": "自愿认证／声明触发",
+        "触发条件": "提交自愿认证或页面主张认证，并可确认成品或特定部件在证书覆盖范围内时。",
+        "应填内容": "认证标准、项目名称、编号、持证主体、面料／整品和款色范围、名录链接。",
+        "示例值（虚构）": "OEKO-TEX STANDARD 100｜证书编号以目录为准",
+        "形态": "C",
+        "官方依据": "OEKO NOVI",
+        "GMC 专项": "novi",
+        "Schema 路径": "Product.hasCertification → Certification",
+        "channelNote": "美国 GMC 仅提交其官方支持清单中的制度及精确枚举，核对编号和覆盖范围。",
+        "sources": [
+          {
+            "label": "OEKO-TEX 标签查询",
+            "url": "https://www.oeko-tex.com/en/label-check"
+          },
+          {
+            "label": "Google 美国可持续认证提交规则",
+            "url": "https://support.google.com/merchants/answer/18204167?hl=en"
+          },
+          {
+            "label": "Schema.org Certification",
+            "url": "https://schema.org/Certification"
+          }
+        ]
+      }
+    ],
+    "户外棚帐与庭院设施": [
+      {
+        "id": "outdoor-test",
+        "类目": "户外棚帐与庭院设施",
+        "证明或资料": "耐候、防护与结构试验报告",
+        "规则性质": "性能声明触发",
+        "触发条件": "帐篷、车棚、庭院棚架等公开声明耐水、阻燃、风荷载或雪载时。区分面料试样、已装配结构和场地条件。",
+        "应填内容": "报告文号、试验单位、材料或整套型号、标准、荷载工况、基础与锚固、结论和文件。",
+        "示例值（虚构）": "REPORT-SHELTER-DEMO｜仅覆盖安装配置 ANCHOR-A",
+        "形态": "R",
+        "官方依据": "REPORT",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → Report",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "Schema.org Report",
+            "url": "https://schema.org/Report"
+          }
+        ]
+      }
+    ],
+    "轮椅与行动辅助": [
+      {
+        "id": "mobility-fda",
+        "类目": "轮椅与行动辅助",
+        "证明或资料": "医疗器械监管路径和记录",
+        "规则性质": "法规适用时",
+        "触发条件": "产品按美国预期用途界定为电动轮椅等医疗器械时，按具体产品分类、监管路径和责任主体确定登记、列名或上市文件。",
+        "应填内容": "用途、FDA 分类和产品代码、主体、型号、登记／列名或适用的上市文件编号、公开来源链接。登记与列名记录的语义按原文写。",
+        "示例值（虚构）": "DEVICE-DEMO-01｜类目按 FDA 名录填写",
+        "形态": "D",
+        "官方依据": "FDA WHEEL",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "FDA 医疗器械登记与列名",
+            "url": "https://www.fda.gov/medical-devices/how-study-and-market-your-device/device-registration-and-listing"
+          },
+          {
+            "label": "21 CFR §890.3860 电动轮椅",
+            "url": "https://www.govinfo.gov/link/cfr/21/890"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      }
+    ],
+    "保洁化学品与涂料": [
+      {
+        "id": "chemical-sds",
+        "类目": "保洁化学品与涂料",
+        "证明或资料": "SDS 与适用标签",
+        "规则性质": "法规适用时",
+        "触发条件": "销售实际危险化学品或配方且适用 OSHA 危险沟通标准时。喷涂机、保洁推车按自身设备规则评估。",
+        "应填内容": "产品及配方识别、制造商、发行日期和版本、语言、适用地区、SDS 或标签公开链接。",
+        "示例值（虚构）": "SDS-DEMO-01｜en-US｜配方 FORM-A",
+        "形态": "D",
+        "官方依据": "SDS",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "OSHA 1910.1200 App D 安全数据表",
+            "url": "https://www.govinfo.gov/link/cfr/29/1910?sectionnum=1200"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      },
+      {
+        "id": "chemical-epa",
+        "类目": "保洁化学品与涂料",
+        "证明或资料": "EPA 消毒剂登记与批准标签",
+        "规则性质": "法规适用时",
+        "触发条件": "实际销售的配方及宣称使用用途落入 EPA 登记规则时。",
+        "应填内容": "EPA Reg. No.、批准标签、用途、主体、适用配方及公开来源链接。",
+        "示例值（虚构）": "EPA REG-DEMO｜用途以批准标签为准",
+        "形态": "D",
+        "官方依据": "EPA",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "EPA 消毒剂注册与产品清单",
+            "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      },
+      {
+        "id": "chemical-safer",
+        "类目": "保洁化学品与涂料",
+        "证明或资料": "Safer Choice 产品名录",
+        "规则性质": "自愿认证／声明触发",
+        "触发条件": "实际配方已按 Safer Choice 项目列名且页面使用相应标识或主张时。",
+        "应填内容": "项目名、名录条目、供应商、准确配方及变体范围、状态和官方链接。",
+        "示例值（虚构）": "DEMO-FORM-A｜项目名录以实查为准",
+        "形态": "D",
+        "官方依据": "SAFER",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "EPA Safer Choice 产品清单",
+            "url": "https://www.epa.gov/saferchoice/products"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      }
+    ],
+    "保险柜与防护箱": [
+      {
+        "id": "safe-test",
+        "类目": "保险柜与防护箱",
+        "证明或资料": "防火、防盗或防水等级证据",
+        "规则性质": "性能声明触发",
+        "触发条件": "保险柜、包裹箱等实际主张防火、防盗或防水等级时。按主张类型和准确型号识别检测报告或正式目录。",
+        "应填内容": "试验主体、标准和版本、样品尺寸及锁具、时间与温度等工况、等级、报告编号；正式列名另用认证类型。",
+        "示例值（虚构）": "REPORT-SAFE-DEMO｜锁具 LOCK-A｜防护工况见报告",
+        "形态": "R",
+        "官方依据": "REPORT ETCERT",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → Report",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "Schema.org Report",
+            "url": "https://schema.org/Report"
+          },
+          {
+            "label": "UL Product iQ 列名查询",
+            "url": "https://productiq.ulprospector.com/"
+          }
+        ]
+      }
+    ],
+    "儿童家具与床具": [
+      {
+        "id": "bunk-crib",
+        "类目": "儿童家具与床具",
+        "证明或资料": "双层床及婴幼儿床具的检测文件",
+        "规则性质": "法规适用时",
+        "触发条件": "符合双层床、儿童双层床或非全尺寸婴儿床等相应定义时，分别按适用规则检查。",
+        "应填内容": "实际型号、床具类别、标准、条款、样品配置、实验室、报告号与结果；另按用途准备 CPC 或 GCC。",
+        "示例值（虚构）": "REPORT-BED-DEMO｜上下铺和护栏配置见报告",
+        "形态": "R",
+        "官方依据": "BUNK BUNK2 CRIB CPC GCC",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → Report",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "16 CFR Part 1213 双层床",
+            "url": "https://www.govinfo.gov/link/cfr/16/1213"
+          },
+          {
+            "label": "16 CFR Part 1513 儿童双层床",
+            "url": "https://www.govinfo.gov/link/cfr/16/1513"
+          },
+          {
+            "label": "16 CFR Part 1220 非全尺寸婴儿床",
+            "url": "https://www.govinfo.gov/link/cfr/16/1220"
+          },
+          {
+            "label": "CPSC 儿童产品证书",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "CPSC 普通符合性证书",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "Schema.org Report",
+            "url": "https://schema.org/Report"
+          }
+        ]
+      }
+    ],
+    "焊接与作业防护": [
+      {
+        "id": "welding-screen",
+        "类目": "焊接与作业防护",
+        "证明或资料": "焊接屏的防火、透光和使用证据",
+        "规则性质": "性能声明或作业环境触发",
+        "触发条件": "作为焊接作业区隔离屏并主张相应防护能力时，按材料、光源、安装方式和实际声明取得试验或适用资料。",
+        "应填内容": "产品类型、屏体材料与规格、试验项目和工况、报告号；工作场所使用要求注明适用上下文。",
+        "示例值（虚构）": "REPORT-SCREEN-DEMO｜覆盖屏体材料 MAT-A",
+        "形态": "R",
+        "官方依据": "WELD REPORT",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → Report",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "29 CFR 1910.252 焊接与切割一般要求",
+            "url": "https://www.govinfo.gov/link/cfr/29/1910?sectionnum=252"
+          },
+          {
+            "label": "Schema.org Report",
+            "url": "https://schema.org/Report"
+          }
+        ]
+      }
+    ]
+  }
+}
