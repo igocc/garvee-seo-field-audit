@@ -1,0 +1,385 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ItemPage",
+      "@id": "https://example.com/products/demo-product#webpage",
+      "url": "https://example.com/products/demo-product",
+      "name": "Demo Product",
+      "inLanguage": "en-US",
+      "mainEntity": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "hasPart": [
+        {
+          "@id": "https://example.com/products/demo-product#safety-notice"
+        }
+      ],
+      "breadcrumb": {
+        "@id": "https://example.com/products/demo-product#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/products/demo-product#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Demo Category",
+          "item": "https://example.com/collections/demo-category"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Demo Product",
+          "item": "https://example.com/products/demo-product"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://example.com/products/demo-product#product",
+      "url": "https://example.com/products/demo-product",
+      "name": "Demo Product",
+      "sku": "DEMO-SKU-01",
+      "model": "DEMO-MODEL-X1",
+      "mpn": "DEMO-MPN-01",
+      "brand": {
+        "@type": "Brand",
+        "name": "Demo Brand"
+      },
+      "manufacturer": {
+        "@id": "https://example.com/#manufacturer"
+      },
+      "importer": {
+        "@id": "https://example.com/#importer"
+      },
+      "color": "Blue",
+      "isVariantOf": {
+        "@id": "https://example.com/products/demo-series#product-group"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://example.com/products/demo-product#webpage"
+      },
+      "hasCertification": [
+        {
+          "@id": "https://example.com/certifications/demo-001#certification"
+        }
+      ],
+      "subjectOf": [
+        {
+          "@id": "https://example.com/documents/demo-manual.pdf#document"
+        },
+        {
+          "@id": "https://example.com/documents/demo-laboratory-report.pdf#report"
+        },
+        {
+          "@id": "https://example.com/documents/demo-declaration.pdf#document"
+        },
+        {
+          "@id": "https://example.com/documents/demo-registration.pdf#document"
+        },
+        {
+          "@id": "https://example.com/documents/demo-sds.pdf#document"
+        },
+        {
+          "@id": "https://example.com/documents/demo-transport-test-summary.pdf#document"
+        },
+        {
+          "@id": "https://example.com/documents/demo-regulatory-label.pdf#document"
+        }
+      ],
+      "consumerNotice": [
+        {
+          "@id": "https://example.com/products/demo-product#safety-notice"
+        }
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "input",
+          "name": "Reported input power",
+          "value": 12,
+          "unitText": "W",
+          "measurementMethod": {
+            "@id": "https://example.com/standards/demo-standard"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ProductGroup",
+      "@id": "https://example.com/products/demo-series#product-group",
+      "name": "Demo Product Series",
+      "productGroupID": "DEMO-SERIES",
+      "variesBy": "https://schema.org/color",
+      "hasVariant": [
+        {
+          "@id": "https://example.com/products/demo-product#product"
+        },
+        {
+          "@type": "Product",
+          "@id": "https://example.com/products/demo-product-red#product",
+          "url": "https://example.com/products/demo-product-red",
+          "name": "Demo Product Red",
+          "color": "Red",
+          "sku": "DEMO-SKU-02"
+        }
+      ]
+    },
+    {
+      "@type": "DigitalDocument",
+      "@id": "https://example.com/documents/demo-manual.pdf#document",
+      "name": "Installation, use and maintenance manual",
+      "url": "https://example.com/documents/demo-manual.pdf",
+      "about": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://example.com/documents/demo-manual.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      "version": "3.0",
+      "inLanguage": "en-US",
+      "datePublished": "2026-09-15",
+      "publisher": {
+        "@id": "https://example.com/#manufacturer"
+      }
+    },
+    {
+      "@type": "Report",
+      "@id": "https://example.com/documents/demo-laboratory-report.pdf#report",
+      "name": "Independent laboratory test report",
+      "reportNumber": "DEMO-TEST-001",
+      "url": "https://example.com/documents/demo-laboratory-report.pdf",
+      "author": {
+        "@id": "https://example.com/#testing-lab"
+      },
+      "about": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "datePublished": "2026-09-17",
+      "inLanguage": "en-US",
+      "description": "Demonstration only. In production, state tested model or batch, test dates, method, conditions and findings for the disclosed report.",
+      "mentions": {
+        "@id": "https://example.com/standards/demo-standard"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://example.com/documents/demo-laboratory-report.pdf",
+        "encodingFormat": "application/pdf"
+      }
+    },
+    {
+      "@type": "DigitalDocument",
+      "@id": "https://example.com/documents/demo-declaration.pdf#document",
+      "name": "Product Declaration of Conformity",
+      "url": "https://example.com/documents/demo-declaration.pdf",
+      "about": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://example.com/documents/demo-declaration.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      "identifier": "DEMO-DOC-01",
+      "version": "1.0",
+      "datePublished": "2026-09-18",
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://example.com/#manufacturer"
+      },
+      "description": "Demonstration only. In production, state the applicable jurisdiction, legal basis, standard edition and covered models as shown in the signed declaration.",
+      "mentions": [
+        {
+          "@id": "https://example.com/regulations/demo-rule"
+        },
+        {
+          "@id": "https://example.com/standards/demo-standard"
+        }
+      ]
+    },
+    {
+      "@type": "DigitalDocument",
+      "@id": "https://example.com/documents/demo-registration.pdf#document",
+      "name": "Regulatory registration or listing record",
+      "url": "https://example.com/documents/demo-registration.pdf",
+      "about": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://example.com/documents/demo-registration.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      "identifier": "DEMO-REG-01",
+      "inLanguage": "en-US",
+      "description": "Demonstration only. Use the exact name of the registration, filing or authorization and link its official record when available."
+    },
+    {
+      "@type": "DigitalDocument",
+      "@id": "https://example.com/documents/demo-sds.pdf#document",
+      "name": "Safety Data Sheet",
+      "url": "https://example.com/documents/demo-sds.pdf",
+      "about": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://example.com/documents/demo-sds.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      "identifier": "DEMO-SDS-01",
+      "dateModified": "2026-09-10",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://example.com/#manufacturer"
+      }
+    },
+    {
+      "@type": "DigitalDocument",
+      "@id": "https://example.com/documents/demo-transport-test-summary.pdf#document",
+      "name": "Battery transport test summary",
+      "url": "https://example.com/documents/demo-transport-test-summary.pdf",
+      "about": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://example.com/documents/demo-transport-test-summary.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      "identifier": "DEMO-TS-01",
+      "datePublished": "2026-09-19",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://example.com/#manufacturer"
+      },
+      "description": "Demonstration only. In production, identify the covered battery model and whether it is supplied with the product."
+    },
+    {
+      "@type": "DigitalDocument",
+      "@id": "https://example.com/documents/demo-regulatory-label.pdf#document",
+      "name": "Required product information label",
+      "url": "https://example.com/documents/demo-regulatory-label.pdf",
+      "about": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://example.com/documents/demo-regulatory-label.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://example.com/#manufacturer"
+      },
+      "description": "Demonstration only. In production, retain the applicable label, its market and model information."
+    },
+    {
+      "@type": "WebContent",
+      "@id": "https://example.com/products/demo-product#safety-notice",
+      "name": "Manufacturer safety information",
+      "text": "Read the installation and safety instructions in the manual supplied for this model.",
+      "about": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://example.com/products/demo-product#webpage"
+      },
+      "isBasedOn": {
+        "@id": "https://example.com/documents/demo-manual.pdf#document"
+      }
+    },
+    {
+      "@type": "Certification",
+      "@id": "https://example.com/certifications/demo-001#certification",
+      "url": "https://example.com/certifications/demo-001",
+      "name": "Example Product Conformity Certification",
+      "description": "Demonstration only. This example scope identifies the finished product, covered model and market; verify limits and exclusions before publishing.",
+      "certificationIdentification": "DEMO-CERT-001",
+      "issuedBy": {
+        "@id": "https://example.com/#certification-body"
+      },
+      "about": {
+        "@id": "https://example.com/products/demo-product#product"
+      },
+      "datePublished": "2026-09-21",
+      "validFrom": "2026-09-21",
+      "expires": "2027-09-20",
+      "auditDate": "2026-09-19",
+      "certificationStatus": "https://schema.org/CertificationActive",
+      "validIn": {
+        "@type": "Country",
+        "name": "United States",
+        "identifier": "US"
+      },
+      "certificationRating": {
+        "@type": "Rating",
+        "ratingValue": "B",
+        "bestRating": "A",
+        "worstRating": "D"
+      },
+      "hasMeasurement": {
+        "@type": "QuantitativeValue",
+        "name": "Measured result in the certification program",
+        "value": 12,
+        "unitText": "W"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "contentUrl": "https://example.com/assets/demo-authorized-mark.png"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://example.com/certifications/demo-001.pdf",
+        "encodingFormat": "application/pdf"
+      },
+      "isBasedOn": {
+        "@id": "https://example.com/documents/demo-laboratory-report.pdf#report"
+      },
+      "mentions": {
+        "@id": "https://example.com/standards/demo-standard"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#manufacturer",
+      "name": "Demo Manufacturer"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#importer",
+      "name": "Demo Importer"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#certification-body",
+      "name": "Example Certification Body",
+      "url": "https://example.com/certifier"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#testing-lab",
+      "name": "Example Testing Laboratory"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://example.com/standards/demo-standard",
+      "name": "Example test and compliance standard",
+      "termCode": "DEMO-STANDARD:2026",
+      "url": "https://example.com/standards/demo-standard"
+    },
+    {
+      "@type": "Legislation",
+      "@id": "https://example.com/regulations/demo-rule",
+      "name": "Example market rule",
+      "legislationIdentifier": "DEMO-RULE-01",
+      "url": "https://example.com/regulations/demo-rule"
+    }
+  ]
+}

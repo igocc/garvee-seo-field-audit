@@ -1,0 +1,559 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>不同产品的 JSON-LD 示例 · GARVEE</title><link rel="stylesheet" href="style.css"></head><body><header><div class="rail"><a class="wordmark" href="./">GARVEE <span>美国站</span></a><nav><a href="./#lookup">核心词查询</a><a href="garvee-pdp-fields.xlsx">填报工作簿</a></nav></div></header><main class="example-doc rail"><h1>不同产品的 JSON-LD 示例</h1><p>以下 JSON-LD 均以虚构商品和数值演示填写结构。字段名、类型和关联方式可点击回到核心词明细查看官方来源。</p><nav class="sample-nav" aria-label="示例目录"><a href="#sample-1">electric bicycle</a> <a href="#sample-2">dress shirt</a> <a href="#sample-3">chair cover</a> <a href="#sample-4">replacement pool filter cartridge</a> <a href="#sample-5">fishing kayak</a> <a href="#sample-6">log lifting tongs</a> <a href="#sample-7">area rug</a> <a href="#sample-8">chafing dish set</a> <a href="#sample-9">utility cart</a> <a href="#sample-10">portable air conditioner</a> <a href="#sample-11">pallet fork extension</a> <a href="#sample-12">camping tent</a> <a href="#sample-13">ice cream machine</a> <a href="#sample-14">ride on dump truck</a> <a href="#sample-15">ProductGroup · 同款变体</a> <a href="#sample-16">说明书、检测报告与正式认证</a></nav><section id="sample-1"><h2>electric bicycle</h2><p>有脚踏、附电机且用于载人的整车适用 MotorizedBicycle；如为骑乘玩具，选 Product 并略去车辆专用字段。 <a href="./?term=electric%20bicycle#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;MotorizedBicycle&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/electric-bicycle#product&quot;,
+  &quot;name&quot;: &quot;Example electric bicycle&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/electric-bicycle&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;vehicleEngine&quot;: {
+    &quot;@type&quot;: &quot;EngineSpecification&quot;,
+    &quot;engineType&quot;: &quot;Electric&quot;
+  },
+  &quot;speed&quot;: {
+    &quot;@type&quot;: &quot;QuantitativeValue&quot;,
+    &quot;minValue&quot;: 0,
+    &quot;maxValue&quot;: 15,
+    &quot;unitText&quot;: &quot;mph&quot;
+  }
+}</code></pre></section>
+<section id="sample-2"><h2>dress shirt</h2><p>按实际穿着用途和美国服装分类确认 age_group、gender、color、size 的 Feed 要求。 <a href="./?term=dress%20shirt#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/dress-shirt#product&quot;,
+  &quot;name&quot;: &quot;Example dress shirt&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/dress-shirt&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;size&quot;: {
+    &quot;@type&quot;: &quot;SizeSpecification&quot;,
+    &quot;name&quot;: &quot;M&quot;,
+    &quot;sizeSystem&quot;: &quot;https://schema.org/WearableSizeSystemUS&quot;
+  },
+  &quot;color&quot;: &quot;Navy blue&quot;,
+  &quot;audience&quot;: {
+    &quot;@type&quot;: &quot;PeopleAudience&quot;,
+    &quot;suggestedGender&quot;: &quot;unisex&quot;
+  }
+}</code></pre></section>
+<section id="sample-3"><h2>chair cover</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=chair%20cover#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/chair-cover#product&quot;,
+  &quot;name&quot;: &quot;Example chair cover&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/chair-cover&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;material&quot;: &quot;Stainless steel&quot;,
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;closure&quot;,
+      &quot;name&quot;: &quot;Closure Type&quot;,
+      &quot;value&quot;: &quot;Zipper&quot;
+    }
+  ],
+  &quot;isAccessoryOrSparePartFor&quot;: {
+    &quot;@type&quot;: &quot;Product&quot;,
+    &quot;@id&quot;: &quot;https://example.com/products/compatible-host#product&quot;,
+    &quot;name&quot;: &quot;Example compatible host&quot;
+  }
+}</code></pre></section>
+<section id="sample-4"><h2>replacement pool filter cartridge</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=replacement%20pool%20filter%20cartridge#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/replacement-pool-filter-cartridge#product&quot;,
+  &quot;name&quot;: &quot;Example replacement pool filter cartridge&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/replacement-pool-filter-cartridge&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;isConsumableFor&quot;: {
+    &quot;@type&quot;: &quot;Product&quot;,
+    &quot;@id&quot;: &quot;https://example.com/products/compatible-host#product&quot;,
+    &quot;name&quot;: &quot;Example compatible host&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;compatibility&quot;,
+      &quot;name&quot;: &quot;Compatibility&quot;,
+      &quot;value&quot;: &quot;Model A, 2024–2025&quot;
+    }
+  ]
+}</code></pre></section>
+<section id="sample-5"><h2>fishing kayak</h2><p>整件用于运输人员且符合 Vehicle 定义时，可补车辆专用属性，按额定座位和实际配置填。 <a href="./?term=fishing%20kayak#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Vehicle&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/fishing-kayak#product&quot;,
+  &quot;name&quot;: &quot;Example fishing kayak&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/fishing-kayak&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;vehicleSeatingCapacity&quot;: 2,
+  &quot;hasMeasurement&quot;: {
+    &quot;@type&quot;: &quot;QuantitativeValue&quot;,
+    &quot;value&quot;: 48,
+    &quot;unitText&quot;: &quot;in&quot;,
+    &quot;name&quot;: &quot;Overall length&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;load&quot;,
+      &quot;name&quot;: &quot;Load Capacity&quot;,
+      &quot;value&quot;: 200,
+      &quot;unitText&quot;: &quot;lb&quot;
+    }
+  ]
+}</code></pre></section>
+<section id="sample-6"><h2>log lifting tongs</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=log%20lifting%20tongs#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/log-lifting-tongs#product&quot;,
+  &quot;name&quot;: &quot;Example log lifting tongs&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/log-lifting-tongs&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;static-load&quot;,
+      &quot;name&quot;: &quot;Static Load Capacity&quot;,
+      &quot;value&quot;: 200,
+      &quot;unitText&quot;: &quot;lb&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;dynamic-load&quot;,
+      &quot;name&quot;: &quot;Dynamic Load Capacity&quot;,
+      &quot;value&quot;: 150,
+      &quot;unitText&quot;: &quot;lb&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;jaw&quot;,
+      &quot;name&quot;: &quot;Maximum Jaw Opening&quot;,
+      &quot;value&quot;: 12,
+      &quot;unitText&quot;: &quot;in&quot;
+    }
+  ]
+}</code></pre></section>
+<section id="sample-7"><h2>area rug</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=area%20rug#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/area-rug#product&quot;,
+  &quot;name&quot;: &quot;Example area rug&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/area-rug&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;pile&quot;,
+      &quot;name&quot;: &quot;Pile Height&quot;,
+      &quot;value&quot;: 0.25,
+      &quot;unitText&quot;: &quot;in&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;backing&quot;,
+      &quot;name&quot;: &quot;Backing Material&quot;,
+      &quot;value&quot;: &quot;Rubber&quot;
+    }
+  ],
+  &quot;hasMeasurement&quot;: {
+    &quot;@type&quot;: &quot;QuantitativeValue&quot;,
+    &quot;value&quot;: 48,
+    &quot;unitText&quot;: &quot;in&quot;,
+    &quot;name&quot;: &quot;Overall length&quot;
+  }
+}</code></pre></section>
+<section id="sample-8"><h2>chafing dish set</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=chafing%20dish%20set#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/chafing-dish-set#product&quot;,
+  &quot;name&quot;: &quot;Example chafing dish set&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/chafing-dish-set&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;contents&quot;,
+      &quot;name&quot;: &quot;Included Components&quot;,
+      &quot;value&quot;: &quot;Mounting bracket&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;capacity&quot;,
+      &quot;name&quot;: &quot;Capacity&quot;,
+      &quot;value&quot;: &quot;4 L（容积示例）&quot;
+    }
+  ]
+}</code></pre></section>
+<section id="sample-9"><h2>utility cart</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=utility%20cart#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/utility-cart#product&quot;,
+  &quot;name&quot;: &quot;Example utility cart&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/utility-cart&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;load&quot;,
+      &quot;name&quot;: &quot;Load Capacity&quot;,
+      &quot;value&quot;: 200,
+      &quot;unitText&quot;: &quot;lb&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;shelves&quot;,
+      &quot;name&quot;: &quot;Number Of Shelves&quot;,
+      &quot;value&quot;: 3,
+      &quot;unitText&quot;: &quot;层&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;wheels&quot;,
+      &quot;name&quot;: &quot;Number Of Wheels&quot;,
+      &quot;value&quot;: 4,
+      &quot;unitText&quot;: &quot;个&quot;
+    }
+  ]
+}</code></pre></section>
+<section id="sample-10"><h2>portable air conditioner</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=portable%20air%20conditioner#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/portable-air-conditioner#product&quot;,
+  &quot;name&quot;: &quot;Example portable air conditioner&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/portable-air-conditioner&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;cooling&quot;,
+      &quot;name&quot;: &quot;Cooling Capacity&quot;,
+      &quot;value&quot;: 8000,
+      &quot;unitText&quot;: &quot;BTU/h&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;voltage&quot;,
+      &quot;name&quot;: &quot;Voltage&quot;,
+      &quot;value&quot;: 120,
+      &quot;unitText&quot;: &quot;V&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;noise&quot;,
+      &quot;name&quot;: &quot;Noise Level&quot;,
+      &quot;value&quot;: 45,
+      &quot;unitText&quot;: &quot;dB(A)&quot;
+    }
+  ]
+}</code></pre></section>
+<section id="sample-11"><h2>pallet fork extension</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=pallet%20fork%20extension#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/pallet-fork-extension#product&quot;,
+  &quot;name&quot;: &quot;Example pallet fork extension&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/pallet-fork-extension&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;size-extension&quot;,
+      &quot;name&quot;: &quot;Extension Length&quot;,
+      &quot;value&quot;: 12,
+      &quot;unitText&quot;: &quot;in&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;load&quot;,
+      &quot;name&quot;: &quot;Load Capacity&quot;,
+      &quot;value&quot;: 200,
+      &quot;unitText&quot;: &quot;lb&quot;
+    }
+  ],
+  &quot;isAccessoryOrSparePartFor&quot;: {
+    &quot;@type&quot;: &quot;Product&quot;,
+    &quot;@id&quot;: &quot;https://example.com/products/compatible-host#product&quot;,
+    &quot;name&quot;: &quot;Example compatible host&quot;
+  }
+}</code></pre></section>
+<section id="sample-12"><h2>camping tent</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=camping%20tent#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/camping-tent#product&quot;,
+  &quot;name&quot;: &quot;Example camping tent&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/camping-tent&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;occupancy&quot;,
+      &quot;name&quot;: &quot;Occupancy&quot;,
+      &quot;value&quot;: 4,
+      &quot;unitText&quot;: &quot;人&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;water-resistance&quot;,
+      &quot;name&quot;: &quot;Water Resistance Level&quot;,
+      &quot;value&quot;: &quot;厂家注明的等级&quot;
+    }
+  ],
+  &quot;width&quot;: {
+    &quot;@type&quot;: &quot;QuantitativeValue&quot;,
+    &quot;value&quot;: 24,
+    &quot;unitText&quot;: &quot;in&quot;
+  }
+}</code></pre></section>
+<section id="sample-13"><h2>ice cream machine</h2><p>按可售商品使用 Product；按资料和销售配置选择条件字段。 <a href="./?term=ice%20cream%20machine#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/ice-cream-machine#product&quot;,
+  &quot;name&quot;: &quot;Example ice cream machine&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/ice-cream-machine&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;production&quot;,
+      &quot;name&quot;: &quot;Production Capacity&quot;,
+      &quot;value&quot;: 10,
+      &quot;unitText&quot;: &quot;L/h&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;capacity&quot;,
+      &quot;name&quot;: &quot;Capacity&quot;,
+      &quot;value&quot;: &quot;4 L（容积示例）&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;voltage&quot;,
+      &quot;name&quot;: &quot;Voltage&quot;,
+      &quot;value&quot;: 120,
+      &quot;unitText&quot;: &quot;V&quot;
+    }
+  ]
+}</code></pre></section>
+<section id="sample-14"><h2>ride on dump truck</h2><p>按销售实体确认儿童骑乘玩具、适用年龄与配置；玩具名称中的车种不构成道路车辆分类。 <a href="./?term=ride%20on%20dump%20truck#entry">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/ride-on-dump-truck#product&quot;,
+  &quot;name&quot;: &quot;Example ride on dump truck&quot;,
+  &quot;sku&quot;: &quot;DEMO-001&quot;,
+  &quot;image&quot;: &quot;https://example.com/images/demo.jpg&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/products/ride-on-dump-truck&quot;,
+    &quot;price&quot;: &quot;29.99&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  },
+  &quot;audience&quot;: {
+    &quot;@type&quot;: &quot;PeopleAudience&quot;,
+    &quot;suggestedAge&quot;: {
+      &quot;@type&quot;: &quot;QuantitativeValue&quot;,
+      &quot;minValue&quot;: 3,
+      &quot;maxValue&quot;: 8,
+      &quot;unitText&quot;: &quot;years&quot;
+    }
+  },
+  &quot;additionalProperty&quot;: [
+    {
+      &quot;@type&quot;: &quot;PropertyValue&quot;,
+      &quot;propertyID&quot;: &quot;battery&quot;,
+      &quot;name&quot;: &quot;Batteries&quot;,
+      &quot;value&quot;: &quot;Rechargeable battery pack&quot;
+    }
+  ],
+  &quot;color&quot;: &quot;Navy blue&quot;
+}</code></pre></section>
+<section id="sample-15"><h2>ProductGroup · 同款变体</h2><p>两个可购买颜色各有自己的 SKU、图片和报价。 <a href="https://developers.google.com/search/docs/appearance/structured-data/product-variants">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;ProductGroup&quot;,
+  &quot;@id&quot;: &quot;https://example.com/products/demo#group&quot;,
+  &quot;name&quot;: &quot;Example shirt&quot;,
+  &quot;productGroupID&quot;: &quot;GROUP-DEMO&quot;,
+  &quot;variesBy&quot;: [
+    &quot;https://schema.org/color&quot;
+  ],
+  &quot;hasVariant&quot;: [
+    {
+      &quot;@type&quot;: &quot;Product&quot;,
+      &quot;@id&quot;: &quot;https://example.com/products/demo-Blue#product&quot;,
+      &quot;sku&quot;: &quot;DEMO-Blue&quot;,
+      &quot;name&quot;: &quot;Example Blue shirt&quot;,
+      &quot;color&quot;: &quot;Blue&quot;,
+      &quot;image&quot;: &quot;https://example.com/Blue.jpg&quot;,
+      &quot;offers&quot;: {
+        &quot;@type&quot;: &quot;Offer&quot;,
+        &quot;url&quot;: &quot;https://example.com/products/demo-Blue&quot;,
+        &quot;price&quot;: &quot;29.99&quot;,
+        &quot;priceCurrency&quot;: &quot;USD&quot;,
+        &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Product&quot;,
+      &quot;@id&quot;: &quot;https://example.com/products/demo-Green#product&quot;,
+      &quot;sku&quot;: &quot;DEMO-Green&quot;,
+      &quot;name&quot;: &quot;Example Green shirt&quot;,
+      &quot;color&quot;: &quot;Green&quot;,
+      &quot;image&quot;: &quot;https://example.com/Green.jpg&quot;,
+      &quot;offers&quot;: {
+        &quot;@type&quot;: &quot;Offer&quot;,
+        &quot;url&quot;: &quot;https://example.com/products/demo-Green&quot;,
+        &quot;price&quot;: &quot;29.99&quot;,
+        &quot;priceCurrency&quot;: &quot;USD&quot;,
+        &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+      }
+    }
+  ]
+}</code></pre></section>
+<section id="sample-16"><h2>说明书、检测报告与正式认证</h2><p>文件及证书分别建节点，并标明实际覆盖的对象。此段演示资料关系。 <a href="https://schema.org/Certification">查看适用依据</a></p><pre><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;Product&quot;,
+      &quot;@id&quot;: &quot;https://example.com/products/demo#product&quot;,
+      &quot;name&quot;: &quot;Example appliance&quot;,
+      &quot;subjectOf&quot;: [
+        {
+          &quot;@id&quot;: &quot;https://example.com/products/demo#manual&quot;
+        },
+        {
+          &quot;@id&quot;: &quot;https://example.com/products/demo#report&quot;
+        }
+      ],
+      &quot;hasCertification&quot;: {
+        &quot;@id&quot;: &quot;https://example.com/products/demo#cert&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;DigitalDocument&quot;,
+      &quot;@id&quot;: &quot;https://example.com/products/demo#manual&quot;,
+      &quot;name&quot;: &quot;Installation and care guide&quot;,
+      &quot;inLanguage&quot;: &quot;en-US&quot;,
+      &quot;url&quot;: &quot;https://example.com/demo-manual.pdf&quot;,
+      &quot;about&quot;: {
+        &quot;@id&quot;: &quot;https://example.com/products/demo#product&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Report&quot;,
+      &quot;@id&quot;: &quot;https://example.com/products/demo#report&quot;,
+      &quot;name&quot;: &quot;Example test report&quot;,
+      &quot;reportNumber&quot;: &quot;REPORT-DEMO-01&quot;,
+      &quot;author&quot;: {
+        &quot;@type&quot;: &quot;Organization&quot;,
+        &quot;name&quot;: &quot;Example test laboratory&quot;
+      },
+      &quot;url&quot;: &quot;https://example.com/demo-report.pdf&quot;,
+      &quot;about&quot;: {
+        &quot;@id&quot;: &quot;https://example.com/products/demo#product&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Certification&quot;,
+      &quot;@id&quot;: &quot;https://example.com/products/demo#cert&quot;,
+      &quot;name&quot;: &quot;Example certification&quot;,
+      &quot;certificationIdentification&quot;: &quot;CERT-DEMO-01&quot;,
+      &quot;issuedBy&quot;: {
+        &quot;@type&quot;: &quot;Organization&quot;,
+        &quot;name&quot;: &quot;Example certification body&quot;
+      },
+      &quot;about&quot;: {
+        &quot;@id&quot;: &quot;https://example.com/products/demo#product&quot;
+      },
+      &quot;url&quot;: &quot;https://example.com/demo-certificate&quot;
+    }
+  ]
+}</code></pre></section></main></body></html>
