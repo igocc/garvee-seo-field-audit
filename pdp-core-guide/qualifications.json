@@ -1,6 +1,2316 @@
 {
   "market": "US",
   "pageType": "Product detail page",
+  "menuSource": "https://www.garvee.com/",
+  "storefrontCategories": [
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Ride On Tractors",
+      "collection": "/collections/ride-on-tractors",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Ride On Go Karts",
+      "collection": "/collections/ride-ons-go-kart",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Ride On UTVs",
+      "collection": "/collections/ride-on-utvs",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Ride On Trucks",
+      "collection": "/collections/ride-on-trucks",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Ride On ATV",
+      "collection": "/collections/ride-on-atvs",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Ride On Jeeps",
+      "collection": "/collections/ride-on-jeeps",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Ride On Cars",
+      "collection": "/collections/ride-on-cars",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Ride On Motorcycle",
+      "collection": "/collections/ride-on-motorcycles",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Ride On Bumpers",
+      "collection": "/collections/ride-on-bumper-cars",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Water Sports",
+      "collection": "/collections/water-sports",
+      "template": "water-sports"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Treadmill",
+      "collection": "/collections/treadmill",
+      "template": "fitness-equipment"
+    },
+    {
+      "group_id": "ride-ons",
+      "group": "Ride On Toy",
+      "menu_category": "Push & Pedal",
+      "collection": "/collections/push-pedal",
+      "template": "ride-on-utvs"
+    },
+    {
+      "group_id": "lawn-garden",
+      "group": "Lawn & Garden",
+      "menu_category": "Outdoor Shade",
+      "collection": "/collections/outdoorshade",
+      "template": "carports"
+    },
+    {
+      "group_id": "lawn-garden",
+      "group": "Lawn & Garden",
+      "menu_category": "Pools & Spas",
+      "collection": "/collections/pools-spas",
+      "template": "swimming-pool-pump"
+    },
+    {
+      "group_id": "lawn-garden",
+      "group": "Lawn & Garden",
+      "menu_category": "Garden Supplies",
+      "collection": "/collections/garden-supplies",
+      "template": "raised-garden-bed"
+    },
+    {
+      "group_id": "lawn-garden",
+      "group": "Lawn & Garden",
+      "menu_category": "Outdoor & Patio Furniture",
+      "collection": "/collections/outdoor-patio-furniture",
+      "template": "seating-furniture"
+    },
+    {
+      "group_id": "lawn-garden",
+      "group": "Lawn & Garden",
+      "menu_category": "Outdoor Decoration",
+      "collection": "/collections/outdoor-decoration",
+      "template": "lighting-decoration"
+    },
+    {
+      "group_id": "lawn-garden",
+      "group": "Lawn & Garden",
+      "menu_category": "Lawn Care & Cleaning",
+      "collection": "/collections/outdoor-cleaning",
+      "template": "lawn-yard-equipment"
+    },
+    {
+      "group_id": "lawn-garden",
+      "group": "Lawn & Garden",
+      "menu_category": "Outdoor Heating",
+      "collection": "/collections/fire-pits",
+      "template": "fire-pits"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Pet Supplies🐶",
+      "collection": "/collections/pets-supplies",
+      "template": "pet-equipment"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Health & Household",
+      "collection": "/collections/health-household",
+      "template": "electric-wheelchairs"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Home Decor",
+      "collection": "/collections/home-decor",
+      "template": "lighting-decoration"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Bedroom",
+      "collection": "/collections/bedroom",
+      "template": "seating-furniture"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Living Room",
+      "collection": "/collections/living-room",
+      "template": "seating-furniture"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Kitchen & Dining",
+      "collection": "/collections/kitchen-dining",
+      "template": "housewares-luggage"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Home Office",
+      "collection": "/collections/home-office",
+      "template": "shelving-storage"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Bathroom",
+      "collection": "/collections/bathroom",
+      "template": "plumbing-pumps"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Baby & Kids",
+      "collection": "/collections/baby-kids",
+      "template": "children-furniture"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Entryway",
+      "collection": "/collections/entryway",
+      "template": "shelving-storage"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Home Improvement & Tools",
+      "collection": "/collections/home-improvement-tools",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Suitcases & Luggage",
+      "collection": "/collections/suitcases-luggage",
+      "template": "housewares-luggage"
+    },
+    {
+      "group_id": "home-furniture",
+      "group": "Home & Furniture",
+      "menu_category": "Seasonal & Holiday",
+      "collection": "/collections/sesonal-holiday",
+      "template": "lighting-decoration"
+    },
+    {
+      "group_id": "rugs",
+      "group": "Rugs",
+      "menu_category": "Room",
+      "collection": "/collections/room-rugs",
+      "template": "rugs"
+    },
+    {
+      "group_id": "rugs",
+      "group": "Rugs",
+      "menu_category": "Size",
+      "collection": "/collections/size-rugs",
+      "template": "rugs"
+    },
+    {
+      "group_id": "rugs",
+      "group": "Rugs",
+      "menu_category": "Color",
+      "collection": "/collections/color-rugs",
+      "template": "rugs"
+    },
+    {
+      "group_id": "rugs",
+      "group": "Rugs",
+      "menu_category": "Style",
+      "collection": "/collections/style-rugs",
+      "template": "rugs"
+    },
+    {
+      "group_id": "rugs",
+      "group": "Rugs",
+      "menu_category": "Outdoor",
+      "collection": "/collections/rugs-room-outdoor",
+      "template": "rugs"
+    },
+    {
+      "group_id": "rugs",
+      "group": "Rugs",
+      "menu_category": "Mats",
+      "collection": "/collections/mats",
+      "template": "rugs"
+    },
+    {
+      "group_id": "agriculture-forestry-equipment",
+      "group": "Agriculture & Forestry Equipment",
+      "menu_category": "Equipment Parts & Accessories",
+      "collection": "/collections/equipment-parts-accessories",
+      "template": "pallet-forks"
+    },
+    {
+      "group_id": "agriculture-forestry-equipment",
+      "group": "Agriculture & Forestry Equipment",
+      "menu_category": "Livestock & Poultry Supplies",
+      "collection": "/collections/livestock-poultry-supplies",
+      "template": "livestock-fence"
+    },
+    {
+      "group_id": "air-conditioners-accessories",
+      "group": "Air Conditioners & Accessories",
+      "menu_category": "Mini Split Air Conditioners",
+      "collection": "/collections/mini-split-air-conditioners",
+      "template": "mini-split-air-conditioners"
+    },
+    {
+      "group_id": "air-conditioners-accessories",
+      "group": "Air Conditioners & Accessories",
+      "menu_category": "Window Air Conditioners",
+      "collection": "/collections/window-air-conditioner",
+      "template": "window-air-conditioner"
+    },
+    {
+      "group_id": "air-conditioners-accessories",
+      "group": "Air Conditioners & Accessories",
+      "menu_category": "Portable Air Conditioners",
+      "collection": "/collections/portable-air-conditioners",
+      "template": "air-conditioners-accessories"
+    },
+    {
+      "group_id": "restaurant-food-service",
+      "group": "Restaurant & Food Service",
+      "menu_category": "Beverage Equipment",
+      "collection": "/collections/beverage-equipment",
+      "template": "food-equipment"
+    },
+    {
+      "group_id": "restaurant-food-service",
+      "group": "Restaurant & Food Service",
+      "menu_category": "Cooking Equipment",
+      "collection": "/collections/cooking-equipment",
+      "template": "food-equipment"
+    },
+    {
+      "group_id": "restaurant-food-service",
+      "group": "Restaurant & Food Service",
+      "menu_category": "Refrigeration & Ice Equipment",
+      "collection": "/collections/refrigeration-ice-equipment",
+      "template": "food-equipment"
+    },
+    {
+      "group_id": "restaurant-food-service",
+      "group": "Restaurant & Food Service",
+      "menu_category": "Food Preparation Equipment",
+      "collection": "/collections/food-preparation-equipment",
+      "template": "food-equipment"
+    },
+    {
+      "group_id": "restaurant-food-service",
+      "group": "Restaurant & Food Service",
+      "menu_category": "Food Holding & Warming Equipment",
+      "collection": "/collections/food-holding-warming-equipment",
+      "template": "chafing-dishes"
+    },
+    {
+      "group_id": "restaurant-food-service",
+      "group": "Restaurant & Food Service",
+      "menu_category": "Restaurant Furniture",
+      "collection": "/collections/restaurant-furniture",
+      "template": "seating-furniture"
+    },
+    {
+      "group_id": "restaurant-food-service",
+      "group": "Restaurant & Food Service",
+      "menu_category": "Food Display & Merchandising Equipment",
+      "collection": "/collections/food-display-merchandising-equipment",
+      "template": "food-equipment"
+    },
+    {
+      "group_id": "restaurant-food-service",
+      "group": "Restaurant & Food Service",
+      "menu_category": "Storage & Organization",
+      "collection": "/collections/storage-organization",
+      "template": "shelving-storage"
+    },
+    {
+      "group_id": "restaurant-food-service",
+      "group": "Restaurant & Food Service",
+      "menu_category": "Vending Machine",
+      "collection": "/collections/vending-machine",
+      "template": "food-equipment"
+    },
+    {
+      "group_id": "automotive",
+      "group": "Automotive",
+      "menu_category": "Fuel Transfer & Lubrication",
+      "collection": "/collections/fuel-transfer-lubrication",
+      "template": "automotive-parts"
+    },
+    {
+      "group_id": "automotive",
+      "group": "Automotive",
+      "menu_category": "Automotive Accessories",
+      "collection": "/collections/automotive-accessories",
+      "template": "automotive-parts"
+    },
+    {
+      "group_id": "automotive",
+      "group": "Automotive",
+      "menu_category": "Cargo Management",
+      "collection": "/collections/cargo-management",
+      "template": "cargo-carrier"
+    },
+    {
+      "group_id": "automotive",
+      "group": "Automotive",
+      "menu_category": "Tire & Wheel Tools",
+      "collection": "/collections/tire-wheel-tools",
+      "template": "automotive-parts"
+    },
+    {
+      "group_id": "automotive",
+      "group": "Automotive",
+      "menu_category": "Air Conditioning & Heat",
+      "collection": "/collections/air-conditioning-heat",
+      "template": "automotive-parts"
+    },
+    {
+      "group_id": "automotive",
+      "group": "Automotive",
+      "menu_category": "Steering & Suspension Tool",
+      "collection": "/collections/steering-suspension-tool",
+      "template": "automotive-parts"
+    },
+    {
+      "group_id": "appliances",
+      "group": "Appliances",
+      "menu_category": "Small Appliances",
+      "collection": "/collections/small-appliances",
+      "template": "housewares-luggage"
+    },
+    {
+      "group_id": "appliances",
+      "group": "Appliances",
+      "menu_category": "Fireplaces & Stoves",
+      "collection": "/collections/fireplaces-stoves",
+      "template": "electric-space-heaters"
+    },
+    {
+      "group_id": "appliances",
+      "group": "Appliances",
+      "menu_category": "Heater & Accessories",
+      "collection": "/collections/heater-accessories",
+      "template": "electric-space-heaters"
+    },
+    {
+      "group_id": "appliances",
+      "group": "Appliances",
+      "menu_category": "Fans",
+      "collection": "/collections/fans",
+      "template": "ceiling-fan"
+    },
+    {
+      "group_id": "appliances",
+      "group": "Appliances",
+      "menu_category": "Cooling & Air Quality",
+      "collection": "/collections/cooling-air-quality",
+      "template": "air-purifiers"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Workbenches & Accessories",
+      "collection": "/collections/workbenches-accessories",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Inspection & Retrieving Tools",
+      "collection": "/collections/inspection-retrieving-tools",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Demolition Tools & Equipment",
+      "collection": "/collections/demolition-tools-equipment",
+      "template": "power-tools"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Filling & Sealing Machine",
+      "collection": "/collections/filling-sealing-machine",
+      "template": "food-equipment"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Drills & Drivers",
+      "collection": "/collections/drills-drivers",
+      "template": "power-tools"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Saws & Accessories",
+      "collection": "/collections/saws-accessories",
+      "template": "power-tools"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Wrenches",
+      "collection": "/collections/wrenches",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Pipe Wrench",
+      "collection": "/collections/pipe-wrench",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Hardware",
+      "collection": "/collections/hardware",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Hydraulics",
+      "collection": "/collections/hydraulics",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Lab",
+      "collection": "/collections/lab",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "power-hand-tools",
+      "group": "Power & Hand Tools",
+      "menu_category": "Hand Tools",
+      "collection": "/collections/hand-tools",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "material-handling",
+      "group": "Material Handling",
+      "menu_category": "Hoists & Winches & Rigging",
+      "collection": "/collections/hoists-winches-rigging",
+      "template": "electric-wire-rope-hoist"
+    },
+    {
+      "group_id": "material-handling",
+      "group": "Material Handling",
+      "menu_category": "Pallet Moving Equipment & Accessories",
+      "collection": "/collections/pallet-moving-equipment-accessories",
+      "template": "pallet-forks"
+    },
+    {
+      "group_id": "material-handling",
+      "group": "Material Handling",
+      "menu_category": "Ramps & Ladders",
+      "collection": "/collections/ramps-ladders",
+      "template": "portable-ladders-scaffolds"
+    },
+    {
+      "group_id": "material-handling",
+      "group": "Material Handling",
+      "menu_category": "Carts & Trucks",
+      "collection": "/collections/carts-trucks",
+      "template": "material-handling-carts"
+    },
+    {
+      "group_id": "material-handling",
+      "group": "Material Handling",
+      "menu_category": "Dollies & Movers",
+      "collection": "/collections/dollies-movers",
+      "template": "material-handling-carts"
+    },
+    {
+      "group_id": "material-handling",
+      "group": "Material Handling",
+      "menu_category": "Filling & Sealing Machine",
+      "collection": "/collections/filling-sealing-machine",
+      "template": "food-equipment"
+    },
+    {
+      "group_id": "material-handling",
+      "group": "Material Handling",
+      "menu_category": "Heavy Equipment Accessories",
+      "collection": "/collections/heavy-equipment-accessories",
+      "template": "pallet-forks"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Action Aids",
+      "collection": "/collections/action-aids-1",
+      "template": "wheelchair-ramps"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Exercise & Fitness",
+      "collection": "/collections/exercise-fitness-1",
+      "template": "fitness-equipment"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Sports",
+      "collection": "/collections/sports-1",
+      "template": "basketball-hoops-goals"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Cycling",
+      "collection": "/collections/cycling",
+      "template": "electric-bikes"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Water Sports",
+      "collection": "/collections/water-sports-1",
+      "template": "water-sports"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Camping & Hiking",
+      "collection": "/collections/camping-hiking-1",
+      "template": "camping-tent"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Dance",
+      "collection": "/collections/dance",
+      "template": "fitness-equipment"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Leisure Sports & Game Room",
+      "collection": "/collections/leisure-sports-game-room",
+      "template": "basketball-hoops-goals"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Bags, Packs & Accessories",
+      "collection": "/collections/bags-packs-accessories",
+      "template": "housewares-luggage"
+    },
+    {
+      "group_id": "sports-recreation",
+      "group": "Sports & Outdoors",
+      "menu_category": "Hunting & Fishing",
+      "collection": "/collections/hunting-fishing",
+      "template": "camping-tent"
+    },
+    {
+      "group_id": "toys-games",
+      "group": "Toys & Games",
+      "menu_category": "Musical Instruments",
+      "collection": "/collections/musical-instruments",
+      "template": "children-toys"
+    },
+    {
+      "group_id": "toys-games",
+      "group": "Toys & Games",
+      "menu_category": "Kids' Dress Up & Pretend Play",
+      "collection": "/collections/kids-dress-up-pretend-play",
+      "template": "children-toys"
+    },
+    {
+      "group_id": "toys-games",
+      "group": "Toys & Games",
+      "menu_category": "Learning & Education Toys",
+      "collection": "/collections/learning-education-toys",
+      "template": "children-toys"
+    },
+    {
+      "group_id": "toys-games",
+      "group": "Toys & Games",
+      "menu_category": "Games & Accessories",
+      "collection": "/collections/games-accessories",
+      "template": "children-toys"
+    },
+    {
+      "group_id": "toys-games",
+      "group": "Toys & Games",
+      "menu_category": "RC Drones & Vehicles",
+      "collection": "/collections/rc-drones-vehicles",
+      "template": "children-toys"
+    },
+    {
+      "group_id": "toys-games",
+      "group": "Toys & Games",
+      "menu_category": "Outdoor Play",
+      "collection": "#",
+      "template": "children-toys"
+    },
+    {
+      "group_id": "plumbing",
+      "group": "Plumbing",
+      "menu_category": "Drains & Drainage",
+      "collection": "/collections/drains-drainage",
+      "template": "plumbing-pumps"
+    },
+    {
+      "group_id": "plumbing",
+      "group": "Plumbing",
+      "menu_category": "Pipe Stands & Vises",
+      "collection": "/collections/pipe-stands-vises",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "building-construction",
+      "group": "Building & Construction",
+      "menu_category": "Building Supplies",
+      "collection": "/collections/building-supplies",
+      "template": "flooring"
+    },
+    {
+      "group_id": "building-construction",
+      "group": "Building & Construction",
+      "menu_category": "Scaffolds & Mobile Bases",
+      "collection": "/collections/scaffolds-mobile-bases",
+      "template": "portable-ladders-scaffolds"
+    },
+    {
+      "group_id": "building-construction",
+      "group": "Building & Construction",
+      "menu_category": "Masonry & Concrete & Tile Tools",
+      "collection": "/collections/masonry-concrete-tile-tools",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "building-construction",
+      "group": "Building & Construction",
+      "menu_category": "Building Materials",
+      "collection": "/collections/building-materials",
+      "template": "flooring"
+    },
+    {
+      "group_id": "security",
+      "group": "Security",
+      "menu_category": "Access Barriers & Crowd Control",
+      "collection": "/collections/access-barriers-crowd-control",
+      "template": "site-safety-products"
+    },
+    {
+      "group_id": "security",
+      "group": "Security",
+      "menu_category": "Safes",
+      "collection": "/collections/safes",
+      "template": "safes"
+    },
+    {
+      "group_id": "security",
+      "group": "Security",
+      "menu_category": "Confined Space Entry Systems",
+      "collection": "/collections/confined-space-entry-systems",
+      "template": "site-safety-products"
+    },
+    {
+      "group_id": "security",
+      "group": "Security",
+      "menu_category": "Safety Storage",
+      "collection": "/collections/safety-storage",
+      "template": "site-safety-products"
+    },
+    {
+      "group_id": "security",
+      "group": "Security",
+      "menu_category": "Traffic Safety",
+      "collection": "/collections/traffic-safety",
+      "template": "site-safety-products"
+    },
+    {
+      "group_id": "pumps",
+      "group": "Pumps",
+      "menu_category": "Water Pumps",
+      "collection": "/collections/water-pumps",
+      "template": "plumbing-pumps"
+    },
+    {
+      "group_id": "pumps",
+      "group": "Pumps",
+      "menu_category": "Oil Pumps",
+      "collection": "/collections/oil-pumps",
+      "template": "plumbing-pumps"
+    },
+    {
+      "group_id": "pumps",
+      "group": "Pumps",
+      "menu_category": "Vacuum Pumps",
+      "collection": "/collections/vacuum-pumps",
+      "template": "plumbing-pumps"
+    },
+    {
+      "group_id": "arts-crafts-sewing",
+      "group": "Arts & Crafts & Sewing",
+      "menu_category": "Jewelry Making & Repair",
+      "collection": "/collections/jewelry-making-repair",
+      "template": "craft-home-equipment"
+    },
+    {
+      "group_id": "arts-crafts-sewing",
+      "group": "Arts & Crafts & Sewing",
+      "menu_category": "Printmaking",
+      "collection": "/collections/printmaking",
+      "template": "craft-home-equipment"
+    },
+    {
+      "group_id": "electrical",
+      "group": "Electrical",
+      "menu_category": "Electrical Boxes & Panels & Fittings",
+      "collection": "/collections/electrical-boxes-panels-fittings",
+      "template": "electrical-enclosure-1"
+    },
+    {
+      "group_id": "electrical",
+      "group": "Electrical",
+      "menu_category": "Electrical Tools",
+      "collection": "/collections/electrical-tools",
+      "template": "hand-tools-workshop"
+    },
+    {
+      "group_id": "electrical",
+      "group": "Electrical",
+      "menu_category": "Wire & Cable & Conduit",
+      "collection": "/collections/wire-cable-conduit",
+      "template": "electrical-enclosure-1"
+    },
+    {
+      "group_id": "electrical",
+      "group": "Electrical",
+      "menu_category": "Generators",
+      "collection": "/collections/generators",
+      "template": "generators"
+    },
+    {
+      "group_id": "electrical",
+      "group": "Electrical",
+      "menu_category": "Renewable Energy",
+      "collection": "/collections/renewable-energy",
+      "template": "solar-panels"
+    }
+  ],
+  "templates": {
+    "air-conditioners-accessories": {
+      "id": "air-conditioners-accessories",
+      "适用对象与用途": "适用室内房间、窗型、供电和排风条件；有条件时注明适用面积的口径。",
+      "不适用或禁用": "禁用窗型、排风管改装和厂家排除的环境；记录插座与排水限制。",
+      "操作安全告知": "电源及接地、冷媒、通风、清洁维修前的断电提醒。",
+      "说明书与安装": "使用手册、窗板固定、排风与排水示意。",
+      "维护、耗材或维修": "滤网清洁、排水、季节存储和可换部件。",
+      "专用标签与资料定位": "整机铭牌、适用能效标签和冷媒标识。",
+      "证明规则 ID": "hvac-doe energy-label hvac-star hvac-nrtl",
+      "按声明另查的资料": "噪声、制冷量、能效声明按具体试验或登记口径填写。",
+      "name": "移动空调",
+      "ruleIds": [
+        "hvac-doe",
+        "energy-label",
+        "hvac-star",
+        "hvac-nrtl"
+      ]
+    },
+    "mini-split-air-conditioners": {
+      "id": "mini-split-air-conditioners",
+      "适用对象与用途": "相容室内机、室外机及其他列名部件组合，安装场地和用途。",
+      "不适用或禁用": "未列明的室内外机组合、安装环境和供电条件。不适用的自助安装方式按手册填写。",
+      "操作安全告知": "安装电源、冷媒、制冷管路和维修资格提醒。",
+      "说明书与安装": "安装与用户手册、接线、管路、排水和间距图。",
+      "维护、耗材或维修": "滤网保养、维修联系人及认证组合换件要求。",
+      "专用标签与资料定位": "室内机及室外机铭牌、组合表、适用能效标签。",
+      "证明规则 ID": "hvac-ahri energy-label hvac-star hvac-nrtl",
+      "按声明另查的资料": "按实际设备核适用 DOE 规则、能效或低温制热报告。",
+      "name": "分体空调／热泵",
+      "ruleIds": [
+        "hvac-ahri",
+        "energy-label",
+        "hvac-star",
+        "hvac-nrtl"
+      ]
+    },
+    "dehumidifiers": {
+      "id": "dehumidifiers",
+      "适用对象与用途": "适用室内空间、温湿度区间、储水或连续排水配置。",
+      "不适用或禁用": "室外、积水环境、冻结温度或未经批准的排水配置。",
+      "操作安全告知": "防漏、电击、搬运后静置和滤网维护提醒按手册。",
+      "说明书与安装": "排水、水箱、湿度设定和摆放手册。",
+      "维护、耗材或维修": "清洁滤网、水箱、软管，零件和季节维护。",
+      "专用标签与资料定位": "型号铭牌、适用能效标签，按温湿度关联试验。",
+      "证明规则 ID": "hvac-star hvac-nrtl",
+      "按声明另查的资料": "除湿量与能效试验应保留温湿度及对应型号，另看适用 DOE 规则。",
+      "name": "除湿机",
+      "ruleIds": [
+        "hvac-star",
+        "hvac-nrtl"
+      ]
+    },
+    "air-purifiers": {
+      "id": "air-purifiers",
+      "适用对象与用途": "适用场所、整机与滤芯配置、CADR 或覆盖面积所用工况。",
+      "不适用或禁用": "不适用的净化用途、湿区、未经确认的滤芯与医疗用途主张。",
+      "操作安全告知": "进出风保持畅通、换滤芯断电、涉及离子功能时按厂家警示。",
+      "说明书与安装": "摆放、档位、滤芯更换和复位手册。",
+      "维护、耗材或维修": "滤芯型号、清洁和更换周期，配套耗材链接。",
+      "专用标签与资料定位": "机身铭牌、滤芯型号及有声明的第三方标识。",
+      "证明规则 ID": "hvac-star hvac-nrtl",
+      "按声明另查的资料": "CADR、臭氧、颗粒过滤报告按整机或滤材范围分别填写。",
+      "name": "空气净化器",
+      "ruleIds": [
+        "hvac-star",
+        "hvac-nrtl"
+      ]
+    },
+    "electric-space-heaters": {
+      "id": "electric-space-heaters",
+      "适用对象与用途": "室内供暖用途、适用房间、安装方式及供电条件。",
+      "不适用或禁用": "禁止覆盖、禁用潮湿或可燃环境等按制造商文件。",
+      "操作安全告知": "烫伤、火灾、电击、可燃物间距和防倾倒提示。",
+      "说明书与安装": "摆放或挂装、间距、电气及控制手册。",
+      "维护、耗材或维修": "冷却后清洁、维修与电源线检查资料。",
+      "专用标签与资料定位": "功率及电气铭牌、列名规格和外壳警示。",
+      "证明规则 ID": "hvac-nrtl",
+      "按声明另查的资料": "有主张时留存倾倒保护、过热保护、潮湿场所防护报告。",
+      "name": "电暖器",
+      "ruleIds": [
+        "hvac-nrtl"
+      ]
+    },
+    "ceiling-fan": {
+      "id": "ceiling-fan",
+      "适用对象与用途": "适用吊顶条件、室内或厂家明确的户外场所、控制器组合。",
+      "不适用或禁用": "不兼容的调速器、湿区和供电配置。",
+      "操作安全告知": "断电安装、吊装支撑和叶片净空；灯具或遥控器按配置提醒。",
+      "说明书与安装": "吊顶支撑、接线、吊杆、叶片及遥控器配对手册。",
+      "维护、耗材或维修": "叶片清洁、紧固、灯具及控制器更换。",
+      "专用标签与资料定位": "整机及灯具铭牌、能效标签与遥控器标签。",
+      "证明规则 ID": "hvac-nrtl rf-fcc hvac-star",
+      "按声明另查的资料": "风量、噪声和能耗声明附试验口径；核适用的能效规则。",
+      "name": "吊扇",
+      "ruleIds": [
+        "hvac-nrtl",
+        "rf-fcc",
+        "hvac-star"
+      ]
+    },
+    "electric-mattress-pads": {
+      "id": "electric-mattress-pads",
+      "适用对象与用途": "适用床垫规格、控制器和厂家允许的使用者。",
+      "不适用或禁用": "不适用人群、床型或使用方式按标签和手册逐项填写。",
+      "操作安全告知": "烫伤、电气、折叠/局部热积累与清洗前拔除控制器提醒。",
+      "说明书与安装": "铺设、控制、插头和机洗前准备说明。",
+      "维护、耗材或维修": "标签洗护方式、控制器型号及维修联系人。",
+      "专用标签与资料定位": "电气铭牌、洗护标签、织物与控制部件范围。",
+      "证明规则 ID": "hvac-nrtl textile-label rug-textile",
+      "按声明另查的资料": "控温与异常工况报告、纤维成分及标签依据。",
+      "name": "电热床垫垫层",
+      "ruleIds": [
+        "hvac-nrtl",
+        "textile-label",
+        "rug-textile"
+      ]
+    },
+    "soft-serve-ice-cream-machines": {
+      "id": "soft-serve-ice-cream-machines",
+      "适用对象与用途": "商用作业者、适用配方与相符电源/冷却环境。",
+      "不适用或禁用": "超出核准配方、安装环境与非食品用途的限制。",
+      "操作安全告知": "运动部件、清洗断电、食品交叉污染及冷媒提醒。",
+      "说明书与安装": "安装、试运转、配料、拆洗和消毒流程。",
+      "维护、耗材或维修": "料斗与密封件润滑、清洗频次及备件型号。",
+      "专用标签与资料定位": "铭牌、食品接触部件清单、列名所覆盖的件号。",
+      "证明规则 ID": "food-contact food-nsf hvac-nrtl",
+      "按声明另查的资料": "名义产量和储料温度按工况查报告。",
+      "name": "商用软冰淇淋机",
+      "ruleIds": [
+        "food-contact",
+        "food-nsf",
+        "hvac-nrtl"
+      ]
+    },
+    "chafing-dishes": {
+      "id": "chafing-dishes",
+      "适用对象与用途": "适用餐饮保温服务，按电热或燃料方式和内胆组合填写。",
+      "不适用或禁用": "禁用燃料、非适用烹饪方式和场所；确认能否空烧。",
+      "操作安全告知": "热液烫伤、明火或电气、燃料更换及台面摆放提醒。",
+      "说明书与安装": "组件装配、注水、保温/清洁和热源说明。",
+      "维护、耗材或维修": "清洗、去垢、替换内盘和电源线管理。",
+      "专用标签与资料定位": "食品接触部件、供电或燃料标识、警告标签。",
+      "证明规则 ID": "food-contact food-nsf hvac-nrtl",
+      "按声明另查的资料": "保温性能试验或卫生列名按销售配置。",
+      "name": "保温餐炉",
+      "ruleIds": [
+        "food-contact",
+        "food-nsf",
+        "hvac-nrtl"
+      ]
+    },
+    "commercial-sinks": {
+      "id": "commercial-sinks",
+      "适用对象与用途": "商厨或工具用途、槽盆/龙头组合、冷热水接口。",
+      "不适用或禁用": "不具备饮用水或食品接触依据的用途；墙体/台面承托和接口限制。",
+      "操作安全告知": "固定、漏水、烫伤、锐边和化学清洁剂使用提醒。",
+      "说明书与安装": "进排水、墙装或台面安装图与随附件清单。",
+      "维护、耗材或维修": "表面清洁、排水维护和龙头密封件更换。",
+      "专用标签与资料定位": "区分槽体、配件龙头和材质各自的证明对象。",
+      "证明规则 ID": "food-contact food-nsf",
+      "按声明另查的资料": "若主张饮用水接触，另取对应龙头或流路部件资料。",
+      "name": "商用／工具水槽",
+      "ruleIds": [
+        "food-contact",
+        "food-nsf"
+      ]
+    },
+    "water-filters": {
+      "id": "water-filters",
+      "适用对象与用途": "适用进水水质、安装接口、压力温度与整机滤芯组合。",
+      "不适用或禁用": "未获证污染物、禁用进水或滤芯，以及处理后水用途限制。",
+      "操作安全告知": "漏水、压力、首次冲洗及厂商发布的进水安全提示。",
+      "说明书与安装": "安装图、冲洗、换滤、故障处理说明书。",
+      "维护、耗材或维修": "滤芯及膜型号、更换周期或容量与停用后处理。",
+      "专用标签与资料定位": "滤壳和耗材识别、性能数据表与目录覆盖组合。",
+      "证明规则 ID": "water-treatment water-claim",
+      "按声明另查的资料": "按实际功能另取涉水接触材料、压力或电气证明。",
+      "name": "净水过滤设备",
+      "ruleIds": [
+        "water-treatment",
+        "water-claim"
+      ]
+    },
+    "swimming-pool-pump": {
+      "id": "swimming-pool-pump",
+      "适用对象与用途": "泳池用途、池型、流量扬程范围、安装及相容管件。",
+      "不适用或禁用": "禁干转、禁用介质及环境限制；电源和防护适用范围。",
+      "操作安全告知": "吸入装置风险、接地漏保、检修断电和灌泵提醒。",
+      "说明书与安装": "管路、电气、灌泵和排空说明，提供安装图。",
+      "维护、耗材或维修": "滤篮清理、密封件、季节防冻、维护周期。",
+      "专用标签与资料定位": "整机及电机铭牌、接线图、适用能效/安全标识。",
+      "证明规则 ID": "hvac-nrtl",
+      "按声明另查的资料": "境内适用能效文件、泵曲线与额定性能报告。",
+      "name": "泳池泵",
+      "ruleIds": [
+        "hvac-nrtl"
+      ]
+    },
+    "tankless-water-heater": {
+      "id": "tankless-water-heater",
+      "适用对象与用途": "适用供能方式、流路用途、安装场地及温压条件。",
+      "不适用或禁用": "室内外限制、未授权燃料或电气配置及防冻适用范围。",
+      "操作安全告知": "烫伤、过压、通风或电击，按设备类型标注。",
+      "说明书与安装": "安装、排气或接线、管路、防冻及启用流程。",
+      "维护、耗材或维修": "除垢、滤网维护和替换零件；明确专业维修事项。",
+      "专用标签与资料定位": "整机铭牌、能源/燃料、适用温度与警告标签。",
+      "证明规则 ID": "hvac-star hvac-nrtl",
+      "按声明另查的资料": "适用能效文件、饮水接触资料及温升流量试验。",
+      "name": "即热热水器",
+      "ruleIds": [
+        "hvac-star",
+        "hvac-nrtl"
+      ]
+    },
+    "log-tongs": {
+      "id": "log-tongs",
+      "适用对象与用途": "适用原木直径、夹持位置、吊装工况和设备接口。",
+      "不适用或禁用": "禁用吊人、超载、未批准物料和吊装角度按手册。",
+      "操作安全告知": "悬吊载荷、夹点、挂接可靠、磨损和人员站位。",
+      "说明书与安装": "操作手册、夹持检查及允许挂接的图示。",
+      "维护、耗材或维修": "夹爪、吊环和活动部位点检，更换及报废条件。",
+      "专用标签与资料定位": "额定载荷牌、可追溯部件料号与工况表。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "静载与动载分开，保留样品与测试条件。",
+      "name": "原木起吊钳",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "pallet-forks": {
+      "id": "pallet-forks",
+      "适用对象与用途": "适配装载机、铲斗或挂接架及规定成对使用配置。",
+      "不适用或禁用": "未列机型、非批准载荷中心和单叉用法；禁止载人等按手册。",
+      "操作安全告知": "挂接锁定、载荷重心、视线遮挡、载荷坠落提醒。",
+      "说明书与安装": "安装、拆装与搬运说明书，适配和固定部件图。",
+      "维护、耗材或维修": "货叉、焊缝、紧固件检查与磨损报废规则。",
+      "专用标签与资料定位": "叉体及成对额定标识；分别注明装载机自身限值。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "按同一挂接与载荷中心取载荷、焊接或材料试验。",
+      "name": "装载机托盘叉",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "electric-wire-rope-hoist": {
+      "id": "electric-wire-rope-hoist",
+      "适用对象与用途": "安装结构、吊挂配置、单绳或双绳和实际工作制。",
+      "不适用或禁用": "超载、吊人、侧拉或非允许搭挂环境按铭牌和说明。",
+      "操作安全告知": "制动、限位、钢丝绳损伤、悬吊物下方及断电维护。",
+      "说明书与安装": "承重结构、安装接线、单/双绳穿绳及定检说明。",
+      "维护、耗材或维修": "绳、钩、锁扣、制动和限位日检及更换资料。",
+      "专用标签与资料定位": "整机和载荷铭牌，单绳与双绳工况标识。",
+      "证明规则 ID": "lifting-load lifting-warning hvac-nrtl rf-fcc",
+      "按声明另查的资料": "制动与限位试验、单双绳载荷，遥控按配置另查。",
+      "name": "电动钢丝绳葫芦",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning",
+        "hvac-nrtl",
+        "rf-fcc"
+      ]
+    },
+    "power-tools": {
+      "id": "power-tools",
+      "适用对象与用途": "适用材料、夹具、刀具、操作者和电源/电池组合。",
+      "不适用或禁用": "禁用的附件、材料、无防护罩使用及维护中通电。",
+      "操作安全告知": "旋转卷入、飞屑、电击、防护装备和急停事项。",
+      "说明书与安装": "装配、刀具安装、加工与维护手册。",
+      "维护、耗材或维修": "刀具、护罩、电池或其他易损件检查和更换资料。",
+      "专用标签与资料定位": "铭牌、额定电气与刀具/夹具的相容标识。",
+      "证明规则 ID": "hvac-nrtl rf-fcc battery-un",
+      "按声明另查的资料": "有主张时留防护、转速或电气性能试验。",
+      "name": "电动工具／木工车床",
+      "ruleIds": [
+        "hvac-nrtl",
+        "rf-fcc",
+        "battery-un"
+      ]
+    },
+    "solar-panels": {
+      "id": "solar-panels",
+      "适用对象与用途": "光伏直流汇流箱；按实际光伏支路、额定电压和端子配置。",
+      "不适用或禁用": "不兼容系统电压、极性、端口、环境和受规安装方式。",
+      "操作安全告知": "直流电弧、极性、带电安装及专业作业提示。",
+      "说明书与安装": "接线图、接地、过流部件、端口和安装手册。",
+      "维护、耗材或维修": "检查端子、熔断件和密封部件，说明专业维护。",
+      "专用标签与资料定位": "直流额定铭牌、端口、外壳和证书覆盖的部件号。",
+      "证明规则 ID": "enclosure-test hvac-nrtl",
+      "按声明另查的资料": "取得汇流箱与部件列名；太阳能组件按其独立件号建表。",
+      "name": "光伏汇流箱",
+      "ruleIds": [
+        "enclosure-test",
+        "hvac-nrtl"
+      ]
+    },
+    "electrical-enclosure-1": {
+      "id": "electrical-enclosure-1",
+      "适用对象与用途": "施工环境、外壳类型、孔位和安装姿态。",
+      "不适用或禁用": "禁止未批准的开孔、接线或室外使用；防护等级的限制。",
+      "操作安全告知": "带电接触、接地、可燃环境和安装责任提醒。",
+      "说明书与安装": "固定、密封、过线孔、接地、紧固和附图。",
+      "维护、耗材或维修": "密封件、盖锁、紧固扭矩和定检维护资料。",
+      "专用标签与资料定位": "箱体铭牌、孔位密封及额定防护标识。",
+      "证明规则 ID": "enclosure-test hvac-nrtl",
+      "按声明另查的资料": "IP 与 NEMA 声明各自提供适用报告或列名。",
+      "name": "电气接线箱／外壳",
+      "ruleIds": [
+        "enclosure-test",
+        "hvac-nrtl"
+      ]
+    },
+    "welding-screens": {
+      "id": "welding-screens",
+      "适用对象与用途": "适用工位隔离、屏体配置、预期光源和布置对象。",
+      "不适用或禁用": "排除不适用焊接光源、临近观察距离和个人护具用途。",
+      "操作安全告知": "遮蔽范围、飞溅火花与眼部防护提醒。",
+      "说明书与安装": "屏体安装、连接及组合方式说明。",
+      "维护、耗材或维修": "帘面破损、污染和支架松动检查与更换。",
+      "专用标签与资料定位": "材料、屏体型号和警示标识，注明试样范围。",
+      "证明规则 ID": "welding-screen",
+      "按声明另查的资料": "阻燃、透光或防飞溅主张需按各自工况取证。",
+      "name": "焊接防护屏",
+      "ruleIds": [
+        "welding-screen"
+      ]
+    },
+    "trailer-jack": {
+      "id": "trailer-jack",
+      "适用对象与用途": "适配拖车或房车部位、底座、地面和安装配置。",
+      "不适用或禁用": "超载、擅自用作长期支承或行驶前未收起，按制造商限制填写。",
+      "操作安全告知": "移动前收回、落地支承、夹点、车辆固定及误用提醒。",
+      "说明书与安装": "装配、支撑和收纳方法图示。",
+      "维护、耗材或维修": "检查螺杆、制动、底板和腐蚀，按说明润滑。",
+      "专用标签与资料定位": "载荷铭牌和行程标签，标注设备装配方式。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "支撑或举升试验按功能与地面条件分别留证。",
+      "name": "拖车千斤顶／房车支架",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "car-ramps": {
+      "id": "car-ramps",
+      "适用对象与用途": "适用车辆、轮胎/车身间距、地面和成对或单件的使用配置。",
+      "不适用或禁用": "禁用车辆、过载或不平地面、未批准堆叠用法。",
+      "操作安全告知": "车辆固定、防滑、对正、靠背限位和检查提示。",
+      "说明书与安装": "摆放、正确驶入、驻车和收纳说明。",
+      "维护、耗材或维修": "表面防滑、变形与裂纹检查，报废资料。",
+      "专用标签与资料定位": "成对或单件额定载荷，避免混用单位口径。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "承载与防滑报告按样品及成套范围填写。",
+      "name": "汽车维修坡道",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "cargo-carrier": {
+      "id": "cargo-carrier",
+      "适用对象与用途": "适用拖钩接口、固定件、车辆限载、载物用途。",
+      "不适用或禁用": "不适用挂接等级、车种或货物，注明是否可载人等限制。",
+      "操作安全告知": "防松、系固、灯牌可见性、重心和途经环境限制。",
+      "说明书与安装": "拖钩安装、装载、系固和行驶前检查手册。",
+      "维护、耗材或维修": "锁具、销栓、腐蚀与运输磨损点检。",
+      "专用标签与资料定位": "货架/接口额定标识，分清车辆和附件限值。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "做载荷、疲劳或适配声明时保留试验工况。",
+      "name": "拖钩载货架",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "carports": {
+      "id": "carports",
+      "适用对象与用途": "适用场地、基础、锚固及各场地风雪条件。",
+      "不适用或禁用": "未按要求锚固、超声明雪荷载或临时棚长期使用等，以厂商资料为准。",
+      "操作安全告知": "大风、大雪、积水、倒塌和近电线安装提醒。",
+      "说明书与安装": "基础与锚固、搭建顺序、骨架和棚布手册。",
+      "维护、耗材或维修": "换篷布、紧固、锚固调整及天气后检查。",
+      "专用标签与资料定位": "结构件、顶布标签与安装图版本。",
+      "证明规则 ID": "outdoor-test",
+      "按声明另查的资料": "风/雪载报告保留基础与锚固方案，阻燃试验注明覆盖材料。",
+      "name": "车棚",
+      "ruleIds": [
+        "outdoor-test"
+      ]
+    },
+    "raised-garden-bed": {
+      "id": "raised-garden-bed",
+      "适用对象与用途": "适用栽种、基础排水、土壤或可食用途范围。",
+      "不适用或禁用": "明确不适用可食作物、表面材料或长期积水条件时附来源。",
+      "操作安全告知": "锐边、组装手套、稳定装填和涂层使用提示。",
+      "说明书与安装": "组装、内衬、排水和安装地面资料。",
+      "维护、耗材或维修": "防锈、清洁、基座检查及替换件。",
+      "专用标签与资料定位": "材料/涂层说明、FSC 等声明的适用部件或包装范围。",
+      "证明规则 ID": "furniture-green",
+      "按声明另查的资料": "有相应主张时留材料、涂层及食品种植用途资料。",
+      "name": "高架种植床",
+      "ruleIds": [
+        "furniture-green"
+      ]
+    },
+    "fire-pits": {
+      "id": "fire-pits",
+      "适用对象与用途": "户外场地、允许燃料、通风与隔热基础条件。",
+      "不适用或禁用": "禁室内、可燃表面或未批准燃料，按说明标明间距限制。",
+      "操作安全告知": "火焰、烫伤、火星、一氧化碳及熄灭处理。",
+      "说明书与安装": "组装、点火、燃料、气瓶/连接、灭火说明按款式。",
+      "维护、耗材或维修": "冷却后维护、灰烬与火星网清理、零件与漏气检查。",
+      "专用标签与资料定位": "燃料、型号铭牌、可燃物间距和警示标签。",
+      "证明规则 ID": "hvac-nrtl",
+      "按声明另查的资料": "燃气款查适用气具列名；热、燃烧、稳定性资料按声明。",
+      "name": "户外火盆",
+      "ruleIds": [
+        "hvac-nrtl"
+      ]
+    },
+    "rugs": {
+      "id": "rugs",
+      "适用对象与用途": "适用地面、室内外环境、洗护配置及支撑条件。",
+      "不适用或禁用": "不适用地面、带热源地板或未批准洗护方式，按厂商资料。",
+      "操作安全告知": "卷边、滑移、受潮和绊倒提醒按商品使用资料。",
+      "说明书与安装": "铺放、恢复平整、背衬和清洗说明。",
+      "维护、耗材或维修": "成分、清洁方法、干燥和换用防滑垫兼容说明。",
+      "专用标签与资料定位": "尺寸、面层背衬与洗护标签；对应认证范围。",
+      "证明规则 ID": "rug-fire textile-label rug-textile",
+      "按声明另查的资料": "防滑声明需对应干湿工况、地面与垫层。",
+      "name": "机洗地毯",
+      "ruleIds": [
+        "rug-fire",
+        "textile-label",
+        "rug-textile"
+      ]
+    },
+    "kids-rugs": {
+      "id": "kids-rugs",
+      "适用对象与用途": "明确面向儿童的使用场景、年龄范围和地面条件。",
+      "不适用或禁用": "排除年龄、使用方式或不兼容地面，依据标签和说明。",
+      "操作安全告知": "滑移、卷边、小部件和适用年龄提示按实际设计。",
+      "说明书与安装": "铺放、固定、清洗与成人监护资料。",
+      "维护、耗材或维修": "维护、清洁、背衬替换或损坏后处置。",
+      "专用标签与资料定位": "生产日期/批次、追踪标识、织物与背衬标签。",
+      "证明规则 ID": "rug-fire textile-label rug-textile toy-cpc toy-report toy-label",
+      "按声明另查的资料": "按产品自身适用规则准备资料，玩具标准按定义判断。",
+      "name": "儿童地毯",
+      "ruleIds": [
+        "rug-fire",
+        "textile-label",
+        "rug-textile",
+        "toy-cpc",
+        "toy-report",
+        "toy-label"
+      ]
+    },
+    "dressers-chests": {
+      "id": "dressers-chests",
+      "适用对象与用途": "房间、墙体固定、储衣用途和货物承载位置。",
+      "不适用或禁用": "禁止攀爬、未固定使用及未批准承载或不适用墙体。",
+      "操作安全告知": "倾倒、夹伤、固定墙体以及抽屉同时打开的警示以文件为准。",
+      "说明书与安装": "组装、墙固器具、固定条件和工具说明。",
+      "维护、耗材或维修": "五金和防倾倒装置点检，墙固件更换与维护。",
+      "专用标签与资料定位": "防倾倒、复合木及追溯标签按构造填写。",
+      "证明规则 ID": "furniture-stability furniture-wood furniture-green",
+      "按声明另查的资料": "按实际材料和是否落入储衣柜规则分别提供证明。",
+      "name": "抽屉衣物储藏柜",
+      "ruleIds": [
+        "furniture-stability",
+        "furniture-wood",
+        "furniture-green"
+      ]
+    },
+    "shelving-storage": {
+      "id": "shelving-storage",
+      "适用对象与用途": "适用仓储使用环境、固定或脚轮配置及载荷分布。",
+      "不适用或禁用": "不适用悬挂、无锚固、攀爬或滚动中超载场景。",
+      "操作安全告知": "倾倒、层载、刹轮与固定、电气配置风险。",
+      "说明书与安装": "层板装配、锚固、脚轮固定和载荷说明。",
+      "维护、耗材或维修": "板层、支柱、脚轮、刹车和紧固件点检。",
+      "专用标签与资料定位": "整架和单层载荷标识；固定与移动分开。",
+      "证明规则 ID": "lifting-load furniture-wood furniture-green",
+      "按声明另查的资料": "层载、整架稳定性试验按实际配置和锚固条件。",
+      "name": "仓储货架",
+      "ruleIds": [
+        "lifting-load",
+        "furniture-wood",
+        "furniture-green"
+      ]
+    },
+    "flooring": {
+      "id": "flooring",
+      "适用对象与用途": "适用基底、室内外、湿区和基层含水/温度条件。",
+      "不适用或禁用": "禁用基层、长期浸水、地暖或坡道环境限制按产品资料。",
+      "操作安全告知": "切割粉尘、防滑风险、铺装通风和边缘固定提醒。",
+      "说明书与安装": "基层处理、施工与伸缩缝、配套材料及工具说明。",
+      "维护、耗材或维修": "护理、清洁剂、补片或维修以及保修条件。",
+      "专用标签与资料定位": "产品、材料批次、复合木或低排放所覆盖对象。",
+      "证明规则 ID": "furniture-wood furniture-green",
+      "按声明另查的资料": "防火、耐磨、防滑或低排放主张附测试或目录证据。",
+      "name": "地板／铺面板",
+      "ruleIds": [
+        "furniture-wood",
+        "furniture-green"
+      ]
+    },
+    "ride-on-utvs": {
+      "id": "ride-on-utvs",
+      "适用对象与用途": "适龄、可乘人数、监护要求、可用地形与配套充电器。",
+      "不适用或禁用": "年龄、体重、坡度、湿区及交通道路限制，以制造商资料为准。",
+      "操作安全告知": "骑乘监护、充电电击/失火、运动部件与远程控制提醒。",
+      "说明书与安装": "装配部件、充电、安全驾驶、遥控配对说明书。",
+      "维护、耗材或维修": "电池及充电器型号、保养、故障与备件。",
+      "专用标签与资料定位": "适龄、批次追踪、遥控器和电池包标识。",
+      "证明规则 ID": "toy-cpc toy-report toy-label rf-fcc battery-un",
+      "按声明另查的资料": "独立充电器或整机电气列名按各自型号和渠道条件。",
+      "name": "儿童电动骑乘 UTV",
+      "ruleIds": [
+        "toy-cpc",
+        "toy-report",
+        "toy-label",
+        "rf-fcc",
+        "battery-un"
+      ]
+    },
+    "electric-bikes": {
+      "id": "electric-bikes",
+      "适用对象与用途": "骑乘者、车型、使用条件及兼容电池/充电器。",
+      "不适用或禁用": "地方骑行限制、道路车型分类、副电池及电气相容限制。",
+      "操作安全告知": "电池充放电、制动、头盔、维护前断电和仓储提示。",
+      "说明书与安装": "组装、骑行、充电、制动调试和控制器资料。",
+      "维护、耗材或维修": "轮胎/制动器点检，电池状态和备件维修。",
+      "专用标签与资料定位": "车辆、系统电池充电器铭牌与当地要求的标识。",
+      "证明规则 ID": "battery-cert battery-un rf-fcc",
+      "按声明另查的资料": "销量渠道和市场自行车法规按实际车辆类型判定适用。",
+      "name": "电助力自行车",
+      "ruleIds": [
+        "battery-cert",
+        "battery-un",
+        "rf-fcc"
+      ]
+    },
+    "basketball-hoops-goals": {
+      "id": "basketball-hoops-goals",
+      "适用对象与用途": "适用使用者、固定或配重底座、地面与天气条件。",
+      "不适用或禁用": "未配重使用、攀爬悬挂和极端天气条件按手册。",
+      "操作安全告知": "倾倒、安装夹点、篮板检查、配重与移动提示。",
+      "说明书与安装": "组装、配重、篮板紧固和底座安装说明。",
+      "维护、耗材或维修": "螺栓、篮圈、篮板、压载填料与腐蚀维护。",
+      "专用标签与资料定位": "额定固定方式、配重、厂家警告和追溯标签。",
+      "证明规则 ID": "toy-cpc toy-report toy-label",
+      "按声明另查的资料": "有主张时留取稳定性或材料报告；儿童产品看自身法律定义。",
+      "name": "篮球架",
+      "ruleIds": [
+        "toy-cpc",
+        "toy-report",
+        "toy-label"
+      ]
+    },
+    "camping-tent": {
+      "id": "camping-tent",
+      "适用对象与用途": "适用人数、季节与场地，内外帐及配套锚固条件。",
+      "不适用或禁用": "不适用恶劣天气、明火或未批准的取暖设备。",
+      "操作安全告知": "通风、一氧化碳、火源、风雨锚固和倒塌提醒。",
+      "说明书与安装": "帐杆、地钉、风绳、通风搭建图与使用手册。",
+      "维护、耗材或维修": "晾晒、接缝、杆件及地钉的检查与修补。",
+      "专用标签与资料定位": "面料、试样以及整帐范围，产品防火警示标签。",
+      "证明规则 ID": "outdoor-test",
+      "按声明另查的资料": "耐水、阻燃或抗风证据按完整产品/试样区分。",
+      "name": "露营帐篷",
+      "ruleIds": [
+        "outdoor-test"
+      ]
+    },
+    "outdoor-heavy-duty-dog-kennels-houses": {
+      "id": "outdoor-heavy-duty-dog-kennels-houses",
+      "适用对象与用途": "适合宠物体型、预期使用时长、场地及门和锁具配置。",
+      "不适用或禁用": "不适用动物、体型、气候或监管条件，以厂家文件为准。",
+      "操作安全告知": "夹伤、逃逸、通风和遮蔽、尖锐破损与锚固提醒。",
+      "说明书与安装": "组装、门锁、围栏底部与锚固资料。",
+      "维护、耗材或维修": "网片、门栓、涂层和清洁消毒维护资料。",
+      "专用标签与资料定位": "围栏尺寸、适用对象和组装警示标签。",
+      "证明规则 ID": "outdoor-test",
+      "按声明另查的资料": "无独立规格时按耐候、涂层或结构主张申请相应证明。",
+      "name": "犬舍／宠物围栏",
+      "ruleIds": [
+        "outdoor-test"
+      ]
+    },
+    "electric-wheelchairs": {
+      "id": "electric-wheelchairs",
+      "适用对象与用途": "实际医疗用途、适用使用者/配置、车体所允许的环境及充电条件。",
+      "不适用或禁用": "坡度与路缘、环境、操作者、使用地点和载荷限制按说明书。",
+      "操作安全告知": "稳定性、防倾翻、制动、转移、运输固定及充电提醒。",
+      "说明书与安装": "操作、座椅和控制器、充电、搬运、辅助操作手册。",
+      "维护、耗材或维修": "刹车、轮胎、电池、控制器及维修和零件资料。",
+      "专用标签与资料定位": "整机及电池铭牌、适用的器械识别标签。",
+      "证明规则 ID": "mobility-fda battery-un rf-fcc",
+      "按声明另查的资料": "稳定性和载荷测试；器械审批或登记按实际监管路径。",
+      "name": "电动轮椅",
+      "ruleIds": [
+        "mobility-fda",
+        "battery-un",
+        "rf-fcc"
+      ]
+    },
+    "wheelchair-ramps": {
+      "id": "wheelchair-ramps",
+      "适用对象与用途": "适用辅助设备、台阶、测量条件和安装方式。",
+      "不适用或禁用": "坡度、地面、跨度、支承、超载及通行方式限制。",
+      "操作安全告知": "打滑、脱离台阶、铰链夹伤、载物高度和固定提醒。",
+      "说明书与安装": "摆放、固定、搬运及维护说明。",
+      "维护、耗材或维修": "铰链与防滑表面、防松和变形检查。",
+      "专用标签与资料定位": "坡道额定载荷和安装姿态图，明确测试工况。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "防滑或承载证明，项目适用性还需实际安装现场判断。",
+      "name": "轮椅坡道",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "cleaning-janitorial": {
+      "id": "cleaning-janitorial",
+      "适用对象与用途": "设备适用场地、负载、耗材和废弃物种类；清洁配方单独识别。",
+      "不适用或禁用": "禁用环境、清洁剂或危险废物分类，按真实设备及配方文件。",
+      "操作安全告知": "滚轮、触点、锐器、泄漏和化学接触按配置提示。",
+      "说明书与安装": "设备装配清洗和耗材替换手册；配方单列使用标签。",
+      "维护、耗材或维修": "桶盖、轮、过滤件与清洁消毒定期维护。",
+      "专用标签与资料定位": "设备标签及说明；配方记录专有型号和批准标签。",
+      "证明规则 ID": "chemical-sds chemical-epa chemical-safer",
+      "按声明另查的资料": "有卫生、配方或负载声明时分别取资料。",
+      "name": "保洁设备／分类垃圾桶",
+      "ruleIds": [
+        "chemical-sds",
+        "chemical-epa",
+        "chemical-safer"
+      ]
+    },
+    "arts-crafts-sewing": {
+      "id": "arts-crafts-sewing",
+      "适用对象与用途": "喷涂机适用涂料、压力、喷嘴、操作者和作业环境。",
+      "不适用或禁用": "禁用不兼容涂料、溶剂、未批准场地及工作压力。",
+      "操作安全告知": "压力释放、电击、通风、高压喷射和点火源提醒。",
+      "说明书与安装": "喷枪、喷嘴、软管、压力释放和清洗手册。",
+      "维护、耗材或维修": "喷嘴耗材、软管压力等级、滤网与检修维护。",
+      "专用标签与资料定位": "额定压力、电气和警告标签，设备/配方区分。",
+      "证明规则 ID": "hvac-nrtl chemical-sds",
+      "按声明另查的资料": "如另售化学配方，以该配方补 SDS；性能声明留试验。",
+      "name": "喷涂机",
+      "ruleIds": [
+        "hvac-nrtl",
+        "chemical-sds"
+      ]
+    },
+    "safes": {
+      "id": "safes",
+      "适用对象与用途": "适用壁挂/地面、保管物品、投递用途和锁具条件。",
+      "不适用或禁用": "未声明的防火、防盗、防水等级；不适用物品和安装场景按说明。",
+      "操作安全告知": "固定、防倾倒、夹伤、电子锁电池和备用开启说明。",
+      "说明书与安装": "安装锚固、录入与恢复、锁管理和售后手册。",
+      "维护、耗材或维修": "锁具、电池、铰链与密封件维护，服务处理需留型号。",
+      "专用标签与资料定位": "镀层、认证等级、型号和锁具标识，按资料范围。",
+      "证明规则 ID": "safe-test",
+      "按声明另查的资料": "正式产品列名另按机构及具体等级录入证书。",
+      "name": "保险柜／包裹箱",
+      "ruleIds": [
+        "safe-test"
+      ]
+    },
+    "water-distiller": {
+      "id": "water-distiller",
+      "适用对象与用途": "蒸馏用水、容器、电源和厂家界定的产水用途。",
+      "不适用或禁用": "未经声明的污染物削减、进水类型、空运行或非批准容器。",
+      "操作安全告知": "蒸汽、高温、触电和盖锁风险；清洗前断电冷却。",
+      "说明书与安装": "装配、补水、出水与除垢的说明书。",
+      "维护、耗材或维修": "除垢、收集容器和密封件的更换与维护。",
+      "专用标签与资料定位": "涉水部件标识和整机电气铭牌。",
+      "证明规则 ID": "water-treatment water-claim hvac-nrtl",
+      "按声明另查的资料": "出水能力、用水接触和具体性能主张按证据。",
+      "name": "蒸馏式净水机",
+      "ruleIds": [
+        "water-treatment",
+        "water-claim",
+        "hvac-nrtl"
+      ]
+    },
+    "debris-forks": {
+      "id": "debris-forks",
+      "适用对象与用途": "适用铲斗尺寸、挂接方式、齿数和整件负载配置。",
+      "不适用或禁用": "排除未列铲斗、单齿承载、载人或非许可运输物料。",
+      "操作安全告知": "夹点、卡扣松动、载荷坠落和站位提醒。",
+      "说明书与安装": "固定、装卸、负载分布与使用图示。",
+      "维护、耗材或维修": "齿、卡具和焊缝维护，磨损报废与备用件。",
+      "专用标签与资料定位": "整体载荷标签及齿结构图；区分整件和单齿范围。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "取样载荷、焊接和材料报告按整体组合及工况。",
+      "name": "装载机排障叉",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "fire-pit-ring": {
+      "id": "fire-pit-ring",
+      "适用对象与用途": "适合相容火坑、内衬尺寸、燃料与基座条件。",
+      "不适用或禁用": "排除未批准燃料、室内场地和非相容主体。",
+      "操作安全告知": "火源、可燃物间距、表面高温和通风提示。",
+      "说明书与安装": "内衬安装、间距、通风及结构图。",
+      "维护、耗材或维修": "冷却后清灰，检查腐蚀变形和拆装维护。",
+      "专用标签与资料定位": "内衬或部件标签，与整套火盆的标识分开。",
+      "证明规则 ID": "",
+      "按声明另查的资料": "有热工、腐蚀或防护主张时附试验报告。",
+      "name": "火盆内衬／火坑环",
+      "ruleIds": []
+    },
+    "livestock-fence": {
+      "id": "livestock-fence",
+      "适用对象与用途": "适用动物体型、围栏高度、场地、地桩与围栏门。",
+      "不适用或禁用": "依据文档填写动物、地面、间距及临时围栏的使用限制。",
+      "操作安全告知": "夹伤、尖端、逃逸、锚固和门栓检查。",
+      "说明书与安装": "围栏搭建、门、地桩和转角图示。",
+      "维护、耗材或维修": "围栏锈蚀、张力与连接件检查，定期更换。",
+      "专用标签与资料定位": "网段尺寸、材料和安装警示标签。",
+      "证明规则 ID": "",
+      "按声明另查的资料": "有耐候、结构或动物防护声明时留报告。",
+      "name": "农牧围栏",
+      "ruleIds": []
+    },
+    "lawn-yard-equipment": {
+      "id": "lawn-yard-equipment",
+      "适用对象与用途": "适用草地、牵引车辆、挂接条件及地面。",
+      "不适用或禁用": "坡度、载荷、车间道路与场地限制按制造商说明。",
+      "操作安全告知": "倒车、翻倒、运动部件、脱挂和固定提醒。",
+      "说明书与安装": "挂接、组装、清扫或装载、停放说明。",
+      "维护、耗材或维修": "轮胎、销轴、刹车、刷辊和易损部件维护。",
+      "专用标签与资料定位": "额定负载、车型接口、注意事项标签。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "承载能力和挂接资料按拖车或清扫器的实际结构。",
+      "name": "庭院清扫器与拖车",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "power-lift-recliner": {
+      "id": "power-lift-recliner",
+      "适用对象与用途": "适用坐姿、体型、行动辅助用途、室内空间与电源。",
+      "不适用或禁用": "不适用体重、运行环境、旁观者接触和无批准医疗用途。",
+      "操作安全告知": "夹伤、倾倒、电线和儿童/宠物远离运动机构。",
+      "说明书与安装": "安装与试运行、遥控、停电处理与维修说明。",
+      "维护、耗材或维修": "电源、手控器、驱动器、面料和售后维修配件。",
+      "专用标签与资料定位": "椅体、电源及执行器铭牌，留存面料及追溯标签。",
+      "证明规则 ID": "hvac-nrtl furniture-wood furniture-green",
+      "按声明另查的资料": "人体支撑或医疗声明按实际检测及适用监管路径确认。",
+      "name": "电动升降躺椅",
+      "ruleIds": [
+        "hvac-nrtl",
+        "furniture-wood",
+        "furniture-green"
+      ]
+    },
+    "window-air-conditioner": {
+      "id": "window-air-conditioner",
+      "适用对象与用途": "适用窗型和开口尺寸、支撑方式、室内空间及电源。",
+      "不适用或禁用": "滑窗等未支持窗型及不合规安装支撑按手册列明。",
+      "操作安全告知": "整机坠落、支架、电气接地、冷媒与通风警告。",
+      "说明书与安装": "安装支架、塞缝、窗体固定、倾角与启用手册。",
+      "维护、耗材或维修": "过滤件、排水、季末拆装与储存。",
+      "专用标签与资料定位": "整机型号、适用能效标签和冷媒标识。",
+      "证明规则 ID": "hvac-doe energy-label hvac-star hvac-nrtl",
+      "按声明另查的资料": "制冷或能效留对应房间空调测试与登记口径。",
+      "name": "窗式空调",
+      "ruleIds": [
+        "hvac-doe",
+        "energy-label",
+        "hvac-star",
+        "hvac-nrtl"
+      ]
+    },
+    "generators": {
+      "id": "generators",
+      "适用对象与用途": "室外环境、负载、电气连接和适用燃料。",
+      "不适用或禁用": "室内、车库、临近门窗及未经批准的建筑回接。",
+      "操作安全告知": "一氧化碳、燃油、触电、排气高温和停机后加油警示。",
+      "说明书与安装": "运行、负载、接地及燃料的型号手册。",
+      "维护、耗材或维修": "定期油液、空气滤件、储存和服务资料。",
+      "专用标签与资料定位": "发动机型号、燃料和排放标签。",
+      "证明规则 ID": "generator-emissions hvac-nrtl",
+      "按声明另查的资料": "适用时保留 EPA 发动机排放证明；电气列名按产品配置。",
+      "name": "发电机",
+      "ruleIds": [
+        "generator-emissions",
+        "hvac-nrtl"
+      ]
+    },
+    "car-lights-lighting-accessories": {
+      "id": "car-lights-lighting-accessories",
+      "适用对象与用途": "道路或非道路用途、车型年份、安装位置及灯具功能。",
+      "不适用或禁用": "未经批准车型和用途，以及不能用于公路照明的场景。",
+      "操作安全告知": "断电、光束调整、密封防水及失效提醒。",
+      "说明书与安装": "安装、车辆电路、接线和调校说明。",
+      "维护、耗材或维修": "灯体、连接器、固定和密封点检。",
+      "专用标签与资料定位": "灯具永久标志、适用车型和安装位置。",
+      "证明规则 ID": "car-light-fmvss",
+      "按声明另查的资料": "公路灯具适用时核 FMVSS 108 与制造商证明。",
+      "name": "机动车灯具",
+      "ruleIds": [
+        "car-light-fmvss"
+      ]
+    },
+    "food-equipment": {
+      "id": "food-equipment",
+      "适用对象与用途": "餐饮或商用操作人员、用途、食品接触表面、热源/冷源。",
+      "不适用或禁用": "不适用原料、清洗剂、热源、燃料及安装场所。",
+      "操作安全告知": "高温、燃料、电气、运动部件或卫生提醒按配置。",
+      "说明书与安装": "安装、使用、接线或燃气、清洗消毒、食品操作手册。",
+      "维护、耗材或维修": "卫生清洗周期、食品接触备件和维修。",
+      "专用标签与资料定位": "铭牌、接触表面和部件范围、适用能耗或卫生标签。",
+      "证明规则 ID": "food-contact food-nsf hvac-nrtl hvac-doe",
+      "按声明另查的资料": "饮料机、冰机、冷柜、灶具、售卖机按销售设备确认卫生、能效、冷媒和当地安装。",
+      "name": "通用餐饮设备（含饮料、烹饪、冷柜与售卖）",
+      "ruleIds": [
+        "food-contact",
+        "food-nsf",
+        "hvac-nrtl",
+        "hvac-doe"
+      ]
+    },
+    "seating-furniture": {
+      "id": "seating-furniture",
+      "适用对象与用途": "使用人数、座位/床位用途、家用/商用和场地。",
+      "不适用或禁用": "禁止攀爬、超载、靠近火源及禁用安装方式按说明。",
+      "操作安全告知": "挤夹、倾翻、连接件或防火提醒按构造。",
+      "说明书与安装": "装配、固定、部件对照和护理说明。",
+      "维护、耗材或维修": "面料或表面清洁、连接件和替换垫套。",
+      "专用标签与资料定位": "材质、软包和复合木标签应注明对应部件及市场范围。",
+      "证明规则 ID": "furniture-upholstery furniture-wood furniture-green",
+      "按声明另查的资料": "含软包家具按适用规则核阻燃/标签；室外耐候另留报告。",
+      "name": "座椅、床及其他通用家具",
+      "ruleIds": [
+        "furniture-upholstery",
+        "furniture-wood",
+        "furniture-green"
+      ]
+    },
+    "children-furniture": {
+      "id": "children-furniture",
+      "适用对象与用途": "适用年龄、身高、体重、床垫或家具配置及看护要求。",
+      "不适用或禁用": "年龄、床垫尺寸、床型、墙体固定和攀爬限制。",
+      "操作安全告知": "夹陷、坠落、倾倒和窒息提醒按实际品类规定。",
+      "说明书与安装": "装配、护栏、固定和相配床垫手册。",
+      "维护、耗材或维修": "螺栓、护栏、床板与固定件定检。",
+      "专用标签与资料定位": "追踪标签、适龄及特定床具警告标签。",
+      "证明规则 ID": "bunk-crib child-registration toy-cpc toy-report toy-label furniture-stability furniture-wood",
+      "按声明另查的资料": "婴幼儿耐用品按实际品种核登记卡及专项规则。",
+      "name": "儿童家具、双层床与婴幼儿床具",
+      "ruleIds": [
+        "bunk-crib",
+        "child-registration",
+        "toy-cpc",
+        "toy-report",
+        "toy-label",
+        "furniture-stability",
+        "furniture-wood"
+      ]
+    },
+    "children-toys": {
+      "id": "children-toys",
+      "适用对象与用途": "适龄、玩家人数、场所、监护和配套件。",
+      "不适用或禁用": "年龄、小部件、非适配电源和环境限制。",
+      "操作安全告知": "窒息、误吞、碰撞及电池警告按设计。",
+      "说明书与安装": "组装、玩法、收纳、装电池或控制器手册。",
+      "维护、耗材或维修": "清洗、易损件及电池更换和处置说明。",
+      "专用标签与资料定位": "追踪、年龄、消费警告和电池舱标签。",
+      "证明规则 ID": "toy-cpc toy-report toy-label rf-fcc battery-un cross-button",
+      "按声明另查的资料": "纽扣电池和特定游戏配件单独看适用规则。",
+      "name": "普通儿童玩具与游戏用品",
+      "ruleIds": [
+        "toy-cpc",
+        "toy-report",
+        "toy-label",
+        "rf-fcc",
+        "battery-un",
+        "cross-button"
+      ]
+    },
+    "trampolines": {
+      "id": "trampolines",
+      "适用对象与用途": "使用者年龄、人数、场地及围栏和安装配置。",
+      "不适用或禁用": "超限人数/体重、极端天气或不适用安装条件。",
+      "操作安全告知": "跌落、撞碰、防护网、监护和人员限定。",
+      "说明书与安装": "装配、围栏、锚固和检查手册。",
+      "维护、耗材或维修": "网垫、弹簧、网柱与固定检查更换。",
+      "专用标签与资料定位": "使用人数、体重、追溯和警示标签。",
+      "证明规则 ID": "toy-cpc toy-report toy-label outdoor-test",
+      "按声明另查的资料": "有性能声明时留动态与稳定性测试；儿童用品规则按定义。",
+      "name": "蹦床",
+      "ruleIds": [
+        "toy-cpc",
+        "toy-report",
+        "toy-label",
+        "outdoor-test"
+      ]
+    },
+    "fitness-equipment": {
+      "id": "fitness-equipment",
+      "适用对象与用途": "训练用途、姿态、使用者、场地和电源。",
+      "不适用或禁用": "体重、训练动作、场地和年龄限制，以手册为准。",
+      "操作安全告知": "夹点、过度使用、电气和紧急停止提醒。",
+      "说明书与安装": "安装、训练操作、停机、校准和收纳说明。",
+      "维护、耗材或维修": "张力、润滑、皮带、电气和零件更换。",
+      "专用标签与资料定位": "功率/承载、急停、序列与追溯标签。",
+      "证明规则 ID": "hvac-nrtl rf-fcc",
+      "按声明另查的资料": "耐久、稳定性及载荷按实际运动测试取证。",
+      "name": "健身器材与跑步机",
+      "ruleIds": [
+        "hvac-nrtl",
+        "rf-fcc"
+      ]
+    },
+    "water-sports": {
+      "id": "water-sports",
+      "适用对象与用途": "适用水域、人数、乘员载荷和配套救生用品。",
+      "不适用或禁用": "风浪、水域、载荷及用途限制按制造商资料。",
+      "操作安全告知": "落水、直立稳定、远航和当地强制设备核查。",
+      "说明书与安装": "充气或装配、搬运、排水、使用与存储说明。",
+      "维护、耗材或维修": "补漏、气阀、船体及干燥保养。",
+      "专用标签与资料定位": "船体、识别号或载荷标识按船型判断。",
+      "证明规则 ID": "",
+      "按声明另查的资料": "按实际用途区分划艇与救生设备，救生认证另取。",
+      "name": "水上运动用品与划艇",
+      "ruleIds": []
+    },
+    "pet-equipment": {
+      "id": "pet-equipment",
+      "适用对象与用途": "适用物种体型、宠物使用行为、配套耗材及室内外条件。",
+      "不适用或禁用": "禁用动物、行为或材料，按手册核实适用体型。",
+      "操作安全告知": "夹困、倾翻、误食及电气按构造补充。",
+      "说明书与安装": "组装、清洗、使用/训练以及控制器说明。",
+      "维护、耗材或维修": "锁扣、过滤件、可洗盖或耗材更换。",
+      "专用标签与资料定位": "材质、电源、体型及耗材料号。",
+      "证明规则 ID": "hvac-nrtl rf-fcc",
+      "按声明另查的资料": "自动喂食、清洁等功能按整机和所接触材料取证。",
+      "name": "宠物设备及用品",
+      "ruleIds": [
+        "hvac-nrtl",
+        "rf-fcc"
+      ]
+    },
+    "automotive-parts": {
+      "id": "automotive-parts",
+      "适用对象与用途": "适用车型、年份、接口和工具/零件用途。",
+      "不适用或禁用": "适配排除车型、受力条件和未批准的道路用途。",
+      "操作安全告知": "车辆作业固定、压力、热件或燃油接触提醒。",
+      "说明书与安装": "安装位置、车型接口、固定与维修说明。",
+      "维护、耗材或维修": "磨损判据、密封件和备件资料。",
+      "专用标签与资料定位": "件号、车型标识、额定值及电路/液路标识。",
+      "证明规则 ID": "car-light-fmvss lifting-load chemical-sds",
+      "按声明另查的资料": "燃油转移、空调配件和维修工具按配方、流路、额定和用途补文件。",
+      "name": "通用汽车配件与维修工具",
+      "ruleIds": [
+        "car-light-fmvss",
+        "lifting-load",
+        "chemical-sds"
+      ]
+    },
+    "portable-ladders-scaffolds": {
+      "id": "portable-ladders-scaffolds",
+      "适用对象与用途": "场地、人员、脚轮/底座、工作高度和使用载荷。",
+      "不适用或禁用": "禁用非批准的组合、尺寸、地面、跨度或移动工况。",
+      "操作安全告知": "跌落、脚轮锁定、稳定支撑、临近电线和防护提醒。",
+      "说明书与安装": "搭建、验收、锚固、拆除及操作手册。",
+      "维护、耗材或维修": "脚手架锁件、踏面、支腿和腐蚀点检，记录报废规则。",
+      "专用标签与资料定位": "类别、最大工作载荷、姿态与警示标签。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "施工/职业使用要求按产品和现场核，留适用标准与载荷试验。",
+      "name": "梯具与脚手架",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "material-handling-carts": {
+      "id": "material-handling-carts",
+      "适用对象与用途": "适用货物、地面、坡度、载荷分布和人机操作。",
+      "不适用或禁用": "禁止搭乘、超载、坡地停车及未批准配置。",
+      "操作安全告知": "倾翻、夹点、锁轮和搬运人员防护提醒。",
+      "说明书与安装": "车轮和承载板组装、装载和操作手册。",
+      "维护、耗材或维修": "车轮、制动、扶手和框体点检。",
+      "专用标签与资料定位": "额定载荷、适用合规标记、轮组与追溯标识。",
+      "证明规则 ID": "lifting-load lifting-warning",
+      "按声明另查的资料": "手动、电动、带升降功能的构型分开记录试验。",
+      "name": "搬运车、推车与滑轮底座",
+      "ruleIds": [
+        "lifting-load",
+        "lifting-warning"
+      ]
+    },
+    "hand-tools-workshop": {
+      "id": "hand-tools-workshop",
+      "适用对象与用途": "适用工件、插入件、刀片、操作者与车间环境。",
+      "不适用或禁用": "未批准工具、夹具、过压和超能力使用。",
+      "操作安全告知": "锐器、夹点、飞溅、防护装备及车间风险。",
+      "说明书与安装": "装配、夹持、操作和维护说明。",
+      "维护、耗材或维修": "磨损、润滑、护罩和易损件更换。",
+      "专用标签与资料定位": "件号、材料、额定压力或扭矩与安全标识。",
+      "证明规则 ID": "lifting-load hvac-nrtl",
+      "按声明另查的资料": "液压、气动、实验室和动力款按实际配置分别查材料、压力和电气。",
+      "name": "手工具、工作台与车间用具",
+      "ruleIds": [
+        "lifting-load",
+        "hvac-nrtl"
+      ]
+    },
+    "plumbing-pumps": {
+      "id": "plumbing-pumps",
+      "适用对象与用途": "适用介质、管接头、压力、流量与使用环境。",
+      "不适用或禁用": "未批准流体、干转和饮用水用途，注明温压限制。",
+      "操作安全告知": "泄漏、热介质、存液、压力释放及电气提醒。",
+      "说明书与安装": "进出水、密封、灌泵和安装保养手册。",
+      "维护、耗材或维修": "密封、过滤件、轴承、冬季储存和换件。",
+      "专用标签与资料定位": "额定值、铭牌、涉水/涉油部件和追溯标签。",
+      "证明规则 ID": "water-treatment hvac-nrtl",
+      "按声明另查的资料": "配水部件、真空或油泵分别按介质和用途取资料。",
+      "name": "管道与泵类通用设备",
+      "ruleIds": [
+        "water-treatment",
+        "hvac-nrtl"
+      ]
+    },
+    "lighting-decoration": {
+      "id": "lighting-decoration",
+      "适用对象与用途": "适用装饰或照明场合、电源、安装表面和环境。",
+      "不适用或禁用": "不适用室外、可燃场所及不兼容灯源或插座。",
+      "操作安全告知": "安装断电、热表面、打火、悬挂和电池误用提醒。",
+      "说明书与安装": "灯具安装、接线、固定、控制及季节存储说明。",
+      "维护、耗材或维修": "光源、控制器、插头、固定件和易损配件。",
+      "专用标签与资料定位": "电气铭牌、防护、光源、适用能效/电池标识。",
+      "证明规则 ID": "hvac-nrtl rf-fcc battery-un",
+      "按声明另查的资料": "照明、节日用电和遥控配置查对应电气方案。",
+      "name": "照明、装饰与节日电气",
+      "ruleIds": [
+        "hvac-nrtl",
+        "rf-fcc",
+        "battery-un"
+      ]
+    },
+    "housewares-luggage": {
+      "id": "housewares-luggage",
+      "适用对象与用途": "适用家庭用途、物品类型、容量和场景。",
+      "不适用或禁用": "禁用溶剂、高温、承重、配件及其他非支持用途。",
+      "操作安全告知": "倾倒、夹伤、脱落、卫生或烫伤按商品提醒。",
+      "说明书与安装": "开合、装配、使用、餐厨接触和清洁说明。",
+      "维护、耗材或维修": "清洁、零件、轮子、拉杆、密封件和耗材。",
+      "专用标签与资料定位": "材料、尺寸、洗护或食品接触范围标识。",
+      "证明规则 ID": "food-contact furniture-wood",
+      "按声明另查的资料": "家用厨具、行李、纺织附属品按各自用途补资料。",
+      "name": "家居用品、厨具与箱包",
+      "ruleIds": [
+        "food-contact",
+        "furniture-wood"
+      ]
+    },
+    "site-safety-products": {
+      "id": "site-safety-products",
+      "适用对象与用途": "适用场所、人员、交通/仓储或作业条件。",
+      "不适用或禁用": "排除超额负荷、防火或救援用途以及未经认定的环境。",
+      "操作安全告知": "隔离失效、防护对象、维护检查与用途警示。",
+      "说明书与安装": "安装放置、检查、备用件和培训入口。",
+      "维护、耗材或维修": "固定、反光件、承载部件与性能检查。",
+      "专用标签与资料定位": "性能等级、额定值、追溯和说明随附方式。",
+      "证明规则 ID": "lifting-load welding-screen safe-test",
+      "按声明另查的资料": "有限空间或交通安全按实际产品与采用的标准单独留证。",
+      "name": "现场隔离、仓储与交通安防",
+      "ruleIds": [
+        "lifting-load",
+        "welding-screen",
+        "safe-test"
+      ]
+    },
+    "craft-home-equipment": {
+      "id": "craft-home-equipment",
+      "适用对象与用途": "适用材料、工作区域、人群和电气配置。",
+      "不适用或禁用": "禁用材料、化学品或不符合通风需求的场所。",
+      "操作安全告知": "锐器、粉尘、烫伤、夹点或化学品接触提醒。",
+      "说明书与安装": "安装、操作、清洗及面向成人与儿童的使用说明。",
+      "维护、耗材或维修": "刀具、滤件、工具头和净化装置维护。",
+      "专用标签与资料定位": "材料、警告和部件标签，记录适用配置。",
+      "证明规则 ID": "hvac-nrtl chemical-sds toy-cpc",
+      "按声明另查的资料": "材料包与制作设备分开；儿童艺术用品及具体配方判断专项规则。",
+      "name": "工艺材料及设备",
+      "ruleIds": [
+        "hvac-nrtl",
+        "chemical-sds",
+        "toy-cpc"
+      ]
+    }
+  },
+  "materialTypes": [
+    {
+      "id": "identity",
+      "资料类型": "型号、版本与追溯",
+      "判断条件": "每个在售配置先确定资料对应对象。涉及追踪标签、投诉或召回再细化到批次。",
+      "应填内容": "整机或部件、SKU、厂商型号、市场、配置、资料版本；适用时登记生产日期、批次或序列号范围、制造商或进口商。",
+      "Schema 写法": "Product.model / sku / mpn / manufacturer；批次与标签可放对应文档",
+      "官方依据": "MANUAL"
+    },
+    {
+      "id": "manual",
+      "资料类型": "使用说明书、快速指南与教程",
+      "判断条件": "有使用、操作、安装、安全或保养说明时匹配销售版本。",
+      "应填内容": "文件名、类型、语言、版本、发出日期、发布主体、涵盖型号、公开 PDF 或视频 URL。",
+      "Schema 写法": "Product.subjectOf → DigitalDocument / VideoObject",
+      "官方依据": "MANUAL"
+    },
+    {
+      "id": "install",
+      "资料类型": "组装、安装与调试",
+      "判断条件": "需要装配、固定、接线、接管、联网、配对、施工或专业操作时。",
+      "应填内容": "现场前提、随附件、外购件、工具、安装资格、图纸/接线图与文件版本和 URL。",
+      "Schema 写法": "Product.subjectOf → DigitalDocument",
+      "官方依据": "MANUAL"
+    },
+    {
+      "id": "audience",
+      "资料类型": "适用对象与用途",
+      "判断条件": "产品有明确的用户、用途、年龄、对象或使用场合时。",
+      "应填内容": "年龄或其他适用区间、人员能力、用途和场所；宠物物种体型及车辆等兼容对象分别记录；标注来源。",
+      "Schema 写法": "Product.audience → Audience / PeopleAudience；兼容范围用专用关系或可见描述",
+      "官方依据": "AUDIENCE PEOPLE"
+    },
+    {
+      "id": "limits",
+      "资料类型": "不适用对象、禁用场景与限制",
+      "判断条件": "手册、标签、试验工况或适用规则列明排除、限制或前置条件时。",
+      "应填内容": "排除对象、禁止行为、环境或配置、上限与出处；安全性限制保留厂家原文，不把缺资料填为不适用。",
+      "Schema 写法": "Product.consumerNotice（安全）；其他限制可见 description 或链接到说明书",
+      "官方依据": "NOTICE MANUAL"
+    },
+    {
+      "id": "compatibility",
+      "资料类型": "兼容、配置与配件",
+      "判断条件": "涉及主机、安装接口、套装组合、另购附件、耗材或替换件时。",
+      "应填内容": "配套产品、厂商型号或接口、部件号、方向、限制、随附件和另购件，以及适配表链接。",
+      "Schema 写法": "配件/耗材 → isAccessoryOrSparePartFor / isConsumableFor → 主机 Product；其他组合在文档说明",
+      "官方依据": "ACCESSORY CONSUMABLE"
+    },
+    {
+      "id": "safety",
+      "资料类型": "安全提醒、应急与防护",
+      "判断条件": "存在已识别风险、规定文案、使用防护或停止使用条件时，核商品、包装、手册及网页的展示要求。",
+      "应填内容": "危险、可能后果、预防措施、需要监护/防护/专业操作的条件、应急或停止使用方式、原文来源与展示位置。",
+      "Schema 写法": "Product.consumerNotice（Text、URL 或 TextObject 等）",
+      "官方依据": "NOTICE"
+    },
+    {
+      "id": "labels",
+      "资料类型": "铭牌、包装标签与法定披露",
+      "判断条件": "按实际铭牌、包装、能效、成分、警告或追踪要求判断；标注是否要求在线显示。",
+      "应填内容": "标签类别、原文/图片、版本、市场、责任主体、涵盖型号/批次、实际展示位置。",
+      "Schema 写法": "Product.subjectOf → DigitalDocument（完整文件）；实际安全告知用 consumerNotice",
+      "官方依据": "MANUAL NOTICE"
+    },
+    {
+      "id": "certificate",
+      "资料类型": "认证、许可、登记与符合性声明",
+      "判断条件": "产品受规或有公开的认证、列名、登记、符合性声明，或安装/渠道另有要求时。",
+      "应填内容": "制度、标准、编号、机构/签署主体、状态、起效/到期、市场、覆盖实体、公开查询链接。",
+      "Schema 写法": "正式认证 → Product.hasCertification；CPC/GCC、登记和声明依据文件 → subjectOf",
+      "官方依据": "SCHEMA MANUAL"
+    },
+    {
+      "id": "report",
+      "资料类型": "测试报告、性能数据与材料证据",
+      "判断条件": "产品受检测要求或对外宣称安全/性能/材料等级时。",
+      "应填内容": "报告号、方法及版本、实验室、测试日期、样品/工况、结果/结论、适用范围、报告或性能数据链接。",
+      "Schema 写法": "Product.subjectOf → Report；技术额定值仍按核心词填写",
+      "官方依据": "REPORT"
+    },
+    {
+      "id": "logistics",
+      "资料类型": "储运、化学品文件与报废处置",
+      "判断条件": "涉及锂电、化学品、冷媒、危险品、特殊温度/仓储或回收时。",
+      "应填内容": "受影响单元和包装方式、UN 38.3 测试摘要或适用 SDS、储存条件、报废/回收方式和来源。",
+      "Schema 写法": "公开文档用 Product.subjectOf → DigitalDocument；安全告知用 consumerNotice",
+      "官方依据": "MANUAL NOTICE"
+    },
+    {
+      "id": "maintenance",
+      "资料类型": "清洁、保养、点检及维修",
+      "判断条件": "有定期清洁、保养、磨损报废、部件更换或仅允许专业维修时。",
+      "应填内容": "清洁方法、频次、介质或耗材、零件号、停用条件、维修资格及资料链接。",
+      "Schema 写法": "Product.subjectOf → DigitalDocument；耗材型号可关联主机",
+      "官方依据": "MANUAL CONSUMABLE"
+    },
+    {
+      "id": "warranty",
+      "资料类型": "保修、售后与维修支持",
+      "判断条件": "提供书面保修或另有地区、渠道、型号和部件条款时。",
+      "应填内容": "保修主体、适用市场/部件、期限、排除条件、联系入口及购买前完整条款链接。",
+      "Schema 写法": "Offer.warranty → WarrantyPromise；条款文件可用 subjectOf 关联",
+      "官方依据": "WARRANTY FTC701"
+    },
+    {
+      "id": "recall",
+      "资料类型": "召回、补救与安全更新",
+      "判断条件": "仅有实际召回、安全公告或版本修订时，核对精确型号或批次。",
+      "应填内容": "公告机构、日期、受影响型号/批次、消费者操作和补救联系入口、正式公告链接。",
+      "Schema 写法": "Product.consumerNotice 可关联适用公告；按官方处置要求发布",
+      "官方依据": "NOTICE RECALL"
+    }
+  ],
+  "sources": {
+    "CPC": {
+      "label": "CPSC 儿童产品证书",
+      "url": "https://www.govinfo.gov/link/uscode/15/2063"
+    },
+    "TOY": {
+      "label": "CPSC 玩具安全与 ASTM F963",
+      "url": "https://www.govinfo.gov/link/cfr/16/1250"
+    },
+    "TRACK": {
+      "label": "CPSC 儿童产品追踪标签",
+      "url": "https://www.govinfo.gov/link/uscode/15/2063"
+    },
+    "GCC": {
+      "label": "CPSC 普通符合性证书",
+      "url": "https://www.govinfo.gov/link/uscode/15/2063"
+    },
+    "DRESS": {
+      "label": "16 CFR Part 1261 衣物储藏柜",
+      "url": "https://www.govinfo.gov/link/cfr/16/1261"
+    },
+    "WOOD": {
+      "label": "EPA 复合木 TSCA Title VI",
+      "url": "https://www.epa.gov/formaldehyde/frequent-questions-consumers-about-formaldehyde-standards-composite-wood-products-act"
+    },
+    "RUG": {
+      "label": "CPSC 地毯和小地毯易燃性",
+      "url": "https://www.govinfo.gov/link/cfr/16/1630"
+    },
+    "DOE": {
+      "label": "DOE 移动空调",
+      "url": "https://www.energy.gov/cmei/buildings/portable-air-conditioners"
+    },
+    "CCMS": {
+      "label": "10 CFR Part 429 家电设备合规认证",
+      "url": "https://www.govinfo.gov/link/cfr/10/429"
+    },
+    "AHRI": {
+      "label": "AHRI 认证设备目录",
+      "url": "https://www.ahridirectory.org/"
+    },
+    "ENERGY": {
+      "label": "Google 美国及加拿大 ENERGY STAR 提交规则",
+      "url": "https://support.google.com/merchants/answer/16568172?hl=en"
+    },
+    "STAR": {
+      "label": "ENERGY STAR 产品目录",
+      "url": "https://www.energystar.gov/productfinder/"
+    },
+    "FCC": {
+      "label": "FCC 设备授权程序",
+      "url": "https://www.govinfo.gov/link/cfr/47/2"
+    },
+    "BAT": {
+      "label": "49 CFR §173.185 锂电池运输",
+      "url": "https://www.govinfo.gov/link/cfr/49/173?sectionnum=185"
+    },
+    "OSHA": {
+      "label": "OSHA NRTL 常见问题",
+      "url": "https://www.osha.gov/nationally-recognized-testing-laboratory-program/frequently-asked-questions"
+    },
+    "ETL": {
+      "label": "Intertek ETL 产品目录",
+      "url": "https://www.intertek.com/directories/etl-listed-mark/"
+    },
+    "NSFF": {
+      "label": "NSF 食品设备认证目录",
+      "url": "https://info.nsf.org/Certified/Food/"
+    },
+    "NSFW": {
+      "label": "NSF 饮水处理设备目录",
+      "url": "https://info.nsf.org/Certified/DWTU/"
+    },
+    "FCS": {
+      "label": "FDA 食品接触物质",
+      "url": "https://www.fda.gov/food/food-ingredients-packaging/packaging-food-contact-substances-fcs"
+    },
+    "HOIST": {
+      "label": "29 CFR 1910.179 桥式及龙门起重机（按适用设备参考）",
+      "url": "https://www.govinfo.gov/link/cfr/29/1910?sectionnum=179"
+    },
+    "ISO": {
+      "label": "ISO 20607 机械使用说明书",
+      "url": "https://www.iso.org/standard/68519.html"
+    },
+    "IP": {
+      "label": "IEC 60529 IP 等级",
+      "url": "https://webstore.iec.ch/en/publication/2452"
+    },
+    "NEMA": {
+      "label": "ANSI 标准目录 NEMA 250",
+      "url": "https://webstore.ansi.org/standards/nema/nema2502020"
+    },
+    "FDA": {
+      "label": "FDA 医疗器械登记与列名",
+      "url": "https://www.fda.gov/medical-devices/how-study-and-market-your-device/device-registration-and-listing"
+    },
+    "WHEEL": {
+      "label": "21 CFR §890.3860 电动轮椅",
+      "url": "https://www.govinfo.gov/link/cfr/21/890"
+    },
+    "SDS": {
+      "label": "OSHA 1910.1200 App D 安全数据表",
+      "url": "https://www.govinfo.gov/link/cfr/29/1910?sectionnum=1200"
+    },
+    "EPA": {
+      "label": "EPA 消毒剂注册与产品清单",
+      "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants"
+    },
+    "SAFER": {
+      "label": "EPA Safer Choice 产品清单",
+      "url": "https://www.epa.gov/saferchoice/products"
+    },
+    "NOVI": {
+      "label": "Google 美国可持续认证提交规则",
+      "url": "https://support.google.com/merchants/answer/18204167?hl=en"
+    },
+    "FSC": {
+      "label": "FSC 证书和许可查询",
+      "url": "https://search.fsc.org/en/"
+    },
+    "OEKO": {
+      "label": "OEKO-TEX 标签查询",
+      "url": "https://www.oeko-tex.com/en/label-check"
+    },
+    "ULGREEN": {
+      "label": "UL GREENGUARD 项目",
+      "url": "https://www.ul.com/services/ul-greenguard-certification"
+    },
+    "ETCERT": {
+      "label": "UL Product iQ 列名查询",
+      "url": "https://productiq.ulprospector.com/"
+    },
+    "BICYCLE": {
+      "label": "16 CFR Part 1512 自行车联邦规则（按车型适用）",
+      "url": "https://www.govinfo.gov/link/cfr/16/1512"
+    },
+    "SCHEMA": {
+      "label": "Schema.org Certification",
+      "url": "https://schema.org/Certification"
+    },
+    "REPORT": {
+      "label": "Schema.org Report",
+      "url": "https://schema.org/Report"
+    },
+    "MANUAL": {
+      "label": "Schema.org DigitalDocument",
+      "url": "https://schema.org/DigitalDocument"
+    },
+    "AUDIENCE": {
+      "label": "Schema.org audience",
+      "url": "https://schema.org/audience"
+    },
+    "PEOPLE": {
+      "label": "Schema.org PeopleAudience",
+      "url": "https://schema.org/PeopleAudience"
+    },
+    "ACCESSORY": {
+      "label": "Schema.org isAccessoryOrSparePartFor",
+      "url": "https://schema.org/isAccessoryOrSparePartFor"
+    },
+    "CONSUMABLE": {
+      "label": "Schema.org isConsumableFor",
+      "url": "https://schema.org/isConsumableFor"
+    },
+    "WARRANTY": {
+      "label": "Schema.org WarrantyPromise",
+      "url": "https://schema.org/WarrantyPromise"
+    },
+    "FTC701": {
+      "label": "FTC 消费品书面保修披露 16 CFR 701",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-part701.pdf"
+    },
+    "CPSC1110": {
+      "label": "CPSC 证书 16 CFR 1110",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1110.pdf"
+    },
+    "CPSC1130": {
+      "label": "CPSC 婴幼儿耐用品登记 16 CFR 1130",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1130.pdf"
+    },
+    "CPSC1262": {
+      "label": "CPSC 纽扣和硬币电池 16 CFR 1262",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1262.pdf"
+    },
+    "CPSC1640": {
+      "label": "CPSC 软包家具易燃性 16 CFR 1640",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1640.pdf"
+    },
+    "FTC303": {
+      "label": "FTC 纺织纤维标签 16 CFR 303",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-part303.pdf"
+    },
+    "FTC305": {
+      "label": "FTC 能源标识 16 CFR 305",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-part305.pdf"
+    },
+    "EPA1054": {
+      "label": "EPA 小型点燃式发动机排放 40 CFR 1054",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol36/pdf/CFR-2025-title40-vol36-part1054.pdf"
+    },
+    "FMVSS108": {
+      "label": "NHTSA 机动车灯具 49 CFR 571.108",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol6/pdf/CFR-2025-title49-vol6-sec571-108.pdf"
+    },
+    "P65": {
+      "label": "OEHHA Proposition 65 企业指引",
+      "url": "https://www.p65warnings.ca.gov/businesses"
+    },
+    "RECALL": {
+      "label": "CPSC 召回公告",
+      "url": "https://www.cpsc.gov/Recalls"
+    },
+    "NOTICE": {
+      "label": "Schema.org consumerNotice",
+      "url": "https://schema.org/consumerNotice"
+    },
+    "BUNK": {
+      "label": "16 CFR Part 1213 双层床",
+      "url": "https://www.govinfo.gov/link/cfr/16/1213"
+    },
+    "BUNK2": {
+      "label": "16 CFR Part 1513 儿童双层床",
+      "url": "https://www.govinfo.gov/link/cfr/16/1513"
+    },
+    "CRIB": {
+      "label": "16 CFR Part 1220 非全尺寸婴儿床",
+      "url": "https://www.govinfo.gov/link/cfr/16/1220"
+    },
+    "WELD": {
+      "label": "29 CFR 1910.252 焊接与切割一般要求",
+      "url": "https://www.govinfo.gov/link/cfr/29/1910?sectionnum=252"
+    },
+    "C2C": {
+      "label": "Cradle to Cradle Certified 产品目录",
+      "url": "https://c2ccertified.org/certified-products"
+    },
+    "SEARCH": {
+      "label": "Google Search Certification",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing#certification"
+    },
+    "GMC": {
+      "label": "Merchant Center certification 属性",
+      "url": "https://support.google.com/merchants/answer/13528839?hl=en"
+    },
+    "RUGSM": {
+      "label": "16 CFR Part 1631 小地毯",
+      "url": "https://www.govinfo.gov/link/cfr/16/1631"
+    },
+    "TESTS": {
+      "label": "16 CFR Part 1107 儿童产品测试",
+      "url": "https://www.govinfo.gov/link/cfr/16/1107"
+    },
+    "CPCFIELDS": {
+      "label": "16 CFR Part 1110 合规证书",
+      "url": "https://www.govinfo.gov/link/cfr/16/1110"
+    }
+  },
   "categories": {
     "暖通与家电": [
       {
@@ -112,6 +2422,34 @@
           {
             "label": "Schema.org Certification",
             "url": "https://schema.org/Certification"
+          }
+        ]
+      },
+      {
+        "id": "energy-label",
+        "类目": "暖通与家电",
+        "证明或资料": "EnergyGuide 或其他 FTC 能源标签",
+        "规则性质": "法规适用时",
+        "触发条件": "落入 FTC 16 CFR 305 相应产品类型时，按电商展示规则及具体标签形态确认。",
+        "应填内容": "标签种类、区域、型号、实验口径、标签图片或 PDF、公开展示位置；另记 DOE 申报和 ENERGY STAR 认证。",
+        "示例值（虚构）": "DEMO-AC｜标签版本 B",
+        "形态": "D",
+        "官方依据": "FTC305 CCMS",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "FTC 能源标识 16 CFR 305",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-part305.pdf"
+          },
+          {
+            "label": "10 CFR Part 429 家电设备合规认证",
+            "url": "https://www.govinfo.gov/link/cfr/10/429"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
           }
         ]
       }
@@ -566,6 +2904,34 @@
             "url": "https://schema.org/Certification"
           }
         ]
+      },
+      {
+        "id": "furniture-upholstery",
+        "类目": "家具、储物柜与建材",
+        "证明或资料": "软包家具易燃性证据、标签",
+        "规则性质": "法规适用时",
+        "触发条件": "落入 16 CFR 1640 的室内软包家具及适用构造，按规则核适用与豁免。",
+        "应填内容": "产品结构、试样/软包组合、对应试验、符合性标签原文及版号、适用的证书与持有人。",
+        "示例值（虚构）": "DEMO-SEAT｜覆面与填充组合 A",
+        "形态": "D",
+        "官方依据": "CPSC1640 CPSC1110",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "CPSC 软包家具易燃性 16 CFR 1640",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1640.pdf"
+          },
+          {
+            "label": "CPSC 证书 16 CFR 1110",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1110.pdf"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
       }
     ],
     "地毯及家纺": [
@@ -630,6 +2996,30 @@
           {
             "label": "Schema.org Certification",
             "url": "https://schema.org/Certification"
+          }
+        ]
+      },
+      {
+        "id": "textile-label",
+        "类目": "地毯及家纺",
+        "证明或资料": "纺织纤维、原产地和责任标记",
+        "规则性质": "法规适用时",
+        "触发条件": "纳入 FTC 纺织品标记规则时按实际产品、材料及豁免判断。",
+        "应填内容": "应披露的纤维名称与比例、适用主体名称或 RN、原产地、标签版图、位置、覆盖部件。",
+        "示例值（虚构）": "DEMO-TEXTILE｜上层标签 V2",
+        "形态": "D",
+        "官方依据": "FTC303",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "FTC 纺织纤维标签 16 CFR 303",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-part303.pdf"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
           }
         ]
       }
@@ -826,6 +3216,30 @@
             "url": "https://schema.org/Report"
           }
         ]
+      },
+      {
+        "id": "child-registration",
+        "类目": "儿童家具与床具",
+        "证明或资料": "婴幼儿耐用品登记卡与追踪标签",
+        "规则性质": "法规适用时",
+        "触发条件": "落入 16 CFR 1130 的耐用婴幼儿商品，按对应产品类别判断。",
+        "应填内容": "登记卡/在线登记、负责主体、商品型号、生产年月、永久标识、卡片版本与地址。",
+        "示例值（虚构）": "DEMO-CRIB｜登记卡 V1",
+        "形态": "D",
+        "官方依据": "CPSC1130",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "CPSC 婴幼儿耐用品登记 16 CFR 1130",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1130.pdf"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
       }
     ],
     "焊接与作业防护": [
@@ -850,6 +3264,140 @@
           {
             "label": "Schema.org Report",
             "url": "https://schema.org/Report"
+          }
+        ]
+      }
+    ],
+    "跨类目合规与披露": [
+      {
+        "id": "cross-gcc",
+        "类目": "跨类目合规与披露",
+        "证明或资料": "普通符合性证书（GCC）",
+        "规则性质": "法规适用时",
+        "触发条件": "受要求颁证的 CPSC 规则约束的一般用途产品。按每项适用规则判断；儿童产品看 CPC。",
+        "应填内容": "证书名称、规则、制造商或进口商、制造/检测地点和日期、记录保管人与美国市场，关联覆盖的型号和批次。",
+        "示例值（虚构）": "GCC-DEMO｜一般用途检测批 A",
+        "形态": "D",
+        "官方依据": "GCC CPSC1110",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "CPSC 普通符合性证书",
+            "url": "https://www.govinfo.gov/link/uscode/15/2063"
+          },
+          {
+            "label": "CPSC 证书 16 CFR 1110",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1110.pdf"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      },
+      {
+        "id": "cross-p65",
+        "类目": "跨类目合规与披露",
+        "证明或资料": "加州 Proposition 65 暴露警告",
+        "规则性质": "市场及暴露条件触发",
+        "触发条件": "在加州销售或交付时，按实际化学品、暴露和法规判断是否需要及如何显示；线上购买前的警告按适用规则处理。",
+        "应填内容": "经审核的完整警告原文、化学品/暴露类型、适用 SKU、语言、落地页位置及依据；标签与线上文案分别留档。",
+        "示例值（虚构）": "加州｜警告文案版本 DEMO-A",
+        "形态": "N",
+        "官方依据": "P65",
+        "GMC 专项": "",
+        "Schema 路径": "Product.consumerNotice",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "OEHHA Proposition 65 企业指引",
+            "url": "https://www.p65warnings.ca.gov/businesses"
+          },
+          {
+            "label": "Schema.org consumerNotice",
+            "url": "https://schema.org/consumerNotice"
+          }
+        ]
+      },
+      {
+        "id": "cross-button",
+        "类目": "跨类目合规与披露",
+        "证明或资料": "纽扣／硬币电池安全与标签",
+        "规则性质": "法规适用时",
+        "触发条件": "包含或设计使用纽扣/硬币电池的消费品和相关包装按 16 CFR 1262 与适用豁免判断，例如满足相关玩具规则的情况。",
+        "应填内容": "电池型号、电池仓测试、产品/包装/说明书警告，以及适用 CPC/GCC 和版本。",
+        "示例值（虚构）": "DEMO-BAT｜警告版 B",
+        "形态": "D",
+        "官方依据": "CPSC1262 CPSC1110",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "CPSC 纽扣和硬币电池 16 CFR 1262",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1262.pdf"
+          },
+          {
+            "label": "CPSC 证书 16 CFR 1110",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-part1110.pdf"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      }
+    ],
+    "发电机与发动机": [
+      {
+        "id": "generator-emissions",
+        "类目": "发电机与发动机",
+        "证明或资料": "发动机排放合规记录与标签",
+        "规则性质": "法规适用时",
+        "触发条件": "装配受美国 EPA 排放规则覆盖的发动机时，按动力类型和发动机家族判断。",
+        "应填内容": "发动机制造商、家族、型号年、排放标签、EPA 符合性记录、整机对应关系与州级适用性。",
+        "示例值（虚构）": "发动机家族 DEMO-ENG-A",
+        "形态": "D",
+        "官方依据": "EPA1054",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "EPA 小型点燃式发动机排放 40 CFR 1054",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol36/pdf/CFR-2025-title40-vol36-part1054.pdf"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
+          }
+        ]
+      }
+    ],
+    "汽车灯具": [
+      {
+        "id": "car-light-fmvss",
+        "类目": "汽车灯具",
+        "证明或资料": "机动车灯具合规及永久标记",
+        "规则性质": "法规适用时",
+        "触发条件": "拟用于受 FMVSS 108 覆盖的道路机动车灯具和相应替换件，按灯具功能、车辆类别和用途判断。",
+        "应填内容": "车型范围、安装位置、灯具功能、适用条款、测试来源和制造商符合性标记及版本。",
+        "示例值（虚构）": "DEMO-LAMP｜左侧灯具｜标记图 V1",
+        "形态": "D",
+        "官方依据": "FMVSS108",
+        "GMC 专项": "",
+        "Schema 路径": "Product.subjectOf → DigitalDocument",
+        "channelNote": "参照 Google 支持范围，按准确制度判定。",
+        "sources": [
+          {
+            "label": "NHTSA 机动车灯具 49 CFR 571.108",
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol6/pdf/CFR-2025-title49-vol6-sec571-108.pdf"
+          },
+          {
+            "label": "Schema.org DigitalDocument",
+            "url": "https://schema.org/DigitalDocument"
           }
         ]
       }

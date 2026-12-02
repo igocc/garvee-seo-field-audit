@@ -48,7 +48,7 @@ function showEntry(term,focus){
   if(status!=='商品'){a.append(node('p','此词保留在历史索引。确认实际出售的实体、页面用途及目标渠道资格后，再选择规则。'),anchor('Google 商品数据规范',data.sources.feed));if(focus)a.focus();return;}
   const type=kind.split('（')[0];a.append(anchor('Schema.org · '+type,'https://schema.org/'+type));
   if(taxa.length){const tc=node('div');for(const [id,path] of taxa)tc.append(node('p',id+' · '+path));tc.append(anchor('Google 分类表',data.sources.taxonomyList));a.append(details('Google 分类候选 · '+basis,tc));}
-  const ids=[...new Set([...data.base,...specific])];const actions=node('div');actions.className='actions';const dl=node('button','下载本词空白填报表');dl.type='button';dl.className='button';dl.addEventListener('click',()=>csvDownload(term,ids));const jump=anchor('查看本词 JSON-LD','#code-sample');jump.addEventListener('click',e=>{e.preventDefault();el('code-sample').open=true;el('code-sample').scrollIntoView();});actions.append(dl,jump,anchor('按类目查资质与证明','qualifications.html'));a.append(actions);
+  const ids=[...new Set([...data.base,...specific])];const actions=node('div');actions.className='actions';const dl=node('button','下载本词空白填报表');dl.type='button';dl.className='button';dl.addEventListener('click',()=>csvDownload(term,ids));const jump=anchor('查看本词 JSON-LD','#code-sample');jump.addEventListener('click',e=>{e.preventDefault();el('code-sample').open=true;el('code-sample').scrollIntoView();});actions.append(dl,jump,anchor('按类目查商品资料','qualifications.html'));a.append(actions);
   if(specific.length)a.append(details(`该产品可选字段 · ${specific.length} 项`,table(specific,'按核心词和配置选择的字段',inferred),true));
   else a.append(node('p','该词目前仅能从通用商品和资料字段确定填报范围，专用规格需结合实际型号资料补充。'));
   for(const title of ['商品与报价','按配置填写','外观与规格']){
